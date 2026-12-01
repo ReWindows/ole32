@@ -5,6 +5,12 @@
 pub struct AdditionHelper_long__long__6 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct AdditionHelper_unsigned_long__int__6 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdditionHelper_unsigned_long__uint64_t__4 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct AdditionHelper_unsigned_long__unsigned_long__1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1094,10 +1100,16 @@ pub struct SDDInfo { _opaque: [u8; 0] }
 pub struct SSimpleWalker { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct SafeIntInternal_SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SafeInt_unsigned_long__class_SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_unsigned_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }

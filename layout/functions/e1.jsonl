@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40168,"/size":238,"@id":"?CClipDataObject_QueryGetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@W4FormatMatchFlag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574576,"/size":158,"@id":"?GetDataObjectFormatName@@YAJGPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":120,"@id":"?GetMethodInfo@Interceptor@@EEAAJKPEAU__MIDL_ICallFrame_0001@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155872,"/size":194,"@id":"?QueryInterface@DefaultIBindStatusCallback@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67392,"/size":39,"@id":"?Release@CPrivDragDrop@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678256,"/size":340,"@id":"?Remove@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333000,"/size":273,"@id":"?SearchForPattern@CPatternTbl@@AEAAJPEAXPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58892,"/size":395,"@id":"?SetMetaData@MD_METHOD@@QEAAXPEBUtagCInterfaceStubHeader@@KPEAUMD_INTERFACE@@PEAUTYPEINFOVTBL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688344,"/size":347,"@id":"?SysCreateStream@SysInfo@@QEAAJKPEAKPEAPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534748,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_6632d00bdc94d3199588cfdd8cb6cbbc> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171376,"/size":16,"@id":"ObjectStublessClient21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199424,"/size":32,"@id":"__Interceptor_meth576"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204256,"/size":32,"@id":"__Interceptor_meth727"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40360,"/size":238,"@id":"?CClipDataObject_QueryGetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@W4FormatMatchFlag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577760,"/size":158,"@id":"?GetDataObjectFormatName@@YAJGPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18256,"/size":120,"@id":"?GetMethodInfo@Interceptor@@EEAAJKPEAU__MIDL_ICallFrame_0001@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156064,"/size":194,"@id":"?QueryInterface@DefaultIBindStatusCallback@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":39,"@id":"?Release@CPrivDragDrop@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681296,"/size":340,"@id":"?Remove@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333592,"/size":273,"@id":"?SearchForPattern@CPatternTbl@@AEAAJPEAXPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59084,"/size":395,"@id":"?SetMetaData@MD_METHOD@@QEAAXPEBUtagCInterfaceStubHeader@@KPEAUMD_INTERFACE@@PEAUTYPEINFOVTBL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691384,"/size":347,"@id":"?SysCreateStream@SysInfo@@QEAAJKPEAKPEAPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537484,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_6632d00bdc94d3199588cfdd8cb6cbbc> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171568,"/size":16,"@id":"ObjectStublessClient21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200352,"/size":32,"@id":"__Interceptor_meth576"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205184,"/size":32,"@id":"__Interceptor_meth727"}
