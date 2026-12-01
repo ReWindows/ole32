@@ -1,16 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":160,"@id":"??$ActivateInstance@V?$ComPtr@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686112,"/size":98,"@id":"??0ComLock@XWinRT@@QEAA@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290256,"/size":24,"@id":"?ComposeWith@CCompositeMoniker@@EEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290288,"/size":214,"@id":"?ComposeWithEnum@@YAJPEAUIMoniker@@PEAUIEnumMoniker@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144812,"/size":214,"@id":"?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7728,"/size":231,"@id":"?GetClipboard@CClipboardBroker@@UEAAJPEAPEAUIDataObject@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323888,"/size":93,"@id":"?QueryInterface@CObjrefMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444448,"/size":92,"@id":"?ScanArg@@YAPEADPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655228,"/size":104,"@id":"?wClassesMatchW@@YAJAEBU_GUID@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464812,"/size":109,"@id":"?wDoLockUnlock@@YAXPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20784,"/size":120,"@id":"CoAicGetTokenForCOM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81296,"/size":44,"@id":"CoOpenClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95496,"/size":232,"@id":"InternalGetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185184,"/size":32,"@id":"__Interceptor_meth40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203200,"/size":32,"@id":"__Interceptor_meth603"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715482,"/size":12,"@id":"`SysInfo::SysCreateStream'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12608,"/size":416,"@id":"CoAicGetTokenForCOM"}
