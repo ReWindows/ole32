@@ -1,25 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":539104,"/size":53,"@id":"<lambda_cff01190c3fe54a6f691042553a56550>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539260,"/size":65,"@id":"<lambda_de72602c3d87b18816ffe54169e1ee4b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495328,"/size":44,"@id":"?AddRef@CEnumFormatEtc@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176344,"/size":332,"@id":"?CClipClientDataWrapper_GetData@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@V?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735332,"/size":143,"@id":"?CreateClassObj@@YAJP6AJPEAPEAUIUnknown@@@ZAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599408,"/size":420,"@id":"?GetDataHere@CEMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496008,"/size":117,"@id":"?GetNext@?$CArray@VCStatData@@@@QEAAPEAVCStatData@@AEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517632,"/size":96,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIDragDropBroker@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655624,"/size":236,"@id":"?RecursiveRegDeleteKey@@YAJPEAUHKEY__@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677296,"/size":34,"@id":"?Release@CEnumCategoriesOfClass@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704576,"/size":434,"@id":"?Render@CPicture@@UEAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433144,"/size":169,"@id":"?RequestData@CDdeObject@@AEAAJG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550176,"/size":37,"@id":"?Revert@CLimitedWritableStream@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362352,"/size":320,"@id":"CLIPFORMAT_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358144,"/size":272,"@id":"HBITMAP_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340480,"/size":176,"@id":"HMETAFILEPICT_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150896,"/size":128,"@id":"OleSetContainedObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275680,"/size":16,"@id":"PropStgNameToFmtId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511984,"/size":127,"@id":"RunSyncOnMTAThread<<lambda_ef2c0be3e51f2221a284e2074176834a> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308380,"/size":113,"@id":"StringCopyWorkerW#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406136,"/size":291,"@id":"UnRegisterTypeLib"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186096,"/size":32,"@id":"__Interceptor_meth224"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200112,"/size":32,"@id":"__Interceptor_meth662"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172023,"/size":12,"@id":"__imp_load_PropSysFreeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217488,"/size":14,"@id":"`dynamic atexit destructor for 'ClipboardBrokerFactory::s_initCS''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539340,"/size":53,"@id":"<lambda_cff01190c3fe54a6f691042553a56550>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539436,"/size":65,"@id":"<lambda_de72602c3d87b18816ffe54169e1ee4b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495520,"/size":44,"@id":"?AddRef@CEnumFormatEtc@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176552,"/size":332,"@id":"?CClipClientDataWrapper_GetData@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@V?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735540,"/size":143,"@id":"?CreateClassObj@@YAJP6AJPEAPEAUIUnknown@@@ZAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599376,"/size":420,"@id":"?GetDataHere@CEMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496200,"/size":117,"@id":"?GetNext@?$CArray@VCStatData@@@@QEAAPEAVCStatData@@AEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517968,"/size":96,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIDragDropBroker@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655688,"/size":236,"@id":"?RecursiveRegDeleteKey@@YAJPEAUHKEY__@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677504,"/size":34,"@id":"?Release@CEnumCategoriesOfClass@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704784,"/size":434,"@id":"?Render@CPicture@@UEAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433240,"/size":169,"@id":"?RequestData@CDdeObject@@AEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550448,"/size":37,"@id":"?Revert@CLimitedWritableStream@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362496,"/size":320,"@id":"CLIPFORMAT_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358256,"/size":272,"@id":"HBITMAP_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340672,"/size":176,"@id":"HMETAFILEPICT_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119024,"/size":128,"@id":"OleSetContainedObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275888,"/size":16,"@id":"PropStgNameToFmtId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512320,"/size":127,"@id":"RunSyncOnMTAThread<<lambda_ef2c0be3e51f2221a284e2074176834a> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308476,"/size":113,"@id":"StringCopyWorkerW#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406264,"/size":291,"@id":"UnRegisterTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186304,"/size":32,"@id":"__Interceptor_meth224"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200320,"/size":32,"@id":"__Interceptor_meth662"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172231,"/size":12,"@id":"__imp_load_PropSysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217696,"/size":14,"@id":"`dynamic atexit destructor for 'ClipboardBrokerFactory::s_initCS''"}
