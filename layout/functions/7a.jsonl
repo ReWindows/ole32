@@ -1,17 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127240,"/size":121,"@id":"??0DefaultIBindStatusCallback@@QEAA@PEAUHWND__@@PEAUIBindStatusCallback@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800080,"/size":84,"@id":"??_EOleClassInfoVerb@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290564,"/size":241,"@id":"?Create@CAntiMoniker@@SAPEAUIMoniker@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565440,"/size":106,"@id":"?DAdvise@CDragDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74880,"/size":6,"@id":"?EnumVerbs@COleObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumOLEVERB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590032,"/size":659,"@id":"?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678500,"/size":354,"@id":"?Initialize@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@QEAAJPEAU?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@456@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189616,"/size":16,"@id":"?QueryInterface@CObjrefMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151088,"/size":12,"@id":"BSTR_UserFree64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524588,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_32dfadbef8f2a61c0d809fa552c11f81> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400016,"/size":96,"@id":"DestroyRunningObjectTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80272,"/size":320,"@id":"ReadOleStg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320416,"/size":96,"@id":"SNB_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159392,"/size":32,"@id":"__Interceptor_meth103"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164416,"/size":32,"@id":"__Interceptor_meth260"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166080,"/size":32,"@id":"__Interceptor_meth312"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169728,"/size":32,"@id":"__Interceptor_meth426"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":224,"@id":"DestroyRunningObjectTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29377,"/size":18,"@id":"__imp_load_CheckInitDde"}
