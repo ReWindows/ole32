@@ -17,7 +17,7 @@ unsafe extern "C" {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPageContainer@CPageHolder@@UEAAJPEAPEAUIUnknown@@@Z
 pub unsafe fn CPageHolder_GetPageContainer(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x14b60);
+    let address = crate::resolve(0x14b80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -25,7 +25,7 @@ pub unsafe fn CPageHolder_GetPageContainer(this: *mut CPageHolder, p0: *mut ::co
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_ECHlprDialog@@UEAAPEAXI@Z
 pub unsafe fn CHlprDialog_vector_deleting_destructor(this: *mut CHlprDialog, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x49f30);
+    let address = crate::resolve(0x4a2b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHlprDialog, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -33,7 +33,7 @@ pub unsafe fn CHlprDialog_vector_deleting_destructor(this: *mut CHlprDialog, p0:
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCHlprDialog@@UEAAPEAXI@Z
 pub unsafe fn CHlprDialog_scalar_deleting_destructor(this: *mut CHlprDialog, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x49f30);
+    let address = crate::resolve(0x4a2b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHlprDialog, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -41,7 +41,7 @@ pub unsafe fn CHlprDialog_scalar_deleting_destructor(this: *mut CHlprDialog, p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateDlg@CHlprDialog@@UEAAPEAUHWND__@@PEAUHINSTANCE__@@PEBGPEAU2@@Z
 pub unsafe fn CHlprDialog_CreateDlg(this: *mut CHlprDialog, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x539b0);
+    let address = crate::resolve(0x53d30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CHlprDialog, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -49,7 +49,7 @@ pub unsafe fn CHlprDialog_CreateDlg(this: *mut CHlprDialog, p0: *mut ::core::ffi
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CPageHolder@@QEAA@AEBU_GUID@@KPEAVCOlePropertySheet@@@Z
 pub unsafe fn CPageHolder_CPageHolder(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbac2c);
+    let address = crate::resolve(0xbb54c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -57,7 +57,7 @@ pub unsafe fn CPageHolder_CPageHolder(p0: *mut ::core::ffi::c_void, p1: u32, p2:
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CArray@PEAVCPageHolder@@AEAPEAV1@@@QEAA@XZ
 pub unsafe fn CArray_class_CPageHolder____class_CPageHolder_CArray_class_CPageHolder____class_CPageHolder(this: *mut CArray_class_CPageHolder____class_CPageHolder) -> () {
-    let address = crate::resolve(0xbadb4);
+    let address = crate::resolve(0xbb6d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CArray_class_CPageHolder____class_CPageHolder) -> () = ::core::mem::transmute(address);
     f(this)
@@ -65,7 +65,7 @@ pub unsafe fn CArray_class_CPageHolder____class_CPageHolder_CArray_class_CPageHo
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCPageHolder@@QEAAPEAXI@Z
 pub unsafe fn CPageHolder_scalar_deleting_destructor(this: *mut CPageHolder, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xbae88);
+    let address = crate::resolve(0xbb7a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -73,7 +73,7 @@ pub unsafe fn CPageHolder_scalar_deleting_destructor(this: *mut CPageHolder, p0:
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z
 pub unsafe fn CPageHolder_GetHelpDirW(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xbb364);
+    let address = crate::resolve(0xbbc84);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -81,7 +81,7 @@ pub unsafe fn CPageHolder_GetHelpDirW(this: *mut CPageHolder, p0: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetLocaleID@CPageHolder@@UEAAJPEAK@Z
 pub unsafe fn CPageHolder_GetLocaleID(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbb4c0);
+    let address = crate::resolve(0xbbde0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -89,7 +89,7 @@ pub unsafe fn CPageHolder_GetLocaleID(this: *mut CPageHolder, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?OnActivate@CPageHolder@@IEAAIPEAUtagNMHDR@@@Z
 pub unsafe fn CPageHolder_OnActivate(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0xbba04);
+    let address = crate::resolve(0xbc324);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -97,7 +97,7 @@ pub unsafe fn CPageHolder_OnActivate(this: *mut CPageHolder, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?OnDeactivate@CPageHolder@@IEAAIPEAUtagNMHDR@@@Z
 pub unsafe fn CPageHolder_OnDeactivate(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0xbbba4);
+    let address = crate::resolve(0xbc4c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -105,7 +105,7 @@ pub unsafe fn CPageHolder_OnDeactivate(this: *mut CPageHolder, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?OnHelp@CPageHolder@@IEAAHPEAUtagNMHDR@@@Z
 pub unsafe fn CPageHolder_OnHelp(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbbc0c);
+    let address = crate::resolve(0xbc52c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -113,7 +113,7 @@ pub unsafe fn CPageHolder_OnHelp(this: *mut CPageHolder, p0: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?OnSize@CPageHolder@@IEAAXXZ
 pub unsafe fn CPageHolder_OnSize(this: *mut CPageHolder) -> () {
-    let address = crate::resolve(0xbbcfc);
+    let address = crate::resolve(0xbc61c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder) -> () = ::core::mem::transmute(address);
     f(this)
@@ -121,7 +121,7 @@ pub unsafe fn CPageHolder_OnSize(this: *mut CPageHolder) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?OnStatusChange@CPageHolder@@UEAAJK@Z
 pub unsafe fn CPageHolder_OnStatusChange(this: *mut CPageHolder, p0: u32) -> i32 {
-    let address = crate::resolve(0xbbd70);
+    let address = crate::resolve(0xbc690);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -129,7 +129,7 @@ pub unsafe fn CPageHolder_OnStatusChange(this: *mut CPageHolder, p0: u32) -> i32
 
 /// Method | PDB Internal | ABI __cdecl | ?PageTranslateAccelerator@CPageHolder@@QEAAJPEAUtagMSG@@H@Z
 pub unsafe fn CPageHolder_PageTranslateAccelerator(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xbbdd8);
+    let address = crate::resolve(0xbc6f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -137,7 +137,7 @@ pub unsafe fn CPageHolder_PageTranslateAccelerator(this: *mut CPageHolder, p0: *
 
 /// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CPageHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CPageHolder_QueryInterface(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbbfe0);
+    let address = crate::resolve(0xbc900);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -145,7 +145,7 @@ pub unsafe fn CPageHolder_QueryInterface(this: *mut CPageHolder, p0: *mut ::core
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetSize@?$CArray@PEAVCPageHolder@@AEAPEAV1@@@QEAAJHH@Z
 pub unsafe fn CArray_class_CPageHolder____class_CPageHolder_SetSize(this: *mut CArray_class_CPageHolder____class_CPageHolder, p0: i32, p1: i32) -> i32 {
-    let address = crate::resolve(0xbc030);
+    let address = crate::resolve(0xbc950);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CArray_class_CPageHolder____class_CPageHolder, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -153,7 +153,7 @@ pub unsafe fn CArray_class_CPageHolder____class_CPageHolder_SetSize(this: *mut C
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetSize@CPageHolderTemplate@@QEAAXAEAUtagSIZE@@@Z
 pub unsafe fn CPageHolderTemplate_SetSize(this: *mut CPageHolderTemplate, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbc36c);
+    let address = crate::resolve(0xbcc8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolderTemplate, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -161,7 +161,7 @@ pub unsafe fn CPageHolderTemplate_SetSize(this: *mut CPageHolderTemplate, p0: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?TranslateAcceleratorW@CPageHolder@@UEAAJPEAUtagMSG@@@Z
 pub unsafe fn CPageHolder_TranslateAcceleratorW(this: *mut CPageHolder, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbc550);
+    let address = crate::resolve(0xbce70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageHolder, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -169,7 +169,7 @@ pub unsafe fn CPageHolder_TranslateAcceleratorW(this: *mut CPageHolder, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z
 pub unsafe fn CInternalPageAllocator_AllocEntry(this: *mut CInternalPageAllocator, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xc2aac);
+    let address = crate::resolve(0xc33cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -177,7 +177,7 @@ pub unsafe fn CInternalPageAllocator_AllocEntry(this: *mut CInternalPageAllocato
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocEntry@CPageAllocator@@QEAAPEAUtagPageEntry@@H@Z
 pub unsafe fn CPageAllocator_AllocEntry(this: *mut CPageAllocator, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xc2b34);
+    let address = crate::resolve(0xc3454);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -185,7 +185,7 @@ pub unsafe fn CPageAllocator_AllocEntry(this: *mut CPageAllocator, p0: i32) -> *
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CInternalPageAllocator@@QEAAXXZ
 pub unsafe fn CInternalPageAllocator_Cleanup(this: *mut CInternalPageAllocator) -> () {
-    let address = crate::resolve(0xc2c18);
+    let address = crate::resolve(0xc3538);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator) -> () = ::core::mem::transmute(address);
     f(this)
@@ -193,7 +193,7 @@ pub unsafe fn CInternalPageAllocator_Cleanup(this: *mut CInternalPageAllocator) 
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CPageAllocator@@QEAAXXZ
 pub unsafe fn CPageAllocator_Cleanup(this: *mut CPageAllocator) -> () {
-    let address = crate::resolve(0xc2cc4);
+    let address = crate::resolve(0xc35e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator) -> () = ::core::mem::transmute(address);
     f(this)
@@ -201,7 +201,7 @@ pub unsafe fn CPageAllocator_Cleanup(this: *mut CPageAllocator) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetEntryIndex@CInternalPageAllocator@@QEAAKPEBUtagPageEntry@@@Z
 pub unsafe fn CInternalPageAllocator_GetEntryIndex(this: *mut CInternalPageAllocator, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0xc2d80);
+    let address = crate::resolve(0xc36a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -209,7 +209,7 @@ pub unsafe fn CInternalPageAllocator_GetEntryIndex(this: *mut CInternalPageAlloc
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetEntryPtr@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@K@Z
 pub unsafe fn CInternalPageAllocator_GetEntryPtr(this: *mut CInternalPageAllocator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xc2e20);
+    let address = crate::resolve(0xc3740);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -217,7 +217,7 @@ pub unsafe fn CInternalPageAllocator_GetEntryPtr(this: *mut CInternalPageAllocat
 
 /// Method | PDB Internal | ABI __cdecl | ?Grow@CInternalPageAllocator@@AEAAPEAUtagPageEntry@@XZ
 pub unsafe fn CInternalPageAllocator_Grow(this: *mut CInternalPageAllocator) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xc2e84);
+    let address = crate::resolve(0xc37a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -225,7 +225,7 @@ pub unsafe fn CInternalPageAllocator_Grow(this: *mut CInternalPageAllocator) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?InitializeHeap@CPageAllocator@@AEAAHPEAVCOleStaticMutexSem@@@Z
 pub unsafe fn CPageAllocator_InitializeHeap(this: *mut CPageAllocator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc3020);
+    let address = crate::resolve(0xc3940);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -233,7 +233,7 @@ pub unsafe fn CPageAllocator_InitializeHeap(this: *mut CPageAllocator, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseEntry@CPageAllocator@@QEAAXPEAUtagPageEntry@@@Z
 pub unsafe fn CPageAllocator_ReleaseEntry(this: *mut CPageAllocator, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc3094);
+    let address = crate::resolve(0xc39b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
