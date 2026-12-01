@@ -1,21 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":752572,"/size":103,"@id":"??$Make@VCFormatOnlyDataObject@@PEAUIDataObject@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCFormatOnlyDataObject@@@12@$$QEAPEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366204,"/size":44,"@id":"??$Release@UDISPATCH_SERVER_FRAME@@@@YAXAEAPEAUDISPATCH_SERVER_FRAME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22848,"/size":311,"@id":"??0CPicture@@QEAA@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":75,"@id":"??_ECPointerMoniker@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257172,"/size":119,"@id":"??_GCProcessExtensionTbl@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733040,"/size":102,"@id":"?Create@CPicture@@SAPEAV1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117888,"/size":139,"@id":"?GetDataHere@CMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83236,"/size":47,"@id":"?InternalRelease@CClipDataObject@@AEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372624,"/size":145,"@id":"?Invoke@DISPATCH_CLIENT_FRAME@@UEAAJPEAXZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417168,"/size":302,"@id":"?IsFormatAvailable@CDdeObject@@AEAAJPEAUtagFORMATETC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413280,"/size":18,"@id":"?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625312,"/size":255,"@id":"?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33824,"/size":195,"@id":"?QueryInterface@CInnerUnk@CComCat@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209008,"/size":16,"@id":"?Release@CFont@@WCA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63168,"/size":96,"@id":"CreateBindCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705488,"/size":1049,"@id":"OleIconToCursorExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482800,"/size":32,"@id":"OleInitializeWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180480,"/size":32,"@id":"__Interceptor_meth259"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197632,"/size":32,"@id":"__Interceptor_meth795"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199648,"/size":32,"@id":"__Interceptor_meth858"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14464,"/size":25,"@id":"`dynamic initializer for 'g_oa''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":60,"@id":"CreateBindCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11664,"/size":32,"@id":"__imp_load_RevokeDragDrop"}
