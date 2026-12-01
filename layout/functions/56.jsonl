@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":571328,"/size":108,"@id":"??$InvokeIfActive@V<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387476,"/size":409,"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571168,"/size":108,"@id":"??$InvokeIfActive@V<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388148,"/size":409,"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37752,"/size":46,"@id":"??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169632,"/size":32,"@id":"?AddRef@CDefObject@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681756,"/size":140,"@id":"?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671376,"/size":42,"@id":"?DiscardHPRES@CMfObject@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444496,"/size":119,"@id":"?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601012,"/size":101,"@id":"?DragOver@CDragOperation@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":1075,"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833200,"/size":871,"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170304,"/size":32,"@id":"?AddRef@CDefObject@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681596,"/size":140,"@id":"?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671216,"/size":42,"@id":"?DiscardHPRES@CMfObject@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445168,"/size":119,"@id":"?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600852,"/size":101,"@id":"?DragOver@CDragOperation@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322480,"/size":1075,"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833040,"/size":871,"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87776,"/size":509,"@id":"?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434792,"/size":125,"@id":"?ScanItemOptions@@YAJPEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435464,"/size":125,"@id":"?ScanItemOptions@@YAJPEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75020,"/size":114,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546976,"/size":220,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406260,"/size":90,"@id":"?wTerminateIsComing@@YAHPEAVDDE_CHANNEL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547260,"/size":220,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406932,"/size":90,"@id":"?wTerminateIsComing@@YAHPEAVDDE_CHANNEL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122307,"/size":12,"@id":"CreateEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128656,"/size":16,"@id":"HMETAFILE_UserUnmarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467120,"/size":32,"@id":"OleNoteObjectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467792,"/size":32,"@id":"OleNoteObjectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22404,"/size":228,"@id":"TlgRegisterAggregateProviderEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165056,"/size":32,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174064,"/size":12,"@id":"`dynamic atexit destructor for 'g_RotSem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165728,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174736,"/size":12,"@id":"`dynamic atexit destructor for 'g_RotSem''"}
