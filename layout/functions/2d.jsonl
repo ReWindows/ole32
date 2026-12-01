@@ -2,15 +2,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":397020,"/size":352,"@id":"?CopyRecord@OAUTIL@@AEAAJPEAX0PEAUITypeInfo@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458696,"/size":335,"@id":"?DeleteFromItemsList@CDefClient@@QEAAXPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40628,"/size":183,"@id":"?GetClipDataObjectFromTLS@@YAXPEAPEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757616,"/size":141,"@id":"?GetProcessTypeFromWindow@CallerIdentity@@YAJPEAUHWND__@@PEAW4PROCESS_UICONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757600,"/size":141,"@id":"?GetProcessTypeFromWindow@CallerIdentity@@YAJPEAUHWND__@@PEAW4PROCESS_UICONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215824,"/size":16,"@id":"?QueryInterface@CClipDataObject@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24192,"/size":206,"@id":"?QueryInterface@CFont@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375520,"/size":50,"@id":"?ReleaseInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644308,"/size":884,"@id":"?UtConvertBitmapToDib@@YAPEAXPEAUHBITMAP__@@PEAUHPALETTE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537316,"/size":124,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e68e0cad6bf4ad7c5a7b5d05bdf5718b> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644292,"/size":884,"@id":"?UtConvertBitmapToDib@@YAPEAXPEAUHBITMAP__@@PEAUHPALETTE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537300,"/size":124,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e68e0cad6bf4ad7c5a7b5d05bdf5718b> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375200,"/size":40,"@id":"ComPs_NdrDllUnregisterProxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340032,"/size":224,"@id":"HENHMETAFILE_UserMarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580240,"/size":80,"@id":"OleDestroyMenuDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580224,"/size":80,"@id":"OleDestroyMenuDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111216,"/size":220,"@id":"ReadFmtUserTypeStg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352688,"/size":448,"@id":"STGMEDIUM_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185616,"/size":32,"@id":"__Interceptor_meth161"}

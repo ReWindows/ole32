@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":553280,"/size":68,"@id":"<lambda_276c39db18535f17382b3e205d26374d>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763280,"/size":145,"@id":"??_ETypeLibRegistrationEnumerator@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553264,"/size":68,"@id":"<lambda_276c39db18535f17382b3e205d26374d>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763264,"/size":145,"@id":"??_ETypeLibRegistrationEnumerator@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363520,"/size":30,"@id":"?CLIPFORMAT_UserFreeExt@@YAXPEAKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316704,"/size":263,"@id":"?ComposeWith@CAntiMoniker@@EEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88384,"/size":101,"@id":"?CopyString@@YAPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684896,"/size":129,"@id":"?EnumReqCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766080,"/size":71,"@id":"?GetWin32Path@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684880,"/size":129,"@id":"?EnumReqCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766064,"/size":71,"@id":"?GetWin32Path@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124444,"/size":219,"@id":"?Locate@COleCache@@AEAAPEAVCCacheNode@@KJPEAUtagDVTARGETDEVICE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745472,"/size":194,"@id":"?MonikerLoadTypeLib@@YAJPEBGPEAPEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745456,"/size":194,"@id":"?MonikerLoadTypeLib@@YAJPEBGPEAPEAUITypeLib@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467680,"/size":94,"@id":"?QueryInterface@CEnumSTATDATA@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61312,"/size":185,"@id":"?QueryInterface@CMonikerFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154208,"/size":135,"@id":"?QueryInterface@CUrlMonWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434844,"/size":293,"@id":"?SetTargetDevice@CDdeObject@@AEAAJPEBUtagDVTARGETDEVICE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714484,"/size":128,"@id":"?_ResetOrigDC@@YAXPEAUHDC__@@HPEAUtagRECT@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534844,"/size":120,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_6e0410ca1fda1f3971b44c738324a8db> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572240,"/size":48,"@id":"DragDropSetFDT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714468,"/size":128,"@id":"?_ResetOrigDC@@YAXPEAUHDC__@@HPEAUtagRECT@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534828,"/size":120,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_6e0410ca1fda1f3971b44c738324a8db> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572224,"/size":48,"@id":"DragDropSetFDT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362288,"/size":64,"@id":"IOleInPlaceActiveObject_RemoteResizeBorder_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170672,"/size":16,"@id":"ObjectStublessClient18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47632,"/size":77,"@id":"StringCopyWorkerW"}
