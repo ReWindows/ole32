@@ -11,11 +11,11 @@ public:
     // Symbol: ?Cleanup@CInternalPageAllocator@@QEAAXXZ
     void Cleanup();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetEntryIndex@CInternalPageAllocator@@QEAAJPEAUtagPageEntry@@@Z
-    long GetEntryIndex(tagPageEntry *);
+    // Symbol: ?GetEntryIndex@CInternalPageAllocator@@QEAAKPEBUtagPageEntry@@@Z
+    unsigned long GetEntryIndex(tagPageEntry const *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetEntryPtr@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@J@Z
-    tagPageEntry * GetEntryPtr(long);
+    // Symbol: ?GetEntryPtr@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@K@Z
+    tagPageEntry * GetEntryPtr(unsigned long);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Grow@CInternalPageAllocator@@AEAAPEAUtagPageEntry@@XZ

@@ -2,18 +2,15 @@
 {"@id":"?AddRefInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?AddRefInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z","OAUTIL::AddRefInterface"]}
 {"@id":"?CreateStorage@CLimitedWritableStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z","symbol_ids":["?CreateStorage@CLimitedWritableStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z","CLimitedWritableStorage::CreateStorage"]}
 {"@id":"?ExtractNameAndIndex@@YAHKPEAG0IPEAI@Z","symbol_ids":["?ExtractNameAndIndex@@YAHKPEAG0IPEAI@Z","ExtractNameAndIndex"]}
-{"@id":"?GetWeakReference@?$RuntimeClass@U?$InterfaceList@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$00@34@$00$00$0A@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z","symbol_ids":["?GetWeakReference@?$RuntimeClass@U?$InterfaceList@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$00@34@$00$00$0A@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z","Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<Windows::Foundation::Collections::IIterator<HSTRING__ * __ptr64>,Microsoft::WRL::Details::InterfaceList<Microsoft::WRL::FtmBase,Microsoft::WRL::Details::Nil> >,Microsoft::WRL::RuntimeClassFlags<1>,1,1,0>::GetWeakReference"]}
 {"@id":"?IsFile@@YAHGPEAH@Z","symbol_ids":["?IsFile@@YAHGPEAH@Z","IsFile"]}
 {"@id":"?Next@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJKPEAU_GUID@@PEAK@Z","symbol_ids":["?Next@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJKPEAU_GUID@@PEAK@Z","CSCMergedEnum<IEnumGUID,_GUID>::Next"]}
 {"@id":"?ReadStorageProperties@@YAJPEAUIStorage@@PEAU_GUID@@@Z","symbol_ids":["?ReadStorageProperties@@YAJPEAUIStorage@@PEAU_GUID@@@Z","ReadClassStg","ReadClassStgStub","ReadStorageProperties"]}
 {"@id":"?Release@CCacheUnkImpl@COleCache@@UEAAKXZ","symbol_ids":["?Release@CCacheUnkImpl@COleCache@@UEAAKXZ","COleCache::CCacheUnkImpl::Release"]}
 {"@id":"?SafeArrayUnmarshal@OLEAUTOMATION_FUNCTIONS@@CAPEAEPEAKPEAEPEAPEAUtagSAFEARRAY@@@Z","symbol_ids":["?SafeArrayUnmarshal@OLEAUTOMATION_FUNCTIONS@@CAPEAEPEAKPEAEPEAPEAUtagSAFEARRAY@@@Z","OLEAUTOMATION_FUNCTIONS::SafeArrayUnmarshal"]}
-{"@id":"?UnlockDataPackage@CClipboardBroker@@UEAAJAEBU_GUID@@K@Z","symbol_ids":["?UnlockDataPackage@CClipboardBroker@@UEAAJAEBU_GUID@@K@Z","CClipboardBroker::UnlockDataPackage"]}
 {"@id":"?WriteToStream@CPropertySection@@QEAAHPEAUIStream@@@Z","symbol_ids":["?WriteToStream@CPropertySection@@QEAAHPEAUIStream@@@Z","CPropertySection::WriteToStream"]}
 {"@id":"?get_Name@CFont@@UEAAJPEAPEAG@Z","symbol_ids":["?get_Name@CFont@@UEAAJPEAPEAG@Z","CFont::get_Name"]}
 {"@id":"IEnumMoniker_Next_Proxy","symbol_ids":["IEnumMoniker_Next_Proxy"]}
 {"@id":"ILockBytes_ReadAt_Proxy","symbol_ids":["ILockBytes_ReadAt_Proxy"]}
-{"@id":"MTAThreadPoolWorker<<lambda_defbb0add024381464c9154cfc114b8d> >","symbol_ids":["MTAThreadPoolWorker<<lambda_defbb0add024381464c9154cfc114b8d> >"]}
 {"@id":"ObjectStublessClient13","symbol_ids":["ObjectStublessClient13"]}
 {"@id":"StgIsStorageILockBytes","symbol_ids":["StgIsStorageILockBytes","StgIsStorageILockBytesStub"]}
 {"@id":"__Interceptor_meth695","symbol_ids":["__Interceptor_meth695"]}

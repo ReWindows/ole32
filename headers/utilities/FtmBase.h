@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 8 member(s).
+// Reconstructed from ole32.dll by Windissect. 7 member(s).
 namespace Microsoft::WRL {
 class FtmBase {
 public:
@@ -26,9 +26,5 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z
     virtual long UnmarshalInterface(IStream *, _GUID const &, void * *);
-protected:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CanCastTo@FtmBase@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAX@Z
-    long CanCastTo(_GUID const &, void * *);
 };
 } // namespace Microsoft::WRL

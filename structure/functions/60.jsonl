@@ -1,4 +1,3 @@
-{"@id":"??1CEnumClassesOfCategories@@QEAA@XZ","symbol_ids":["??1CEnumClassesOfCategories@@QEAA@XZ","CEnumClassesOfCategories::~CEnumClassesOfCategories"]}
 {"@id":"??1TYPEINFOVTBL@@EEAA@XZ","symbol_ids":["??1TYPEINFOVTBL@@EEAA@XZ","TYPEINFOVTBL::~TYPEINFOVTBL"]}
 {"@id":"?CCompositeMonikerCF_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CCompositeMonikerCF_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","CCompositeMonikerCF_CreateInstance"]}
 {"@id":"?ClipfmtToStm@@YAJAEAVCStmBufWrite@@KKW4TXTTYPE@@@Z","symbol_ids":["?ClipfmtToStm@@YAJAEAVCStmBufWrite@@KKW4TXTTYPE@@@Z","ClipfmtToStm"]}
@@ -13,7 +12,7 @@
 {"@id":"?Release@CPrivUnknown@CDefObject@@UEAAKXZ","symbol_ids":["?Release@CPrivUnknown@CDefObject@@UEAAKXZ","CDefObject::CPrivUnknown::Release"]}
 {"@id":"?SendDataMsg1@CDefClient@@AEAAHPEAXG@Z","symbol_ids":["?SendDataMsg1@CDefClient@@AEAAHPEAXG@Z","CDefClient::SendDataMsg1"]}
 {"@id":"?SendOnDataChange@CDdeObject@@QEAAJH@Z","symbol_ids":["?SendOnDataChange@CDdeObject@@QEAAJH@Z","CDdeObject::SendOnDataChange"]}
-{"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","?find@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find","Map<MAP_KEY_GUID,TYPEINFOVTBL * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
+{"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
 {"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ","symbol_ids":["?next@?$EnumMap@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ","EnumMap<MAP_KEY_GUID,TYPEINFOVTBL * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::next"]}
 {"@id":"IsAccelerator","symbol_ids":["IsAccelerator"]}
 {"@id":"OLE1StmToString","symbol_ids":["OLE1StmToString"]}

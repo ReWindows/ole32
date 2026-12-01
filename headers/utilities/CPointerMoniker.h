@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 35 member(s).
+// Reconstructed from ole32.dll by Windissect. 34 member(s).
 class CPointerMoniker {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -22,9 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ComposeWith@CPointerMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z
     virtual long ComposeWith(IMoniker *, int, IMoniker * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@CPointerMoniker@@SAPEAV1@PEAUIUnknown@@@Z
-    static CPointerMoniker * Create(IUnknown *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DisconnectObject@CPointerMoniker@@UEAAJK@Z
     virtual long DisconnectObject(unsigned long);

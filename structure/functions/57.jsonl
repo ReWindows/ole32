@@ -1,4 +1,3 @@
-{"@id":"??$?0$0CO@@HStringReference@Wrappers@WRL@Microsoft@@QEAA@AEAY0CO@G@Z","symbol_ids":["??$?0$0CO@@HStringReference@Wrappers@WRL@Microsoft@@QEAA@AEAY0CO@G@Z","Microsoft::WRL::Wrappers::HStringReference::HStringReference<46>"]}
 {"@id":"??$MakeAndInitialize@VClipboardDataObjectTask@@V1@AEAK@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@VClipboardDataObjectTask@@@WRL@Microsoft@@@012@AEAK@Z","symbol_ids":["??$MakeAndInitialize@VClipboardDataObjectTask@@V1@AEAK@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@VClipboardDataObjectTask@@@WRL@Microsoft@@@012@AEAK@Z","??$MakeAndInitialize@VClipboardDataObjectTask@@V1@K@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@VClipboardDataObjectTask@@@WRL@Microsoft@@@012@$$QEAK@Z","Microsoft::WRL::Details::MakeAndInitialize<ClipboardDataObjectTask,ClipboardDataObjectTask,unsigned long & __ptr64>","Microsoft::WRL::Details::MakeAndInitialize<ClipboardDataObjectTask,ClipboardDataObjectTask,unsigned long>"]}
 {"@id":"??_ECDefObject@@EEAAPEAXI@Z","symbol_ids":["??_ECDefObject@@EEAAPEAXI@Z","??_GCDefObject@@EEAAPEAXI@Z","CDefObject::`scalar deleting destructor'"]}
 {"@id":"?Advise@CDataAdviseCache@@QEAAJPEAUIDataObject@@PEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z","symbol_ids":["?Advise@CDataAdviseCache@@QEAAJPEAUIDataObject@@PEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z","CDataAdviseCache::Advise"]}
@@ -7,6 +6,7 @@
 {"@id":"?GetClassID@CFileMoniker@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CFileMoniker@@UEAAJPEAU_GUID@@@Z","CFileMoniker::GetClassID"]}
 {"@id":"?GetDisplayName@CFileMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","symbol_ids":["?GetDisplayName@CFileMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","CFileMoniker::GetDisplayName"]}
 {"@id":"?HMETAFILEPICT_UserUnmarshalWorker@@YAPEAEPEAKPEAEPEAPEAX_K@Z","symbol_ids":["?HMETAFILEPICT_UserUnmarshalWorker@@YAPEAEPEAKPEAEPEAPEAX_K@Z","HMETAFILEPICT_UserUnmarshalWorker"]}
+{"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z","symbol_ids":["?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z","InlineIsEqualGUID"]}
 {"@id":"?IsLongComponent@@YAHPEBGPEAPEAG@Z","symbol_ids":["?IsLongComponent@@YAHPEBGPEAPEAG@Z","IsLongComponent"]}
 {"@id":"?QueryInterface@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAPEAX@Z","CMarshalImplPStream::QueryInterface"]}
 {"@id":"?ReleaseMemoryInterceptor@LEGACY_INTERCEPTOR@@QEAAXXZ","symbol_ids":["?ReleaseMemoryInterceptor@LEGACY_INTERCEPTOR@@QEAAXXZ","LEGACY_INTERCEPTOR::ReleaseMemoryInterceptor"]}

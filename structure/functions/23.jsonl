@@ -1,4 +1,3 @@
-{"@id":"??$InvokeIfActive@V<lambda_48f057d466a6dd4219ca6b4f56c75971>@@@ClipboardDataObjectTask@@QEAAJV<lambda_48f057d466a6dd4219ca6b4f56c75971>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_48f057d466a6dd4219ca6b4f56c75971>@@@ClipboardDataObjectTask@@QEAAJV<lambda_48f057d466a6dd4219ca6b4f56c75971>@@@Z","??$InvokeIfActive@V<lambda_bea64ef09df8211d097f774770320acc>@@@ClipboardDataObjectTask@@QEAAJV<lambda_bea64ef09df8211d097f774770320acc>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_48f057d466a6dd4219ca6b4f56c75971> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_bea64ef09df8211d097f774770320acc> >"]}
 {"@id":"??0CDefLink@@AEAA@PEAUIUnknown@@@Z","symbol_ids":["??0CDefLink@@AEAA@PEAUIUnknown@@@Z","CDefLink::CDefLink"]}
 {"@id":"??_GCComCat@@AEAAPEAXI@Z","symbol_ids":["??_GCComCat@@AEAAPEAXI@Z","CComCat::`scalar deleting destructor'"]}
 {"@id":"?AgeOutEntries@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ","symbol_ids":["?AgeOutEntries@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ","CALLFRAME_CACHE<TYPEINFOVTBL>::AgeOutEntries"]}
@@ -10,6 +9,7 @@
 {"@id":"?Release@CClassMoniker@@W7EAAKXZ","symbol_ids":["?Release@CClassMoniker@@W7EAAKXZ"]}
 {"@id":"?Release@CPointerMoniker@@UEAAKXZ","symbol_ids":["?Release@CPointerMoniker@@UEAAKXZ","CPointerMoniker::Release"]}
 {"@id":"?Release@DefaultIBindStatusCallback@@W7EAAKXZ","symbol_ids":["?Release@DefaultIBindStatusCallback@@W7EAAKXZ"]}
+{"@id":"?ReleaseMarshalingData@@YAXPEAUIStream@@@Z","symbol_ids":["?ReleaseMarshalingData@@YAXPEAUIStream@@@Z","ReleaseMarshalingData"]}
 {"@id":"?UtPaletteSize@@YA_KPEAUtagBITMAPINFOHEADER@@@Z","symbol_ids":["?UtPaletteSize@@YA_KPEAUtagBITMAPINFOHEADER@@@Z","UtPaletteSize"]}
 {"@id":"?VariantClear@OAUTIL@@QEAAJPEAUtagVARIANT@@H@Z","symbol_ids":["?VariantClear@OAUTIL@@QEAAJPEAUtagVARIANT@@H@Z","OAUTIL::VariantClear"]}
 {"@id":"Windows::Internal::Details::`dynamic initializer for '_git''","symbol_ids":["Windows::Internal::Details::`dynamic initializer for '_git''"]}
@@ -18,3 +18,4 @@
 {"@id":"__Interceptor_meth660","symbol_ids":["__Interceptor_meth660"]}
 {"@id":"__Interceptor_meth976","symbol_ids":["__Interceptor_meth976"]}
 {"@id":"__imp_load_LPSAFEARRAY_Size","symbol_ids":["__imp_load_LPSAFEARRAY_Size"]}
+{"@id":"__local_stdio_scanf_options","symbol_ids":["__local_stdio_scanf_options"]}

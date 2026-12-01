@@ -11,8 +11,8 @@ public:
     // Symbol: ?CacheDataPointer@CClipDataObject@@QEAA?AV?$ComPtr@VClipboardDataObjectTask@@@WRL@Microsoft@@XZ
     WindissectOpaque CacheDataPointer();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@CClipDataObject@@SAJPEAUFORMATETCDATAARRAY@@_NPEAPEAUIDataObject@@@Z
-    static long Create(FORMATETCDATAARRAY *, bool, IDataObject * *);
+    // Symbol: ?Create@CClipDataObject@@SAJPEAUFORMATETCDATAARRAY@@W4CreateClipDataObjectOptions@@PEAPEAUIDataObject@@@Z
+    static long Create(FORMATETCDATAARRAY *, int, IDataObject * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DAdvise@CClipDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z
     virtual long DAdvise(tagFORMATETC *, unsigned long, IAdviseSink *, unsigned long *);
@@ -51,11 +51,11 @@ public:
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
 protected:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N@Z
-    CClipDataObject(FORMATETCDATAARRAY *, bool);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CClipDataObject@@IEAA@XZ
     CClipDataObject();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N1@Z
+    CClipDataObject(FORMATETCDATAARRAY *, bool, bool);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDataHereImpl@CClipDataObject@@IEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_N@Z
     long GetDataHereImpl(tagFORMATETC *, tagSTGMEDIUM *, bool);

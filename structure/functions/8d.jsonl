@@ -4,9 +4,10 @@
 {"@id":"?OnSize@CPageHolder@@IEAAXXZ","symbol_ids":["?OnSize@CPageHolder@@IEAAXXZ","CPageHolder::OnSize"]}
 {"@id":"?QueryInterface@CUnknownImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CUnknownImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDdeObject::CUnknownImpl::QueryInterface"]}
 {"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","symbol_ids":["?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","wil::details::ReportFailure"]}
+{"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","symbol_ids":["?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","wil::details::in1diag3::Return_GetLastError"]}
 {"@id":"?SetOwnerTableHint@XSLOCK@@AEAAXV?$OPAQUE_HANDLE@$00@@PEAUOWNERENTRY@1@@Z","symbol_ids":["?SetOwnerTableHint@XSLOCK@@AEAAXV?$OPAQUE_HANDLE@$00@@PEAUOWNERENTRY@1@@Z","XSLOCK::SetOwnerTableHint"]}
+{"@id":"?zInternalRelatedId@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEBAPEBU_GUID@@XZ","symbol_ids":["?zInternalRelatedId@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEBAPEBU_GUID@@XZ","wil::ActivityBase<DragDropLogging,1,35184372088832,5,_TlgReflectorTag_Param0IsProviderType>::zInternalRelatedId"]}
 {"@id":"HBITMAP_UserUnmarshal64","symbol_ids":["HBITMAP_UserUnmarshal64"]}
-{"@id":"MTAThreadPoolWorker<<lambda_96c9116998f04ad14a1755deee11e2a7> >","symbol_ids":["MTAThreadPoolWorker<<lambda_96c9116998f04ad14a1755deee11e2a7> >"]}
 {"@id":"ObjectStublessClient7","symbol_ids":["ObjectStublessClient7"]}
 {"@id":"PrivRegisterBindStatusCallback","symbol_ids":["PrivRegisterBindStatusCallback"]}
 {"@id":"__Interceptor_meth133","symbol_ids":["__Interceptor_meth133"]}

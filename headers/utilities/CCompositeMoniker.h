@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 32 member(s).
+// Reconstructed from ole32.dll by Windissect. 31 member(s).
 class CCompositeMoniker {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,9 +25,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Last@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ
     IMoniker * Last();
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CCompositeMoniker@@UEAA@XZ
-    virtual ~CCompositeMoniker();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindToObject@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z

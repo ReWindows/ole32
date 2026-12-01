@@ -1,15 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":567192,"/size":68,"@id":"<lambda_1601d56c58ac2693fe5f83c07350fa76>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614620,"/size":140,"@id":"??1CFrameFilter@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294820,"/size":375,"@id":"?DetermineUnicodePath@CFileMoniker@@QEAAJPEADAEAPEAGAEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132944,"/size":464,"@id":"?Draw@CMfObject@@UEAAJPEAXPEAUHDC__@@1PEBU_RECTL@@2P6AH_K@Z3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268864,"/size":214,"@id":"?FindMaximalFileMoniker@@YAJPEAGKPEAKPEAPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558580,"/size":192,"@id":"?GetClipboardOwnerWindowProperty@@YAJPEAUHWND__@@PEAPEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598212,"/size":307,"@id":"?GetDropTarget@CDragOperation@@AEAAJPEAUHWND__@@0PEAUIDropTarget@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463860,"/size":104,"@id":"?IsOleCommand@@YAHGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581216,"/size":464,"@id":"?SetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346640,"/size":80,"@id":"FLAG_STGMEDIUM_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336624,"/size":128,"@id":"HENHMETAFILE_UserUnmarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724608,"/size":99,"@id":"RoundFloatDiv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196176,"/size":32,"@id":"__Interceptor_meth709"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":32,"@id":"__Interceptor_meth710"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14784,"/size":12,"@id":"`dynamic initializer for 'g_mxsSingleThreadOle''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574216,"/size":126,"@id":"??1CFrameFilter@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281764,"/size":362,"@id":"?DetermineUnicodePath@CFileMoniker@@QEAAJPEADAEAPEAGAEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100176,"/size":442,"@id":"?Draw@CMfObject@@UEAAJPEAXPEAUHDC__@@1PEBU_RECTL@@2P6AH_K@Z3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124024,"/size":194,"@id":"?FindMaximalFileMoniker@@YAJPEAGKPEAKPEAPEAUIMoniker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521104,"/size":192,"@id":"?GetClipboardOwnerWindowProperty@@YAJPEAUHWND__@@PEAPEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559800,"/size":296,"@id":"?GetDropTarget@CDragOperation@@AEAAJPEAUHWND__@@0PEAUIDropTarget@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445472,"/size":104,"@id":"?IsOleCommand@@YAHGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549840,"/size":433,"@id":"?SetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330400,"/size":80,"@id":"FLAG_STGMEDIUM_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320448,"/size":128,"@id":"HENHMETAFILE_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676112,"/size":99,"@id":"RoundFloatDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193680,"/size":32,"@id":"__Interceptor_meth709"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":32,"@id":"__Interceptor_meth710"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":12,"@id":"`dynamic initializer for 'g_mxsSingleThreadOle''"}

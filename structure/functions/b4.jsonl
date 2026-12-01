@@ -1,4 +1,4 @@
-{"@id":"<lambda_4ad727555e2a9b788aa691ef93db4970>::operator()","symbol_ids":["<lambda_4ad727555e2a9b788aa691ef93db4970>::operator()"]}
+{"@id":"??$ExecuteClipboardBrokerFunctionAndTryToRecoverIfFailureLikelyToIndicateBrokerAbnormalTermination@V<lambda_9502ffa08436d10c47ab2b6016684077>@@$$V@@YAJV<lambda_9502ffa08436d10c47ab2b6016684077>@@@Z","symbol_ids":["??$ExecuteClipboardBrokerFunctionAndTryToRecoverIfFailureLikelyToIndicateBrokerAbnormalTermination@V<lambda_9502ffa08436d10c47ab2b6016684077>@@$$V@@YAJV<lambda_9502ffa08436d10c47ab2b6016684077>@@@Z","ExecuteClipboardBrokerFunctionAndTryToRecoverIfFailureLikelyToIndicateBrokerAbnormalTermination<<lambda_9502ffa08436d10c47ab2b6016684077> >"]}
 {"@id":"?AddRef@CContinue@@UEAAKXZ","symbol_ids":["?AddRef@CContinue@@UEAAKXZ","CContinue::AddRef"]}
 {"@id":"?EnumImplCategoriesOfClass@CComCat@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z","symbol_ids":["?EnumImplCategoriesOfClass@CComCat@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z","CComCat::EnumImplCategoriesOfClass"]}
 {"@id":"?FindObjectFormat@COleCache@@AEAAXPEAUIStorage@@@Z","symbol_ids":["?FindObjectFormat@COleCache@@AEAAXPEAUIStorage@@@Z","COleCache::FindObjectFormat"]}
@@ -12,7 +12,6 @@
 {"@id":"?QueryInterface@CLimitedStreamBase@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CLimitedStreamBase@@UEAAJAEBU_GUID@@PEAPEAX@Z","CLimitedStreamBase::QueryInterface"]}
 {"@id":"?Release@CDefObject@@W7EAAKXZ","symbol_ids":["?Release@CDefObject@@W7EAAKXZ"]}
 {"@id":"?UpdateCacheNodeForNative@COleCache@@AEAAPEAVCCacheNode@@XZ","symbol_ids":["?UpdateCacheNodeForNative@COleCache@@AEAAPEAVCCacheNode@@XZ","COleCache::UpdateCacheNodeForNative"]}
-{"@id":"DelayLoadFailureHook","symbol_ids":["DelayLoadFailureHook"]}
 {"@id":"ParseEntry","symbol_ids":["ParseEntry"]}
 {"@id":"__Interceptor_meth200","symbol_ids":["__Interceptor_meth200"]}
 {"@id":"__Interceptor_meth219","symbol_ids":["__Interceptor_meth219"]}
@@ -20,5 +19,6 @@
 {"@id":"__Interceptor_meth537","symbol_ids":["__Interceptor_meth537"]}
 {"@id":"__Interceptor_meth581","symbol_ids":["__Interceptor_meth581"]}
 {"@id":"__Interceptor_meth643","symbol_ids":["__Interceptor_meth643"]}
+{"@id":"__imp_load_EdpGetContextForProcess","symbol_ids":["__imp_load_EdpGetContextForProcess"]}
 {"@id":"__imp_load_StgOpenStorageOnILockBytes","symbol_ids":["__imp_load_StgOpenStorageOnILockBytes"]}
 {"@id":"`_PictLoadDIBitmap'::`1'::fin$0","symbol_ids":["`_PictLoadDIBitmap'::`1'::fin$0"]}

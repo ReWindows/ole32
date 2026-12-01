@@ -1,3 +1,5 @@
+{"@id":"??$InvokeIfActive@V<lambda_cff01190c3fe54a6f691042553a56550>@@@ClipboardDataObjectTask@@QEAAJV<lambda_cff01190c3fe54a6f691042553a56550>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_cff01190c3fe54a6f691042553a56550>@@@ClipboardDataObjectTask@@QEAAJV<lambda_cff01190c3fe54a6f691042553a56550>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_cff01190c3fe54a6f691042553a56550> >"]}
+{"@id":"??$InvokeIfActive@V<lambda_e0f091020276f579641fbe9d37a7a48e>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e0f091020276f579641fbe9d37a7a48e>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_e0f091020276f579641fbe9d37a7a48e>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e0f091020276f579641fbe9d37a7a48e>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_e0f091020276f579641fbe9d37a7a48e> >"]}
 {"@id":"??0?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@QEAA@PEAUIEnumFORMATETC@@PEAVClipboardDataObjectTask@@@Z","symbol_ids":["??0?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@QEAA@PEAUIEnumFORMATETC@@PEAVClipboardDataObjectTask@@@Z","CLimitedEnum<IEnumFORMATETC,tagFORMATETC>::CLimitedEnum<IEnumFORMATETC,tagFORMATETC>"]}
 {"@id":"??0CPropertySet@@QEAA@U_GUID@@@Z","symbol_ids":["??0CPropertySet@@QEAA@U_GUID@@@Z","CPropertySet::CPropertySet"]}
 {"@id":"??1CPres@@QEAA@XZ","symbol_ids":["??1CPres@@QEAA@XZ","CPres::~CPres"]}
@@ -10,7 +12,7 @@
 {"@id":"?GetLocaleID@CPageHolder@@UEAAJPEAK@Z","symbol_ids":["?GetLocaleID@CPageHolder@@UEAAJPEAK@Z","CPageHolder::GetLocaleID"]}
 {"@id":"?IsOleInitialized@@YAHXZ","symbol_ids":["?IsOleInitialized@@YAHXZ","IsOleInitialized"]}
 {"@id":"?QueryInterface@CPrivDragDrop@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPrivDragDrop@@UEAAJAEBU_GUID@@PEAPEAX@Z","CPrivDragDrop::QueryInterface"]}
-{"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIClipboardBrokerInternal@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?Release@?$RuntimeClass@U?$InterfaceList@UIClipboardBrokerInternal@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ","?Release@?$RuntimeClass@U?$InterfaceList@UIWeakReference@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ","Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IClipboardBrokerInternal,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release","Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IWeakReference,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release"]}
+{"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIClipboardBrokerInternal@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?Release@?$RuntimeClass@U?$InterfaceList@UIClipboardBrokerInternal@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ","Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IClipboardBrokerInternal,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release"]}
 {"@id":"?Unmarshal@CallFrame@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z","symbol_ids":["?Unmarshal@CallFrame@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z","CallFrame::Unmarshal"]}
 {"@id":"?UtOlePresStmToContentsStm@@YAJPEAUIStorage@@PEAGPEAUIStream@@PEAI@Z","symbol_ids":["?UtOlePresStmToContentsStm@@YAJPEAUIStorage@@PEAGPEAUIStream@@PEAI@Z","UtOlePresStmToContentsStm"]}
 {"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
@@ -18,6 +20,5 @@
 {"@id":"RtlEncodeUtf16LE","symbol_ids":["RtlEncodeUtf16LE"]}
 {"@id":"_PictLoadLibraries","symbol_ids":["_PictLoadLibraries"]}
 {"@id":"__Interceptor_meth201","symbol_ids":["__Interceptor_meth201"]}
-{"@id":"_purecall","symbol_ids":["_purecall"]}
 {"@id":"`ClassRegistration::Register'::`1'::filt$1","symbol_ids":["`ClassRegistration::Register'::`1'::filt$1"]}
 {"@id":"`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL * __ptr64>::SetAt'::`1'::filt$0","symbol_ids":["`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL * __ptr64>::SetAt'::`1'::filt$0"]}

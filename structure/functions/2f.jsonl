@@ -1,4 +1,3 @@
-{"@id":"??$InvokeIfActive@V<lambda_d6fd7e3dfa4141c689c68199f2452a51>@@@ClipboardDataObjectTask@@QEAAJV<lambda_d6fd7e3dfa4141c689c68199f2452a51>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_d6fd7e3dfa4141c689c68199f2452a51>@@@ClipboardDataObjectTask@@QEAAJV<lambda_d6fd7e3dfa4141c689c68199f2452a51>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_d6fd7e3dfa4141c689c68199f2452a51> >"]}
 {"@id":"??1CCacheNode@@QEAA@XZ","symbol_ids":["??1CCacheNode@@QEAA@XZ","CCacheNode::~CCacheNode"]}
 {"@id":"?CommonPrefixWith@CBaseMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","symbol_ids":["?CommonPrefixWith@CBaseMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","CBaseMoniker::CommonPrefixWith"]}
 {"@id":"?EnumAdvise@CDAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","symbol_ids":["?EnumAdvise@CDAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CDAHolder::EnumAdvise"]}
@@ -11,7 +10,7 @@
 {"@id":"?QueryInterface@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","CLimitedEnum<IEnumFORMATETC,tagFORMATETC>::QueryInterface"]}
 {"@id":"?QueryInterface@CTrackingCompositeMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CTrackingCompositeMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CTrackingFileMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","CTrackingCompositeMoniker::QueryInterface","CTrackingFileMoniker::QueryInterface"]}
 {"@id":"?Revoke@CRunningObjectTable@@UEAAJK@Z","symbol_ids":["?Revoke@CRunningObjectTable@@UEAAJK@Z","CRunningObjectTable::Revoke"]}
-{"@id":"HeapFree","symbol_ids":["HeapFree"]}
+{"@id":"ComTraceMessageWorker","symbol_ids":["ComTraceMessageWorker"]}
 {"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
 {"@id":"__Interceptor_meth232","symbol_ids":["__Interceptor_meth232"]}
 {"@id":"__Interceptor_meth546","symbol_ids":["__Interceptor_meth546"]}

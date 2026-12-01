@@ -15,7 +15,9 @@
 {"@id":"?UtilQueryProtocol@@YAHGPEAG@Z","symbol_ids":["?UtilQueryProtocol@@YAHGPEAG@Z","UtilQueryProtocol"]}
 {"@id":"?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","symbol_ids":["?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::releaseAssoc"]}
 {"@id":"IsCreateBitmapPresent","symbol_ids":["IsCreateBitmapPresent"]}
+{"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
 {"@id":"OleGetClipboard","symbol_ids":["OleGetClipboard"]}
 {"@id":"OleRegGetMiscStatus","symbol_ids":["OleRegGetMiscStatus"]}
 {"@id":"__Interceptor_meth802","symbol_ids":["__Interceptor_meth802"]}
 {"@id":"__imp_load_DfGetClass","symbol_ids":["__imp_load_DfGetClass"]}
+{"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}

@@ -1,13 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":564236,"/size":96,"@id":"??$InvokeIfActive@V<lambda_f31dac91cdc5a2813cb0d831b971a3b9>@@@ClipboardDataObjectTask@@QEAAJV<lambda_f31dac91cdc5a2813cb0d831b971a3b9>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410120,"/size":165,"@id":"??0CMonikerPtrBuf@@QEAA@AEAV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704032,"/size":26,"@id":"?RegisterClassImplCategories@CComCat@@UEAAJAEBU_GUID@@KQEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447280,"/size":188,"@id":"?SetColorScheme@COleObjectImpl@CDdeObject@@UEAAJPEAUtagLOGPALETTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502016,"/size":116,"@id":"?SetData@CCacheDataImpl@COleCache@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530628,"/size":49,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716120,"/size":198,"@id":"?_typesDllRegisterServer@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167904,"/size":16,"@id":"CStdAsyncStubBuffer_Invoke"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182704,"/size":32,"@id":"__Interceptor_meth288"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185424,"/size":32,"@id":"__Interceptor_meth373"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172864,"/size":32,"@id":"__imp_load_EdpUtilGetEnterpriseContextByWindowHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714219,"/size":29,"@id":"`SysInfo::GetDefaultPalette'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793644,"/size":148,"@id":"wRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533132,"/size":111,"@id":"??$InvokeIfActive@V<lambda_132067d4a3682f5366956479504ee09b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_132067d4a3682f5366956479504ee09b>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400644,"/size":136,"@id":"??0CMonikerPtrBuf@@QEAA@AEAV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656816,"/size":26,"@id":"?RegisterClassImplCategories@CComCat@@UEAAJAEBU_GUID@@KQEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428656,"/size":188,"@id":"?SetColorScheme@COleObjectImpl@CDdeObject@@UEAAJPEAUtagLOGPALETTE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481520,"/size":99,"@id":"?SetData@CCacheDataImpl@COleCache@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668188,"/size":198,"@id":"?_typesDllRegisterServer@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165824,"/size":16,"@id":"CStdAsyncStubBuffer_Invoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493136,"/size":96,"@id":"MTAThreadPoolWorker<<lambda_7046ad2dc85523cd989f2863513fe0b9> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180208,"/size":32,"@id":"__Interceptor_meth288"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182928,"/size":32,"@id":"__Interceptor_meth373"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666355,"/size":29,"@id":"`SysInfo::GetDefaultPalette'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741104,"/size":144,"@id":"wRegSetValue"}

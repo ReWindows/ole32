@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 39 member(s).
+// Reconstructed from ole32.dll by Windissect. 38 member(s).
 class CDefClient {
 public:
     class CAdviseSinkImpl;
@@ -23,9 +23,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteFromItemsList@CDefClient@@QEAAXPEAUHWND__@@@Z
     void DeleteFromItemsList(HWND__*);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DestroyInstance@CDefClient@@QEAAJXZ
-    long DestroyInstance();
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoInitNew@CDefClient@@QEAAJXZ
     long DoInitNew();

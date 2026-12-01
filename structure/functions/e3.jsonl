@@ -4,7 +4,6 @@
 {"@id":"?AddRef@CDefObject@@WCA@EAAKXZ","symbol_ids":["?AddRef@CDefObject@@WCA@EAAKXZ"]}
 {"@id":"?CopyEmbeddedPointers@CallFrame@@QEAAXPEAE0PEBEH@Z","symbol_ids":["?CopyEmbeddedPointers@CallFrame@@QEAAXPEAE0PEBEH@Z","CallFrame::CopyEmbeddedPointers"]}
 {"@id":"?Draw@CCacheNode@@QEAAJPEAXPEAUHDC__@@1PEBU_RECTL@@2P6AH_K@Z3@Z","symbol_ids":["?Draw@CCacheNode@@QEAAJPEAXPEAUHDC__@@1PEBU_RECTL@@2P6AH_K@Z3@Z","CCacheNode::Draw"]}
-{"@id":"?GetClipboardEnterpriseId@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJPEAPEAG@Z","symbol_ids":["?GetClipboardEnterpriseId@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJPEAPEAG@Z","CClipboardBroker::CClipboardBrokerExternalReference::GetClipboardEnterpriseId"]}
 {"@id":"?IsNCDrop@@YAHPEAUHWND__@@UtagPOINT@@@Z","symbol_ids":["?IsNCDrop@@YAHPEAUHWND__@@UtagPOINT@@@Z","IsNCDrop"]}
 {"@id":"?Load@CCacheNode@@QEAAJPEAUIStream@@HH@Z","symbol_ids":["?Load@CCacheNode@@QEAAJPEAUIStream@@HH@Z","CCacheNode::Load"]}
 {"@id":"?Load@CItemMoniker@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Load@CItemMoniker@@UEAAJPEAUIStream@@@Z","CItemMoniker::Load"]}
@@ -19,11 +18,10 @@
 {"@id":"?Update@CDefLink@@UEAAJXZ","symbol_ids":["?Update@CDefLink@@UEAAJXZ","CDefLink::Update"]}
 {"@id":"CoBuildVersion","symbol_ids":["CoBuildVersion","OleBuildVersion"]}
 {"@id":"ObjectStublessClient19","symbol_ids":["ObjectStublessClient19"]}
-{"@id":"WPP_SF_SLq","symbol_ids":["WPP_SF_SLq"]}
-{"@id":"__DllMainCRTStartup$filt$6","symbol_ids":["__DllMainCRTStartup$filt$6"]}
 {"@id":"__Interceptor_meth147","symbol_ids":["__Interceptor_meth147"]}
 {"@id":"__Interceptor_meth354","symbol_ids":["__Interceptor_meth354"]}
 {"@id":"__Interceptor_meth442","symbol_ids":["__Interceptor_meth442"]}
 {"@id":"__Interceptor_meth752","symbol_ids":["__Interceptor_meth752"]}
 {"@id":"__Interceptor_meth829","symbol_ids":["__Interceptor_meth829"]}
+{"@id":"__std_type_info_destroy_list","symbol_ids":["__std_type_info_destroy_list","_o___std_type_info_destroy_list"]}
 {"@id":"_iinspectable_IID_Lookup","symbol_ids":["_iinspectable_IID_Lookup"]}

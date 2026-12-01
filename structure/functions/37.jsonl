@@ -4,7 +4,6 @@
 {"@id":"?CheckCallerIntegrityLevelIsAtLeast@@YAJK@Z","symbol_ids":["?CheckCallerIntegrityLevelIsAtLeast@@YAJK@Z","CheckCallerIntegrityLevelIsAtLeast"]}
 {"@id":"?CreateDibSection@CBmpLoader@@AEAAJPEAUHDC__@@PEAPEAUHBITMAP__@@@Z","symbol_ids":["?CreateDibSection@CBmpLoader@@AEAAJPEAUHDC__@@PEAPEAUHBITMAP__@@@Z","CBmpLoader::CreateDibSection"]}
 {"@id":"?GetEmbedSourceFromOle1@CClipDataObject@@AEAAJPEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetEmbedSourceFromOle1@CClipDataObject@@AEAAJPEAUtagSTGMEDIUM@@@Z","CClipDataObject::GetEmbedSourceFromOle1"]}
-{"@id":"?GetObjectW@CFilteredRunningObjectTable@@EEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z","symbol_ids":["?GetObjectW@CFilteredRunningObjectTable@@EEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z","CFilteredRunningObjectTable::GetObjectW"]}
 {"@id":"?Initialize@CHashTable@@UEAAXPEAUSHashChain@@PEAVCOleStaticMutexSem@@@Z","symbol_ids":["?Initialize@CHashTable@@UEAAXPEAUSHashChain@@PEAVCOleStaticMutexSem@@@Z","CHashTable::Initialize"]}
 {"@id":"?OnSysCommand@CFrameFilter@@QEAA_J_K_J@Z","symbol_ids":["?OnSysCommand@CFrameFilter@@QEAA_J_K_J@Z","CFrameFilter::OnSysCommand"]}
 {"@id":"?QueryInterface@CAdvSinkImpl@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CAdvSinkImpl@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CAdvSinkImpl@CDefObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDefLink::CAdvSinkImpl::QueryInterface","CDefObject::CAdvSinkImpl::QueryInterface"]}
@@ -13,9 +12,8 @@
 {"@id":"IBindCtx_RemoteGetBindOptions_Thunk","symbol_ids":["IBindCtx_RemoteGetBindOptions_Thunk"]}
 {"@id":"ObjectStublessClient4","symbol_ids":["ObjectStublessClient4"]}
 {"@id":"OleSetMenuDescriptor","symbol_ids":["OleSetMenuDescriptor"]}
-{"@id":"WPP_SF_SD","symbol_ids":["WPP_SF_SD"]}
-{"@id":"WPP_SF__guid_","symbol_ids":["WPP_SF__guid_"]}
 {"@id":"__Interceptor_meth136","symbol_ids":["__Interceptor_meth136"]}
 {"@id":"__Interceptor_meth351","symbol_ids":["__Interceptor_meth351"]}
 {"@id":"__Interceptor_meth834","symbol_ids":["__Interceptor_meth834"]}
 {"@id":"__imp_load_CreateILockBytesOnHGlobal","symbol_ids":["__imp_load_CreateILockBytesOnHGlobal"]}
+{"@id":"__imp_load_EdpGetClipboardAccessDeniedData","symbol_ids":["__imp_load_EdpGetClipboardAccessDeniedData"]}

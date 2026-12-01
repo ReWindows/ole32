@@ -1,14 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":609136,"/size":48,"@id":"#ordinal822"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36164,"/size":149,"@id":"?Acquire@Git@Details@Internal@Windows@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516248,"/size":129,"@id":"?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718896,"/size":1164,"@id":"?GetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60384,"/size":168,"@id":"?QueryInterface@CSessionMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147268,"/size":328,"@id":"?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317840,"/size":203,"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737920,"/size":327,"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176880,"/size":32,"@id":"__Interceptor_meth106"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178800,"/size":32,"@id":"__Interceptor_meth166"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179728,"/size":32,"@id":"__Interceptor_meth195"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194000,"/size":32,"@id":"__Interceptor_meth641"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213792,"/size":3,"@id":"`dynamic atexit destructor for 'g_sys''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173548,"/size":36,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570384,"/size":48,"@id":"#ordinal822"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496652,"/size":129,"@id":"?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670740,"/size":1077,"@id":"?GetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57600,"/size":156,"@id":"?QueryInterface@CSessionMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144832,"/size":326,"@id":"?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259264,"/size":203,"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688832,"/size":327,"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174384,"/size":32,"@id":"__Interceptor_meth106"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176304,"/size":32,"@id":"__Interceptor_meth166"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177232,"/size":32,"@id":"__Interceptor_meth195"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191504,"/size":32,"@id":"__Interceptor_meth641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209504,"/size":3,"@id":"`dynamic atexit destructor for 'g_sys''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170992,"/size":12,"@id":"wcscmp"}

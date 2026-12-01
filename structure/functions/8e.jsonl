@@ -8,6 +8,7 @@
 {"@id":"?IsCurrentBinaryEnabledForTracing@@YAHXZ","symbol_ids":["?IsCurrentBinaryEnabledForTracing@@YAHXZ","IsCurrentBinaryEnabledForTracing"]}
 {"@id":"?Load@CDefLink@@UEAAJPEAUIStorage@@@Z","symbol_ids":["?Load@CDefLink@@UEAAJPEAUIStorage@@@Z","CDefLink::Load"]}
 {"@id":"?OpenStream@CCacheStream@@UEAAJKPEAPEAUIStream@@@Z","symbol_ids":["?OpenStream@CCacheStream@@UEAAJKPEAPEAUIStream@@@Z","CCacheStream::OpenStream"]}
+{"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIClipboardBroker@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIClipboardBroker@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IClipboardBroker,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::QueryInterface"]}
 {"@id":"?Release@CBaseMoniker@@UEAAKXZ","symbol_ids":["?Release@CBaseMoniker@@UEAAKXZ","?Release@CSessionMoniker@@UEAAKXZ","CBaseMoniker::Release","CSessionMoniker::Release"]}
 {"@id":"?Release@CClassObj@@UEAAKXZ","symbol_ids":["?Release@CClassObj@@UEAAKXZ","CClassObj::Release"]}
 {"@id":"?TearDownAdviseConnection@CCacheNode@@QEAAJPEAUIDataObject@@@Z","symbol_ids":["?TearDownAdviseConnection@CCacheNode@@QEAAJPEAUIDataObject@@@Z","CCacheNode::TearDownAdviseConnection"]}

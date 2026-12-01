@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 18 member(s).
+// Reconstructed from ole32.dll by Windissect. 17 member(s).
 class CGenObject {
 public:
     // Category: Refcount | Source: PDB Internal

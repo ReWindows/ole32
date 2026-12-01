@@ -6,7 +6,6 @@
 {"@id":"?CreateDropWrapper@@YAJPEAUIDataObject@@PEAPEAU1@@Z","symbol_ids":["?CreateDropWrapper@@YAJPEAUIDataObject@@PEAPEAU1@@Z","CreateDropWrapper"]}
 {"@id":"?GetTimeOfLastChange@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","symbol_ids":["?GetTimeOfLastChange@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","?GetTimeOfLastChange@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","?GetTimeOfLastChange@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","CClassMoniker::GetTimeOfLastChange","CLUAMoniker::GetTimeOfLastChange","CSessionMoniker::GetTimeOfLastChange"]}
 {"@id":"?Load@CMfObject@@UEAAJPEAUIStream@@H@Z","symbol_ids":["?Load@CMfObject@@UEAAJPEAUIStream@@H@Z","CMfObject::Load"]}
-{"@id":"?LockDataPackage@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJAEBU_GUID@@K@Z","symbol_ids":["?LockDataPackage@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJAEBU_GUID@@K@Z","CClipboardBroker::CClipboardBrokerExternalReference::LockDataPackage"]}
 {"@id":"?Release@CPicture@@WBI@EAAKXZ","symbol_ids":["?Release@CPicture@@WBI@EAAKXZ"]}
 {"@id":"?SetData@CDataObjectImpl@CDdeObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","symbol_ids":["?SetData@CDataObjectImpl@CDdeObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","CDdeObject::CDataObjectImpl::SetData"]}
 {"@id":"?Stat@CLimitedStreamBase@@UEAAJPEAUtagSTATSTG@@K@Z","symbol_ids":["?Stat@CLimitedStreamBase@@UEAAJPEAUtagSTATSTG@@K@Z","CLimitedStreamBase::Stat"]}

@@ -1,10 +1,10 @@
-{"@id":"??0CClipboardBrokerExternalReference@CClipboardBroker@@QEAA@PEAUIClipboardBroker@@@Z","symbol_ids":["??0CClipboardBrokerExternalReference@CClipboardBroker@@QEAA@PEAUIClipboardBroker@@@Z","CClipboardBroker::CClipboardBrokerExternalReference::CClipboardBrokerExternalReference"]}
 {"@id":"??_ECItemMoniker@@EEAAPEAXI@Z","symbol_ids":["??_ECItemMoniker@@EEAAPEAXI@Z","??_GCItemMoniker@@EEAAPEAXI@Z","CItemMoniker::`scalar deleting destructor'"]}
 {"@id":"??_GCRotMonikerEnum@@QEAAPEAXI@Z","symbol_ids":["??_GCRotMonikerEnum@@QEAAPEAXI@Z","CRotMonikerEnum::`scalar deleting destructor'"]}
 {"@id":"?DeleteAdviseInfo@CDefClient@@QEAAXXZ","symbol_ids":["?DeleteAdviseInfo@CDefClient@@QEAAXXZ","CDefClient::DeleteAdviseInfo"]}
 {"@id":"?DisconnectObject@CPointerMoniker@@UEAAJK@Z","symbol_ids":["?DisconnectObject@CPointerMoniker@@UEAAJK@Z","CPointerMoniker::DisconnectObject"]}
 {"@id":"?DocumentLevelConnect@CDdeObject@@AEAAJPEAUIBindCtx@@@Z","symbol_ids":["?DocumentLevelConnect@CDdeObject@@AEAAJPEAUIBindCtx@@@Z","CDdeObject::DocumentLevelConnect"]}
 {"@id":"?EnumCategoriesOfClass@CComCat@@CAJAEBU_GUID@@PEBGHPEAPEAUIEnumGUID@@@Z","symbol_ids":["?EnumCategoriesOfClass@CComCat@@CAJAEBU_GUID@@PEBGHPEAPEAUIEnumGUID@@@Z","CComCat::EnumCategoriesOfClass"]}
+{"@id":"?OleGetClipboardEtw@OleClipboardTracing@@SAXJPEAPEAUIDataObject@@_N@Z","symbol_ids":["?OleGetClipboardEtw@OleClipboardTracing@@SAXJPEAPEAUIDataObject@@_N@Z","OleClipboardTracing::OleGetClipboardEtw"]}
 {"@id":"?ResultFromKnownLastError@@YAJXZ","symbol_ids":["?ResultFromKnownLastError@@YAJXZ","ResultFromKnownLastError"]}
 {"@id":"?wHandleFromDdeData@@YAPEAXPEAX@Z","symbol_ids":["?wHandleFromDdeData@@YAPEAXPEAX@Z","wHandleFromDdeData"]}
 {"@id":"IRunnableObject_RemoteIsRunning_Thunk","symbol_ids":["IRunnableObject_RemoteIsRunning_Thunk"]}
@@ -13,4 +13,3 @@
 {"@id":"__Interceptor_meth484","symbol_ids":["__Interceptor_meth484"]}
 {"@id":"__Interceptor_meth523","symbol_ids":["__Interceptor_meth523"]}
 {"@id":"__imp_load_LPSAFEARRAY_Unmarshal","symbol_ids":["__imp_load_LPSAFEARRAY_Unmarshal"]}
-{"@id":"_unlock","symbol_ids":["_unlock"]}

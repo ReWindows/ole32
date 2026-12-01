@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 38 member(s).
+// Reconstructed from ole32.dll by Windissect. 37 member(s).
 class CClassMoniker {
 public:
     // Category: Refcount | Source: PDB Internal

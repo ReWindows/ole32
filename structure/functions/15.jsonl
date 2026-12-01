@@ -1,3 +1,4 @@
+{"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire"]}
 {"@id":"?AddReservedItem@?$CArray@VCCacheNode@@@@QEAAHAEBVCCacheNode@@K@Z","symbol_ids":["?AddReservedItem@?$CArray@VCCacheNode@@@@QEAAHAEBVCCacheNode@@K@Z","CArray<CCacheNode>::AddReservedItem"]}
 {"@id":"?CLIPFORMAT_UserMarshalExt@@YAPEAEPEAKPEAEPEAG@Z","symbol_ids":["?CLIPFORMAT_UserMarshalExt@@YAPEAEPEAKPEAEPEAG@Z","CLIPFORMAT_UserMarshalExt"]}
 {"@id":"?GetIID@LEGACY_INTERCEPTOR@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetIID@LEGACY_INTERCEPTOR@@UEAAJPEAU_GUID@@@Z","LEGACY_INTERCEPTOR::GetIID"]}
@@ -17,4 +18,5 @@
 {"@id":"__Interceptor_meth950","symbol_ids":["__Interceptor_meth950"]}
 {"@id":"__imp_load_StgConvertPropertyToVariant","symbol_ids":["__imp_load_StgConvertPropertyToVariant"]}
 {"@id":"__imp_load_StgIsStorageILockBytes","symbol_ids":["__imp_load_StgIsStorageILockBytes"]}
+{"@id":"`anonymous namespace'::OurRtlReallocateStringRoutine","symbol_ids":["`anonymous namespace'::OurRtlReallocateStringRoutine"]}
 {"@id":"`dynamic initializer for 'epatm''","symbol_ids":["`dynamic initializer for 'epatm''"]}

@@ -1,3 +1,4 @@
+{"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::~ProcessLocalStorageData<wil::details_abi::ProcessLocalData>"]}
 {"@id":"??_GCCompositeMonikerEnum@@AEAAPEAXI@Z","symbol_ids":["??_GCCompositeMonikerEnum@@AEAAPEAXI@Z","CCompositeMonikerEnum::`scalar deleting destructor'"]}
 {"@id":"?AddRef@?$CWrapperBase@UIEnumFORMATETC@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CWrapperBase@UIEnumFORMATETC@@@@UEAAKXZ","?AddRef@?$CWrapperBase@UIEnumSTATSTG@@@@UEAAKXZ","?AddRef@?$CWrapperBase@UIStorage@@@@UEAAKXZ","?AddRef@?$CWrapperBase@UIStream@@@@UEAAKXZ","?AddRef@?$CWrapperBase@UIUnknown@@@@UEAAKXZ","CWrapperBase<IEnumFORMATETC>::AddRef","CWrapperBase<IEnumSTATSTG>::AddRef","CWrapperBase<IStorage>::AddRef","CWrapperBase<IStream>::AddRef","CWrapperBase<IUnknown>::AddRef"]}
 {"@id":"?AddRef@COleCache@@UEAAKXZ","symbol_ids":["?AddRef@COleCache@@UEAAKXZ","COleCache::AddRef"]}
@@ -8,6 +9,7 @@
 {"@id":"?QueryInterface@CFileMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CFileMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","CFileMoniker::QueryInterface"]}
 {"@id":"?Save@CCompositeMoniker@@EEAAJPEAUIStream@@H@Z","symbol_ids":["?Save@CCompositeMoniker@@EEAAJPEAUIStream@@H@Z","CCompositeMoniker::Save"]}
 {"@id":"?StSave10ItemName@@YAJPEAUIStorage@@PEBD@Z","symbol_ids":["?StSave10ItemName@@YAJPEAUIStorage@@PEBD@Z","StSave10ItemName"]}
+{"@id":"?StringCchPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ","symbol_ids":["?StringCchPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ","StringCchPrintfExW"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
 {"@id":"?TryInterfaceHelper@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAXPEAH@Z","symbol_ids":["?TryInterfaceHelper@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAXPEAH@Z","Interceptor::TryInterfaceHelper"]}
 {"@id":"?UnRegisterClassXXXCategories@CComCat@@AEAAJAEBU_GUID@@KQEAU2@PEBG@Z","symbol_ids":["?UnRegisterClassXXXCategories@CComCat@@AEAAJAEBU_GUID@@KQEAU2@PEBG@Z","CComCat::UnRegisterClassXXXCategories"]}
@@ -22,5 +24,3 @@
 {"@id":"__Interceptor_meth956","symbol_ids":["__Interceptor_meth956"]}
 {"@id":"__Interceptor_meth969","symbol_ids":["__Interceptor_meth969"]}
 {"@id":"__Interceptor_meth975","symbol_ids":["__Interceptor_meth975"]}
-{"@id":"__imp_load_EdpUtilFreeEnterpriseContext","symbol_ids":["__imp_load_EdpUtilFreeEnterpriseContext"]}
-{"@id":"__imp_load_GetProcessUniqueIdFromToken","symbol_ids":["__imp_load_GetProcessUniqueIdFromToken"]}

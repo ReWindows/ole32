@@ -284,9 +284,6 @@ pub struct CFileMoniker { _opaque: [u8; 0] }
 pub struct CFileMonikerFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CFilteredRunningObjectTable { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CFont { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -432,9 +429,6 @@ pub struct CPointerMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CPres { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CPrivAlloc { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CPrivDragDrop { _opaque: [u8; 0] }
@@ -641,9 +635,6 @@ pub struct DragDropTelemetryHelper { _opaque: [u8; 0] }
 pub struct DragDropTelemetry_DragDropSession { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct EdpDataPackageProtectMap { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -716,15 +707,6 @@ pub struct MarshallingChannel { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_class_ClipboardDataObjectTask { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__AgileVector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__SimpleVectorIterator_struct_HSTRING_____class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__VectorOptions_struct_HSTRING_____0__1__0_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_XWinRT__IntVersionTag__1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__SimpleVectorView_struct_HSTRING_____class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__VectorOptions_struct_HSTRING_____0__1__0_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_XWinRT__IntVersionTag__1 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_ICallingProcessInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -737,10 +719,10 @@ pub struct Microsoft_WRL_ComPtr_struct_IClipboardBroker { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_struct_IClipboardBrokerInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IClipboardTaskCompletion { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_struct_IClipboardProtectionServices { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_ICommonClipboardServices { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_struct_IClipboardTaskCompletion { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IDataObject { _opaque: [u8; 0] }
@@ -755,16 +737,10 @@ pub struct Microsoft_WRL_ComPtr_struct_IDragDropExtensionForOLE { _opaque: [u8; 
 pub struct Microsoft_WRL_ComPtr_struct_IDropTarget { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IEnterpriseDropTarget { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IEnumFORMATETC { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IEnumSTATSTG { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IGlobalInterfaceTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IImpersonateClipboardOwner { _opaque: [u8; 0] }
@@ -782,6 +758,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IOleDragDropBrokerHost { _opaque: [u8; 0]
 pub struct Microsoft_WRL_ComPtr_struct_IRuntimeBroker { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IServiceHostBrokerProvider { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IStorage { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -794,19 +773,13 @@ pub struct Microsoft_WRL_ComPtr_struct_IUnknown { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_struct_IUnwrappableDataObject { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___struct_Microsoft__WRL__Details__InterfaceList_struct_IWeakReferenceSource__struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_______1__0 { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_Details_MakeAllocator_class_CDragOperation { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_MakeAllocator_class_ClipboardDataObjectTask { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClassBaseT_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
@@ -815,7 +788,7 @@ pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_IClipboardBrokerInternal__class_Microsoft__WRL__Details__Nil___struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_IClipboardBroker__struct_Microsoft__WRL__Details__InterfaceList_struct_ICommonClipboardServices__class_Microsoft__WRL__Details__Nil_____struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_IClipboardBroker__class_Microsoft__WRL__Details__Nil___struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_IClipboardTaskCompletion__struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_____struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }
@@ -830,28 +803,13 @@ pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__In
 pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_IDragOperationInternal__class_Microsoft__WRL__Details__Nil___struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_IWeakReference__class_Microsoft__WRL__Details__Nil___struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IIterator_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_____struct_Microsoft__WRL__RuntimeClassFlags_1___1__1__0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IVectorView_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_______struct_Microsoft__WRL__RuntimeClassFlags_1___1__1__0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IVector_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_______struct_Microsoft__WRL__RuntimeClassFlags_1___1__1__0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_FtmBase { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IClipboardBrokerInternal__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IClipboardBroker__struct_ICommonClipboardServices__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IClipboardBroker__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IClipboardTaskCompletion__class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
@@ -866,22 +824,7 @@ pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2
 pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IDragOperationInternal__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IWeakReference__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__IIterator_struct_HSTRING______class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__IVectorView_struct_HSTRING______struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__IVector_struct_HSTRING______struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Wrappers_CriticalSection { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Wrappers_HStringReference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Wrappers_SRWLock { _opaque: [u8; 0] }
@@ -891,6 +834,12 @@ pub struct OAUTIL { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct OLEAUTOMATION_FUNCTIONS { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct OleClipboardTracing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct OleDragDropTracing { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ProcessToken { _opaque: [u8; 0] }
@@ -923,30 +872,6 @@ pub struct TYPEINFOVTBL { _opaque: [u8; 0] }
 pub struct Windows_ErrorHandling_Rtl_CBaseFrame_class_Windows__ErrorHandling__Rtl__CSimpleNtStatusCarryingFrame { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Windows_Foundation_Collections_Detail { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_IIterator_impl_struct_HSTRING_____1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_IVectorView_impl_struct_HSTRING_____1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_IVector_impl_struct_HSTRING_____1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_Internal_SimpleVectorIterator_struct_HSTRING_____class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__VectorOptions_struct_HSTRING_____0__1__0_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_XWinRT__IntVersionTag__1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_Internal_SimpleVectorView_struct_HSTRING_____class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__VectorOptions_struct_HSTRING_____0__1__0_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_XWinRT__IntVersionTag__1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_Internal_VectorOptions_struct_HSTRING_____0__1__0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Foundation_Collections_Internal_Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__VectorOptions_struct_HSTRING_____0__1__0 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Windows_Internal_Details_Git { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -968,31 +893,16 @@ pub struct XSLOCK { _opaque: [u8; 0] }
 pub struct XSLOCK_OWNERENTRY { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct XWinRT_AutoValue_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct XWinRT_SerializingLockPolicy { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct XWinRT_StringLifetimeTraits { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct XWinRT_detail_InvalidationChecker_class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__VectorOptions_struct_HSTRING_____0__1__0_____struct_XWinRT__IntVersionTag { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct anonymous_namespace { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct protected__static_class_Instance_____cdecl_DragDropLogging_Instance_void____2__wrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct protected__static_class_Instance_____cdecl_DragDropTelemetry_Instance_void____2__wrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct public__bool___cdecl_CDragOperation_IsDropAllowed_void____5__PolicyArguments { _opaque: [u8; 0] }
+pub struct protected__static_class_Instance_____cdecl_OleClipboardTracing_Instance_void____2__wrapper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct protected__static_class_Instance_____cdecl_OleDragDropTracing_Instance_void____2__wrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

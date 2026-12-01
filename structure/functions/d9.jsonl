@@ -1,4 +1,3 @@
-{"@id":"<lambda_4e05be182a0fac7baecaee2c5ebc74b2>::operator()","symbol_ids":["<lambda_4e05be182a0fac7baecaee2c5ebc74b2>::operator()"]}
 {"@id":"?AddRef@LEGACY_INTERCEPTOR@@W7EAAKXZ","symbol_ids":["?AddRef@LEGACY_INTERCEPTOR@@W7EAAKXZ"]}
 {"@id":"?IsSystemMoniker@CAntiMoniker@@EEAAJPEAK@Z","symbol_ids":["?IsSystemMoniker@CAntiMoniker@@EEAAJPEAK@Z","CAntiMoniker::IsSystemMoniker"]}
 {"@id":"?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z","symbol_ids":["?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z","CEnumStatData::Next"]}
@@ -11,8 +10,8 @@
 {"@id":"HBITMAP_UserSize","symbol_ids":["HBITMAP_UserSize"]}
 {"@id":"HENHMETAFILE_UserSize","symbol_ids":["HENHMETAFILE_UserSize"]}
 {"@id":"IEnumConnections_Next_Proxy","symbol_ids":["IEnumConnections_Next_Proxy"]}
-{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
 {"@id":"__Interceptor_meth4","symbol_ids":["__Interceptor_meth4"]}
 {"@id":"__Interceptor_meth653","symbol_ids":["__Interceptor_meth653"]}
 {"@id":"__Interceptor_meth69","symbol_ids":["__Interceptor_meth69"]}
+{"@id":"_crt_atexit","symbol_ids":["_crt_atexit","_o__crt_atexit"]}
 {"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0","symbol_ids":["`CBmpLoader::CrackCoreHeader'::`1'::catch$0"]}

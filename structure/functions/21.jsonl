@@ -1,6 +1,4 @@
-{"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIClipboardBroker@@UICommonClipboardServices@@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIClipboardBroker@@UICommonClipboardServices@@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IClipboardBroker,ICommonClipboardServices,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil>::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IClipboardBroker,ICommonClipboardServices,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil>"]}
 {"@id":"??0CBaseInterfaceDataMarshalingStream@@IEAA@PEAUtagInterfaceData@@@Z","symbol_ids":["??0CBaseInterfaceDataMarshalingStream@@IEAA@PEAUtagInterfaceData@@@Z","CBaseInterfaceDataMarshalingStream::CBaseInterfaceDataMarshalingStream"]}
-{"@id":"??1CCompositeMoniker@@UEAA@XZ","symbol_ids":["??1CCompositeMoniker@@UEAA@XZ","CCompositeMoniker::~CCompositeMoniker"]}
 {"@id":"?CopyFormatEtcDataArray@@YAXPEAUFORMATETCDATAARRAY@@0_KH@Z","symbol_ids":["?CopyFormatEtcDataArray@@YAXPEAUFORMATETCDATAARRAY@@0_KH@Z","CopyFormatEtcDataArray"]}
 {"@id":"?Create@CFrameFilter@@SAJPEAUtagOLEMENU@@PEAUHMENU__@@PEAUHWND__@@2PEAUIOleInPlaceFrame@@PEAUIOleInPlaceActiveObject@@@Z","symbol_ids":["?Create@CFrameFilter@@SAJPEAUtagOLEMENU@@PEAUHMENU__@@PEAUHWND__@@2PEAUIOleInPlaceFrame@@PEAUIOleInPlaceActiveObject@@@Z","CFrameFilter::Create"]}
 {"@id":"?CreateInstance@CLUAMoniker@@UEAAJAEBU_GUID@@PEAUIUnknown@@KKKPEAUtagMULTI_QI@@@Z","symbol_ids":["?CreateInstance@CLUAMoniker@@UEAAJAEBU_GUID@@PEAUIUnknown@@KKKPEAUtagMULTI_QI@@@Z","CLUAMoniker::CreateInstance"]}
@@ -17,3 +15,4 @@
 {"@id":"__Interceptor_meth513","symbol_ids":["__Interceptor_meth513"]}
 {"@id":"__Interceptor_meth568","symbol_ids":["__Interceptor_meth568"]}
 {"@id":"__Interceptor_meth845","symbol_ids":["__Interceptor_meth845"]}
+{"@id":"initialize_msvcrt_compatibility","symbol_ids":["initialize_msvcrt_compatibility"]}
