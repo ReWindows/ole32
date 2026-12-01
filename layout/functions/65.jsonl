@@ -1,2 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":224,"@id":"OleGetClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14144,"/size":240,"@id":"OleRegGetMiscStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576108,"/size":225,"@id":"??$MakeAndInitialize@VCDragOperation@@UIDragOperationInternal@@AEAPEAUIDataObject@@$$TAEAK$$TAEAHPEAPEAX@Details@WRL@Microsoft@@YAJPEAPEAUIDragOperationInternal@@AEAPEAUIDataObject@@$$QEA$$TAEAK2AEAH$$QEAPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692056,"/size":171,"@id":"??$MakeAndInitialize@VCEnumCategoriesOfCatalogClass@@UIEnumGUID@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIEnumGUID@@AEAVCEnumCategoriesOfCatalogClass@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509516,"/size":83,"@id":"??0CEnumFormatEtc@@AEAA@AEAV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681248,"/size":45,"@id":"?AddRef@CComCat@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818208,"/size":10,"@id":"?CoDecMTAWorker@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444336,"/size":13,"@id":"?EstablishIID@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699120,"/size":64,"@id":"?First@View@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@456@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412768,"/size":147,"@id":"?FreeEmbeddedPointers@CallFrame@@QEAAXPEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463416,"/size":103,"@id":"?FreeGDIdata@@YAHPEAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765004,"/size":127,"@id":"?GetAssocAt@?$CMap@PEAGAEAPEAGKAEAK@@IEBAPEAUCAssoc@1@AEAPEAGAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283472,"/size":26,"@id":"?GetSizeMax@CClassMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94004,"/size":81,"@id":"?PutUNICODEProgID@@YAJPEAVCompObjStmData@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153088,"/size":21,"@id":"?Release@LEGACY_INTERCEPTOR@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66636,"/size":19,"@id":"?SanityCheck@@YAJPEBUtagCInterfaceStubHeader@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73392,"/size":8,"@id":"?SetReturnValue@LEGACY_FRAME@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131644,"/size":96,"@id":"?Stop@CDefObject@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468524,"/size":465,"@id":"?UtilQueryProtocol@@YAHGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53096,"/size":37,"@id":"?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163632,"/size":84,"@id":"IsCreateBitmapPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24672,"/size":432,"@id":"OleGetClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54160,"/size":320,"@id":"OleRegGetMiscStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194048,"/size":32,"@id":"__Interceptor_meth802"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162907,"/size":18,"@id":"__imp_load_DfGetClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154976,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273040,"/size":45,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
