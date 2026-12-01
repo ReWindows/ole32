@@ -1,4 +1,3 @@
-{"@id":"??$?0H@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAA@AEBH@Z","symbol_ids":["??$?0H@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAA@AEBH@Z","SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> ><int>"]}
 {"@id":"??$AdditionThrow@V?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@?$AdditionHelper@KK$00@@SAXAEBK0AEAK@Z","symbol_ids":["??$AdditionThrow@V?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@?$AdditionHelper@KK$00@@SAXAEBK0AEAK@Z","AdditionHelper<unsigned long,unsigned long,1>::AdditionThrow<SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >"]}
 {"@id":"??0SDDInfo@@QEAA@PEAUHWND__@@PEAUIDropTarget@@AEAJ@Z","symbol_ids":["??0SDDInfo@@QEAA@PEAUHWND__@@PEAUIDropTarget@@AEAJ@Z","SDDInfo::SDDInfo"]}
 {"@id":"??_ECRefExportCount@@UEAAPEAXI@Z","symbol_ids":["??_ECRefExportCount@@UEAAPEAXI@Z","??_GCRefExportCount@@UEAAPEAXI@Z","CRefExportCount::`scalar deleting destructor'"]}
@@ -9,6 +8,7 @@
 {"@id":"?Register@AppRegistration@@QEAAJXZ","symbol_ids":["?Register@AppRegistration@@QEAAJXZ","AppRegistration::Register"]}
 {"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"]}
 {"@id":"?SendExecuteAck@CDefClient@@QEAAXJ@Z","symbol_ids":["?SendExecuteAck@CDefClient@@QEAAXJ@Z","CDefClient::SendExecuteAck"]}
+{"@id":"DestroyAggregateSession","symbol_ids":["DestroyAggregateSession"]}
 {"@id":"FindFileMoniker","symbol_ids":["FindFileMoniker"]}
 {"@id":"RtlWriteDataIntoSmartLBlobWritingContext","symbol_ids":["RtlWriteDataIntoSmartLBlobWritingContext"]}
 {"@id":"__Interceptor_meth230","symbol_ids":["__Interceptor_meth230"]}

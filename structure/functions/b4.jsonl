@@ -9,6 +9,7 @@
 {"@id":"?QueryInterface@CDdeServerCallMgr@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDdeServerCallMgr@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@CLimitedStreamBase@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CLimitedStreamBase@@UEAAJAEBU_GUID@@PEAPEAX@Z","CLimitedStreamBase::QueryInterface"]}
 {"@id":"?Release@CDefObject@@W7EAAKXZ","symbol_ids":["?Release@CDefObject@@W7EAAKXZ"]}
+{"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","symbol_ids":["?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","wil::details_abi::SemaphoreValue::TryGetPointer"]}
 {"@id":"?UpdateCacheNodeForNative@COleCache@@AEAAPEAVCCacheNode@@XZ","symbol_ids":["?UpdateCacheNodeForNative@COleCache@@AEAAPEAVCCacheNode@@XZ","COleCache::UpdateCacheNodeForNative"]}
 {"@id":"ParseEntry","symbol_ids":["ParseEntry"]}
 {"@id":"__Interceptor_meth200","symbol_ids":["__Interceptor_meth200"]}

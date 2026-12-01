@@ -7,6 +7,7 @@
 {"@id":"?GetSizeMax@CItemMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z","symbol_ids":["?GetSizeMax@CItemMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z","CItemMoniker::GetSizeMax"]}
 {"@id":"?Init@SysInfo@@SAJPEAU1@@Z","symbol_ids":["?Init@SysInfo@@SAJPEAU1@@Z","SysInfo::Init"]}
 {"@id":"?LogMacPictMsg@@YAXK@Z","symbol_ids":["?LogMacPictMsg@@YAXK@Z","LogMacPictMsg"]}
+{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ","wil::ProcessShutdownInProgress"]}
 {"@id":"?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z","SSimpleWalker::QueryInterface"]}
 {"@id":"?SetAsBaseFor@DISPATCH_INTERCEPTOR@@UEAAJPEAUMD_INTERFACE@@PEAH@Z","symbol_ids":["?SetAsBaseFor@DISPATCH_INTERCEPTOR@@UEAAJPEAUMD_INTERFACE@@PEAH@Z","DISPATCH_INTERCEPTOR::SetAsBaseFor"]}
 {"@id":"?WriteNameDictToStream@CPropertySection@@QEAAHPEAUIStream@@@Z","symbol_ids":["?WriteNameDictToStream@CPropertySection@@QEAAHPEAUIStream@@@Z","CPropertySection::WriteNameDictToStream"]}
@@ -20,5 +21,4 @@
 {"@id":"__Interceptor_meth359","symbol_ids":["__Interceptor_meth359"]}
 {"@id":"__Interceptor_meth406","symbol_ids":["__Interceptor_meth406"]}
 {"@id":"__Interceptor_meth825","symbol_ids":["__Interceptor_meth825"]}
-{"@id":"`CSyncSync::~CSyncSync'::`1'::dtor$0","symbol_ids":["`CSyncSync::~CSyncSync'::`1'::dtor$0"]}
 {"@id":"`dynamic initializer for 'ClipboardBrokerFactory::s_initCS''","symbol_ids":["`dynamic initializer for 'ClipboardBrokerFactory::s_initCS''"]}

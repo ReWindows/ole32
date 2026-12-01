@@ -5,12 +5,6 @@
 pub struct AdditionHelper_long__long__6 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AdditionHelper_unsigned_long__int__6 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AdditionHelper_unsigned_long__uint64_t__4 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct AdditionHelper_unsigned_long__unsigned_long__1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -581,6 +575,9 @@ pub struct CancellableCall { _opaque: [u8; 0] }
 pub struct CarefulBufferReader { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CarefullyQueryNewInterfaceContext { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ClassRegistration { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -588,6 +585,9 @@ pub struct ClipboardBrokerFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ClipboardDataObjectTask { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ClipboardWatchdog { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ClpboardOwnerState { _opaque: [u8; 0] }
@@ -758,6 +758,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IApplicationAssociationRegistration { _op
 pub struct Microsoft_WRL_ComPtr_struct_ICallingProcessInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_ICancelMethodCalls { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IClientSecurity { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -786,9 +789,6 @@ pub struct Microsoft_WRL_ComPtr_struct_IComClassIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IDataObject { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IDataObjectEx { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IDragDropBroker { _opaque: [u8; 0] }
@@ -872,6 +872,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IUnknown { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_struct_IUnwrappableDataObject { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__ApplicationModel__Internal__DataTransfer__IClipboardPolicyStatics { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IIterable_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -887,10 +890,13 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IMapVie
 pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_MakeAllocator_class_TypeLibRegistrationReader { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___1__struct_IWeakReferenceSource { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClassBaseT_1 { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___1__struct_IWeakReferenceSource__struct_Windows__Foundation__Collections__IIterable_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_TypeLibRegistrationReader { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
@@ -1052,6 +1058,9 @@ pub struct OleClassInfoVerb { _opaque: [u8; 0] }
 pub struct OleClassInfoVerbIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct OleClipboardAggregateTelemetry { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct OleClipboardLock { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1094,16 +1103,10 @@ pub struct SDDInfo { _opaque: [u8; 0] }
 pub struct SSimpleWalker { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct SafeIntInternal_SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SafeInt_unsigned_long__class_SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_unsigned_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
@@ -1209,6 +1212,9 @@ pub struct XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Wind
 
 #[repr(C)]
 pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct private__static_struct__TlgProvider_t_const_______cdecl_OleClipboardAggregateTelemetry_Get_void____2__instance { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

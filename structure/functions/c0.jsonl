@@ -12,6 +12,8 @@
 {"@id":"?UninitializeTracing@@YAXPEBG@Z","symbol_ids":["?UninitializeTracing@@YAXPEBG@Z","UninitializeTracing"]}
 {"@id":"?get_hPal@CPicture@@UEAAJPEAI@Z","symbol_ids":["?get_hPal@CPicture@@UEAAJPEAI@Z","CPicture::get_hPal"]}
 {"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
+{"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z","wil_QueryFeatureState"]}
+{"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","wil_details_SetPropertyCacheUsageCallback"]}
 {"@id":"CreateFileMoniker","symbol_ids":["CreateFileMoniker"]}
 {"@id":"IDispatch_RemoteInvoke_Thunk","symbol_ids":["IDispatch_RemoteInvoke_Thunk"]}
 {"@id":"__Interceptor_meth392","symbol_ids":["__Interceptor_meth392"]}

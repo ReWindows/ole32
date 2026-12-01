@@ -1,3 +1,4 @@
+{"@id":"??1?$ComPtr@UIOleClassInfo@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??1?$ComPtr@UIOleClassInfo@@@WRL@Microsoft@@QEAA@XZ","?SafeReleaseAndNULL@@YAXPEAPEAUIUnknown@@@Z","Microsoft::WRL::ComPtr<IOleClassInfo>::~ComPtr<IOleClassInfo>","SafeReleaseAndNULL"]}
 {"@id":"??_ECOAHolder@@EEAAPEAXI@Z","symbol_ids":["??_ECOAHolder@@EEAAPEAXI@Z","??_GCOAHolder@@EEAAPEAXI@Z","COAHolder::`scalar deleting destructor'"]}
 {"@id":"?AddRef@CFont@@WCI@EAAKXZ","symbol_ids":["?AddRef@CFont@@WCI@EAAKXZ"]}
 {"@id":"?AddRef@Interceptor@@GCI@EAAKXZ","symbol_ids":["?AddRef@Interceptor@@GCI@EAAKXZ"]}
@@ -5,6 +6,8 @@
 {"@id":"?Connect@CProxyManagerImpl@CDdeObject@@UEAAJU_GUID@@AEBU3@@Z","symbol_ids":["?Connect@CProxyManagerImpl@CDdeObject@@UEAAJU_GUID@@AEBU3@@Z","CDdeObject::CProxyManagerImpl::Connect"]}
 {"@id":"?GetSizeMax@CFileMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z","symbol_ids":["?GetSizeMax@CFileMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z","CFileMoniker::GetSizeMax"]}
 {"@id":"CoGetSystemWow64DirectoryW","symbol_ids":["CoGetSystemWow64DirectoryW"]}
+{"@id":"InsertEventEntryInLookUpTable","symbol_ids":["InsertEventEntryInLookUpTable"]}
+{"@id":"TlgUnregisterAggregateProvider","symbol_ids":["TlgUnregisterAggregateProvider"]}
 {"@id":"__Interceptor_meth17","symbol_ids":["__Interceptor_meth17"]}
 {"@id":"__Interceptor_meth566","symbol_ids":["__Interceptor_meth566"]}
 {"@id":"__Interceptor_meth832","symbol_ids":["__Interceptor_meth832"]}

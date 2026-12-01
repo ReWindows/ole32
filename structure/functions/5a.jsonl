@@ -1,5 +1,5 @@
-{"@id":"??$?HK_KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@YA?AV?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@_KV0@@Z","symbol_ids":["??$?HK_KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@YA?AV?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@_KV0@@Z","operator+<unsigned long,unsigned __int64,SafeIntExceptionHandler<SafeIntTransmitException> >"]}
 {"@id":"??1OAUTIL@@QEAA@XZ","symbol_ids":["??1OAUTIL@@QEAA@XZ","OAUTIL::~OAUTIL"]}
+{"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire"]}
 {"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z","symbol_ids":["?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z","Microsoft::WRL::Wrappers::HStringReference::AddOne"]}
 {"@id":"?Clone@CCompositeMonikerEnum@@UEAAJPEAPEAUIEnumMoniker@@@Z","symbol_ids":["?Clone@CCompositeMonikerEnum@@UEAAJPEAPEAUIEnumMoniker@@@Z","?EnumAdvise@COAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","?EnumObjectParam@CBindCtx@@UEAAJPEAPEAUIEnumString@@@Z","?GetContainer@COleClientSiteImpl@CDefClient@@UEAAJPEAPEAUIOleContainer@@@Z","CBindCtx::EnumObjectParam","CCompositeMonikerEnum::Clone","CDefClient::COleClientSiteImpl::GetContainer","COAHolder::EnumAdvise"]}
 {"@id":"?CreateMatchingFont@CFont@@QEAAJPEAPEAUHFONT__@@@Z","symbol_ids":["?CreateMatchingFont@CFont@@QEAAJPEAPEAUHFONT__@@@Z","CFont::CreateMatchingFont"]}
@@ -20,6 +20,5 @@
 {"@id":"__Interceptor_meth172","symbol_ids":["__Interceptor_meth172"]}
 {"@id":"__Interceptor_meth52","symbol_ids":["__Interceptor_meth52"]}
 {"@id":"__Interceptor_meth751","symbol_ids":["__Interceptor_meth751"]}
-{"@id":"`CFontEventsCP::~CFontEventsCP'::`1'::dtor$0","symbol_ids":["`CFontEventsCP::~CFontEventsCP'::`1'::dtor$0","`CNotifyCP::~CNotifyCP'::`1'::dtor$0"]}
 {"@id":"`CallFrame::CopyWorker'::`1'::fin$0","symbol_ids":["`CallFrame::CopyWorker'::`1'::fin$0"]}
 {"@id":"`dynamic initializer for 'g_patTbl''","symbol_ids":["`dynamic initializer for 'g_patTbl''"]}

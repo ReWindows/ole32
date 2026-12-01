@@ -1,6 +1,7 @@
 {"@id":"??0CClipClientDataWrapper@@QEAA@PEAUIDataObject@@@Z","symbol_ids":["??0CClipClientDataWrapper@@QEAA@PEAUIDataObject@@@Z","CClipClientDataWrapper::CClipClientDataWrapper"]}
 {"@id":"??_G?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@QEAAPEAXI@Z","symbol_ids":["??_G?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@QEAAPEAXI@Z","CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::`scalar deleting destructor'"]}
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ","wil::details::DebugBreak"]}
+{"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","wil::details::FeatureStateManager::EnsureStateData"]}
 {"@id":"?FreeParam@DISPATCH_CLIENT_FRAME@@UEAAJKKPEAUICallFrameWalker@@K@Z","symbol_ids":["?FreeParam@DISPATCH_CLIENT_FRAME@@UEAAJKKPEAUICallFrameWalker@@K@Z","DISPATCH_CLIENT_FRAME::FreeParam"]}
 {"@id":"?GetDestCtxEx@DDE_CHANNEL@@W7EAAJPEAUtagRPCOLEMESSAGE@@PEAKPEAPEAX@Z","symbol_ids":["?GetDestCtxEx@DDE_CHANNEL@@W7EAAJPEAUtagRPCOLEMESSAGE@@PEAKPEAPEAX@Z"]}
 {"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z","symbol_ids":["?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z","?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"]}
@@ -17,6 +18,5 @@
 {"@id":"AsyncIAdviseSink_Finish_RemoteOnDataChange_Thunk","symbol_ids":["AsyncIAdviseSink_Finish_RemoteOnDataChange_Thunk"]}
 {"@id":"CoRegisterSurrogateEx","symbol_ids":["CoRegisterSurrogateEx"]}
 {"@id":"IAdviseSink_OnClose_Proxy","symbol_ids":["IAdviseSink_OnClose_Proxy"]}
-{"@id":"RunSyncOnMTAThread<<lambda_e54038f78f3610e1547c12d3a2dd3cb4> >","symbol_ids":["RunSyncOnMTAThread<<lambda_e54038f78f3610e1547c12d3a2dd3cb4> >"]}
 {"@id":"__Interceptor_meth333","symbol_ids":["__Interceptor_meth333"]}
 {"@id":"__Interceptor_meth932","symbol_ids":["__Interceptor_meth932"]}

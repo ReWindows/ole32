@@ -5,6 +5,7 @@
 {"@id":"?FreeResources@CClipDataObject@@AEAAXW4FreeResourcesFlags@@@Z","symbol_ids":["?FreeResources@CClipDataObject@@AEAAXW4FreeResourcesFlags@@@Z","CClipDataObject::FreeResources"]}
 {"@id":"?GetPrivateClipboardWindow@@YAPEAUHWND__@@W4tagCLIPWINDOWFLAGS@@@Z","symbol_ids":["?GetPrivateClipboardWindow@@YAPEAUHWND__@@W4tagCLIPWINDOWFLAGS@@@Z","GetPrivateClipboardWindow"]}
 {"@id":"?LoadTOCEntry@CCacheNode@@QEAAJPEAUIStream@@AEAH@Z","symbol_ids":["?LoadTOCEntry@CCacheNode@@QEAAJPEAUIStream@@AEAH@Z","CCacheNode::LoadTOCEntry"]}
+{"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","wil::details::FeatureStateManager::RecordFeatureUsage"]}
 {"@id":"?UtGetPresStreamName@@YAXPEAGH@Z","symbol_ids":["?UtGetPresStreamName@@YAXPEAGH@Z","UtGetPresStreamName"]}
 {"@id":"?wValidateFormatEtc@@YAJKPEAUtagFORMATETC@@0@Z","symbol_ids":["?wValidateFormatEtc@@YAJKPEAUtagFORMATETC@@0@Z","wValidateFormatEtc"]}
 {"@id":"IAdviseSink_OnSave_Proxy","symbol_ids":["IAdviseSink_OnSave_Proxy"]}

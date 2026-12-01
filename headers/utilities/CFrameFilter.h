@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 12 member(s).
+// Reconstructed from ole32.dll by Windissect. 14 member(s).
 class CFrameFilter {
 public:
     // Category: Method | Source: PDB Internal
@@ -20,6 +20,9 @@ public:
     // Symbol: ?IsObjectMenu@CFrameFilter@@QEAAXII@Z
     void IsObjectMenu(unsigned int, unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?OnEnterAltTabMode@CFrameFilter@@QEAAXXZ
+    void OnEnterAltTabMode();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?OnEnterMenuMode@CFrameFilter@@QEAAXXZ
     void OnEnterMenuMode();
     // Category: Method | Source: PDB Internal
@@ -34,4 +37,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveWndProc@CFrameFilter@@QEAAXXZ
     void RemoveWndProc();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CFrameFilter@@UEAA@XZ
+    virtual ~CFrameFilter();
 };

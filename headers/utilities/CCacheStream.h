@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 10 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class CCacheStream {
 public:
     // Category: Refcount | Source: PE Export
@@ -25,7 +25,4 @@ public:
     // Category: Refcount | Source: PE Export
     // Symbol: ?Release@CCacheStream@@UEAAKXZ
     virtual unsigned long Release();
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CCacheStream@@UEAA@XZ
-    virtual ~CCacheStream();
 };

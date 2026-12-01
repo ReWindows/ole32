@@ -1,3 +1,4 @@
+{"@id":"<lambda_87c8d85798ea78242f0953b15d7cc197>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_87c8d85798ea78242f0953b15d7cc197>::<lambda_invoker_cdecl>"]}
 {"@id":"??$Make@VCClipboardBroker@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBroker@@@12@XZ","symbol_ids":["??$Make@VCClipboardBroker@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBroker@@@12@XZ","Microsoft::WRL::Details::Make<CClipboardBroker>"]}
 {"@id":"?AddRef@CFont@@WCA@EAAKXZ","symbol_ids":["?AddRef@CFont@@WCA@EAAKXZ"]}
 {"@id":"?CClipDataObject_CacheDataPointerEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","symbol_ids":["?CClipDataObject_CacheDataPointerEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","OleClipboardTracing::CClipDataObject_CacheDataPointerEtw"]}
@@ -8,6 +9,7 @@
 {"@id":"?ParseDisplayName@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z","symbol_ids":["?ParseDisplayName@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z","CClassMoniker::ParseDisplayName"]}
 {"@id":"?SetDataObject@CDragOperation@@UEAAJPEAUIDataObject@@@Z","symbol_ids":["?SetDataObject@CDragOperation@@UEAAJPEAUIDataObject@@@Z","CDragOperation::SetDataObject"]}
 {"@id":"?put_KeepOriginalFormat@CPicture@@W7EAAJH@Z","symbol_ids":["?put_KeepOriginalFormat@CPicture@@W7EAAJH@Z"]}
+{"@id":"FlushEventEntryList","symbol_ids":["FlushEventEntryList"]}
 {"@id":"__Interceptor_meth303","symbol_ids":["__Interceptor_meth303"]}
 {"@id":"__Interceptor_meth450","symbol_ids":["__Interceptor_meth450"]}
 {"@id":"__Interceptor_meth856","symbol_ids":["__Interceptor_meth856"]}

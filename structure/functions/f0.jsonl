@@ -5,6 +5,7 @@
 {"@id":"?LockShared@XSLOCK@@QEAAHH@Z","symbol_ids":["?LockShared@XSLOCK@@QEAAHH@Z","XSLOCK::LockShared"]}
 {"@id":"?Write@CPictioFileStream@@UEAAJPEBXKPEAK@Z","symbol_ids":["?Write@CPictioFileStream@@UEAAJPEBXKPEAK@Z","CPictioFileStream::Write"]}
 {"@id":"?Write@CStmBufWrite@@QEAAJPEBXK@Z","symbol_ids":["?Write@CStmBufWrite@@QEAAJPEBXK@Z","CStmBufWrite::Write"]}
+{"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z","symbol_ids":["?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z","wil_details_NtQueryWnfStateData"]}
 {"@id":"HGLOBAL_UserSize","symbol_ids":["HGLOBAL_UserSize"]}
 {"@id":"IsDeleteEnhMetaFilePresent","symbol_ids":["IsDeleteEnhMetaFilePresent","IsDeleteMetaFilePresent","IsGetEnhMetaFileBitsPresent","IsGetMetaFileBitsExPresent","IsSetEnhMetaFileBitsPresent"]}
 {"@id":"LPSAFEARRAY_UserMarshal","symbol_ids":["LPSAFEARRAY_UserMarshal"]}
@@ -14,3 +15,4 @@
 {"@id":"__Interceptor_meth609","symbol_ids":["__Interceptor_meth609"]}
 {"@id":"__Interceptor_meth703","symbol_ids":["__Interceptor_meth703"]}
 {"@id":"__Interceptor_meth979","symbol_ids":["__Interceptor_meth979"]}
+{"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}

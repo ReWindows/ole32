@@ -1,8 +1,10 @@
 {"@id":"??0ComClassIterator@@QEAA@XZ","symbol_ids":["??0ComClassIterator@@QEAA@XZ","ComClassIterator::ComClassIterator"]}
+{"@id":"??1CWriteInterfaceDataMarshalingStream@@UEAA@XZ","symbol_ids":["??1CWriteInterfaceDataMarshalingStream@@UEAA@XZ","CWriteInterfaceDataMarshalingStream::~CWriteInterfaceDataMarshalingStream"]}
 {"@id":"?AddRef@CEnumCategories@@UEAAKXZ","symbol_ids":["?AddRef@CEnumCategories@@UEAAKXZ","CEnumCategories::AddRef"]}
 {"@id":"?DuplicateMetaFile@@YAPEAXPEAX@Z","symbol_ids":["?DuplicateMetaFile@@YAPEAXPEAX@Z","DuplicateMetaFile"]}
 {"@id":"?FreeRecordField@OAUTIL@@AEAAJPEAEPEAUtagTYPEDESC@@PEAUITypeInfo@@H@Z","symbol_ids":["?FreeRecordField@OAUTIL@@AEAAJPEAEPEAUtagTYPEDESC@@PEAUITypeInfo@@H@Z","OAUTIL::FreeRecordField"]}
 {"@id":"?Get@CProperty@@QEAAPEAXPEAK@Z","symbol_ids":["?Get@CProperty@@QEAAPEAXPEAK@Z","CProperty::Get"]}
+{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","wil::Feature<__WilFeatureTraits_Feature_SuspendPerAppBroker>::GetCachedFeatureEnabledState"]}
 {"@id":"?InternalAddRef@?$ComPtr@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@WRL@Microsoft@@IEBAXXZ","symbol_ids":["?InternalAddRef@?$ComPtr@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@WRL@Microsoft@@IEBAXXZ","?InternalAddRef@?$ComPtr@UIDataObject@@@WRL@Microsoft@@IEBAXXZ","?InternalAddRef@?$ComPtr@VCProcessPatternTbl@@@WRL@Microsoft@@IEBAXXZ","Microsoft::WRL::ComPtr<CProcessPatternTbl>::InternalAddRef","Microsoft::WRL::ComPtr<IDataObject>::InternalAddRef","Microsoft::WRL::ComPtr<Windows::Foundation::Collections::IMapView<HSTRING__ * __ptr64,IInspectable * __ptr64> >::InternalAddRef"]}
 {"@id":"?VariantCopy@OAUTIL@@QEAAJPEAUtagVARIANT@@0H@Z","symbol_ids":["?VariantCopy@OAUTIL@@QEAAJPEAUtagVARIANT@@0H@Z","OAUTIL::VariantCopy"]}
 {"@id":"?WriteAnsiStringStream@@YAJPEAUIStream@@PEADK@Z","symbol_ids":["?WriteAnsiStringStream@@YAJPEAUIStream@@PEADK@Z","WriteAnsiStringStream"]}
@@ -21,3 +23,4 @@
 {"@id":"__Interceptor_meth98","symbol_ids":["__Interceptor_meth98"]}
 {"@id":"__imp_load_EdpGetDataInfoFromDataObject","symbol_ids":["__imp_load_EdpGetDataInfoFromDataObject"]}
 {"@id":"__imp_load_VariantChangeType","symbol_ids":["__imp_load_VariantChangeType"]}
+{"@id":"__scrt_initialize_thread_safe_statics","symbol_ids":["__scrt_initialize_thread_safe_statics"]}

@@ -2,6 +2,7 @@
 {"@id":"?AddItem@?$CArray@VCFormatEtc@@@@QEAAKAEBVCFormatEtc@@@Z","symbol_ids":["?AddItem@?$CArray@VCFormatEtc@@@@QEAAKAEBVCFormatEtc@@@Z","CArray<CFormatEtc>::AddItem"]}
 {"@id":"?DUnadvise@CDataObjectImpl@CDdeObject@@UEAAJK@Z","symbol_ids":["?DUnadvise@CDataObjectImpl@CDdeObject@@UEAAJK@Z","CDdeObject::CDataObjectImpl::DUnadvise"]}
 {"@id":"?GetClassID@CSessionMoniker@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CSessionMoniker@@UEAAJPEAU_GUID@@@Z","CSessionMoniker::GetClassID"]}
+{"@id":"?MatchFormatetc@CClipDataObject@@AEAA?AW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@@Z","symbol_ids":["?MatchFormatetc@CClipDataObject@@AEAA?AW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@@Z","CClipDataObject::MatchFormatetc"]}
 {"@id":"?OnRename@CAdviseSinkImpl@CDefClient@@UEAAXPEAUIMoniker@@@Z","symbol_ids":["?OnRename@CAdviseSinkImpl@CDefClient@@UEAAXPEAUIMoniker@@@Z","CDefClient::CAdviseSinkImpl::OnRename"]}
 {"@id":"?ParseDisplayName@CObjrefMonikerFactory@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z","symbol_ids":["?ParseDisplayName@CObjrefMonikerFactory@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z","CObjrefMonikerFactory::ParseDisplayName"]}
 {"@id":"?QueryInterface@CReadOnlyStorage@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CReadOnlyStorage@@UEAAJAEBU_GUID@@PEAPEAX@Z","CReadOnlyStorage::QueryInterface"]}
@@ -9,6 +10,7 @@
 {"@id":"?WasAlreadyReportedToTelemetry@DragDropSession@DragDropTelemetry@@MEAA_NJ@Z","symbol_ids":["?WasAlreadyReportedToTelemetry@DragDropSession@DragDropTelemetry@@MEAA_NJ@Z","DragDropTelemetry::DragDropSession::WasAlreadyReportedToTelemetry"]}
 {"@id":"?_LocalAlloc@@YAPEAX_K@Z","symbol_ids":["?_LocalAlloc@@YAPEAX_K@Z","_LocalAlloc"]}
 {"@id":"?put_Charset@CFont@@UEAAJF@Z","symbol_ids":["?put_Charset@CFont@@UEAAJF@Z","CFont::put_Charset"]}
+{"@id":"?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z","symbol_ids":["?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z","wil_details_StagingConfigFeature_HasUniqueState"]}
 {"@id":"ExecuteClipboardBrokerFunctionAndTryToRecoverIfFailureLikelyToIndicateBrokerAbnormalTermination<<lambda_9370c4e5c64663684a8eb35dd7926c23> >","symbol_ids":["ExecuteClipboardBrokerFunctionAndTryToRecoverIfFailureLikelyToIndicateBrokerAbnormalTermination<<lambda_9370c4e5c64663684a8eb35dd7926c23> >"]}
 {"@id":"McTemplateU0d","symbol_ids":["McTemplateU0d"]}
 {"@id":"ObjectStublessClient9","symbol_ids":["ObjectStublessClient9"]}

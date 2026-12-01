@@ -12,6 +12,8 @@
 {"@id":"?QueryInterface@Interceptor@@GBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@Interceptor@@GBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Save@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@H@Z","symbol_ids":["?Save@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@H@Z","CDdeObject::CPersistStgImpl::Save"]}
 {"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z","symbol_ids":["?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z","wil::details_abi::ThreadLocalFailureInfo::Set"]}
+{"@id":"?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","wil_details_SetPropertyFlagCallback"]}
+{"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z","wil_details_StagingConfig_AreAnyFeaturesConfigured"]}
 {"@id":"Invoke","symbol_ids":["Invoke"]}
 {"@id":"IsSxsOleAut32MapReferenceClsidToConfiguredClsidPresent","symbol_ids":["IsSxsOleAut32MapReferenceClsidToConfiguredClsidPresent"]}
 {"@id":"NdrProxyForwardingFunction5","symbol_ids":["NdrProxyForwardingFunction5"]}

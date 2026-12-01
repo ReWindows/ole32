@@ -9,6 +9,7 @@
 {"@id":"?Clone@CEnumClassesOfCategories@@UEAAJPEAPEAUIEnumGUID@@@Z","symbol_ids":["?Clone@CEnumClassesOfCategories@@UEAAJPEAPEAUIEnumGUID@@@Z","CEnumClassesOfCategories::Clone"]}
 {"@id":"?CopyEmbeddedRepeatPointers@CallFrame@@QEAAPEBEPEAE0PEBEH@Z","symbol_ids":["?CopyEmbeddedRepeatPointers@CallFrame@@QEAAPEBEPEAE0PEBEH@Z","CallFrame::CopyEmbeddedRepeatPointers"]}
 {"@id":"?Create@CSyncSync@@SAPEAV1@PEAVCPicture@@PEAUIImageFilter@@@Z","symbol_ids":["?Create@CSyncSync@@SAPEAV1@PEAVCPicture@@PEAUIImageFilter@@@Z","CSyncSync::Create"]}
+{"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","symbol_ids":["?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","wil::details_abi::SemaphoreValue::Destroy"]}
 {"@id":"?GetDataHere@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetDataHere@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CDefLink::GetDataHere"]}
 {"@id":"?GetPSDelegate@CDefObject@@QEAAPEAUIPersistStorage@@XZ","symbol_ids":["?GetPSDelegate@CDefObject@@QEAAPEAUIPersistStorage@@XZ","CDefObject::GetPSDelegate"]}
 {"@id":"?Initialize@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@QEAAJPEAPEAUIEnumCATEGORYINFO@@K@Z","symbol_ids":["?Initialize@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@QEAAJPEAPEAUIEnumCATEGORYINFO@@K@Z","?Initialize@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAAJPEAPEAUIEnumGUID@@K@Z","CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::Initialize","CSCMergedEnum<IEnumGUID,_GUID>::Initialize"]}

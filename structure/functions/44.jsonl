@@ -3,7 +3,7 @@
 {"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ","symbol_ids":["?InitHashTable@CMapKeyToValue@@AEAAHXZ","CMapKeyToValue::InitHashTable"]}
 {"@id":"?InitTypeInfoCache@@YAHXZ","symbol_ids":["?InitTypeInfoCache@@YAHXZ","InitTypeInfoCache"]}
 {"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
-{"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","symbol_ids":["?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","wClassesMatch"]}
+{"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","symbol_ids":["?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","?wClassesMatchW@@YAJAEBU_GUID@@PEAG@Z","wClassesMatch","wClassesMatchW"]}
 {"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e94ab35932e2c950ff1cd9fa49af985e> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_e94ab35932e2c950ff1cd9fa49af985e> >"]}
 {"@id":"CoInitialize","symbol_ids":["CoInitialize"]}
 {"@id":"GetClassFileEx","symbol_ids":["GetClassFileEx"]}

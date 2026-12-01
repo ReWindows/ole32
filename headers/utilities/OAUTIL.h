@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 25 member(s).
+// Reconstructed from ole32.dll by Windissect. 26 member(s).
 class OAUTIL {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,6 +25,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SafeArrayDestroy@OAUTIL@@QEAAJPEAUtagSAFEARRAY@@@Z
     long SafeArrayDestroy(tagSAFEARRAY *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?SafeArrayLock@OAUTIL@@QEAAJPEAUtagSAFEARRAY@@@Z
+    long SafeArrayLock(tagSAFEARRAY *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?VariantClear@OAUTIL@@QEAAJPEAUtagVARIANT@@H@Z
     long VariantClear(tagVARIANT *, int);

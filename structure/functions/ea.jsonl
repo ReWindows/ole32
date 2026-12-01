@@ -7,6 +7,7 @@
 {"@id":"?MediumContainsObject@@YAHPEAUtagSTGMEDIUM@@@Z","symbol_ids":["?MediumContainsObject@@YAHPEAUtagSTGMEDIUM@@@Z","MediumContainsObject"]}
 {"@id":"?OleInternalOriginateError@@YAXJG@Z","symbol_ids":["?OleInternalOriginateError@@YAXJG@Z","OleInternalOriginateError"]}
 {"@id":"?ParseDisplayName@CFileMonikerFactory@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z","symbol_ids":["?ParseDisplayName@CFileMonikerFactory@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z","CFileMonikerFactory::ParseDisplayName"]}
+{"@id":"?QueryInterface@CarefullyQueryNewInterfaceContext@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CarefullyQueryNewInterfaceContext@@QEAAJAEBU_GUID@@PEAPEAX@Z","CarefullyQueryNewInterfaceContext::QueryInterface"]}
 {"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","wil::details_abi::ThreadLocalData::SetLastError"]}
 {"@id":"?Write@CBaseMInterfacePointerMarshalingStream@@UEAAJPEBXKPEAK@Z","symbol_ids":["?Write@CBaseMInterfacePointerMarshalingStream@@UEAAJPEBXKPEAK@Z","CBaseMInterfacePointerMarshalingStream::Write"]}
 {"@id":"?_PageHolderPageProc@@YAIPEAUHWND__@@IPEAU_PROPSHEETPAGEA@@@Z","symbol_ids":["?_PageHolderPageProc@@YAIPEAUHWND__@@IPEAU_PROPSHEETPAGEA@@@Z","_PageHolderPageProc"]}
@@ -17,3 +18,4 @@
 {"@id":"__Interceptor_meth471","symbol_ids":["__Interceptor_meth471"]}
 {"@id":"__Interceptor_meth65","symbol_ids":["__Interceptor_meth65"]}
 {"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
+{"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this","symbol_ids":["wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"]}
