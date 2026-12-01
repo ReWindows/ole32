@@ -189,6 +189,7 @@
 #include "utilities/CData.h"
 #include "utilities/CExtHashTable.h"
 #include "utilities/CFormatEtc.h"
+#include "utilities/CLock2.h"
 #include "utilities/CMonikerPtrBuf.h"
 #include "utilities/CMutexSem2.h"
 #include "utilities/CPaccelEnum.h"

@@ -338,6 +338,9 @@ pub struct CLimitedWritableStorage { _opaque: [u8; 0] }
 pub struct CLimitedWritableStream { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CLock2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CMapKeyToValue { _opaque: [u8; 0] }
 
 #[repr(C)]
