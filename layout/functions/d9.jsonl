@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205104,"/size":16,"@id":"?AddRef@LEGACY_INTERCEPTOR@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72688,"/size":9,"@id":"?IsSystemMoniker@CAntiMoniker@@EEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516976,"/size":301,"@id":"?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467212,"/size":150,"@id":"?PostAckToClient@@YAHPEAUHWND__@@0GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575888,"/size":113,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440992,"/size":122,"@id":"?Save@CDdeObject@@AEAAJPEAUIStorage@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419228,"/size":45,"@id":"?ThrowIfError@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679916,"/size":241,"@id":"?UtGetHMFFromMFStm@@YAJPEAUIStream@@KHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517008,"/size":301,"@id":"?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467244,"/size":150,"@id":"?PostAckToClient@@YAHPEAUHWND__@@0GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575920,"/size":113,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441024,"/size":122,"@id":"?Save@CDdeObject@@AEAAJPEAUIStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419260,"/size":45,"@id":"?ThrowIfError@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680444,"/size":241,"@id":"?UtGetHMFFromMFStm@@YAJPEAUIStream@@KHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311040,"/size":20,"@id":"GetClassFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362240,"/size":256,"@id":"HBITMAP_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341504,"/size":192,"@id":"HENHMETAFILE_UserSize"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192128,"/size":32,"@id":"__Interceptor_meth653"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173440,"/size":32,"@id":"__Interceptor_meth69"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160242,"/size":12,"@id":"_crt_atexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781472,"/size":27,"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781952,"/size":27,"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0"}

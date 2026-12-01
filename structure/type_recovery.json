@@ -1,5 +1,5 @@
 {
-  "forward_references": 9021,
+  "forward_references": 9927,
   "note": "layouts are PDB-derived; alignment is not inferred",
   "parse_errors": 47,
   "pdb_stream_coverage": {
@@ -9,8 +9,8 @@
     "constants": 688,
     "data_symbols": 3538,
     "inline_sites": 10006,
-    "locals": 35917,
-    "procedures": 5700,
+    "locals": 35937,
+    "procedures": 5701,
     "source_lines": 0,
     "thunks": 488,
     "tls_symbols": 0
@@ -24,7 +24,7 @@
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "recovered",
   "pe_vftables": 297,
-  "records": 121165,
+  "records": 126628,
   "source": "pdb-tpi",
   "status": "recovered"
 }
