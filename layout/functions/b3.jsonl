@@ -1,22 +1,22 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218800,"/size":84,"@id":"<lambda_9f3a313a80b1998716fcb00bc3974d23>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581504,"/size":158,"@id":"??$InvokeIfActiveOrNotPLM@V<lambda_25839262837d068401bf8c3397db2d8a>@@@?$CWrapperBase@UIStorage@@@@QEAAJV<lambda_25839262837d068401bf8c3397db2d8a>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580208,"/size":158,"@id":"??$InvokeIfActiveOrNotPLM@V<lambda_25839262837d068401bf8c3397db2d8a>@@@?$CWrapperBase@UIStorage@@@@QEAAJV<lambda_25839262837d068401bf8c3397db2d8a>@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207740,"/size":177,"@id":"??$MakeAndInitialize@VClipboardDataObjectTask@@V1@K@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@$$QEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664124,"/size":15,"@id":"??0CAdvSinkImpl@CDefLink@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662828,"/size":15,"@id":"??0CAdvSinkImpl@CDefLink@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283476,"/size":43,"@id":"??0CDragDataObject@@QEAA@PEAUtagInterfaceData@@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468608,"/size":257,"@id":"?Advise@COleObjectImpl@CDdeObject@@UEAAJPEAUIAdviseSink@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467312,"/size":257,"@id":"?Advise@COleObjectImpl@CDdeObject@@UEAAJPEAUIAdviseSink@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106832,"/size":331,"@id":"?CClipDataObject_GetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@W4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733096,"/size":63,"@id":"?CreateWeakReference@Details@WRL@Microsoft@@YAPEAVWeakReferenceImpl@123@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731800,"/size":63,"@id":"?CreateWeakReference@Details@WRL@Microsoft@@YAPEAVWeakReferenceImpl@123@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280768,"/size":157,"@id":"?EnsureSize@CRgPv@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70052,"/size":258,"@id":"?For@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326832,"/size":524,"@id":"?IsRunning@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338336,"/size":16,"@id":"?QueryInterface@CFileMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441040,"/size":38,"@id":"?Release@CRotMonikerEnum@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384240,"/size":36,"@id":"?Release@ComPsClassFactory@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428776,"/size":229,"@id":"?WalkEmbeddedRepeatPointers@CallFrame@@QEAAPEBEPEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439744,"/size":38,"@id":"?Release@CRotMonikerEnum@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382944,"/size":36,"@id":"?Release@ComPsClassFactory@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427480,"/size":229,"@id":"?WalkEmbeddedRepeatPointers@CallFrame@@QEAAPEBEPEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135504,"/size":92,"@id":"DllGetClassObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859536,"/size":32,"@id":"__Interceptor_meth419"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864912,"/size":32,"@id":"__Interceptor_meth587"}
-{"/cfg_edges":[],"/instructions":[],"/rva":873488,"/size":32,"@id":"__Interceptor_meth855"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858240,"/size":32,"@id":"__Interceptor_meth419"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863616,"/size":32,"@id":"__Interceptor_meth587"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872192,"/size":32,"@id":"__Interceptor_meth855"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297463,"/size":18,"@id":"__imp_load_HPALETTE_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297252,"/size":18,"@id":"__imp_load_RegCreateKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883104,"/size":12,"@id":"`dynamic atexit destructor for 'g_extTbl''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881808,"/size":12,"@id":"`dynamic atexit destructor for 'g_extTbl''"}
