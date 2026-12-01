@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":622008,"/size":98,"@id":"??1CGenericObject@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622120,"/size":98,"@id":"??1CGenericObject@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":16,"@id":"??_ECDAHolder@@G7EAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37128,"/size":306,"@id":"?CreateWrapperClipDataObjectFromFormatsArray@@YAJPEAPEAUIDataObject@@_NPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383504,"/size":57,"@id":"?GetIDsOfNames@LEGACY_INTERCEPTOR@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162112,"/size":30,"@id":"?GetIIDAndMethod@CallFrame@@UEAAJPEAU_GUID@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765168,"/size":69,"@id":"?GetVersion@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582480,"/size":237,"@id":"?HandsOffStorage@CDefObject@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304368,"/size":493,"@id":"?Load@CFileMoniker@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765200,"/size":69,"@id":"?GetVersion@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582576,"/size":237,"@id":"?HandsOffStorage@CDefObject@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304448,"/size":493,"@id":"?Load@CFileMoniker@@UEAAJPEAUIStream@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387424,"/size":17,"@id":"?QueryInterface@LEGACY_FRAME@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363504,"/size":512,"@id":"CLIPFORMAT_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151384,"/size":380,"@id":"OleStdGetAuxUserType"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":32,"@id":"__Interceptor_meth605"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199840,"/size":32,"@id":"__Interceptor_meth647"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204160,"/size":32,"@id":"__Interceptor_meth782"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702093,"/size":29,"@id":"`CGdiCustodian::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702141,"/size":29,"@id":"`CGdiCustodian::Create'::`1'::dtor$0"}

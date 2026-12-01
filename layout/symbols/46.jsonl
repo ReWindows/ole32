@@ -1,19 +1,19 @@
 {"/rva":926016,"/size":0,"/vaddr":6443376960,"@id":"??_7CCacheViewImpl@COleCache@@6B@"}
 {"/rva":1028656,"/size":0,"/vaddr":6443479600,"@id":"??_C@_1CG@OPCDINAC@?$AAM?$AAS?$AA_?$AAC?$AAl?$AAi?$AAp?$AAA?$AAr?$AAt?$AA_?$AAG?$AAa?$AAl?$AAl?$AAe?$AAr?$AAy?$AA?$AA@"}
 {"/rva":359408,"/size":0,"/vaddr":6442810352,"@id":"??_ECAbstractStream@@MEAAPEAXI@Z"}
-{"/rva":288816,"/size":0,"/vaddr":6442739760,"@id":"?AddRef@CMarshalImplPStream@@UEAAKXZ"}
+{"/rva":288768,"/size":0,"/vaddr":6442739712,"@id":"?AddRef@CMarshalImplPStream@@UEAAKXZ"}
 {"/rva":410364,"/size":0,"/vaddr":6442861308,"@id":"?DdeIsRunning@@YAJU_GUID@@PEBGPEAUIBindCtx@@PEAUIMoniker@@3@Z"}
 {"/rva":417252,"/size":0,"/vaddr":6442868196,"@id":"?DeleteChannel@CDdeObject@@AEAAXPEAVDDE_CHANNEL@@@Z"}
-{"/rva":501140,"/size":0,"/vaddr":6442952084,"@id":"?FailureLikelyToIndicateBrokerAbnormalTermination@@YA_NJ@Z"}
-{"/rva":303788,"/size":0,"/vaddr":6442754732,"@id":"?IsOle1Class@CFileMoniker@@AEAAHPEAU_GUID@@@Z"}
-{"/rva":278576,"/size":0,"/vaddr":6442729520,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":501044,"/size":0,"/vaddr":6442951988,"@id":"?FailureLikelyToIndicateBrokerAbnormalTermination@@YA_NJ@Z"}
+{"/rva":303868,"/size":0,"/vaddr":6442754812,"@id":"?IsOle1Class@CFileMoniker@@AEAAHPEAU_GUID@@@Z"}
+{"/rva":278528,"/size":0,"/vaddr":6442729472,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":116704,"/size":0,"/vaddr":6442567648,"@id":"?Release@CMfObject@@UEAAKXZ"}
-{"/rva":583984,"/size":0,"/vaddr":6443034928,"@id":"?ReleaseConnection@CDefObject@@UEAAKKKH@Z"}
+{"/rva":583936,"/size":0,"/vaddr":6443034880,"@id":"?ReleaseConnection@CDefObject@@UEAAKKKH@Z"}
 {"/rva":76896,"/size":0,"/vaddr":6442527840,"@id":"?ReleaseLock@XSLOCK@@QEAAXXZ"}
-{"/rva":442160,"/size":0,"/vaddr":6442893104,"@id":"?SendReceive2@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
+{"/rva":442144,"/size":0,"/vaddr":6442893088,"@id":"?SendReceive2@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
 {"/rva":116768,"/size":0,"/vaddr":6442567712,"@id":"?UtGetHMFPICT@@YAPEAXPEAUHMETAFILE__@@HKK@Z"}
-{"/procedure_size":25,"/rva":428208,"/size":25,"/vaddr":6442879152,"@id":"CDdeObject::COleItemContainerImpl::AddRef"}
-{"/procedure_size":268,"/rva":573824,"/size":268,"/vaddr":6443024768,"@id":"CDragDataObject::GetFormatEtcDataArray"}
+{"/procedure_size":25,"/rva":428240,"/size":25,"/vaddr":6442879184,"@id":"CDdeObject::COleItemContainerImpl::AddRef"}
+{"/procedure_size":268,"/rva":573920,"/size":268,"/vaddr":6443024864,"@id":"CDragDataObject::GetFormatEtcDataArray"}
 {"/rva":966112,"/size":0,"/vaddr":6443417056,"@id":"CLSID_StdFont"}
 {"/procedure_size":43,"/rva":359456,"/size":43,"/vaddr":6442810400,"@id":"CMarshalingStreamOnUserMarshalCallback::`scalar deleting destructor'"}
 {"/procedure_size":114,"/rva":403008,"/size":114,"/vaddr":6442853952,"@id":"DeleteValue"}
@@ -23,9 +23,9 @@
 {"/rva":828336,"/size":0,"/vaddr":6443279280,"@id":"IPersistStorage_Ndr64ProcTable"}
 {"/procedure_size":64,"/rva":102048,"/size":64,"/vaddr":6442552992,"@id":"Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IOleDataFormatIterator,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release"}
 {"/rva":898560,"/size":0,"/vaddr":6443349504,"@id":"Object_StubDesc#4"}
-{"/procedure_size":385,"/rva":333856,"/size":385,"/vaddr":6442784800,"@id":"Ole10_CLSIDFromString"}
-{"/procedure_size":111,"/rva":687616,"/size":111,"/vaddr":6443138560,"@id":"StdTypesGetClassObject"}
-{"/procedure_size":145,"/rva":762528,"/size":145,"/vaddr":6443213472,"@id":"TypeLibRegistrationEnumerator::`scalar deleting destructor'"}
+{"/procedure_size":385,"/rva":333776,"/size":385,"/vaddr":6442784720,"@id":"Ole10_CLSIDFromString"}
+{"/procedure_size":111,"/rva":687648,"/size":111,"/vaddr":6443138592,"@id":"StdTypesGetClassObject"}
+{"/procedure_size":145,"/rva":762560,"/size":145,"/vaddr":6443213504,"@id":"TypeLibRegistrationEnumerator::`scalar deleting destructor'"}
 {"/rva":804784,"/size":0,"/vaddr":6443255728,"@id":"_IDragDropBrokerProxyVtbl"}
 {"/rva":823632,"/size":0,"/vaddr":6443274576,"@id":"_IRunningObjectTableProxyVtbl"}
 {"/rva":173567,"/size":12,"/vaddr":6442624511,"@id":"__imp_load_StgSetTimes"}
