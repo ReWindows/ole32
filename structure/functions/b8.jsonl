@@ -10,6 +10,7 @@
 {"@id":"?Next@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJKPEAUtagSTATSTG@@PEAK@Z","symbol_ids":["?Next@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJKPEAUtagSTATSTG@@PEAK@Z","CLimitedEnum<IEnumSTATSTG,tagSTATSTG>::Next"]}
 {"@id":"?OleSetClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@_N@Z","symbol_ids":["?OleSetClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@_N@Z","OleClipboardTracing::OleSetClipboardEtw"]}
 {"@id":"?Revert@CAbstractStream@@MEAAJXZ","symbol_ids":["?Revert@CAbstractStream@@MEAAJXZ","CAbstractStream::Revert"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_1052453178@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_1052453178@@@details@wil@@QEAA_NXZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_1052453178>::__private_IsEnabled"]}
 {"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e5c40cffaeebcd7486ba9b9e983680d3> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_e5c40cffaeebcd7486ba9b9e983680d3> >"]}
 {"@id":"CoFreeLibrary","symbol_ids":["CoFreeLibrary"]}
 {"@id":"LookUpTableFlushComplete","symbol_ids":["LookUpTableFlushComplete"]}

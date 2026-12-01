@@ -2,6 +2,7 @@
 {"@id":"??1CEndPointAtom@@QEAA@XZ","symbol_ids":["??1CEndPointAtom@@QEAA@XZ","CEndPointAtom::~CEndPointAtom"]}
 {"@id":"?AddItem@?$CArray@VCFormatEtc@@@@QEAAKAEBVCFormatEtc@@@Z","symbol_ids":["?AddItem@?$CArray@VCFormatEtc@@@@QEAAKAEBVCFormatEtc@@@Z","CArray<CFormatEtc>::AddItem"]}
 {"@id":"?DUnadvise@CDataObjectImpl@CDdeObject@@UEAAJK@Z","symbol_ids":["?DUnadvise@CDataObjectImpl@CDdeObject@@UEAAJK@Z","CDdeObject::CDataObjectImpl::DUnadvise"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1052453178@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1052453178@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_1052453178>::GetCachedFeatureEnabledState"]}
 {"@id":"?GetClassID@CSessionMoniker@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CSessionMoniker@@UEAAJPEAU_GUID@@@Z","CSessionMoniker::GetClassID"]}
 {"@id":"?OnRename@CAdviseSinkImpl@CDefClient@@UEAAXPEAUIMoniker@@@Z","symbol_ids":["?OnRename@CAdviseSinkImpl@CDefClient@@UEAAXPEAUIMoniker@@@Z","CDefClient::CAdviseSinkImpl::OnRename"]}
 {"@id":"?ParseDisplayName@CObjrefMonikerFactory@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z","symbol_ids":["?ParseDisplayName@CObjrefMonikerFactory@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z","CObjrefMonikerFactory::ParseDisplayName"]}
