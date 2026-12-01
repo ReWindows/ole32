@@ -1,4 +1,5 @@
 {"@id":"??$Register@UIClipboardBrokerInternal@@@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@IEAAJPEAUIClipboardBrokerInternal@@@Z","symbol_ids":["??$Register@UIClipboardBrokerInternal@@@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@IEAAJPEAUIClipboardBrokerInternal@@@Z","Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::Register<IClipboardBrokerInternal>"]}
+{"@id":"??$RunSyncOnMTAThread@V<lambda_b29b7f2e0ac37231fe61757cdb2926be>@@@@YAJV<lambda_b29b7f2e0ac37231fe61757cdb2926be>@@@Z","symbol_ids":["??$RunSyncOnMTAThread@V<lambda_b29b7f2e0ac37231fe61757cdb2926be>@@@@YAJV<lambda_b29b7f2e0ac37231fe61757cdb2926be>@@@Z","RunSyncOnMTAThread<<lambda_b29b7f2e0ac37231fe61757cdb2926be> >"]}
 {"@id":"??1CFileMoniker@@EEAA@XZ","symbol_ids":["??1CFileMoniker@@EEAA@XZ","CFileMoniker::~CFileMoniker"]}
 {"@id":"?FIconFileFromClass@@YAHAEBU_GUID@@PEAGIPEAI@Z","symbol_ids":["?FIconFileFromClass@@YAHAEBU_GUID@@PEAGIPEAI@Z","FIconFileFromClass"]}
 {"@id":"?GetColorSet@CEMfObject@@UEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z","symbol_ids":["?GetColorSet@CEMfObject@@UEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z","CEMfObject::GetColorSet"]}
@@ -15,7 +16,6 @@
 {"@id":"?_EnsureCapacity@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJ_K@Z","symbol_ids":["?_EnsureCapacity@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJ_K@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_EnsureCapacity"]}
 {"@id":"DeletePatternAndExtensionTables","symbol_ids":["DeletePatternAndExtensionTables"]}
 {"@id":"HACCEL_UserUnmarshal","symbol_ids":["HACCEL_UserUnmarshal","HACCEL_UserUnmarshal64","HDC_UserUnmarshal","HDC_UserUnmarshal64","HICON_UserUnmarshal","HICON_UserUnmarshal64","HMENU_UserUnmarshal","HMENU_UserUnmarshal64","HWND_UserUnmarshal","HWND_UserUnmarshal64"]}
-{"@id":"MTAThreadPoolWorker<<lambda_72f4e3e43e9a1f8c2ec757f8d50c0da0> >","symbol_ids":["MTAThreadPoolWorker<<lambda_72f4e3e43e9a1f8c2ec757f8d50c0da0> >"]}
 {"@id":"StgOpenStorage","symbol_ids":["StgOpenStorage","StgOpenStorageStub"]}
 {"@id":"__Interceptor_meth402","symbol_ids":["__Interceptor_meth402"]}
 {"@id":"__Interceptor_meth418","symbol_ids":["__Interceptor_meth418"]}

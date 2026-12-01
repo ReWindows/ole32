@@ -1944,6 +1944,14 @@ inline void EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER
     return function_ptr(self, p0);
 }
 
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* CALLFRAME_CACHE_ENTRY_struct_TYPEINFOVTBL_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IUnwrappableDataObject_vslot_3_GetInnerDataObject(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
@@ -4670,14 +4678,6 @@ inline void CEMfObject_vslot_12_DiscardHPRES(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* CUnknown_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -8168,30 +8168,6 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IEnumFORMATETC_vslot_1_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IEnumFORMATETC_vslot_2_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 7; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* CWrapperBase_struct_IEnumFORMATETC_vslot_7_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self, p0);
-}
-
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t CLimitedEnum_struct_IEnumFORMATETC__struct_tagFORMATETC_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -8234,6 +8210,30 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 
 // Slot 7; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* CLimitedEnum_struct_IEnumFORMATETC__struct_tagFORMATETC_vslot_7_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IEnumFORMATETC_vslot_1_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IEnumFORMATETC_vslot_2_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* CWrapperBase_struct_IEnumFORMATETC_vslot_7_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
