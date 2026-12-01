@@ -1,32 +1,32 @@
 {"/rva":754520,"/size":0,"/vaddr":6443205464,"@id":"??_7CClassMoniker@@6BIROTData@@@"}
-{"/rva":495008,"/size":0,"/vaddr":6442945952,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":495132,"/size":0,"/vaddr":6442946076,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":205872,"/size":0,"/vaddr":6442656816,"@id":"?AddRef@ComPsClassFactory@@UEAAKXZ"}
 {"/rva":111132,"/size":0,"/vaddr":6442562076,"@id":"?AddReservedItem@?$CArray@VCCacheNode@@@@QEAAHAEBVCCacheNode@@K@Z"}
-{"/rva":726000,"/size":0,"/vaddr":6443176944,"@id":"?CLIPFORMAT_UserMarshalExt@@YAPEAEPEAKPEAEPEAG@Z"}
-{"/rva":365552,"/size":0,"/vaddr":6442816496,"@id":"?GetIID@LEGACY_INTERCEPTOR@@UEAAJPEAU_GUID@@@Z"}
+{"/rva":725936,"/size":0,"/vaddr":6443176880,"@id":"?CLIPFORMAT_UserMarshalExt@@YAPEAEPEAKPEAEPEAG@Z"}
+{"/rva":365536,"/size":0,"/vaddr":6442816480,"@id":"?GetIID@LEGACY_INTERCEPTOR@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":128056,"/size":0,"/vaddr":6442579000,"@id":"?IsFileMoniker@@YAPEAVCFileMoniker@@PEAUIMoniker@@@Z"}
 {"/rva":21424,"/size":0,"/vaddr":6442472368,"@id":"?OleIsCurrentClipboardInternal@@YAJPEAUIDataObject@@PEBG_N@Z"}
-{"/rva":451832,"/size":0,"/vaddr":6442902776,"@id":"?PokeData@CDefClient@@QEAAJPEAUHWND__@@GPEAX@Z"}
+{"/rva":451944,"/size":0,"/vaddr":6442902888,"@id":"?PokeData@CDefClient@@QEAAJPEAUHWND__@@GPEAX@Z"}
 {"/rva":675584,"/size":0,"/vaddr":6443126528,"@id":"?QueryInterface@CFontEventsCP@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":204944,"/size":16,"/vaddr":6442655888,"@id":"?QueryInterface@CSessionMoniker@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":665168,"/size":0,"/vaddr":6443116112,"@id":"?Release@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"}
-{"/rva":665312,"/size":0,"/vaddr":6443116256,"@id":"?Reset@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJXZ"}
-{"/rva":619264,"/size":0,"/vaddr":6443070208,"@id":"?SaveCompleted@CDefLink@@UEAAJPEAUIStorage@@@Z"}
-{"/rva":207648,"/size":0,"/vaddr":6442658592,"@id":"?Send@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
-{"/rva":620000,"/size":0,"/vaddr":6443070944,"@id":"?SetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z"}
+{"/rva":665104,"/size":0,"/vaddr":6443116048,"@id":"?Release@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"}
+{"/rva":665248,"/size":0,"/vaddr":6443116192,"@id":"?Reset@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJXZ"}
+{"/rva":619232,"/size":0,"/vaddr":6443070176,"@id":"?SaveCompleted@CDefLink@@UEAAJPEAUIStorage@@@Z"}
+{"/rva":208336,"/size":0,"/vaddr":6442659280,"@id":"?Send@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
+{"/rva":619968,"/size":0,"/vaddr":6443070912,"@id":"?SetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z"}
 {"/rva":1110352,"/size":0,"/vaddr":6443561296,"@id":"?aFalse@@3GA"}
 {"/rva":1110792,"/size":0,"/vaddr":6443561736,"@id":"?wrapper@?1??Instance@DragDropTelemetry@@KAPEAV2@XZ@4V?$static_lazy@VDragDropTelemetry@@@details@wil@@A"}
-{"/procedure_size":8,"/rva":259840,"/size":8,"/vaddr":6442710784,"@id":"CAntiMonikerCF_CreateInstance"}
-{"/procedure_size":102,"/rva":507440,"/size":102,"/vaddr":6442958384,"@id":"CClipClientDataWrapper::Release"}
+{"/procedure_size":8,"/rva":259824,"/size":8,"/vaddr":6442710768,"@id":"CAntiMonikerCF_CreateInstance"}
+{"/procedure_size":102,"/rva":507568,"/size":102,"/vaddr":6442958512,"@id":"CClipClientDataWrapper::Release"}
 {"/procedure_size":133,"/rva":136560,"/size":133,"/vaddr":6442587504,"@id":"CClipDataObject::QueryGetData"}
-{"/procedure_size":6,"/rva":207648,"/size":6,"/vaddr":6442658592,"@id":"CDdeServerCallMgr::Receive"}
-{"/procedure_size":161,"/rva":531376,"/size":161,"/vaddr":6442982320,"@id":"CEnumFormatEtcDataArray::QueryInterface"}
+{"/procedure_size":6,"/rva":208336,"/size":6,"/vaddr":6442659280,"@id":"CDdeServerCallMgr::Receive"}
+{"/procedure_size":161,"/rva":531328,"/size":161,"/vaddr":6442982272,"@id":"CEnumFormatEtcDataArray::QueryInterface"}
 {"/procedure_size":24,"/rva":671824,"/size":24,"/vaddr":6443122768,"@id":"CFont::GetSizeMax"}
 {"/procedure_size":179,"/rva":23856,"/size":179,"/vaddr":6442474800,"@id":"CItemMoniker::GetComparisonData"}
 {"/rva":988664,"/size":0,"/vaddr":6443439608,"@id":"CLSID_ExcelMacrosheet"}
-{"/procedure_size":257,"/rva":547424,"/size":257,"/vaddr":6442998368,"@id":"CReadOnlyStorage::OpenStream"}
+{"/procedure_size":257,"/rva":547552,"/size":257,"/vaddr":6442998496,"@id":"CReadOnlyStorage::OpenStream"}
 {"/procedure_size":74,"/rva":146324,"/size":74,"/vaddr":6442597268,"@id":"DISABLED_FEATURES::GetDisableAll"}
-{"/procedure_size":121,"/rva":275792,"/size":121,"/vaddr":6442726736,"@id":"DefaultIBindStatusCallback::DefaultIBindStatusCallback"}
+{"/procedure_size":121,"/rva":275712,"/size":121,"/vaddr":6442726656,"@id":"DefaultIBindStatusCallback::DefaultIBindStatusCallback"}
 {"/rva":930388,"/size":0,"/vaddr":6443381332,"@id":"IInspectable_FormatStringOffsetTable"}
 {"/rva":775016,"/size":0,"/vaddr":6443225960,"@id":"IWinRTInprocActivator_ProxyInfo"}
 {"/rva":178192,"/size":32,"/vaddr":6442629136,"@id":"__Interceptor_meth225"}
@@ -49,7 +49,7 @@
 {"/rva":813168,"/size":0,"/vaddr":6443264112,"@id":"__midl_frag1873"}
 {"/rva":973536,"/size":0,"/vaddr":6443424480,"@id":"__midl_frag455"}
 {"/rva":930272,"/size":0,"/vaddr":6443381216,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/procedure_size":28,"/rva":736872,"/size":28,"/vaddr":6443187816,"@id":"`anonymous namespace'::OurRtlReallocateStringRoutine"}
+{"/procedure_size":28,"/rva":736808,"/size":28,"/vaddr":6443187752,"@id":"`anonymous namespace'::OurRtlReallocateStringRoutine"}
 {"/procedure_size":12,"/rva":14448,"/size":12,"/vaddr":6442465392,"@id":"`dynamic initializer for 'epatm''"}
-{"/procedure_size":188,"/rva":497160,"/size":188,"/vaddr":6442948104,"@id":"wil::details::ThreadFailureCallbackHolder::GetContextAndNotifyFailure"}
+{"/procedure_size":188,"/rva":497288,"/size":188,"/vaddr":6442948232,"@id":"wil::details::ThreadFailureCallbackHolder::GetContextAndNotifyFailure"}
 {"/rva":1107552,"/size":0,"/vaddr":6443558496,"@id":"wszDllFileName"}
