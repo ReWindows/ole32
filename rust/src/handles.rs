@@ -1109,18 +1109,6 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__ApplicationModel__Internal__Data
 pub struct Microsoft_WRL_ComPtr_struct_Windows__ApplicationModel__Internal__DataTransfer__IClipboardPolicyStatics { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__Data__Json__IJsonArray { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__Data__Json__IJsonObject { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__Data__Json__IJsonValue { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__Data__Json__IJsonValueStatics { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IIterable_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1131,9 +1119,6 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IKeyVal
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IMapView_struct_HSTRING_____struct_IInspectable { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IVector_struct_Windows__Data__Json__IJsonValue { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }

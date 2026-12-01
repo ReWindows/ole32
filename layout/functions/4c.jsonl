@@ -1,21 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":616592,"/size":48,"@id":"<lambda_c44edb339ff6223e663ad4cffd1e49bf>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815356,"/size":94,"@id":"??1?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869472,"/size":37,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223828,"/size":130,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601492,"/size":48,"@id":"<lambda_c44edb339ff6223e663ad4cffd1e49bf>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800124,"/size":94,"@id":"??1?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854240,"/size":37,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208852,"/size":130,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116880,"/size":9,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150956,"/size":250,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SystrayCopilot@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99184,"/size":245,"@id":"?GetMarshalSizeMax@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104592,"/size":9,"@id":"?InnerAddRef@Interceptor@@EEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587808,"/size":102,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572704,"/size":102,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84320,"/size":303,"@id":"?Release@CBindCtx@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20576,"/size":33,"@id":"?RoundDiv@@YAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834208,"/size":69,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922688,"/size":68,"@id":"?VerifyNoEmbeddedNulls@?$StringTraits@PEAUHSTRING__@@@@SAJIPEAUHSTRING__@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181552,"/size":32,"@id":"__Interceptor_meth341"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195952,"/size":32,"@id":"__Interceptor_meth791"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198128,"/size":32,"@id":"__Interceptor_meth859"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199568,"/size":32,"@id":"__Interceptor_meth904"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200368,"/size":32,"@id":"__Interceptor_meth929"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818976,"/size":69,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907520,"/size":68,"@id":"?VerifyNoEmbeddedNulls@?$StringTraits@PEAUHSTRING__@@@@SAJIPEAUHSTRING__@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166576,"/size":32,"@id":"__Interceptor_meth341"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180976,"/size":32,"@id":"__Interceptor_meth791"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183152,"/size":32,"@id":"__Interceptor_meth859"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184592,"/size":32,"@id":"__Interceptor_meth904"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185392,"/size":32,"@id":"__Interceptor_meth929"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121888,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213024,"/size":12,"@id":"`dynamic atexit destructor for 'g_processToken''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198048,"/size":12,"@id":"`dynamic atexit destructor for 'g_processToken''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5552,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
