@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 7 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class CPrivDragDrop {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CPrivDragDrop@@QEAA@PEAUHWND__@@PEAUIDropTarget@@_N2@Z
     CPrivDragDrop(HWND__*, IDropTarget *, bool, bool);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetEnterpriseDropTargetStatus@CPrivDragDrop@@UEAAJPEAH0@Z
+    virtual long GetEnterpriseDropTargetStatus(int *, int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsBrokeredTarget@CPrivDragDrop@@UEAAJPEAH@Z
     virtual long IsBrokeredTarget(int *);
@@ -22,4 +25,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CPrivDragDrop@@UEAAKXZ
     virtual unsigned long Release();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetDropSourceEnterpriseId@CPrivDragDrop@@UEAAJPEBG@Z
+    virtual long SetDropSourceEnterpriseId(unsigned short const *);
 };

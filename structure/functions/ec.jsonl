@@ -6,6 +6,7 @@
 {"@id":"?Hash@CClassMoniker@@UEAAJPEAK@Z","symbol_ids":["?Hash@CClassMoniker@@UEAAJPEAK@Z","CClassMoniker::Hash"]}
 {"@id":"?Load@CExtentList@@QEAAJPEAUIStream@@K@Z","symbol_ids":["?Load@CExtentList@@QEAAJPEAUIStream@@K@Z","CExtentList::Load"]}
 {"@id":"?Release@CStdClassFactory@@UEAAKXZ","symbol_ids":["?Release@CStdClassFactory@@UEAAKXZ","CStdClassFactory::Release"]}
+{"@id":"?Release@CStmBufRead@@QEAAXXZ","symbol_ids":["?Release@CStmBufRead@@QEAAXXZ","?Release@CStmBufWrite@@QEAAXXZ","CStmBufRead::Release","CStmBufWrite::Release"]}
 {"@id":"?ReleaseReference@DDE_CHANNEL@@QEAAKXZ","symbol_ids":["?ReleaseReference@DDE_CHANNEL@@QEAAKXZ","DDE_CHANNEL::ReleaseReference"]}
 {"@id":"?Render@CPicture@@W7EAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z","symbol_ids":["?Render@CPicture@@W7EAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z"]}
 {"@id":"ISequentialStream_Write_Proxy","symbol_ids":["ISequentialStream_Write_Proxy"]}

@@ -1,18 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150652,"/size":75,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17344,"/size":217,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493824,"/size":80,"@id":"?GetUNICODEProgID@@YAJPEAVCompObjStmData@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522816,"/size":71,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409536,"/size":71,"@id":"?QueryInterface@CFilteredRunningObjectTable@@EEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578704,"/size":100,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524288,"/size":167,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554916,"/size":70,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727008,"/size":77,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606008,"/size":73,"@id":"?reset@?$shared_object@VActivityData@?$ActivityBase@$00$0CAAAAAAAAAAA@$04@wil@@@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329600,"/size":80,"@id":"ASYNC_STGMEDIUM_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155008,"/size":52,"@id":"_ValidateImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180096,"/size":32,"@id":"__Interceptor_meth578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186080,"/size":32,"@id":"__Interceptor_meth765"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187808,"/size":32,"@id":"__Interceptor_meth819"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189856,"/size":32,"@id":"__Interceptor_meth883"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192864,"/size":32,"@id":"__Interceptor_meth977"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154360,"/size":94,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18512,"/size":134,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495968,"/size":80,"@id":"?GetUNICODEProgID@@YAJPEAVCompObjStmData@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523264,"/size":71,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579392,"/size":100,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524736,"/size":167,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555588,"/size":70,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727680,"/size":77,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607324,"/size":73,"@id":"?reset@?$shared_object@VActivityData@?$ActivityBase@$00$0CAAAAAAAAAAA@$04@wil@@@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346400,"/size":80,"@id":"ASYNC_STGMEDIUM_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166288,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191472,"/size":32,"@id":"__Interceptor_meth578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":32,"@id":"__Interceptor_meth765"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199184,"/size":32,"@id":"__Interceptor_meth819"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201232,"/size":32,"@id":"__Interceptor_meth883"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204240,"/size":32,"@id":"__Interceptor_meth977"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14832,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}

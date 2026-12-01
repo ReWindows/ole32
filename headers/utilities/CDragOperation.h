@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 20 member(s).
+// Reconstructed from ole32.dll by Windissect. 21 member(s).
 class CDragOperation {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -50,6 +50,9 @@ public:
     // Symbol: ??1CDragOperation@@UEAA@XZ
     virtual ~CDragOperation();
 private:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDataObjectEnterpriseId@CDragOperation@@AEAAJPEAPEBG@Z
+    long GetDataObjectEnterpriseId(unsigned short const * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDropTarget@CDragOperation@@AEAAJPEAUHWND__@@0PEAUIDropTarget@@@Z
     long GetDropTarget(HWND__*, HWND__*, IDropTarget *);

@@ -4,10 +4,8 @@
 {"@id":"?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z","symbol_ids":["?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z","Interceptor::ForTypeInfo"]}
 {"@id":"?GetClipboard@CClipboardBroker@@UEAAJPEAPEAUIDataObject@@PEAK@Z","symbol_ids":["?GetClipboard@CClipboardBroker@@UEAAJPEAPEAUIDataObject@@PEAK@Z","CClipboardBroker::GetClipboard"]}
 {"@id":"?OurRtlReallocateStringRoutine@?A0x03f7df25@@YAPEAX_KPEAX@Z","symbol_ids":["?OurRtlReallocateStringRoutine@?A0x03f7df25@@YAPEAX_KPEAX@Z","`anonymous namespace'::OurRtlReallocateStringRoutine"]}
-{"@id":"?QueryInterface@CDropTarget@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDropTarget@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDropTarget::QueryInterface"]}
 {"@id":"?QueryInterface@CObjrefMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CObjrefMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","CObjrefMoniker::QueryInterface"]}
 {"@id":"?ScanArg@@YAPEADPEAD@Z","symbol_ids":["?ScanArg@@YAPEADPEAD@Z","ScanArg"]}
-{"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","symbol_ids":["?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_Initialize"]}
 {"@id":"?wDoLockUnlock@@YAXPEAUIUnknown@@@Z","symbol_ids":["?wDoLockUnlock@@YAXPEAUIUnknown@@@Z","wDoLockUnlock"]}
 {"@id":"AsyncIAdviseSink_Finish_RemoteOnRename_Thunk","symbol_ids":["AsyncIAdviseSink_Finish_RemoteOnRename_Thunk"]}
 {"@id":"CoAicGetTokenForCOM","symbol_ids":["CoAicGetTokenForCOM"]}

@@ -6,7 +6,7 @@ namespace Microsoft::WRL::Wrappers {
 class CriticalSection {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Lock@CriticalSection@Wrappers@WRL@Microsoft@@QEAA?AV?$SyncLockT@UCriticalSectionTraits@HandleTraits@Wrappers@WRL@Microsoft@@@Details@234@XZ
-    WindissectOpaque Lock();
+    // Symbol: ?Lock@CriticalSection@Wrappers@WRL@Microsoft@@QEAA?AVSyncLockCriticalSection@Details@234@XZ
+    ::Microsoft::WRL::Wrappers::Details::SyncLockCriticalSection Lock();
 };
 } // namespace Microsoft::WRL::Wrappers

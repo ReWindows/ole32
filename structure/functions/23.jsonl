@@ -4,6 +4,7 @@
 {"@id":"?AgeOutEntries@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ","symbol_ids":["?AgeOutEntries@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ","CALLFRAME_CACHE<TYPEINFOVTBL>::AgeOutEntries"]}
 {"@id":"?GetCallingProcessType@CallerIdentity@@YAJPEAW4PROCESS_UICONTEXT@@@Z","symbol_ids":["?GetCallingProcessType@CallerIdentity@@YAJPEAW4PROCESS_UICONTEXT@@@Z","CallerIdentity::GetCallingProcessType"]}
 {"@id":"?GetData@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetData@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CCacheNode::GetData"]}
+{"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z","Microsoft::WRL::Wrappers::SRWLock::LockExclusive"]}
 {"@id":"?QueryInterface@CCacheUnkImpl@COleCache@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CCacheUnkImpl@COleCache@@UEAAJAEBU_GUID@@PEAPEAX@Z","COleCache::CCacheUnkImpl::QueryInterface"]}
 {"@id":"?QueryInterface@CClipClientDataWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CClipClientDataWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","CClipClientDataWrapper::QueryInterface"]}
 {"@id":"?Release@CClassMoniker@@W7EAAKXZ","symbol_ids":["?Release@CClassMoniker@@W7EAAKXZ"]}

@@ -1,4 +1,3 @@
-{"@id":"<lambda_b29b7f2e0ac37231fe61757cdb2926be>::operator()","symbol_ids":["<lambda_b29b7f2e0ac37231fe61757cdb2926be>::operator()"]}
 {"@id":"??$InvokeIfActive@V<lambda_4e4b20244e162de6e1911cdedc78558a>@@@ClipboardDataObjectTask@@QEAAJV<lambda_4e4b20244e162de6e1911cdedc78558a>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_4e4b20244e162de6e1911cdedc78558a>@@@ClipboardDataObjectTask@@QEAAJV<lambda_4e4b20244e162de6e1911cdedc78558a>@@@Z","??$InvokeIfActive@V<lambda_bf280e37ad9aa59ef417e76c801dafb0>@@@ClipboardDataObjectTask@@QEAAJV<lambda_bf280e37ad9aa59ef417e76c801dafb0>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_4e4b20244e162de6e1911cdedc78558a> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_bf280e37ad9aa59ef417e76c801dafb0> >"]}
 {"@id":"?DecrementStreamCount@SysInfo@@AEAAXXZ","symbol_ids":["?DecrementStreamCount@SysInfo@@AEAAXXZ","SysInfo::DecrementStreamCount"]}
 {"@id":"?DispatchCall@@YAJPEAUtagDISPATCHDATA@@@Z","symbol_ids":["?DispatchCall@@YAJPEAUtagDISPATCHDATA@@@Z","DispatchCall"]}
@@ -12,6 +11,7 @@
 {"@id":"?Release@CClassMoniker@@UEAAKXZ","symbol_ids":["?Release@CClassMoniker@@UEAAKXZ","CClassMoniker::Release"]}
 {"@id":"?Save@CSessionMoniker@@UEAAJPEAUIStream@@H@Z","symbol_ids":["?Save@CSessionMoniker@@UEAAJPEAUIStream@@H@Z","CSessionMoniker::Save"]}
 {"@id":"?UnlockRegion@CLimitedStreamBase@@UEAAJT_ULARGE_INTEGER@@0K@Z","symbol_ids":["?UnlockRegion@CLimitedStreamBase@@UEAAJT_ULARGE_INTEGER@@0K@Z","CLimitedStreamBase::UnlockRegion"]}
+{"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::handle_null_resource_policy<int (__cdecl*)(void * __ptr64),&CloseHandle> >::reset"]}
 {"@id":"STGMEDIUM_UserSize64","symbol_ids":["STGMEDIUM_UserSize64"]}
 {"@id":"XformHeightInPixelsToHimetric","symbol_ids":["XformHeightInPixelsToHimetric"]}
 {"@id":"__Interceptor_meth490","symbol_ids":["__Interceptor_meth490"]}

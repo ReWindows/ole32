@@ -11,11 +11,9 @@
 {"@id":"?Release@CallFrame@@UEAAKXZ","symbol_ids":["?Release@CallFrame@@UEAAKXZ","CallFrame::Release"]}
 {"@id":"?Reset@CEnumConnectionsImpl@@UEAAJXZ","symbol_ids":["?Reset@CEnumConnectionsImpl@@UEAAJXZ","?Reset@CEnumSTATDATA@@UEAAJXZ","?Reset@CEnumVerb@@EEAAJXZ","?Reset@CRotMonikerEnum@@UEAAJXZ","CEnumConnectionsImpl::Reset","CEnumSTATDATA::Reset","CEnumVerb::Reset","CRotMonikerEnum::Reset"]}
 {"@id":"?UnbindSource@CDefLink@@UEAAJXZ","symbol_ids":["?UnbindSource@CDefLink@@UEAAJXZ","CDefLink::UnbindSource"]}
-{"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,TYPEINFOVTBL * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
 {"@id":"?wCoIsOle1Class@@YAHAEBU_GUID@@@Z","symbol_ids":["?wCoIsOle1Class@@YAHAEBU_GUID@@@Z","wCoIsOle1Class"]}
 {"@id":"FmtIdToPropStgName","symbol_ids":["FmtIdToPropStgName","FmtIdToPropStgNameStub"]}
 {"@id":"IViewObject_Draw_Proxy","symbol_ids":["IViewObject_Draw_Proxy"]}
-{"@id":"MTAThreadPoolWorker<<lambda_b483c837a6604a8aee09fe7a07aa606a> >","symbol_ids":["MTAThreadPoolWorker<<lambda_b483c837a6604a8aee09fe7a07aa606a> >","MTAThreadPoolWorker<<lambda_fada53cdea832530455cb62457ffb78c> >"]}
 {"@id":"OleFlushClipboard","symbol_ids":["OleFlushClipboard"]}
 {"@id":"_CxxThrowException","symbol_ids":["_CxxThrowException"]}
 {"@id":"__Interceptor_meth104","symbol_ids":["__Interceptor_meth104"]}

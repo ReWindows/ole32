@@ -1,3 +1,4 @@
+{"@id":"??$MakeAndInitialize@VCDragOperation@@UIDragOperationInternal@@AEAPEAUIDataObject@@$$TAEAK$$TAEAHPEAPEAX@Details@WRL@Microsoft@@YAJPEAPEAUIDragOperationInternal@@AEAPEAUIDataObject@@$$QEA$$TAEAK2AEAH$$QEAPEAPEAX@Z","symbol_ids":["??$MakeAndInitialize@VCDragOperation@@UIDragOperationInternal@@AEAPEAUIDataObject@@$$TAEAK$$TAEAHPEAPEAX@Details@WRL@Microsoft@@YAJPEAPEAUIDragOperationInternal@@AEAPEAUIDataObject@@$$QEA$$TAEAK2AEAH$$QEAPEAPEAX@Z","Microsoft::WRL::Details::MakeAndInitialize<CDragOperation,IDragOperationInternal,IDataObject * __ptr64 & __ptr64,std::nullptr_t,unsigned long & __ptr64,std::nullptr_t,int & __ptr64,void * __ptr64 * __ptr64>"]}
 {"@id":"??0CEnumFormatEtc@@AEAA@AEAV0@@Z","symbol_ids":["??0CEnumFormatEtc@@AEAA@AEAV0@@Z","CEnumFormatEtc::CEnumFormatEtc"]}
 {"@id":"?AddRef@CComCat@@UEAAKXZ","symbol_ids":["?AddRef@CComCat@@UEAAKXZ","CComCat::AddRef"]}
 {"@id":"?CoDecMTAWorker@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z","symbol_ids":["?CoDecMTAWorker@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z","CoDecMTAWorker"]}
@@ -12,7 +13,7 @@
 {"@id":"?SetReturnValue@LEGACY_FRAME@@UEAAXJ@Z","symbol_ids":["?SetReturnValue@LEGACY_FRAME@@UEAAXJ@Z","LEGACY_FRAME::SetReturnValue"]}
 {"@id":"?Stop@CDefObject@@QEAAJXZ","symbol_ids":["?Stop@CDefObject@@QEAAJXZ","CDefObject::Stop"]}
 {"@id":"?UtilQueryProtocol@@YAHGPEAG@Z","symbol_ids":["?UtilQueryProtocol@@YAHGPEAG@Z","UtilQueryProtocol"]}
-{"@id":"?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","symbol_ids":["?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::releaseAssoc","Map<MAP_KEY_GUID,TYPEINFOVTBL * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::releaseAssoc"]}
+{"@id":"?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","symbol_ids":["?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::releaseAssoc"]}
 {"@id":"IsCreateBitmapPresent","symbol_ids":["IsCreateBitmapPresent"]}
 {"@id":"OleGetClipboard","symbol_ids":["OleGetClipboard"]}
 {"@id":"OleRegGetMiscStatus","symbol_ids":["OleRegGetMiscStatus"]}

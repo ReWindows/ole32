@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 5 member(s).
+// Reconstructed from ole32.dll by Windissect. 4 member(s).
 class DISABLED_FEATURES {
 public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisableAll@DISABLED_FEATURES@@SAJPEAH@Z
     static long GetDisableAll(int *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDisableAllForOle32@DISABLED_FEATURES@@SAJPEAH@Z
-    static long GetDisableAllForOle32(int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDisableDispatch@DISABLED_FEATURES@@SAJPEAH@Z
     static long GetDisableDispatch(int *);

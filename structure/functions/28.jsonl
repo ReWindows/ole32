@@ -8,7 +8,6 @@
 {"@id":"?Load@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@@Z","symbol_ids":["?Load@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@@Z","CDdeObject::CPersistStgImpl::Load"]}
 {"@id":"?QueryInterface@CPrivUnknown@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPrivUnknown@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDefLink::CPrivUnknown::QueryInterface"]}
 {"@id":"?UtGetSizeAndExtentsFromPlaceableMFStm@@YAJPEAUIStream@@PEAKPEAJ2@Z","symbol_ids":["?UtGetSizeAndExtentsFromPlaceableMFStm@@YAJPEAUIStream@@PEAKPEAJ2@Z","UtGetSizeAndExtentsFromPlaceableMFStm"]}
-{"@id":"?replace@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z","symbol_ids":["?replace@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z","wil::details::unique_storage<wil::details::handle_null_resource_policy<int (__cdecl*)(void * __ptr64),&CloseHandle> >::replace"]}
 {"@id":"?wGetMonikerAndClassFromFile@@YAJPEBGHPEAPEAUIMoniker@@PEAHPEAU_GUID@@PEAPEAUIDataObject@@@Z","symbol_ids":["?wGetMonikerAndClassFromFile@@YAJPEBGHPEAPEAUIMoniker@@PEAHPEAU_GUID@@PEAPEAUIDataObject@@@Z","wGetMonikerAndClassFromFile"]}
 {"@id":"?wUUIDFromString@@YAHPEBGPEAU_GUID@@@Z","symbol_ids":["?wUUIDFromString@@YAHPEBGPEAU_GUID@@@Z","wUUIDFromString"]}
 {"@id":"FrameWndFilterProc","symbol_ids":["FrameWndFilterProc"]}

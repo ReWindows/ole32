@@ -5,12 +5,6 @@
 pub struct AdditionHelper_long__long__6 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AdditionHelper_unsigned_long__int__6 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AdditionHelper_unsigned_long__uint64_t__4 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct AdditionHelper_unsigned_long__unsigned_long__1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -236,7 +230,7 @@ pub struct CDragDropBroker { _opaque: [u8; 0] }
 pub struct CDragOperation { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CDropTarget { _opaque: [u8; 0] }
+pub struct CDropTargetAdapter { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CEMfObject { _opaque: [u8; 0] }
@@ -288,9 +282,6 @@ pub struct CFileMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CFileMonikerFactory { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CFilteredRunningObjectTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CFont { _opaque: [u8; 0] }
@@ -438,9 +429,6 @@ pub struct CPointerMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CPres { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CPrivAlloc { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CPrivDragDrop { _opaque: [u8; 0] }
@@ -761,6 +749,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IDragDropExtensionForOLE { _opaque: [u8; 
 pub struct Microsoft_WRL_ComPtr_struct_IDropTarget { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IEnterpriseDropTarget { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IEnumFORMATETC { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -783,9 +774,6 @@ pub struct Microsoft_WRL_ComPtr_struct_IOleDragDropBrokerHost { _opaque: [u8; 0]
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IRuntimeBroker { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IShellItem { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IStorage { _opaque: [u8; 0] }
@@ -848,9 +836,6 @@ pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__In
 pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IVector_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_______struct_Microsoft__WRL__RuntimeClassFlags_1___1__1__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -905,22 +890,19 @@ pub struct OLEAUTOMATION_FUNCTIONS { _opaque: [u8; 0] }
 pub struct ProcessToken { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct RegistryKey { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct SDDInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SSimpleWalker { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct SafeIntInternal_SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SafeInt_unsigned_long__class_SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_unsigned_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
@@ -969,12 +951,6 @@ pub struct Windows_Internal_GitPtrImpl_class_Windows__Internal__GitPtr { _opaque
 
 #[repr(C)]
 pub struct Windows_Internal_NativeString_class_Windows__Internal__CoTaskMemPolicy_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Internal_ResourceString { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Windows_Internal_String { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct XLOCK { _opaque: [u8; 0] }

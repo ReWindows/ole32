@@ -1,7 +1,5 @@
-{"@id":"??$Make@VCClipboardBrokerExternalReference@CClipboardBroker@@QEAV2@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBrokerExternalReference@CClipboardBroker@@@12@$$QEBQEAVCClipboardBroker@@@Z","symbol_ids":["??$Make@VCClipboardBrokerExternalReference@CClipboardBroker@@QEAV2@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBrokerExternalReference@CClipboardBroker@@@12@$$QEBQEAVCClipboardBroker@@@Z","Microsoft::WRL::Details::Make<CClipboardBroker::CClipboardBrokerExternalReference,CClipboardBroker * __ptr64 const>"]}
 {"@id":"??0CancellableCall@@QEAA@XZ","symbol_ids":["??0CancellableCall@@QEAA@XZ","CancellableCall::CancellableCall"]}
 {"@id":"??1ProcessToken@@QEAA@XZ","symbol_ids":["??1ProcessToken@@QEAA@XZ","ProcessToken::~ProcessToken"]}
-{"@id":"??Y?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@V0@@Z","symbol_ids":["??Y?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@V0@@Z","SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::operator+="]}
 {"@id":"?AddProperty@CPropertySection@@QEAAXPEAVCProperty@@@Z","symbol_ids":["?AddProperty@CPropertySection@@QEAAXPEAVCProperty@@@Z","CPropertySection::AddProperty"]}
 {"@id":"?AddRef@CCacheViewImpl@COleCache@@UEAAKXZ","symbol_ids":["?AddRef@CCacheViewImpl@COleCache@@UEAAKXZ","COleCache::CCacheViewImpl::AddRef"]}
 {"@id":"?AddRef@CClipClientDataWrapper@@W7EAAKXZ","symbol_ids":["?AddRef@CClipClientDataWrapper@@W7EAAKXZ","?AddRef@DefaultIBindStatusCallback@@W7EAAKXZ"]}
@@ -23,5 +21,6 @@
 {"@id":"WdtpInterfacePointer_UserMarshal","symbol_ids":["WdtpInterfacePointer_UserMarshal"]}
 {"@id":"__Interceptor_meth463","symbol_ids":["__Interceptor_meth463"]}
 {"@id":"__Interceptor_meth89","symbol_ids":["__Interceptor_meth89"]}
+{"@id":"__imp_load_EdpGetWindowFromThreadId","symbol_ids":["__imp_load_EdpGetWindowFromThreadId"]}
 {"@id":"`CFont::~CFont'::`1'::dtor$1","symbol_ids":["`CFont::~CFont'::`1'::dtor$1"]}
 {"@id":"`ClassRegistration::Unregister'::`1'::filt$0","symbol_ids":["`ClassRegistration::Unregister'::`1'::filt$0"]}
