@@ -1,22 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":755632,"/size":88,"@id":"??$ComTraceMessageT@PEBGPEAGJ@@YAXPEBD0HW4TraceLevel@@PEBG2PEAGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755840,"/size":88,"@id":"??$ComTraceMessageT@PEBGPEAGJ@@YAXPEBD0HW4TraceLevel@@PEBG2PEAGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123320,"/size":80,"@id":"??1CCacheNode@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325392,"/size":5,"@id":"?CommonPrefixWith@CBaseMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465680,"/size":119,"@id":"?EnumAdvise@CDAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325696,"/size":5,"@id":"?CommonPrefixWith@CBaseMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466000,"/size":119,"@id":"?EnumAdvise@CDAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92240,"/size":14,"@id":"?GetConnectionInterface@CFontEventsCP@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413408,"/size":18,"@id":"?IsEqual@CPackagerMoniker@@UEAAJPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372108,"/size":49,"@id":"?IsIidInList@@YAHAEBU_GUID@@PEAPEBU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":89,"@id":"?Load@CSessionMoniker@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455744,"/size":194,"@id":"?MakeItemData@@YAPEAXPEAUDDEPOKE@@PEAXG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413616,"/size":49,"@id":"?ParseDisplayName@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548560,"/size":106,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294384,"/size":80,"@id":"?QueryInterface@CTrackingCompositeMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413888,"/size":18,"@id":"?IsEqual@CPackagerMoniker@@UEAAJPEAUIMoniker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372572,"/size":49,"@id":"?IsIidInList@@YAHAEBU_GUID@@PEAPEBU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325152,"/size":89,"@id":"?Load@CSessionMoniker@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456064,"/size":194,"@id":"?MakeItemData@@YAPEAXPEAUDDEPOKE@@PEAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414048,"/size":49,"@id":"?ParseDisplayName@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548688,"/size":106,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306080,"/size":80,"@id":"?QueryInterface@CTrackingCompositeMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100848,"/size":8,"@id":"?Revoke@CRunningObjectTable@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534764,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_a05f3355ca5afb7996fbcc9007abea38> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535404,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_a05f3355ca5afb7996fbcc9007abea38> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42876,"/size":388,"@id":"ComTraceMessageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33108,"/size":144,"@id":"TraceLoggingRegisterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185968,"/size":32,"@id":"__Interceptor_meth232"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196016,"/size":32,"@id":"__Interceptor_meth546"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198608,"/size":32,"@id":"__Interceptor_meth627"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202160,"/size":32,"@id":"__Interceptor_meth738"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203632,"/size":32,"@id":"__Interceptor_meth784"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186352,"/size":32,"@id":"__Interceptor_meth232"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196400,"/size":32,"@id":"__Interceptor_meth546"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198992,"/size":32,"@id":"__Interceptor_meth627"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202544,"/size":32,"@id":"__Interceptor_meth738"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204016,"/size":32,"@id":"__Interceptor_meth784"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13664,"/size":21,"@id":"`dynamic initializer for 'g_hHeap''"}
