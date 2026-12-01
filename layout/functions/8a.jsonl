@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":762428,"/size":43,"@id":"?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762652,"/size":43,"@id":"?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32504,"/size":358,"@id":"?CheckTypeInfo@@YAJPEAUITypeInfo@@PEAPEAU1@1PEAGPEAHPEAU_GUID@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153928,"/size":179,"@id":"?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489540,"/size":92,"@id":"?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495484,"/size":38,"@id":"?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505508,"/size":495,"@id":"?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582416,"/size":247,"@id":"?InitFromData@CDefObject@@UEAAJPEAUIDataObject@@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575836,"/size":194,"@id":"?IsObjectMenu@CFrameFilter@@QEAAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313744,"/size":440,"@id":"?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":16,"@id":"?Release@CDefObject@@WCA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700080,"/size":58,"@id":"?put_Weight@CFont@@UEAAJF@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211296,"/size":160,"@id":"COMInterceptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532788,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_317458df957f0d6b9f31816a041f528e> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489860,"/size":92,"@id":"?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495804,"/size":38,"@id":"?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505828,"/size":495,"@id":"?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582640,"/size":247,"@id":"?InitFromData@CDefObject@@UEAAJPEAUIDataObject@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576060,"/size":194,"@id":"?IsObjectMenu@CFrameFilter@@QEAAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314128,"/size":440,"@id":"?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214592,"/size":16,"@id":"?Release@CDefObject@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700432,"/size":58,"@id":"?put_Weight@CFont@@UEAAJF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211680,"/size":160,"@id":"COMInterceptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533620,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_317458df957f0d6b9f31816a041f528e> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11152,"/size":96,"@id":"IEnumSTATDATA_Next_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39040,"/size":68,"@id":"RevokeDragDrop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192752,"/size":32,"@id":"__Interceptor_meth444"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200528,"/size":32,"@id":"__Interceptor_meth687"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201840,"/size":32,"@id":"__Interceptor_meth728"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193136,"/size":32,"@id":"__Interceptor_meth444"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200912,"/size":32,"@id":"__Interceptor_meth687"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202224,"/size":32,"@id":"__Interceptor_meth728"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173775,"/size":12,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686289,"/size":29,"@id":"`SysInfo::GetRainbowPalette'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686481,"/size":29,"@id":"`SysInfo::GetRainbowPalette'::`1'::fin$0"}
