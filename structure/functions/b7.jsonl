@@ -1,18 +1,2 @@
-{"@id":"?BindSpeedFromBindCtx@@YAKPEAUIBindCtx@@@Z","symbol_ids":["?BindSpeedFromBindCtx@@YAKPEAUIBindCtx@@@Z","BindSpeedFromBindCtx"]}
-{"@id":"?CPackagerMonikerCF_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CPackagerMonikerCF_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","CPackagerMonikerCF_CreateInstance"]}
-{"@id":"?GetTimeOfLastChange@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAU_FILETIME@@@Z","symbol_ids":["?GetTimeOfLastChange@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAU_FILETIME@@@Z","CRunningObjectTable::GetTimeOfLastChange"]}
-{"@id":"?IsRunning@CDefLink@@UEAAHXZ","symbol_ids":["?IsRunning@CDefLink@@UEAAHXZ","CDefLink::IsRunning"]}
-{"@id":"?QueryInterface@CDdeServerCallMgr@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDdeServerCallMgr@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?Reset@CClass@@QEAAJAEBU_GUID@@@Z","symbol_ids":["?Reset@CClass@@QEAAJAEBU_GUID@@@Z","CClass::Reset"]}
-{"@id":"?SetSize@CPageHolderTemplate@@QEAAXAEAUtagSIZE@@@Z","symbol_ids":["?SetSize@CPageHolderTemplate@@QEAAXAEAUtagSIZE@@@Z","CPageHolderTemplate::SetSize"]}
-{"@id":"?Skip@CEnumCategoriesOfCatalogClass@@UEAAJK@Z","symbol_ids":["?Skip@CEnumCategoriesOfCatalogClass@@UEAAJK@Z","CEnumCategoriesOfCatalogClass::Skip"]}
-{"@id":"?Unmarshal@DISPATCH_INTERCEPTOR@@UEAAJKPEAXKHKPEAU__MIDL_ICallFrame_0004@@PEAKPEAPEAUICallFrame@@@Z","symbol_ids":["?Unmarshal@DISPATCH_INTERCEPTOR@@UEAAJKPEAXKHKPEAU__MIDL_ICallFrame_0004@@PEAKPEAPEAUICallFrame@@@Z","DISPATCH_INTERCEPTOR::Unmarshal"]}
-{"@id":"?WdtpRemotableHandle_UserMarshal@@YAPEAEPEAKPEAEPEA_J@Z","symbol_ids":["?WdtpRemotableHandle_UserMarshal@@YAPEAEPEAKPEAEPEA_J@Z","WdtpRemotableHandle_UserMarshal"]}
-{"@id":"?get_Value@?$SimpleKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUIInspectable@@@Z","symbol_ids":["?get_Value@?$SimpleKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUIInspectable@@@Z","Windows::Foundation::Collections::Internal::SimpleKeyValuePair<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,0>::get_Value"]}
-{"@id":"FindProgIdMoniker","symbol_ids":["FindProgIdMoniker"]}
-{"@id":"ReadFmtProgIdStg","symbol_ids":["ReadFmtProgIdStg"]}
-{"@id":"WppControlCallback","symbol_ids":["WppControlCallback"]}
-{"@id":"__Interceptor_meth331","symbol_ids":["__Interceptor_meth331"]}
-{"@id":"__Interceptor_meth348","symbol_ids":["__Interceptor_meth348"]}
-{"@id":"__Interceptor_meth965","symbol_ids":["__Interceptor_meth965"]}
+{"@id":"__imp_load_CoFreeAllLibraries","symbol_ids":["__imp_load_CoFreeAllLibraries"]}
 {"@id":"__imp_load_ReadClassStm","symbol_ids":["__imp_load_ReadClassStm"]}
