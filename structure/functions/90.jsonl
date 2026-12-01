@@ -7,6 +7,7 @@
 {"@id":"?DAdvise@CClipDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z","symbol_ids":["?DAdvise@CClipDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z","?DUnadvise@CClipDataObject@@UEAAJK@Z","?EnumDAdvise@CClipDataObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CClipDataObject::DAdvise","CClipDataObject::DUnadvise","CClipDataObject::EnumDAdvise"]}
 {"@id":"?DocShowItem@CDefClient@@QEAAJPEADH@Z","symbol_ids":["?DocShowItem@CDefClient@@QEAAJPEADH@Z","CDefClient::DocShowItem"]}
 {"@id":"?EdpInlGetProcessTlsIndex@@YAJPEAXPEAK@Z","symbol_ids":["?EdpInlGetProcessTlsIndex@@YAJPEAXPEAK@Z","EdpInlGetProcessTlsIndex"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_TestUxGate>::GetCurrentFeatureEnabledState"]}
 {"@id":"?GetTokenFromHwnd@@YAJPEAUHWND__@@PEAPEAXK@Z","symbol_ids":["?GetTokenFromHwnd@@YAJPEAUHWND__@@PEAPEAXK@Z","GetTokenFromHwnd"]}
 {"@id":"?Hash@CItemMoniker@@UEAAJPEAK@Z","symbol_ids":["?Hash@CItemMoniker@@UEAAJPEAK@Z","CItemMoniker::Hash"]}
 {"@id":"?IsUpToDate@COleObjectImpl@CDdeObject@@UEAAJXZ","symbol_ids":["?IsUpToDate@COleObjectImpl@CDdeObject@@UEAAJXZ","CDdeObject::COleObjectImpl::IsUpToDate"]}
