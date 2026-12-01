@@ -1,1 +1,10 @@
-{"@id":"ReadClassStg","symbol_ids":["ReadClassStg","ReadClassStg_Forwarder"]}
+{"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"]}
+{"@id":"??2?$DedicatedAllocator@UDISPATCH_SERVER_FRAME@@@@SAPEAX_KAEBUnothrow_t@std@@@Z","symbol_ids":["??2?$DedicatedAllocator@UDISPATCH_SERVER_FRAME@@@@SAPEAX_KAEBUnothrow_t@std@@@Z","DedicatedAllocator<DISPATCH_SERVER_FRAME>::operator new"]}
+{"@id":"??_EResultException@wil@@UEAAPEAXI@Z","symbol_ids":["??_EResultException@wil@@UEAAPEAXI@Z","??_GResultException@wil@@UEAAPEAXI@Z","wil::ResultException::`scalar deleting destructor'"]}
+{"@id":"?Add@CDdeConnectionTable@@QEAAJKGK@Z","symbol_ids":["?Add@CDdeConnectionTable@@QEAAJKGK@Z","CDdeConnectionTable::Add"]}
+{"@id":"?CreateDdeSrvrWindow@@YAJAEBU_GUID@@GPEAPEAUHWND__@@HGW4CNVTYP@@@Z","symbol_ids":["?CreateDdeSrvrWindow@@YAJAEBU_GUID@@GPEAPEAUHWND__@@HGW4CNVTYP@@@Z","CreateDdeSrvrWindow"]}
+{"@id":"?HWND_UserSize64Ext@@YAKPEAKKPEAPEAUHWND__@@@Z","symbol_ids":["?HWND_UserSize64Ext@@YAKPEAKKPEAPEAUHWND__@@@Z","HWND_UserSize64Ext"]}
+{"@id":"?Lookup@CMapKeyToValue@@QEBAHPEAXI0@Z","symbol_ids":["?Lookup@CMapKeyToValue@@QEBAHPEAXI0@Z","CMapKeyToValue::Lookup"]}
+{"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> >::Release"]}
+{"@id":"?get_Size@CFont@@UEAAJPEATtagCY@@@Z","symbol_ids":["?get_Size@CFont@@UEAAJPEATtagCY@@@Z","CFont::get_Size"]}
+{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}
