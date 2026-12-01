@@ -2,10 +2,8 @@
 {"@id":"?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z","symbol_ids":["?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z","CInternalPageAllocator::AllocEntry"]}
 {"@id":"?GetDisplayNameLength@CFileMoniker@@QEAAJPEAK@Z","symbol_ids":["?GetDisplayNameLength@CFileMoniker@@QEAAJPEAK@Z","CFileMoniker::GetDisplayNameLength"]}
 {"@id":"?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z","symbol_ids":["?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z","CPageHolder::GetHelpDirW"]}
-{"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z","wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::GetLocal"]}
 {"@id":"?GetObjectW@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z","symbol_ids":["?GetObjectW@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z","CRunningObjectTable::GetObjectW"]}
 {"@id":"?GetSizeMax@CItemMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z","symbol_ids":["?GetSizeMax@CItemMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z","CItemMoniker::GetSizeMax"]}
-{"@id":"?Init@SysInfo@@SAJPEAU1@@Z","symbol_ids":["?Init@SysInfo@@SAJPEAU1@@Z","SysInfo::Init"]}
 {"@id":"?LogMacPictMsg@@YAXK@Z","symbol_ids":["?LogMacPictMsg@@YAXK@Z","LogMacPictMsg"]}
 {"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ","wil::ProcessShutdownInProgress"]}
 {"@id":"?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z","SSimpleWalker::QueryInterface"]}
@@ -21,4 +19,5 @@
 {"@id":"__Interceptor_meth359","symbol_ids":["__Interceptor_meth359"]}
 {"@id":"__Interceptor_meth406","symbol_ids":["__Interceptor_meth406"]}
 {"@id":"__Interceptor_meth825","symbol_ids":["__Interceptor_meth825"]}
+{"@id":"_o_memcpy_s","symbol_ids":["_o_memcpy_s","memcpy_s"]}
 {"@id":"`dynamic initializer for 'ClipboardBrokerFactory::s_initCS''","symbol_ids":["`dynamic initializer for 'ClipboardBrokerFactory::s_initCS''"]}

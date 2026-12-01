@@ -10,7 +10,7 @@
 {"@id":"?IsCurrentBinaryEnabledForTracing@@YAHXZ","symbol_ids":["?IsCurrentBinaryEnabledForTracing@@YAHXZ","IsCurrentBinaryEnabledForTracing"]}
 {"@id":"?Load@CDefLink@@UEAAJPEAUIStorage@@@Z","symbol_ids":["?Load@CDefLink@@UEAAJPEAUIStorage@@@Z","CDefLink::Load"]}
 {"@id":"?OpenStream@CCacheStream@@UEAAJKPEAPEAUIStream@@@Z","symbol_ids":["?OpenStream@CCacheStream@@UEAAJKPEAPEAUIStream@@@Z","CCacheStream::OpenStream"]}
-{"@id":"?Release@CBaseMoniker@@UEAAKXZ","symbol_ids":["?Release@CBaseMoniker@@UEAAKXZ","CBaseMoniker::Release"]}
+{"@id":"?Release@CBaseMoniker@@UEAAKXZ","symbol_ids":["?Release@CBaseMoniker@@UEAAKXZ","?Release@CSessionMoniker@@UEAAKXZ","CBaseMoniker::Release","CSessionMoniker::Release"]}
 {"@id":"?Release@CClassObj@@UEAAKXZ","symbol_ids":["?Release@CClassObj@@UEAAKXZ","CClassObj::Release"]}
 {"@id":"?TearDownAdviseConnection@CCacheNode@@QEAAJPEAUIDataObject@@@Z","symbol_ids":["?TearDownAdviseConnection@CCacheNode@@QEAAJPEAUIDataObject@@@Z","CCacheNode::TearDownAdviseConnection"]}
 {"@id":"?UnlaunchApp@CDdeObject@@AEAAJXZ","symbol_ids":["?UnlaunchApp@CDdeObject@@AEAAJXZ","CDdeObject::UnlaunchApp"]}

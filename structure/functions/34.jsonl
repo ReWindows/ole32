@@ -1,4 +1,3 @@
-{"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??0FeatureStateManager@details@wil@@QEAA@XZ","wil::details::FeatureStateManager::FeatureStateManager"]}
 {"@id":"??1?$CWrapperBase@UIUnknown@@@@UEAA@XZ","symbol_ids":["??1?$CWrapperBase@UIUnknown@@@@UEAA@XZ","CWrapperBase<IUnknown>::~CWrapperBase<IUnknown>"]}
 {"@id":"?CleanupExtEntry@@YAXPEAUSHashChain@@@Z","symbol_ids":["?CleanupExtEntry@@YAXPEAUSHashChain@@@Z","CleanupExtEntry"]}
 {"@id":"?EnumFormatEtc@CFormatOnlyDataObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","symbol_ids":["?EnumFormatEtc@CFormatOnlyDataObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","CFormatOnlyDataObject::EnumFormatEtc"]}
@@ -7,7 +6,6 @@
 {"@id":"?GetSourceMoniker@CDefLink@@UEAAJPEAPEAUIMoniker@@@Z","symbol_ids":["?GetSourceMoniker@CDefLink@@UEAAJPEAPEAUIMoniker@@@Z","CDefLink::GetSourceMoniker"]}
 {"@id":"?Initialize@ClipboardWatchdog@@QEAAJXZ","symbol_ids":["?Initialize@ClipboardWatchdog@@QEAAJXZ","ClipboardWatchdog::Initialize"]}
 {"@id":"?LoadResultFromScm@CRotMonikerEnum@@QEAAJPEAU_MkInterfaceList@@@Z","symbol_ids":["?LoadResultFromScm@CRotMonikerEnum@@QEAAJPEAU_MkInterfaceList@@@Z","CRotMonikerEnum::LoadResultFromScm"]}
-{"@id":"?LockExclusive@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ","symbol_ids":["?LockExclusive@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ","wil::ActivityBase<DragDropLogging,1,35184372088832,5,_TlgReflectorTag_Param0IsProviderType>::LockExclusive"]}
 {"@id":"?NdrClientZeroOut@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEPEAE@Z","symbol_ids":["?NdrClientZeroOut@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEPEAE@Z","NdrClientZeroOut"]}
 {"@id":"?OnClose@CAdviseSinkImpl@CDefClient@@UEAAXXZ","symbol_ids":["?OnClose@CAdviseSinkImpl@CDefClient@@UEAAXXZ","CDefClient::CAdviseSinkImpl::OnClose"]}
 {"@id":"?QueryFontInfo@CFont@@QEAAJPEAUHFONT__@@PEAUtagTEXTMETRICW@@QEAG@Z","symbol_ids":["?QueryFontInfo@CFont@@QEAAJPEAUHFONT__@@PEAUtagTEXTMETRICW@@QEAG@Z","CFont::QueryFontInfo"]}

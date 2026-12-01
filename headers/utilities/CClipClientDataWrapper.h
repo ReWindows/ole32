@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 21 member(s).
+// Reconstructed from ole32.dll by Windissect. 20 member(s).
 class CClipClientDataWrapper {
 public:
     // Category: Refcount | Source: PDB Internal

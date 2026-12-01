@@ -4,6 +4,7 @@
 {"@id":"??_GCROTItem@@QEAAPEAXI@Z","symbol_ids":["??_GCROTItem@@QEAAPEAXI@Z","CROTItem::`scalar deleting destructor'"]}
 {"@id":"??_GCallFrame@@QEAAPEAXI@Z","symbol_ids":["??_GCallFrame@@QEAAPEAXI@Z","CallFrame::`scalar deleting destructor'"]}
 {"@id":"?CalculateSpinCount@@YAKXZ","symbol_ids":["?CalculateSpinCount@@YAKXZ","CalculateSpinCount"]}
+{"@id":"?Construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?Construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::FeatureStateManager>::Construct"]}
 {"@id":"?CreateDropWrapper@@YAJPEAUIDataObject@@PEAPEAU1@@Z","symbol_ids":["?CreateDropWrapper@@YAJPEAUIDataObject@@PEAPEAU1@@Z","CreateDropWrapper"]}
 {"@id":"?GetTimeOfLastChange@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","symbol_ids":["?GetTimeOfLastChange@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","?GetTimeOfLastChange@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","?GetTimeOfLastChange@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","CClassMoniker::GetTimeOfLastChange","CLUAMoniker::GetTimeOfLastChange","CSessionMoniker::GetTimeOfLastChange"]}
 {"@id":"?Load@CMfObject@@UEAAJPEAUIStream@@H@Z","symbol_ids":["?Load@CMfObject@@UEAAJPEAUIStream@@H@Z","CMfObject::Load"]}

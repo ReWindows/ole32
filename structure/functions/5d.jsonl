@@ -7,8 +7,8 @@
 {"@id":"?IsDirty@CFileMoniker@@UEAAJXZ","symbol_ids":["?IsDirty@CFileMoniker@@UEAAJXZ","CFileMoniker::IsDirty"]}
 {"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragOperationInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragOperationInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IDragOperationInternal>::QueryInterface"]}
 {"@id":"?QueryInterface@CUnkownOnlyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CUnkownOnlyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","CUnkownOnlyWrapper::QueryInterface"]}
+{"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z","symbol_ids":["?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z","wil::details::RecordSRUMFeatureUsage"]}
 {"@id":"?Request@COleStaticMutexSem@@QEAAXPEBDK0@Z","symbol_ids":["?Request@COleStaticMutexSem@@QEAAXPEBDK0@Z","COleStaticMutexSem::Request"]}
-{"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z","symbol_ids":["?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z","wil_details_HasTestState"]}
 {"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_132fffcc1041877382229f4f0c44ccb7> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_132fffcc1041877382229f4f0c44ccb7> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_d511bef10166f9bcf11bb20fd394dca8> >"]}
 {"@id":"IAdviseSink_OnViewChange_Proxy$filt$0","symbol_ids":["IAdviseSink_OnViewChange_Proxy$filt$0"]}
 {"@id":"__Interceptor_meth217","symbol_ids":["__Interceptor_meth217"]}

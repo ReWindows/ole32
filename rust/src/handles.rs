@@ -815,10 +815,16 @@ pub struct Microsoft_WRL_ComPtr_struct_IGlobalInterfaceTable { _opaque: [u8; 0] 
 pub struct Microsoft_WRL_ComPtr_struct_IImpersonateClipboardOwner { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IMarshal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IOSTaskCompletion { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IObjectProvider { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IOleClassInfo { _opaque: [u8; 0] }
@@ -843,9 +849,6 @@ pub struct Microsoft_WRL_ComPtr_struct_IPackagedComClassIdIterator { _opaque: [u
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IRegistration { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IRuntimeBroker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IServiceHostBrokerProvider { _opaque: [u8; 0] }
@@ -873,6 +876,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IUnknown { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IUnwrappableDataObject { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__ApplicationModel__Internal__DataTransfer__IClipboardBrokerProvider { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__ApplicationModel__Internal__DataTransfer__IClipboardPolicyStatics { _opaque: [u8; 0] }
@@ -1128,6 +1134,9 @@ pub struct TypeLibRegistrationReader { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Windows_ErrorHandling_Rtl_CBaseFrame_class_Windows__ErrorHandling__Rtl__CSimpleNtStatusCarryingFrame { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Windows_Foundation { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Windows_Foundation_Collections_Detail { _opaque: [u8; 0] }

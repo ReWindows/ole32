@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 26 member(s).
+// Reconstructed from ole32.dll by Windissect. 24 member(s).
 class OleClipboardTracing {
 public:
     // Category: Method | Source: PDB Internal
@@ -61,18 +61,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ClipboardBroker_HungBrokerThread@OleClipboardTracing@@SAXJJ@Z
     static void ClipboardBroker_HungBrokerThread(long, long);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetPackagedPLMClipboardOwnerInternalEtw@OleClipboardTracing@@SAXJPEAUHWND__@@PEAPEBGPEAK@Z
-    static void GetPackagedPLMClipboardOwnerInternalEtw(long, HWND__*, unsigned short const * *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OleFlushClipboardEtw@OleClipboardTracing@@SAXJ_N@Z
     static void OleFlushClipboardEtw(long, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OleSetClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@_N@Z
     static void OleSetClipboardEtw(long, IDataObject *, bool);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Provider@OleClipboardTracing@@SAQEBU_TlgProvider_t@@XZ
-    static _TlgProvider_t const * const Provider();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RuntimeBrokerDeadEtw@OleClipboardTracing@@SAXJJJJ@Z
     static void RuntimeBrokerDeadEtw(long, long, long, long);

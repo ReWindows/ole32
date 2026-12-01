@@ -12,7 +12,7 @@
 {"@id":"?IsEqual@CLUAMoniker@@UEAAJPEAUIMoniker@@@Z","symbol_ids":["?IsEqual@CLUAMoniker@@UEAAJPEAUIMoniker@@@Z","CLUAMoniker::IsEqual"]}
 {"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@?$SimpleKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@$0A@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@CClipClientDataWrapper@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CClipClientDataWrapper@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?Release@CDAHolder@@UEAAKXZ","symbol_ids":["?Release@CDAHolder@@UEAAKXZ","?Release@COAHolder@@UEAAKXZ","CDAHolder::Release","COAHolder::Release"]}
+{"@id":"?Release@CDAHolder@@UEAAKXZ","symbol_ids":["?Release@CDAHolder@@UEAAKXZ","CDAHolder::Release"]}
 {"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","wil::details::ReportFailure_GetLastError"]}
 {"@id":"AsyncIAdviseSink_Finish_RemoteOnClose_Thunk","symbol_ids":["AsyncIAdviseSink_Finish_RemoteOnClose_Thunk"]}
 {"@id":"BSTR_UserMarshal64","symbol_ids":["BSTR_UserMarshal64"]}

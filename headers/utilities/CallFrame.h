@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 56 member(s).
+// Reconstructed from ole32.dll by Windissect. 55 member(s).
 class CallFrame {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -100,9 +100,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetWalker@CallFrame@@QEBA?AUOAUTIL@@XZ
     OAUTIL GetWalker() const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Init@CallFrame@@QEAAXPEAXPEAUMD_METHOD@@PEAVInterceptor@@@Z
-    void Init(void *, MD_METHOD *, Interceptor *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Invoke@CallFrame@@UEAAJPEAXZZ
     virtual long Invoke(void *, ...);
