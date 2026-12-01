@@ -1,2 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":224,"@id":"StgIsStorageFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29791,"/size":18,"@id":"__imp_load_OleInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559856,"/size":52,"@id":"??_E?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561536,"/size":27,"@id":"?Commit@CReadOnlyStream@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577920,"/size":209,"@id":"?DragOver@CDropTargetAdapter@@QEAAJKU_POINTL@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":102,"@id":"?EnumCache@COleCache@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41100,"/size":74,"@id":"?GetCurrentApartmentId@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394112,"/size":101,"@id":"?GetInfo@CallFrame@@UEAAJPEAU__MIDL_ICallFrame_0001@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715232,"/size":165,"@id":"?IsClassOfCategories@CsCatInfo@@UEAAJAEBU_GUID@@KQEBU2@K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72512,"/size":9,"@id":"?IsSystemMoniker@CPointerMoniker@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94288,"/size":56,"@id":"?Release@COleCache@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765220,"/size":119,"@id":"?RemoveAll@CPropertySection@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790620,"/size":117,"@id":"?RtlWriteUcsDataIntoSmartLBlobUcsWritingContext_NOCFG@@YAJP6AJQEBK_KPEAU_RTL_SMART_LBLOB_WRITING_CONTEXT@@@Z01PEAU_RTL_SMART_LBLOB_UCSCHAR_WRITING_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766324,"/size":137,"@id":"?SetName@CPropertySection@@QEAAHKPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624068,"/size":229,"@id":"?SetPictExt@CMfObject@@AEAAXPEAUHDC__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435348,"/size":171,"@id":"?TLSGetDdeClientWindow@@YAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360112,"/size":64,"@id":"AsyncIAdviseSink_Begin_RemoteOnViewChange_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121512,"/size":127,"@id":"ExtractAggregateFieldTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260688,"/size":16,"@id":"StgIsStorageFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169936,"/size":32,"@id":"__Interceptor_meth150"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170960,"/size":32,"@id":"__Interceptor_meth182"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176112,"/size":32,"@id":"__Interceptor_meth343"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186928,"/size":32,"@id":"__Interceptor_meth681"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187472,"/size":32,"@id":"__Interceptor_meth698"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194704,"/size":32,"@id":"__Interceptor_meth924"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202944,"/size":12,"@id":"`dynamic atexit destructor for 'gTblLck''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154148,"/size":131,"@id":"dllmain_crt_process_detach"}
