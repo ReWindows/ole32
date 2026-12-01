@@ -1,24 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":574460,"/size":122,"@id":"<lambda_301f3587bff926b4515b80b83f6cb3c1>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390328,"/size":39,"@id":"??0?$DeriveInterfaces@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIOleInPlaceObject@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565472,"/size":148,"@id":"?Clone@CEnumFormatEtcDataArray@@UEAAJPEAPEAUIEnumFORMATETC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655740,"/size":169,"@id":"?DuSetClientSite@@YAJHPEAUIOleClientSite@@PEAPEAU1@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614960,"/size":275,"@id":"?GetUserClassID@CDefObject@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445888,"/size":171,"@id":"?QueryInterface@DDE_CHANNEL@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331840,"/size":16,"@id":"?QueryInterface@DefaultIBindStatusCallback@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535160,"/size":908,"@id":"?Save@CCacheNode@@QEAAJPEAUIStorage@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244672,"/size":64,"@id":"?SaveAsFile@CPicture@@UEAAJPEAUIStream@@HPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225608,"/size":166,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_69a057c63c786c100f3ea19039bf15ac> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222448,"/size":140,"@id":"CoAllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543616,"/size":108,"@id":"MTAThreadPoolWorker<<lambda_8a24869d9b18bed7b3421b4230e9e935> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690992,"/size":536,"@id":"OleConvertOLESTREAMToIStorageEx2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237056,"/size":76,"@id":"StgOpenStorageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512672,"/size":156,"@id":"WriteM1ClassStm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882352,"/size":32,"@id":"__Interceptor_meth482"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883088,"/size":32,"@id":"__Interceptor_meth505"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883152,"/size":32,"@id":"__Interceptor_meth507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886128,"/size":32,"@id":"__Interceptor_meth600"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887312,"/size":32,"@id":"__Interceptor_meth637"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869680,"/size":32,"@id":"__Interceptor_meth86"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295324,"/size":18,"@id":"__imp_load_CoUnloadingWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301546,"/size":18,"@id":"__imp_load_InternalNotifyDDStartOrStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291526,"/size":12,"@id":"_initialize_narrow_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21856,"/size":288,"@id":"CoAllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15776,"/size":400,"@id":"StgOpenStorageEx"}
