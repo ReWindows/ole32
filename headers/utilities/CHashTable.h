@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 7 member(s).
+// Reconstructed from ole32.dll by Windissect. 6 member(s).
 class CHashTable {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,8 +22,4 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsValid@CHashTable@@UEBAHXZ
     virtual int IsValid() const;
-protected:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Lookup@CHashTable@@IEAAPEAUSHashChain@@KPEBX@Z
-    SHashChain * Lookup(unsigned long, void const *);
 };

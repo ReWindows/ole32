@@ -6,7 +6,7 @@
 {"@id":"?QueryInterface@CMonikerFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CMonikerFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ShiftToEnd@?$CArray@VCCacheNode@@@@QEAAHK@Z","symbol_ids":["?ShiftToEnd@?$CArray@VCCacheNode@@@@QEAAHK@Z","CArray<CCacheNode>::ShiftToEnd"]}
 {"@id":"?UpdateAdviseCounts@CDdeObject@@AEAAJGHH@Z","symbol_ids":["?UpdateAdviseCounts@CDdeObject@@AEAAJGHH@Z","CDdeObject::UpdateAdviseCounts"]}
-{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
+{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","?grow@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow","Map<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
 {"@id":"?wWriteFmtUserType@@YAJPEAUIStorage@@AEBU_GUID@@@Z","symbol_ids":["?wWriteFmtUserType@@YAJPEAUIStorage@@AEBU_GUID@@@Z","wWriteFmtUserType"]}
 {"@id":"GetObjectFromRotByPath","symbol_ids":["GetObjectFromRotByPath"]}
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}

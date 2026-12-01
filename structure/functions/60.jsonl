@@ -16,7 +16,7 @@
 {"@id":"?Release@OleClipboardLock@@QEAAJXZ","symbol_ids":["?Release@OleClipboardLock@@QEAAJXZ","OleClipboardLock::Release"]}
 {"@id":"?SendDataMsg1@CDefClient@@AEAAHPEAXG@Z","symbol_ids":["?SendDataMsg1@CDefClient@@AEAAHPEAXG@Z","CDefClient::SendDataMsg1"]}
 {"@id":"?SendOnDataChange@CDdeObject@@QEAAJH@Z","symbol_ids":["?SendOnDataChange@CDdeObject@@QEAAJH@Z","CDdeObject::SendOnDataChange"]}
-{"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","?find@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find","Map<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
+{"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
 {"@id":"IsAccelerator","symbol_ids":["IsAccelerator"]}
 {"@id":"OLE1StmToString","symbol_ids":["OLE1StmToString"]}
 {"@id":"__Interceptor_meth323","symbol_ids":["__Interceptor_meth323"]}

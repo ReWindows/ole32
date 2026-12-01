@@ -14,8 +14,7 @@
 {"@id":"?RunningMoniker@@YAHPEAUIBindCtx@@PEAGKPEAKPEAPEAUIMoniker@@@Z","symbol_ids":["?RunningMoniker@@YAHPEAUIBindCtx@@PEAGKPEAKPEAPEAUIMoniker@@@Z","RunningMoniker"]}
 {"@id":"?UninitializeTracing@@YAXPEBG@Z","symbol_ids":["?UninitializeTracing@@YAXPEBG@Z","UninitializeTracing"]}
 {"@id":"?get_hPal@CPicture@@UEAAJPEAI@Z","symbol_ids":["?get_hPal@CPicture@@UEAAJPEAI@Z","CPicture::get_hPal"]}
-{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","?grow@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow","Map<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
-{"@id":"CompareEventEntry","symbol_ids":["CompareEventEntry"]}
+{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
 {"@id":"CreateFileMoniker","symbol_ids":["CreateFileMoniker"]}
 {"@id":"IDispatch_RemoteInvoke_Thunk","symbol_ids":["IDispatch_RemoteInvoke_Thunk"]}
 {"@id":"RunSyncOnMTAThread<<lambda_a373bd52f4da993037bb233d5f4e11d7> >","symbol_ids":["RunSyncOnMTAThread<<lambda_a373bd52f4da993037bb233d5f4e11d7> >"]}

@@ -185,11 +185,11 @@ public:
     // Symbol: ?UnbindSource@CDefLink@@UEAAJXZ
     virtual long UnbindSource();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z
-    virtual long Update(IBindCtx *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Update@CDefLink@@UEAAJXZ
     virtual long Update();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z
+    virtual long Update(IBindCtx *);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BeginUpdates@CDefLink@@AEAAXXZ

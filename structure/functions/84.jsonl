@@ -8,6 +8,7 @@
 {"@id":"?DragStarted@DragDropSession@DragDropTelemetry@@QEAAXPEBG@Z","symbol_ids":["?DragStarted@DragDropSession@DragDropTelemetry@@QEAAXPEBG@Z","DragDropTelemetry::DragDropSession::DragStarted"]}
 {"@id":"?IStreamToBase64@@YAJPEAUIStream@@PEAG_K@Z","symbol_ids":["?IStreamToBase64@@YAJPEAUIStream@@PEAG_K@Z","IStreamToBase64"]}
 {"@id":"?InnerQueryInterface@Interceptor@@EEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InnerQueryInterface@Interceptor@@EEAAJAEBU_GUID@@PEAPEAX@Z","Interceptor::InnerQueryInterface"]}
+{"@id":"?IsThreadInNTA@@YAHXZ","symbol_ids":["?IsThreadInNTA@@YAHXZ","IsThreadInNTA"]}
 {"@id":"?OutCopy@CallFrame@@QEAAXPEAE0PEBE@Z","symbol_ids":["?OutCopy@CallFrame@@QEAAXPEAE0PEBE@Z","CallFrame::OutCopy"]}
 {"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBrokerInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBrokerInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IClipboardBrokerInternal>::QueryInterface"]}
 {"@id":"?QueryInterface@COleCache@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@COleCache@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}

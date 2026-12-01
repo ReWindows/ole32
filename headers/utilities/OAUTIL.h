@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 28 member(s).
+// Reconstructed from ole32.dll by Windissect. 26 member(s).
 class OAUTIL {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z
     long ReleaseInterface(_GUID const &, void * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SafeArrayClear@OAUTIL@@QEAAJPEAUtagSAFEARRAY@@H@Z
-    long SafeArrayClear(tagSAFEARRAY *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SafeArrayCopy@OAUTIL@@QEAAJPEAUtagSAFEARRAY@@PEAPEAU2@@Z
     long SafeArrayCopy(tagSAFEARRAY *, tagSAFEARRAY * *);
@@ -65,9 +62,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CopyRecordField@OAUTIL@@AEAAJPEAE0PEAUtagTYPEDESC@@PEAUITypeInfo@@H@Z
     long CopyRecordField(unsigned char *, unsigned char *, tagTYPEDESC *, ITypeInfo *, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeRecord@OAUTIL@@AEAAJPEAXPEAUIRecordInfo@@H@Z
-    long FreeRecord(void *, IRecordInfo *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeRecord@OAUTIL@@AEAAJPEAXPEAUITypeInfo@@H@Z
     long FreeRecord(void *, ITypeInfo *, int);

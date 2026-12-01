@@ -21,7 +21,7 @@ namespace Windows { namespace Internal { namespace Details { class Git; } } }
 namespace XWinRT { class CElementTraits; class ComLock; class InterfaceLifetimeTraits; class SerializingLockPolicy; class StringEquals; class TXPOSITION; class XHashMap; } 
 namespace XWinRT { namespace SecureVersionTag { class Tag; class TagManager; } } 
 namespace XWinRT { namespace detail { class AcquireRead; class AcquireWrite; class LockHolder; } } 
-namespace wil { class DiagnosticsInfo; class FailureInfo; class ResultException; class com_ptr_t; class err_returncode_policy; class function_deleter; class process_heap_deleter; class srwlock; class unique_any_t; } 
+namespace wil { class DiagnosticsInfo; class FailureInfo; class ResultException; class StoredFailureInfo; class com_ptr_t; class err_returncode_policy; class function_deleter; class process_heap_deleter; class srwlock; class unique_any_t; } 
 namespace wil { namespace details { class DestroyThreadPoolTimer; class FeatureLogging; class FeatureStateManager; class FreeProcessHeap; class ResultStatus; class SystemThreadPoolMethods; class ThreadFailureCallbackHolder; class resource_policy; class unique_storage; } } 
 namespace wil { namespace details_abi { class FeatureStateData; class ProcessLocalData; class ProcessLocalStorageData; class RawUsageIndex; class ThreadLocalData; class UsageIndexProperty; class UsageIndexes; class heap_buffer; class heap_vector; } } 
 namespace wistd { class function; class integral_constant; class unique_ptr; } 

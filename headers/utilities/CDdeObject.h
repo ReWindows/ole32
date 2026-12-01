@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 37 member(s).
+// Reconstructed from ole32.dll by Windissect. 36 member(s).
 class CDdeObject {
 public:
     class CDataObjectImpl;
@@ -30,9 +30,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnData@CDdeObject@@QEAAJPEAVDDE_CHANNEL@@PEAXG@Z
     long OnData(DDE_CHANNEL *, void *, unsigned short);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OnDataAvailable@CDdeObject@@QEAAJPEAVDDE_CHANNEL@@PEAXG@Z
-    long OnDataAvailable(DDE_CHANNEL *, void *, unsigned short);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnInitAck@CDdeObject@@QEAAXPEAVDDE_CHANNEL@@PEAUHWND__@@@Z
     void OnInitAck(DDE_CHANNEL *, HWND__*);
