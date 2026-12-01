@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":517996,"/size":307,"@id":"<lambda_8efb28c94c21617bd4822ba15e92ecb6>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304084,"/size":92,"@id":"??$Make@VCProcessExtensionTbl@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCProcessExtensionTbl@@@12@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361696,"/size":114,"@id":"??_EDISPATCH_CLIENT_FRAME@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514284,"/size":307,"@id":"<lambda_8efb28c94c21617bd4822ba15e92ecb6>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302692,"/size":92,"@id":"??$Make@VCProcessExtensionTbl@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCProcessExtensionTbl@@@12@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357984,"/size":114,"@id":"??_EDISPATCH_CLIENT_FRAME@@EEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74432,"/size":9,"@id":"?GetProtocolVersion@MarshallingChannel@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140380,"/size":59,"@id":"?IsVariant@OLEAUTOMATION_FUNCTIONS@@QEAAHAEBU_USER_MARSHAL_ROUTINE_QUADRUPLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63116,"/size":122,"@id":"?LockShared@XSLOCK@@QEAAHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741504,"/size":56,"@id":"?Write@CPictioFileStream@@UEAAJPEBXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737792,"/size":56,"@id":"?Write@CPictioFileStream@@UEAAJPEBXKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100428,"/size":116,"@id":"?Write@CStmBufWrite@@QEAAJPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793332,"/size":122,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528408,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_3aa8babb2821f2228e7076c7bcc65b4a> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530096,"/size":158,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_99540f1d7c5160d07270185966a2dced> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333696,"/size":256,"@id":"HGLOBAL_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789620,"/size":122,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524696,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_3aa8babb2821f2228e7076c7bcc65b4a> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526384,"/size":158,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_99540f1d7c5160d07270185966a2dced> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331056,"/size":128,"@id":"HGLOBAL_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153348,"/size":84,"@id":"IsDeleteEnhMetaFilePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360720,"/size":80,"@id":"LPSAFEARRAY_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357008,"/size":80,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55216,"/size":12,"@id":"OleInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640624,"/size":403,"@id":"ReadDibAsBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256088,"/size":104,"@id":"WPP_SF_S"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176976,"/size":32,"@id":"__Interceptor_meth609"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179984,"/size":32,"@id":"__Interceptor_meth703"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188816,"/size":32,"@id":"__Interceptor_meth979"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636912,"/size":403,"@id":"ReadDibAsBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254696,"/size":104,"@id":"WPP_SF_S"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175584,"/size":32,"@id":"__Interceptor_meth609"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178592,"/size":32,"@id":"__Interceptor_meth703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187424,"/size":32,"@id":"__Interceptor_meth979"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6416,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
