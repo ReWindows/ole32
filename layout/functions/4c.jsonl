@@ -1,19 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":573184,"/size":11,"@id":"<lambda_d64c09e3389636de49564d6f505e1f63>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760576,"/size":36,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132564,"/size":123,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72720,"/size":13,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":224,"@id":"?GetMarshalSizeMax@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73024,"/size":8,"@id":"?InnerAddRef@Interceptor@@EEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537584,"/size":73,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55360,"/size":260,"@id":"?Release@CBindCtx@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11132,"/size":30,"@id":"?RoundDiv@@YAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729680,"/size":68,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125356,"/size":160,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176048,"/size":32,"@id":"__Interceptor_meth341"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190448,"/size":32,"@id":"__Interceptor_meth791"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192624,"/size":32,"@id":"__Interceptor_meth859"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194064,"/size":32,"@id":"__Interceptor_meth904"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194864,"/size":32,"@id":"__Interceptor_meth929"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154832,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203120,"/size":5,"@id":"`dynamic atexit destructor for 'g_processToken''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5664,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29611,"/size":18,"@id":"__imp_load_DoDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29539,"/size":18,"@id":"__imp_load_OleQueryCreateFromData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27552,"/size":392,"@id":"__report_gsfailure"}
