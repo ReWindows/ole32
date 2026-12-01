@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150232,"/size":60,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150552,"/size":60,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15824,"/size":135,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477344,"/size":80,"@id":"?GetUNICODEProgID@@YAJPEAVCompObjStmData@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506744,"/size":71,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506776,"/size":71,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402544,"/size":71,"@id":"?QueryInterface@CFilteredRunningObjectTable@@EEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551472,"/size":100,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137500,"/size":150,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682416,"/size":77,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137820,"/size":150,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682464,"/size":77,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329136,"/size":80,"@id":"ASYNC_STGMEDIUM_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189168,"/size":32,"@id":"__Interceptor_meth578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195152,"/size":32,"@id":"__Interceptor_meth765"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":32,"@id":"__Interceptor_meth819"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198928,"/size":32,"@id":"__Interceptor_meth883"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201936,"/size":32,"@id":"__Interceptor_meth977"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189488,"/size":32,"@id":"__Interceptor_meth578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195472,"/size":32,"@id":"__Interceptor_meth765"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197200,"/size":32,"@id":"__Interceptor_meth819"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199248,"/size":32,"@id":"__Interceptor_meth883"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202256,"/size":32,"@id":"__Interceptor_meth977"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}
