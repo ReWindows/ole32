@@ -779,6 +779,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IComClassIterator { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_struct_IDataObject { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDataObjectEx { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IDragDropBroker { _opaque: [u8; 0] }
 
 #[repr(C)]

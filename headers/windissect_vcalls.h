@@ -1561,7 +1561,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -1569,7 +1569,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_2(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObjectEx_vslot_1_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -1577,7 +1577,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_2(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObjectEx_vslot_2_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -1585,7 +1585,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_2(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_3_GetData(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -1593,7 +1593,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_2(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_4_GetDataHere(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -1601,7 +1601,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_3(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_5_QueryGetData(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
@@ -1609,7 +1609,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_2(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_6_GetCanonicalFormatEtc(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
@@ -1617,7 +1617,7 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_3(void* self, void* p0, void* p1, std::int32_t p2) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_7_SetData(void* self, void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
@@ -1625,18 +1625,26 @@ inline void DragDropTelemetry_vslot_2_OnErrorReported(void* self, bool p0, const
 }
 
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_2(void* self, std::uint32_t p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_8_EnumFormatEtc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
     return function_ptr(self, p0, p1);
 }
 
-// Slot 12; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* IDataObject_vslot_12_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
+// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDataObjectEx_vslot_12_QueryGetDataEx(void* self, void* p0, std::int32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 13; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* IDataObjectEx_vslot_13_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
     return function_ptr(self, p0);
 }
 
@@ -7897,7 +7905,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_3(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -7905,7 +7913,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_3(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_2(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -7913,7 +7921,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_3(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_2(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -7921,7 +7929,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_3(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_2(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -7929,7 +7937,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_3(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_2(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -7937,7 +7945,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_4(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_3(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
@@ -7945,7 +7953,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_3(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_2(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
@@ -7953,7 +7961,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_4(void* self, void* p0, void* p1, std::int32_t p2) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_3(void* self, void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
@@ -7961,7 +7969,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_3(void* self, std::uint32_t p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_2(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
@@ -8209,6 +8217,30 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IStream_vslot_1_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IStream_vslot_2_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 14; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* CWrapperBase_struct_IStream_vslot_14_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::uint32_t CWrapperBase_struct_IUnknown_vslot_1_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -8256,27 +8288,11 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IStream_vslot_1_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IImpersonateClipboardOwner_vslot_3_InvokeAsClipboard(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t CWrapperBase_struct_IStream_vslot_2_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 14; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* CWrapperBase_struct_IStream_vslot_14_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0);
 }
 
@@ -8305,7 +8321,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_4(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_3(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -8313,7 +8329,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_4(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_3(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -8321,7 +8337,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_4(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_3(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -8329,7 +8345,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_4(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_3(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -8337,7 +8353,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_4(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_3(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -8345,7 +8361,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_5(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_4(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
@@ -8353,7 +8369,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_4(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_3(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
@@ -8361,7 +8377,7 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_5(void* self, void* p0, void* p1, std::int32_t p2) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_4(void* self, void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
@@ -8369,19 +8385,11 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_4(void* self, std::uint32_t p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_3(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
     return function_ptr(self, p0, p1);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IImpersonateClipboardOwner_vslot_3_InvokeAsClipboard(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
@@ -8921,7 +8929,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_5(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_0_QueryInterface_4(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -8929,7 +8937,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_5(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObject_vslot_1_AddRef_4(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -8937,7 +8945,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_5(void* self) {
+[[nodiscard]] inline std::uint32_t IDataObject_vslot_2_Release_4(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -8945,7 +8953,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_5(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_3_GetData_4(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -8953,7 +8961,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_5(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_4_GetDataHere_4(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -8961,7 +8969,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_6(void* self, void* p0) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_5_QueryGetData_5(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
@@ -8969,7 +8977,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_5(void* self, void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_6_GetCanonicalFormatEtc_4(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
@@ -8977,7 +8985,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_6(void* self, void* p0, void* p1, std::int32_t p2) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_7_SetData_5(void* self, void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
@@ -8985,7 +8993,7 @@ inline void CDefLink__CAdvSinkImpl_vslot_7_OnClose(void* self) {
 }
 
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_5(void* self, std::uint32_t p0, void* p1) {
+[[nodiscard]] inline std::int32_t IDataObject_vslot_8_EnumFormatEtc_4(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));

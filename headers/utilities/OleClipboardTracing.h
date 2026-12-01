@@ -32,8 +32,8 @@ public:
     // Symbol: ?CClipDataObject_GetDataHereImplEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_NW4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z
     static void CClipDataObject_GetDataHereImplEtw(long, tagFORMATETC *, tagSTGMEDIUM *, bool, int, IDataObject *, ClipboardDataObjectTask *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CClipDataObject_MatchFormatetcEtw@OleClipboardTracing@@SAXW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@@Z
-    static void CClipDataObject_MatchFormatetcEtw(int, tagFORMATETC *, int, int *);
+    // Symbol: ?CClipDataObject_MatchFormatetcEtw@OleClipboardTracing@@SAXW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@H@Z
+    static void CClipDataObject_MatchFormatetcEtw(int, tagFORMATETC *, int, int *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CClipDataObject_QueryGetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@W4FormatMatchFlag@@@Z
     static void CClipDataObject_QueryGetDataEtw(long, tagFORMATETC *, int);
