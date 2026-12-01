@@ -194,6 +194,7 @@
 #include "utilities/ClpboardOwnerState.h"
 #include "utilities/CompObjStmData.h"
 #include "utilities/XLOCK.h"
+#include "utilities/StrongReference.h"
 #include "utilities/CriticalSection.h"
 #include "utilities/ResourceString.h"
 #include "utilities/String.h"
