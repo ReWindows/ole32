@@ -2,6 +2,7 @@
 {"@id":"?AddRef@CMarshalImplPStream@@UEAAKXZ","symbol_ids":["?AddRef@CMarshalImplPStream@@UEAAKXZ","?AddRef@CTrackingCompositeMoniker@@UEAAKXZ","?AddRef@CTrackingFileMoniker@@UEAAKXZ","CMarshalImplPStream::AddRef","CTrackingCompositeMoniker::AddRef","CTrackingFileMoniker::AddRef"]}
 {"@id":"?DdeIsRunning@@YAJU_GUID@@PEBGPEAUIBindCtx@@PEAUIMoniker@@3@Z","symbol_ids":["?DdeIsRunning@@YAJU_GUID@@PEBGPEAUIBindCtx@@PEAUIMoniker@@3@Z","DdeIsRunning"]}
 {"@id":"?DeleteChannel@CDdeObject@@AEAAXPEAVDDE_CHANNEL@@@Z","symbol_ids":["?DeleteChannel@CDdeObject@@AEAAXPEAVDDE_CHANNEL@@@Z","CDdeObject::DeleteChannel"]}
+{"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z","symbol_ids":["?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z","EvaluateCurrentStateFromRegistry"]}
 {"@id":"?FailureLikelyToIndicateBrokerAbnormalTermination@@YA_NJ@Z","symbol_ids":["?FailureLikelyToIndicateBrokerAbnormalTermination@@YA_NJ@Z","FailureLikelyToIndicateBrokerAbnormalTermination"]}
 {"@id":"?IsOle1Class@CFileMoniker@@AEAAHPEAU_GUID@@@Z","symbol_ids":["?IsOle1Class@CFileMoniker@@AEAAHPEAU_GUID@@@Z","CFileMoniker::IsOle1Class"]}
 {"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z","wil::details::RecordException"]}
