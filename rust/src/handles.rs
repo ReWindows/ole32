@@ -848,6 +848,9 @@ pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__In
 pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IVector_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING______struct_Microsoft__WRL__Details__InterfaceList_class_Microsoft__WRL__FtmBase__class_Microsoft__WRL__Details__Nil_______struct_Microsoft__WRL__RuntimeClassFlags_1___1__1__0 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
 
 #[repr(C)]
