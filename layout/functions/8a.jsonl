@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":155504,"/size":366,"@id":"?CheckTypeInfo@@YAJPEAUITypeInfo@@PEAPEAU1@1PEAGPEAHPEAU_GUID@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128416,"/size":179,"@id":"?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483932,"/size":92,"@id":"?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490376,"/size":38,"@id":"?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502284,"/size":495,"@id":"?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483868,"/size":92,"@id":"?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490344,"/size":38,"@id":"?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502316,"/size":495,"@id":"?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47948,"/size":219,"@id":"?IGetObject@CRunningObjectTable@@QEAAJPEAU_MnkEqBuf@@PEAPEAUIUnknown@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582480,"/size":247,"@id":"?InitFromData@CDefObject@@UEAAJPEAUIDataObject@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575696,"/size":194,"@id":"?IsObjectMenu@CFrameFilter@@QEAAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294752,"/size":440,"@id":"?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207248,"/size":16,"@id":"?Release@CDefObject@@WCA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681024,"/size":58,"@id":"?put_Weight@CFont@@UEAAJF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295008,"/size":440,"@id":"?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":16,"@id":"?Release@CDefObject@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680928,"/size":58,"@id":"?put_Weight@CFont@@UEAAJF@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203744,"/size":160,"@id":"COMInterceptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11376,"/size":96,"@id":"IEnumSTATDATA_Next_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80448,"/size":76,"@id":"RevokeDragDrop"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192976,"/size":32,"@id":"__Interceptor_meth687"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194288,"/size":32,"@id":"__Interceptor_meth728"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169840,"/size":32,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666413,"/size":29,"@id":"`SysInfo::GetRainbowPalette'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666493,"/size":29,"@id":"`SysInfo::GetRainbowPalette'::`1'::fin$0"}
