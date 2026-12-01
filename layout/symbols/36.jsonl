@@ -1,6 +1,6 @@
-{"/procedure_size":99,"/rva":553440,"/size":99,"/vaddr":6443004384,"@id":"<lambda_cec10424191eb8bd51cf37da72e57743>::<lambda_invoker_cdecl>"}
+{"/procedure_size":99,"/rva":553456,"/size":99,"/vaddr":6443004400,"@id":"<lambda_cec10424191eb8bd51cf37da72e57743>::<lambda_invoker_cdecl>"}
 {"/rva":34916,"/size":0,"/vaddr":6442485860,"@id":"??0CReadInterfaceDataWithSourceAttributesMarshalingStream@@QEAA@PEAUtagInterfaceData@@_KPEBUMarshalingContextAttributeValue@@@Z"}
-{"/rva":555140,"/size":0,"/vaddr":6443006084,"@id":"??1Completer@?$static_lazy@VDragDropTelemetry@@@details@wil@@QEAA@XZ"}
+{"/rva":555156,"/size":0,"/vaddr":6443006100,"@id":"??1Completer@?$static_lazy@VDragDropTelemetry@@@details@wil@@QEAA@XZ"}
 {"/rva":800488,"/size":0,"/vaddr":6443251432,"@id":"??_7CLimitedWritableStream@@6B@"}
 {"/rva":960608,"/size":0,"/vaddr":6443411552,"@id":"??_C@_0BB@FGOLACCN@VARIANT_UserSize?$AA@"}
 {"/rva":1032904,"/size":0,"/vaddr":6443483848,"@id":"??_C@_0P@DLGCJLHO@Picture?7Bitmap?$AA@"}
@@ -9,7 +9,7 @@
 {"/rva":968400,"/size":0,"/vaddr":6443419344,"@id":"??_C@_1EA@OHNDMOHL@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAD?$AAa?$AAt?$AAa?$AAW?$AAr?$AAa?$AAp?$AAp?$AAe?$AAr?$AA?3?$AA?3?$AAG?$AAe?$AAt?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":409432,"/size":0,"/vaddr":6442860376,"@id":"??_GCRunningObjectTable@@QEAAPEAXI@Z"}
 {"/rva":215312,"/size":16,"/vaddr":6442666256,"@id":"?AddRef@CDdeServerCallMgr@@W7EAAKXZ"}
-{"/rva":558040,"/size":0,"/vaddr":6443008984,"@id":"?DragDrop_Edp_Call_Result@OleDragDropTracing@@SAXPEBGJ@Z"}
+{"/rva":558056,"/size":0,"/vaddr":6443009000,"@id":"?DragDrop_Edp_Call_Result@OleDragDropTracing@@SAXPEBGJ@Z"}
 {"/rva":433728,"/size":0,"/vaddr":6442884672,"@id":"?GetCanonicalFormatEtc@CDataObjectImpl@CDdeObject@@UEAAJPEAUtagFORMATETC@@0@Z"}
 {"/rva":321936,"/size":0,"/vaddr":6442772880,"@id":"?GetSizeMax@CObjrefMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
 {"/rva":157504,"/size":0,"/vaddr":6442608448,"@id":"?Interceptor_QueryInterface@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
@@ -18,9 +18,9 @@
 {"/rva":1151128,"/size":0,"/vaddr":6443602072,"@id":"?pfnRegisterBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@PEAPEAU2@K@ZEA"}
 {"/procedure_size":43,"/rva":390304,"/size":43,"/vaddr":6442841248,"@id":"CALLFRAME_CACHE_ENTRY<INTERFACE_HELPER_CLSID>::`scalar deleting destructor'"}
 {"/procedure_size":168,"/rva":47712,"/size":168,"/vaddr":6442498656,"@id":"CAbstractMarshalingStream::QueryInterface"}
-{"/procedure_size":203,"/rva":775824,"/size":203,"/vaddr":6443226768,"@id":"CAbstractStream::CopyTo"}
-{"/procedure_size":123,"/rva":604784,"/size":123,"/vaddr":6443055728,"@id":"CDefLink::`scalar deleting destructor'"}
-{"/procedure_size":619,"/rva":696800,"/size":619,"/vaddr":6443147744,"@id":"CFont::Save"}
+{"/procedure_size":203,"/rva":775840,"/size":203,"/vaddr":6443226784,"@id":"CAbstractStream::CopyTo"}
+{"/procedure_size":123,"/rva":604800,"/size":123,"/vaddr":6443055744,"@id":"CDefLink::`scalar deleting destructor'"}
+{"/procedure_size":619,"/rva":696816,"/size":619,"/vaddr":6443147760,"@id":"CFont::Save"}
 {"/rva":1029912,"/size":0,"/vaddr":6443480856,"@id":"CLSID_ObjMakerOLE"}
 {"/procedure_size":173,"/rva":291376,"/size":173,"/vaddr":6442742320,"@id":"CTrackingCompositeMoniker::EnableTracking"}
 {"/procedure_size":6,"/rva":91616,"/size":6,"/vaddr":6442542560,"@id":"DDE_CHANNEL::GetDestCtx"}
@@ -32,7 +32,7 @@
 {"/rva":803360,"/size":0,"/vaddr":6443254304,"@id":"Object_StubDesc"}
 {"/rva":1033992,"/size":0,"/vaddr":6443484936,"@id":"SID_ClipboardServer"}
 {"/procedure_size":460,"/rva":5860,"/size":460,"/vaddr":6442456804,"@id":"WdtpInterfacePointer_UserUnmarshalWorker"}
-{"/procedure_size":174,"/rva":501172,"/size":174,"/vaddr":6442952116,"@id":"Windows::Internal::Details::Git::Acquire"}
+{"/procedure_size":174,"/rva":501176,"/size":174,"/vaddr":6442952120,"@id":"Windows::Internal::Details::Git::Acquire"}
 {"/rva":1020344,"/size":0,"/vaddr":6443471288,"@id":"_TraceLoggingMetadata"}
 {"/rva":212880,"/size":32,"/vaddr":6442663824,"@id":"__Interceptor_meth1013"}
 {"/rva":191344,"/size":32,"/vaddr":6442642288,"@id":"__Interceptor_meth340"}

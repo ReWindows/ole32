@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282320,"/size":92,"@id":"??$Error@AEAJAEAPEAGUDiagnosticsInfo@wil@@@ComTrace@@SAXAEAJAEAPEAG$$QEAUDiagnosticsInfo@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214560,"/size":16,"@id":"?AddRef@LEGACY_INTERCEPTOR@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763836,"/size":106,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$InterfaceList@UITypeLibRegistrationReader@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@23@$0A@$0A@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763852,"/size":106,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$InterfaceList@UITypeLibRegistrationReader@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@23@$0A@$0A@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92208,"/size":9,"@id":"?IsSystemMoniker@CAntiMoniker@@EEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":288,"@id":"?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449504,"/size":150,"@id":"?PostAckToClient@@YAHPEAUHWND__@@0GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550032,"/size":106,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550048,"/size":106,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424180,"/size":122,"@id":"?Save@CDdeObject@@AEAAJPEAUIStorage@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403672,"/size":45,"@id":"?ThrowIfError@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646816,"/size":244,"@id":"?UtGetHMFFromMFStm@@YAJPEAUIStream@@KHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646832,"/size":244,"@id":"?UtGetHMFFromMFStm@@YAJPEAUIStream@@KHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27744,"/size":12,"@id":"GetClassFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359888,"/size":160,"@id":"HBITMAP_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340256,"/size":112,"@id":"HENHMETAFILE_UserSize"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201360,"/size":32,"@id":"__Interceptor_meth653"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182672,"/size":32,"@id":"__Interceptor_meth69"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169344,"/size":6,"@id":"_crt_atexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741057,"/size":27,"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741073,"/size":27,"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0"}
