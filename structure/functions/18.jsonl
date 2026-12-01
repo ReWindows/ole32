@@ -1,4 +1,25 @@
-{"@id":"FindExt","symbol_ids":["FindExt","FindExt_Forwarder"]}
-{"@id":"StgCreatePropStg","symbol_ids":["StgCreatePropStg","StgCreatePropStg_Forwarder"]}
-{"@id":"StgCreateStorageEx","symbol_ids":["StgCreateStorageEx","StgCreateStorageEx_Forwarder"]}
-{"@id":"__imp_load_OleFlushClipboard","symbol_ids":["__imp_load_OleFlushClipboard"]}
+{"@id":"??$ComTraceMessageT@J@@YAXPEBD0HW4TraceLevel@@PEBGJ@Z","symbol_ids":["??$ComTraceMessageT@J@@YAXPEBD0HW4TraceLevel@@PEBGJ@Z","ComTraceMessageT<long>"]}
+{"@id":"??$Make@VCClipboardBrokerExternalReference@CClipboardBroker@@PEAV2@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBrokerExternalReference@CClipboardBroker@@@12@$$QEAPEAVCClipboardBroker@@@Z","symbol_ids":["??$Make@VCClipboardBrokerExternalReference@CClipboardBroker@@PEAV2@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBrokerExternalReference@CClipboardBroker@@@12@$$QEAPEAVCClipboardBroker@@@Z","Microsoft::WRL::Details::Make<CClipboardBroker::CClipboardBrokerExternalReference,CClipboardBroker *>"]}
+{"@id":"??$ReportFailure_Msg@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z","symbol_ids":["??$ReportFailure_Msg@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z","wil::details::ReportFailure_Msg<1>"]}
+{"@id":"??0?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAA@I@Z","symbol_ids":["??0?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAA@I@Z","??0?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAA@I@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>"]}
+{"@id":"??1?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@@@QEAA@XZ","symbol_ids":["??1?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@@@QEAA@XZ","MAP<XSLOCK,MAP_KEY_GUID,NdrTypeInfo *>::~MAP<XSLOCK,MAP_KEY_GUID,NdrTypeInfo *>"]}
+{"@id":"?BrokerDragDropFilesForAppSilos@@YAJPEAXPEAUIDataObject@@@Z","symbol_ids":["?BrokerDragDropFilesForAppSilos@@YAJPEAXPEAUIDataObject@@@Z","BrokerDragDropFilesForAppSilos"]}
+{"@id":"?CClipboardBroker_GetExternalReferenceEtw@OleClipboardTracing@@SAXJPEAPEAUIClipboardBroker@@@Z","symbol_ids":["?CClipboardBroker_GetExternalReferenceEtw@OleClipboardTracing@@SAXJPEAPEAUIClipboardBroker@@@Z","OleClipboardTracing::CClipboardBroker_GetExternalReferenceEtw"]}
+{"@id":"?CreateAndLoadPresObj@CCacheNode@@AEAAJH@Z","symbol_ids":["?CreateAndLoadPresObj@CCacheNode@@AEAAJH@Z","CCacheNode::CreateAndLoadPresObj"]}
+{"@id":"?EMfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEBUtagENHMETARECORD@@H_J@Z","symbol_ids":["?EMfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEBUtagENHMETARECORD@@H_J@Z","EMfCallbackFuncForDraw"]}
+{"@id":"?EnumDAdvise@CDataObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","symbol_ids":["?EnumDAdvise@CDataObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CDdeObject::CDataObjectImpl::EnumDAdvise"]}
+{"@id":"?FlushClipboard@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJXZ","symbol_ids":["?FlushClipboard@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJXZ","?QueryGetData@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@@Z","CClipboardBroker::CClipboardBrokerExternalReference::FlushClipboard","CFormatOnlyDataObject::QueryGetData"]}
+{"@id":"?Init@DefaultIBindStatusCallback@@QEAAHPEBG@Z","symbol_ids":["?Init@DefaultIBindStatusCallback@@QEAAHPEBG@Z","DefaultIBindStatusCallback::Init"]}
+{"@id":"?MfToPres@@YAJPEAXPEAVCPres@@@Z","symbol_ids":["?MfToPres@@YAJPEAXPEAVCPres@@@Z","MfToPres"]}
+{"@id":"?ReadProp@@YAJPEAUIPropertyBag@@PEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z","symbol_ids":["?ReadProp@@YAJPEAUIPropertyBag@@PEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z","ReadProp"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec>::ReportUsage"]}
+{"@id":"?add@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAXAEBVMAP_KEY_GUID@@AEBQEAUMD_INTERFACE@@@Z","symbol_ids":["?add@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAXAEBVMAP_KEY_GUID@@AEBQEAUMD_INTERFACE@@@Z","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::add"]}
+{"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
+{"@id":"?get_Handle@CPicture@@UEAAJPEA_K@Z","symbol_ids":["?get_Handle@CPicture@@UEAAJPEA_K@Z","CPicture::get_Handle"]}
+{"@id":"FindExt","symbol_ids":["FindExt"]}
+{"@id":"IsAppExcludedFromOLELinkConversionRegistrySetting","symbol_ids":["IsAppExcludedFromOLELinkConversionRegistrySetting"]}
+{"@id":"StgCreatePropStg","symbol_ids":["StgCreatePropStg","StgCreatePropStgStub"]}
+{"@id":"StgCreateStorageEx","symbol_ids":["StgCreateStorageEx","StgCreateStorageExStub"]}
+{"@id":"__Interceptor_meth1006","symbol_ids":["__Interceptor_meth1006"]}
+{"@id":"__Interceptor_meth518","symbol_ids":["__Interceptor_meth518"]}
+{"@id":"__imp_load_OpenSCManagerW","symbol_ids":["__imp_load_OpenSCManagerW"]}
