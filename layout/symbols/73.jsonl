@@ -30,7 +30,7 @@
 {"/rva":484712,"/size":0,"/vaddr":6442935656,"@id":"?wStuffIconOfFileEx@@YAJPEBGHKKPEAUtagFORMATETC@@PEAUIUnknown@@@Z"}
 {"/procedure_size":163,"/rva":47928,"/size":163,"/vaddr":6442498872,"@id":"AssignDragDropEndpointProperty"}
 {"/procedure_size":104,"/rva":794672,"/size":104,"/vaddr":6443245616,"@id":"CBaseMInterfacePointerMarshalingStream::Seek"}
-{"/procedure_size":937,"/rva":61152,"/size":937,"/vaddr":6442512096,"@id":"CBindCtx::RegisterObjectParam"}
+{"/procedure_size":937,"/rva":60976,"/size":937,"/vaddr":6442511920,"@id":"CBindCtx::RegisterObjectParam"}
 {"/procedure_size":48,"/rva":247152,"/size":48,"/vaddr":6442698096,"@id":"CBindCtx::ReleaseBoundObjects"}
 {"/procedure_size":239,"/rva":728288,"/size":239,"/vaddr":6443179232,"@id":"CCacheStream::Copy"}
 {"/procedure_size":965,"/rva":583736,"/size":965,"/vaddr":6443034680,"@id":"CClipDataObject::GetEmbeddedObjectFromOle1"}

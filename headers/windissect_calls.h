@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1696541057U || rva >= image_size) return nullptr;
+if (live_timestamp != 1719472488U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1079ac9488d375330900018dd4dc96047a0e5460154ec3bc3321b34725de9c78"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "d6f2e5ea62e9922f094b6d4abadb8d1dc90d1d76cacfd6e96cb8dabf374941f3"; }
 
 // RVA 0x1560; ?AddRef@CContinue@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CContinue_AddRef(void* self) {
@@ -1450,53 +1450,53 @@ inline void CStmBufWrite_Release(void* self) {
     return target(self);
 }
 
-// RVA 0xEAE0; ?QueryInterface@CBindCtx@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CBindCtx_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xEAE0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0xEB90; ?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z; PDB internal.
+// RVA 0xEAE0; ?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CBindCtx_RevokeObjectParam(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xEB90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xEAE0U)));
     return target(self, p0);
 }
 
-// RVA 0xEDA0; ?GetObjectParam@CBindCtx@@UEAAJPEAGPEAPEAUIUnknown@@@Z; PDB internal.
+// RVA 0xECF0; ?GetObjectParam@CBindCtx@@UEAAJPEAGPEAPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CBindCtx_GetObjectParam(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xEDA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xECF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0xEEE0; ?RegisterObjectParam@CBindCtx@@UEAAJPEAGPEAUIUnknown@@@Z; PDB internal.
+// RVA 0xEE30; ?RegisterObjectParam@CBindCtx@@UEAAJPEAGPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CBindCtx_RegisterObjectParam(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xEEE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xEE30U)));
     return target(self, p0, p1);
 }
 
-// RVA 0xF290; ?GetRunningObjectTable@CBindCtx@@UEAAJPEAPEAUIRunningObjectTable@@@Z; PDB internal.
+// RVA 0xF1E0; ?GetRunningObjectTable@CBindCtx@@UEAAJPEAPEAUIRunningObjectTable@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CBindCtx_GetRunningObjectTable(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xF1E0U)));
+    return target(self, p0);
+}
+
+// RVA 0xF220; ?GetBindOptions@CBindCtx@@UEAAJPEAUtagBIND_OPTS@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CBindCtx_GetBindOptions(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xF220U)));
+    return target(self, p0);
+}
+
+// RVA 0xF290; ?SetBindOptions@CBindCtx@@UEAAJPEAUtagBIND_OPTS@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CBindCtx_SetBindOptions(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xF290U)));
     return target(self, p0);
 }
 
-// RVA 0xF2D0; ?GetBindOptions@CBindCtx@@UEAAJPEAUtagBIND_OPTS@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CBindCtx_GetBindOptions(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
+// RVA 0xF2D0; ?QueryInterface@CBindCtx@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CBindCtx_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xF2D0U)));
-    return target(self, p0);
-}
-
-// RVA 0xF340; ?SetBindOptions@CBindCtx@@UEAAJPEAUtagBIND_OPTS@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CBindCtx_SetBindOptions(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xF340U)));
-    return target(self, p0);
+    return target(self, p0, p1);
 }
 
 // RVA 0xF3B0; ?RemoveAll@CMapKeyToValue@@QEAAXXZ; PDB internal.

@@ -19,7 +19,7 @@
 {"/rva":257344,"/size":0,"/vaddr":6442708288,"@id":"?ReleaseMarshalData@CClassMoniker@@UEAAJPEAUIStream@@@Z"}
 {"/rva":777376,"/size":0,"/vaddr":6443228320,"@id":"?STGMEDIUM_UserMarshalExt@@YAPEAEPEAKPEAEPEAUtagSTGMEDIUM@@@Z"}
 {"/rva":413804,"/size":0,"/vaddr":6442864748,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
-{"/procedure_size":509,"/rva":60304,"/size":509,"/vaddr":6442511248,"@id":"CBindCtx::RevokeObjectParam"}
+{"/procedure_size":509,"/rva":60128,"/size":509,"/vaddr":6442511072,"@id":"CBindCtx::RevokeObjectParam"}
 {"/procedure_size":449,"/rva":581740,"/size":449,"/vaddr":6443032684,"@id":"CClipDataObject::GetAndTranslateOle1"}
 {"/procedure_size":114,"/rva":305256,"/size":114,"/vaddr":6442756200,"@id":"CExtentList::Load"}
 {"/procedure_size":211,"/rva":458228,"/size":211,"/vaddr":6442909172,"@id":"DestroyDdeSrvrWindow"}

@@ -16,7 +16,7 @@
 {"/rva":142272,"/size":0,"/vaddr":6442593216,"@id":"?RegisterSink@Interceptor@@EEAAJPEAUICallFrameEvents@@@Z"}
 {"/rva":198320,"/size":16,"/vaddr":6442649264,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIClipboardTaskCompletion@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":549440,"/size":0,"/vaddr":6443000384,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
-{"/procedure_size":58,"/rva":62096,"/size":58,"/vaddr":6442513040,"@id":"CBindCtx::GetRunningObjectTable"}
+{"/procedure_size":58,"/rva":61920,"/size":58,"/vaddr":6442512864,"@id":"CBindCtx::GetRunningObjectTable"}
 {"/procedure_size":428,"/rva":500188,"/size":428,"/vaddr":6442951132,"@id":"CCacheNode::DiscardPresentation"}
 {"/procedure_size":223,"/rva":540816,"/size":223,"/vaddr":6442991760,"@id":"CClipboardBroker::FlushClipboard"}
 {"/procedure_size":131,"/rva":595276,"/size":131,"/vaddr":6443046220,"@id":"CDragDefaultCursors::GetDefaultCursorObject"}
