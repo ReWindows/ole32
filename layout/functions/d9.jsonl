@@ -1,2 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":240,"@id":"GetClassFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31294,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191360,"/size":16,"@id":"?AddRef@LEGACY_INTERCEPTOR@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73936,"/size":9,"@id":"?IsSystemMoniker@CAntiMoniker@@EEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494240,"/size":301,"@id":"?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443308,"/size":150,"@id":"?PostAckToClient@@YAHPEAUHWND__@@0GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544224,"/size":113,"@id":"?QueryInterface@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417024,"/size":122,"@id":"?Save@CDdeObject@@AEAAJPEAUIStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395188,"/size":45,"@id":"?ThrowIfError@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655928,"/size":241,"@id":"?UtGetHMFFromMFStm@@YAJPEAUIStream@@KHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285376,"/size":20,"@id":"GetClassFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338224,"/size":256,"@id":"HBITMAP_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318320,"/size":192,"@id":"HENHMETAFILE_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826496,"/size":96,"@id":"IEnumConnections_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510000,"/size":78,"@id":"MTAThreadPoolWorker<<lambda_b173016f23f9eac2b75c43dfe46ff2dd> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157616,"/size":32,"@id":"__Interceptor_meth4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178384,"/size":32,"@id":"__Interceptor_meth653"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159696,"/size":32,"@id":"__Interceptor_meth69"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149874,"/size":12,"@id":"_crt_atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757511,"/size":27,"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0"}

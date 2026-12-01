@@ -1,1 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":224,"@id":"OleFlushClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194016,"/size":16,"@id":"?AddRef@CPicture@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314236,"/size":133,"@id":"?CharPrevStub@@YAPEAGPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248176,"/size":212,"@id":"?CreateInstance@CStdClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577488,"/size":101,"@id":"?EnumDAdvise@CDefObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514800,"/size":18,"@id":"?GetCanonicalFormatEtc@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514336,"/size":27,"@id":"?GetExternalReference@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744460,"/size":106,"@id":"?NewAssoc@?$CMap@PEAGAEAPEAGKAEAK@@IEAAPEAUCAssoc@1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31248,"/size":103,"@id":"?Release@CClipDataObject@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141088,"/size":40,"@id":"?Release@CallFrame@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74704,"/size":7,"@id":"?Reset@CEnumConnectionsImpl@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628960,"/size":498,"@id":"?UnbindSource@CDefLink@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92324,"/size":70,"@id":"?wCoIsOle1Class@@YAHAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794272,"/size":40,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252224,"/size":16,"@id":"FmtIdToPropStgName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828800,"/size":272,"@id":"IViewObject_Draw_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508256,"/size":192,"@id":"OleFlushClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157503,"/size":12,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149220,"/size":68,"@id":"_RTC_Terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160816,"/size":32,"@id":"__Interceptor_meth104"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162864,"/size":32,"@id":"__Interceptor_meth168"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168272,"/size":32,"@id":"__Interceptor_meth337"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159056,"/size":32,"@id":"__Interceptor_meth49"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5792,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
