@@ -25,31 +25,31 @@ unsafe extern "C" {
 
 /// Method | PDB Internal | ABI __cdecl | ?InternalRelease@?$ComPtr@UIServiceHostBrokerProvider@@@WRL@Microsoft@@IEAAKXZ
 pub unsafe fn Microsoft_WRL_ComPtr_struct_IServiceHostBrokerProvider_InternalRelease(this: *mut Microsoft_WRL_ComPtr_struct_IServiceHostBrokerProvider) -> u32 {
-    let address = crate::resolve(0x28684);
+    let address = crate::resolve(0x286e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_struct_IServiceHostBrokerProvider) -> u32 = ::core::mem::transmute(address);
     f(this)
 }
 
-/// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z
-pub unsafe fn CDdeObject_CProxyManagerImpl_QueryInterface(this: *mut CDdeObject_CProxyManagerImpl, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x680b0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0, p1)
-}
-
 /// Refcount | PDB Internal | ABI __cdecl | ?AddRef@CProxyManagerImpl@CDdeObject@@UEAAKXZ
 pub unsafe fn CDdeObject_CProxyManagerImpl_AddRef(this: *mut CDdeObject_CProxyManagerImpl) -> u32 {
-    let address = crate::resolve(0x69b80);
+    let address = crate::resolve(0x69890);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl) -> u32 = ::core::mem::transmute(address);
     f(this)
 }
 
+/// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z
+pub unsafe fn CDdeObject_CProxyManagerImpl_QueryInterface(this: *mut CDdeObject_CProxyManagerImpl, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x69c30);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0, p1)
+}
+
 /// Method | PDB Internal | ABI __cdecl | ?CreateServer@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@KPEAX@Z
 pub unsafe fn CDdeObject_CProxyManagerImpl_CreateServer(this: *mut CDdeObject_CProxyManagerImpl, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x69c20);
+    let address = crate::resolve(0x69cd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -57,7 +57,7 @@ pub unsafe fn CDdeObject_CProxyManagerImpl_CreateServer(this: *mut CDdeObject_CP
 
 /// Method | PDB Internal | ABI __cdecl | ?Disconnect@CProxyManagerImpl@CDdeObject@@UEAAXXZ
 pub unsafe fn CDdeObject_CProxyManagerImpl_Disconnect(this: *mut CDdeObject_CProxyManagerImpl) -> () {
-    let address = crate::resolve(0x69cc0);
+    let address = crate::resolve(0x69d70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl) -> () = ::core::mem::transmute(address);
     f(this)
@@ -65,7 +65,7 @@ pub unsafe fn CDdeObject_CProxyManagerImpl_Disconnect(this: *mut CDdeObject_CPro
 
 /// Method | PDB Internal | ABI __cdecl | ?EstablishIID@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CDdeObject_CProxyManagerImpl_EstablishIID(this: *mut CDdeObject_CProxyManagerImpl, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x69db0);
+    let address = crate::resolve(0x69e60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -73,7 +73,7 @@ pub unsafe fn CDdeObject_CProxyManagerImpl_EstablishIID(this: *mut CDdeObject_CP
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsConnected@CProxyManagerImpl@CDdeObject@@UEAAHXZ
 pub unsafe fn CDdeObject_CProxyManagerImpl_IsConnected(this: *mut CDdeObject_CProxyManagerImpl) -> i32 {
-    let address = crate::resolve(0x69ec0);
+    let address = crate::resolve(0x69f70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -81,7 +81,7 @@ pub unsafe fn CDdeObject_CProxyManagerImpl_IsConnected(this: *mut CDdeObject_CPr
 
 /// Method | PDB Internal | ABI __cdecl | ?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z
 pub unsafe fn CDdeObject_CProxyManagerImpl_LockConnection(this: *mut CDdeObject_CProxyManagerImpl, p0: i32, p1: i32) -> i32 {
-    let address = crate::resolve(0x6a160);
+    let address = crate::resolve(0x6a210);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -89,7 +89,7 @@ pub unsafe fn CDdeObject_CProxyManagerImpl_LockConnection(this: *mut CDdeObject_
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@CProxyManagerImpl@CDdeObject@@UEAAKXZ
 pub unsafe fn CDdeObject_CProxyManagerImpl_Release(this: *mut CDdeObject_CProxyManagerImpl) -> u32 {
-    let address = crate::resolve(0x6a1c0);
+    let address = crate::resolve(0x6b3b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CDdeObject_CProxyManagerImpl) -> u32 = ::core::mem::transmute(address);
     f(this)
