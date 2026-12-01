@@ -1,17 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42304,"/size":35,"@id":"<lambda_50fe48bf199844a7ed15a94e5b76e4d1>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141848,"/size":148,"@id":"??_EDefaultIBindStatusCallback@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85120,"/size":11,"@id":"?ComposeWith@CBaseMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94264,"/size":142,"@id":"?GetInterfaceFromWindowProp@@YAJPEAUHWND__@@AEBU_GUID@@HPEAPEAUIUnknown@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359968,"/size":49,"@id":"?InnerRelease@LEGACY_FRAME@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827152,"/size":99,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIOleVerb@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677252,"/size":218,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718096,"/size":129,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831008,"/size":349,"@id":"?TypeLibRegistrationReader_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762616,"/size":337,"@id":"?get_Mask@CPicture@@QEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598192,"/size":40,"@id":"OleCreateDefaultHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43392,"/size":48,"@id":"OleReleaseEnumVerbCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118936,"/size":76,"@id":"SkipMonikerStm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210224,"/size":32,"@id":"__Interceptor_meth654"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166075,"/size":18,"@id":"__imp_load_StgPropVariantChangeType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792459,"/size":30,"@id":"`CBindHost::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227280,"/size":12,"@id":"`dynamic atexit destructor for 'CDragDropBroker::s_registrationLock''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32428,"/size":84,"@id":"IsCreateFileMonikerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":224,"@id":"OleReleaseEnumVerbCache"}
