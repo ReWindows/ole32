@@ -1,1 +1,27 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21536,"/size":32,"@id":"OleInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358524,"/size":184,"@id":"??$Make@VCProcessExtensionTbl@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCProcessExtensionTbl@@@12@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387760,"/size":29,"@id":"??0?$AdHocCallFrame@UIOleInPlaceObject@@V<lambda_4ca0b07237b8f95da55952ce2c79cfa1>@@@@QEAA@AEAV<lambda_4ca0b07237b8f95da55952ce2c79cfa1>@@PEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83908,"/size":99,"@id":"??0?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAA@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102336,"/size":37,"@id":"??1?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390336,"/size":55,"@id":"??_E?$CAggregatable@V?$AdHocInterceptor@UIPersistPropertyBag@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIPersistPropertyBag@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374784,"/size":84,"@id":"??_EDISPATCH_CLIENT_FRAME@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887424,"/size":12,"@id":"??__Finstance@?1??Get@OleClipboardAggregateTelemetry@@CAAEAPEBU_tlgProvider_t@@XZ@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228628,"/size":120,"@id":"?GetInstance@ClipboardBrokerFactory@@SAJPEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367184,"/size":10,"@id":"?GetProtocolVersion@MarshallingChannel@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815696,"/size":12,"@id":"?HWND_UserUnmarshalExt@@YAPEAEPEAKPEAEPEAPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151656,"/size":79,"@id":"?IsVariant@OLEAUTOMATION_FUNCTIONS@@QEAAHAEBU_USER_MARSHAL_ROUTINE_QUADRUPLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96876,"/size":334,"@id":"?LockShared@XSLOCK@@QEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397168,"/size":24,"@id":"?Make@?$AdHocInterceptor@UIPersistPropertyBag@@@@SA?AV?$ComPtr@UIUnknown@@@WRL@Microsoft@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106420,"/size":215,"@id":"?Release@?$CALLFRAME_CACHE_ENTRY@UNdrTypeInfo@@@@QEAAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796112,"/size":69,"@id":"?Write@CPictioFileStream@@UEAAJPEBXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278008,"/size":122,"@id":"?Write@CStmBufWrite@@QEAAJPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570556,"/size":154,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_99540f1d7c5160d07270185966a2dced> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229808,"/size":16,"@id":"OleInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694392,"/size":486,"@id":"ReadDibAsBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314576,"/size":112,"@id":"WPP_SF_S"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869648,"/size":32,"@id":"__Interceptor_meth609"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872656,"/size":32,"@id":"__Interceptor_meth703"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881488,"/size":32,"@id":"__Interceptor_meth979"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299113,"/size":139,"@id":"__imp_load_CloseServiceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291920,"/size":18,"@id":"__imp_load_NdrGetSimpleTypeMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291820,"/size":20,"@id":"__imp_load_NdrOleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":89,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
