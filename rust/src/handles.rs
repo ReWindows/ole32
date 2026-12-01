@@ -1349,6 +1349,9 @@ pub struct OleDragDropTracing { _opaque: [u8; 0] }
 pub struct ProcessToken { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct RateLimiter { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ReferencedRegistryKey { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1655,6 +1658,9 @@ pub struct lambda_de72991bb9618b65cb2927d0cc7a4ae8 { _opaque: [u8; 0] }
 pub struct lambda_e174a29c410f404b3b2cf06c7a80a00b { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_e7c003906c94ad95c7291c713e78be75 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_f3ee3880bbfa881d18ec7e87344dd5a6 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1668,9 +1674,6 @@ pub struct lambda_fcb92e6a7323f565a84aeece59385ee4 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_ffa983ffbf68526ea3a3e363083aba95 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }
