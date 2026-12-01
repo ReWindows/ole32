@@ -1,18 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":396148,"/size":18,"@id":"??$MakeAdHocCallFrame@UIElementBehavior@@V<lambda_d914c7f54183b33a257332a7d99c0d41>@@@@YA?AV?$AdHocCallFrame@UIElementBehavior@@V<lambda_d914c7f54183b33a257332a7d99c0d41>@@@@$$QEAV<lambda_d914c7f54183b33a257332a7d99c0d41>@@PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116760,"/size":130,"@id":"?GetCopiedFormatEtcDataArraySize@@YAJPEAUFORMATETCDATAARRAY@@PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27320,"/size":147,"@id":"?GetMonikerType@@YAKPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123452,"/size":424,"@id":"?IsTokenBoolPresent@@YAJPEAXW4_TOKEN_INFORMATION_CLASS@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125772,"/size":301,"@id":"?OleCheckCallerForClipboardAccess@@YAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533968,"/size":9,"@id":"?OnClose@CAdviseSinkImpl@COleCache@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250368,"/size":104,"@id":"?QueryInterface@CRotMonikerEnum@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413312,"/size":135,"@id":"?QueryInterface@CallFrame@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543896,"/size":284,"@id":"?SetDataWDO@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@HAEAHPEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408544,"/size":68,"@id":"?ShutDown@?$AdHocInterceptorForwarders@UISearchProtocol@@UISearchProtocol2@@@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501488,"/size":182,"@id":"?Unadvise@CDAHolder@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780720,"/size":80,"@id":"?set_hPal@CPicture@@UEAAJ_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441104,"/size":808,"@id":"DdeBindToObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":16,"@id":"IDispatch_Invoke_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866592,"/size":32,"@id":"__Interceptor_meth736"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293974,"/size":18,"@id":"__imp_load_SafeArrayAllocDescriptorEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876160,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880448,"/size":12,"@id":"`dynamic atexit destructor for 'epatm''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":320,"@id":"DdeBindToObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8717,"/size":18,"@id":"__imp_load_OleRundownClipboardBroker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47168,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
