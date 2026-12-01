@@ -2,7 +2,7 @@
 {"/rva":519076,"/size":0,"/vaddr":6442970020,"@id":"??$MakeAndInitialize@VClipboardDataObjectTask@@V1@K@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@$$QEAK@Z"}
 {"/rva":802724,"/size":0,"/vaddr":6443253668,"@id":"??$MakeAndInitialize@VTypeLibRegistrationEnumerator@@UIEnumUnknown@@$$V@Details@WRL@Microsoft@@YAJPEAPEAUIEnumUnknown@@@Z"}
 {"/rva":986816,"/size":0,"/vaddr":6443437760,"@id":"??_7CEnumConnectionsImpl@@6B@"}
-{"/rva":1102192,"/size":0,"/vaddr":6443553136,"@id":"??_C@_0BC@OJMNEBCG@ucschar?$FL1?$FN?5?$CB?$DN?5?8?$DN?8@"}
+{"/rva":1102216,"/size":0,"/vaddr":6443553160,"@id":"??_C@_0BC@OJMNEBCG@ucschar?$FL1?$FN?5?$CB?$DN?5?8?$DN?8@"}
 {"/rva":428336,"/size":0,"/vaddr":6442879280,"@id":"?Advise@COleObjectImpl@CDdeObject@@UEAAJPEAUIAdviseSink@@PEAK@Z"}
 {"/rva":109688,"/size":0,"/vaddr":6442560632,"@id":"?CClipDataObject_GetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@W4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z"}
 {"/rva":493396,"/size":0,"/vaddr":6442944340,"@id":"?CreateEnumStatData@CEnumStatData@@SAPEAUIEnumSTATDATA@@PEAV?$CArray@VCCacheNode@@@@@Z"}
@@ -28,9 +28,9 @@
 {"/procedure_size":191,"/rva":29920,"/size":191,"/vaddr":6442480864,"@id":"CMarshalImplPStream::MarshalInterface"}
 {"/procedure_size":316,"/rva":538960,"/size":316,"/vaddr":6442989904,"@id":"CReadOnlyStorage::EnumElements"}
 {"/rva":151968,"/size":16,"/vaddr":6442602912,"@id":"CStdAsyncStubBuffer_Connect"}
-{"/rva":1166458,"/size":0,"/vaddr":6443617402,"@id":"CoQueryClientBlanket"}
+{"/rva":1166410,"/size":0,"/vaddr":6443617354,"@id":"CoQueryClientBlanket"}
 {"/rva":51088,"/size":0,"/vaddr":6442502032,"@id":"DllGetClassObject"}
-{"/rva":1174309,"/size":0,"/vaddr":6443625253,"@id":"HWND_UserUnmarshal"}
+{"/rva":1174261,"/size":0,"/vaddr":6443625205,"@id":"HWND_UserUnmarshal"}
 {"/rva":342480,"/size":112,"/vaddr":6442793424,"@id":"IClassFactory_RemoteCreateInstance_Thunk"}
 {"/rva":342704,"/size":64,"/vaddr":6442793648,"@id":"IDataObject_RemoteGetData_Thunk"}
 {"/rva":1055680,"/size":0,"/vaddr":6443506624,"@id":"IDocfileAsyncConnectionPoint_FormatStringOffsetTable"}

@@ -2,7 +2,7 @@
 {"/rva":75644,"/size":0,"/vaddr":6442526588,"@id":"??1CUnknown@@UEAA@XZ"}
 {"/rva":1059208,"/size":0,"/vaddr":6443510152,"@id":"??_C@_0BB@KACBDCLD@IOleInPlaceFrame@"}
 {"/rva":1016424,"/size":0,"/vaddr":6443467368,"@id":"??_C@_0CE@FEEJOIAD@com?2ole32?2ole232?2stdimpl?2olereg@"}
-{"/rva":1101344,"/size":0,"/vaddr":6443552288,"@id":"??_C@_0P@GAKABMOO@PropertySheetW@"}
+{"/rva":1101144,"/size":0,"/vaddr":6443552088,"@id":"??_C@_0P@GAKABMOO@PropertySheetW@"}
 {"/rva":1085288,"/size":0,"/vaddr":6443536232,"@id":"??_C@_1BI@PGCNAHLJ@?$AAO?$AAb?$AAj?$AAM?$AAa?$AAk?$AAe?$AAr?$AAO?$AAL?$AAE@"}
 {"/rva":1084240,"/size":0,"/vaddr":6443535184,"@id":"??_C@_1BM@LGMDCJGP@?$AAA?$AAd?$AAm?$AAi?$AAn?$AAi?$AAs?$AAt?$AAr?$AAa?$AAt?$AAo?$AAr@"}
 {"/rva":613204,"/size":0,"/vaddr":6443064148,"@id":"?BeginUpdates@CDefLink@@AEAAXXZ"}
@@ -25,7 +25,7 @@
 {"/procedure_size":27,"/rva":536224,"/size":27,"/vaddr":6442987168,"@id":"CReadOnlyStorage::DestroyElement"}
 {"/procedure_size":271,"/rva":72968,"/size":271,"/vaddr":6442523912,"@id":"GetClassInfoWithInprocOrLocalServer"}
 {"/procedure_size":437,"/rva":500992,"/size":437,"/vaddr":6442951936,"@id":"GetDataFromStorage"}
-{"/rva":1171086,"/size":0,"/vaddr":6443622030,"@id":"HBRUSH_UserSize"}
+{"/rva":1171038,"/size":0,"/vaddr":6443621982,"@id":"HBRUSH_UserSize"}
 {"/rva":342640,"/size":64,"/vaddr":6442793584,"@id":"IDataObject_RemoteGetDataHere_Thunk"}
 {"/rva":1087224,"/size":0,"/vaddr":6443538168,"@id":"IID_IMultiQI"}
 {"/rva":1065240,"/size":0,"/vaddr":6443516184,"@id":"IPropertySetStorage_FormatStringOffsetTable"}
@@ -54,6 +54,6 @@
 {"/rva":1066964,"/size":0,"/vaddr":6443517908,"@id":"__midl_frag753"}
 {"/rva":1067813,"/size":0,"/vaddr":6443518757,"@id":"__midl_frag89#1"}
 {"/procedure_size":80,"/rva":375053,"/size":80,"/vaddr":6442825997,"@id":"`CallFrame::Free'::`1'::filt$1"}
-{"/rva":1218368,"/size":0,"/vaddr":6443669312,"@id":"instance"}
+{"/rva":1218384,"/size":0,"/vaddr":6443669328,"@id":"instance"}
 {"/procedure_size":26,"/rva":420504,"/size":26,"/vaddr":6442871448,"@id":"wGlobalAddAtomA"}
 {"/rva":852064,"/size":0,"/vaddr":6443303008,"@id":"winrt_mega_ProxyFileInfo"}

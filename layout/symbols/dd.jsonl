@@ -28,20 +28,20 @@
 {"/rva":1086984,"/size":0,"/vaddr":6443537928,"@id":"CLSID_WordArt"}
 {"/procedure_size":678,"/rva":286480,"/size":678,"/vaddr":6442737424,"@id":"CObjrefMonikerFactory::ParseDisplayName"}
 {"/procedure_size":6,"/rva":75584,"/size":6,"/vaddr":6442526528,"@id":"CPictioFileStream::UnlockRegion"}
-{"/rva":1168178,"/size":0,"/vaddr":6443619122,"@id":"CoTaskMemRealloc"}
+{"/rva":1168130,"/size":0,"/vaddr":6443619074,"@id":"CoTaskMemRealloc"}
 {"/procedure_size":578,"/rva":441088,"/size":578,"/vaddr":6442892032,"@id":"DocDispatchIncomingCall"}
-{"/rva":1170804,"/size":0,"/vaddr":6443621748,"@id":"HBITMAP_UserUnmarshal#1"}
+{"/rva":1170756,"/size":0,"/vaddr":6443621700,"@id":"HBITMAP_UserUnmarshal#1"}
 {"/rva":823312,"/size":16,"/vaddr":6443274256,"@id":"IClassFactory_LockServer_Proxy"}
 {"/rva":937312,"/size":0,"/vaddr":6443388256,"@id":"IEnumConnectionPoints_ServerInfo"}
 {"/rva":949616,"/size":0,"/vaddr":6443400560,"@id":"IEnumSTATPROPSETSTG_ServerInfo"}
 {"/rva":1018336,"/size":0,"/vaddr":6443469280,"@id":"IID_ISupportErrorInfo"}
-{"/rva":1101160,"/size":0,"/vaddr":6443552104,"@id":"IID_ISyncAdvise"}
+{"/rva":1101128,"/size":0,"/vaddr":6443552072,"@id":"IID_ISyncAdvise"}
 {"/rva":932704,"/size":0,"/vaddr":6443383648,"@id":"IOleObject_ServerInfo"}
 {"/rva":936864,"/size":0,"/vaddr":6443387808,"@id":"IProcessInitControl_ServerInfo"}
 {"/procedure_size":43,"/rva":675632,"/size":43,"/vaddr":6443126576,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > > >::Attach"}
 {"/rva":252432,"/size":16,"/vaddr":6442703376,"@id":"StgIsStorageFileStub"}
 {"/rva":871264,"/size":0,"/vaddr":6443322208,"@id":"_IContinueProxyVtbl"}
-{"/rva":1150176,"/size":0,"/vaddr":6443601120,"@id":"_TI1?AVSafeIntException@@"}
+{"/rva":1150168,"/size":0,"/vaddr":6443601112,"@id":"_TI1?AVSafeIntException@@"}
 {"/rva":171168,"/size":32,"/vaddr":6442622112,"@id":"__Interceptor_meth408"}
 {"/rva":184576,"/size":32,"/vaddr":6442635520,"@id":"__Interceptor_meth827"}
 {"/rva":1282128,"/size":0,"/vaddr":6443733072,"@id":"__imp_BSTR_UserMarshal64"}

@@ -1,5 +1,5 @@
 {"/rva":144992,"/size":0,"/vaddr":6442595936,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":1102896,"/size":0,"/vaddr":6443553840,"@id":"??_C@_0BG@DAJDLMBL@OpenClassesRootKeyExW@"}
+{"/rva":1102912,"/size":0,"/vaddr":6443553856,"@id":"??_C@_0BG@DAJDLMBL@OpenClassesRootKeyExW@"}
 {"/rva":1088080,"/size":0,"/vaddr":6443539024,"@id":"??_C@_1BO@NMEHGCBD@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAl@"}
 {"/rva":1071992,"/size":0,"/vaddr":6443522936,"@id":"??_C@_1O@EKJBMENL@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe@"}
 {"/rva":674512,"/size":0,"/vaddr":6443125456,"@id":"??_E?$RuntimeClass@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
@@ -16,11 +16,11 @@
 {"/procedure_size":18,"/rva":407712,"/size":18,"/vaddr":6442858656,"@id":"CEnumFmt::Reset"}
 {"/procedure_size":79,"/rva":39116,"/size":79,"/vaddr":6442490060,"@id":"CEnumFormatEtcDataArray::CEnumFormatEtcDataArray"}
 {"/procedure_size":47,"/rva":122048,"/size":47,"/vaddr":6442572992,"@id":"CInterfaceFromWindowProp::Release"}
-{"/rva":1101096,"/size":0,"/vaddr":6443552040,"@id":"CLSID_WaveletFilter"}
+{"/rva":1101064,"/size":0,"/vaddr":6443552008,"@id":"CLSID_WaveletFilter"}
 {"/procedure_size":55,"/rva":102412,"/size":55,"/vaddr":6442553356,"@id":"COleCache::AspectsUpdated"}
 {"/procedure_size":8,"/rva":115968,"/size":8,"/vaddr":6442566912,"@id":"CRunningObjectTable::GetTimeOfLastChange"}
 {"/procedure_size":330,"/rva":593296,"/size":330,"/vaddr":6443044240,"@id":"CreateEnumFormatEtc10"}
-{"/rva":1169349,"/size":0,"/vaddr":6443620293,"@id":"CreateStreamOnHGlobal"}
+{"/rva":1169301,"/size":0,"/vaddr":6443620245,"@id":"CreateStreamOnHGlobal"}
 {"/procedure_size":8,"/rva":74544,"/size":8,"/vaddr":6442525488,"@id":"Interceptor::InnerAddRef"}
 {"/procedure_size":43,"/rva":805100,"/size":43,"/vaddr":6443256044,"@id":"Microsoft::WRL::ComPtr<ComClassIterator>::Attach"}
 {"/rva":151936,"/size":16,"/vaddr":6442602880,"@id":"ObjectStublessClient15"}
@@ -42,7 +42,7 @@
 {"/rva":1067605,"/size":0,"/vaddr":6443518549,"@id":"__midl_frag610"}
 {"/rva":1026532,"/size":0,"/vaddr":6443477476,"@id":"__midl_frag68#1"}
 {"/rva":1068454,"/size":0,"/vaddr":6443519398,"@id":"__midl_frag812"}
-{"/rva":1104536,"/size":0,"/vaddr":6443555480,"@id":"__real@3e800000"}
+{"/rva":1104492,"/size":0,"/vaddr":6443555436,"@id":"__real@3e800000"}
 {"/rva":996464,"/size":0,"/vaddr":6443447408,"@id":"__scrt_stdio_legacy_msvcrt_compatibility"}
 {"/procedure_size":29,"/rva":747058,"/size":29,"/vaddr":6443198002,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}
 {"/procedure_size":127,"/rva":252636,"/size":127,"/vaddr":6442703580,"@id":"wStringFromUUID"}

@@ -1,7 +1,7 @@
 {"/procedure_size":74,"/rva":774960,"/size":74,"/vaddr":6443225904,"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"}
 {"/rva":833880,"/size":0,"/vaddr":6443284824,"@id":"??_7CFileMoniker@@6BIMoniker@@@"}
 {"/rva":848728,"/size":0,"/vaddr":6443299672,"@id":"??_7DISPATCH_SERVER_FRAME@@6BICallFrame@@@"}
-{"/rva":1097796,"/size":0,"/vaddr":6443548740,"@id":"??_C@_06LHIFIHNM@Native@"}
+{"/rva":1097804,"/size":0,"/vaddr":6443548748,"@id":"??_C@_06LHIFIHNM@Native@"}
 {"/rva":1058664,"/size":0,"/vaddr":6443509608,"@id":"??_C@_0BC@MPOJPPJA@AsyncIRemUnknownN@"}
 {"/rva":1091560,"/size":0,"/vaddr":6443542504,"@id":"??_C@_1CA@FKLEOAGO@?$AAO?$AAl?$AAe?$AAG?$AAe?$AAt?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd@"}
 {"/rva":1093632,"/size":0,"/vaddr":6443544576,"@id":"??_C@_1EK@HHPGFNJG@?$AAG?$AAe?$AAt?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAd?$AAP?$AAL?$AAM?$AAC@"}
@@ -29,7 +29,7 @@
 {"/rva":369756,"/size":0,"/vaddr":6442820700,"@id":"?StubPostCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
 {"/rva":485328,"/size":0,"/vaddr":6442936272,"@id":"?Unfreeze@CCacheViewImpl@COleCache@@UEAAJK@Z"}
 {"/rva":693808,"/size":0,"/vaddr":6443144752,"@id":"?UpdateRehashThresholds@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEAAXXZ"}
-{"/rva":1218896,"/size":0,"/vaddr":6443669840,"@id":"?g_fnCreateAsyncBindCtx@@3P6AJKPEAUIBindStatusCallback@@PEAUIEnumFORMATETC@@PEAPEAUIBindCtx@@@ZEA"}
+{"/rva":1218904,"/size":0,"/vaddr":6443669848,"@id":"?g_fnCreateAsyncBindCtx@@3P6AJKPEAUIBindStatusCallback@@PEAUIEnumFORMATETC@@PEAPEAUIBindCtx@@@ZEA"}
 {"/procedure_size":32,"/rva":520832,"/size":32,"/vaddr":6442971776,"@id":"CClipDataObject::EnumDAdvise"}
 {"/procedure_size":171,"/rva":513564,"/size":171,"/vaddr":6442964508,"@id":"CDragDropBroker::EnsureCallerIsWindowOwner"}
 {"/procedure_size":169,"/rva":282792,"/size":169,"/vaddr":6442733736,"@id":"CFileMoniker::SetPathShellLink"}

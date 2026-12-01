@@ -4,9 +4,9 @@
 {"/rva":981256,"/size":0,"/vaddr":6443432200,"@id":"??_7CProxyManagerImpl@CDdeObject@@6B@"}
 {"/rva":988040,"/size":0,"/vaddr":6443438984,"@id":"??_7RegistryTypeLibRegistration@@6BITypeLibRegistration@@@"}
 {"/rva":1017440,"/size":0,"/vaddr":6443468384,"@id":"??_C@_0BE@BCJJFLPG@VARIANT_UserMarshal@"}
-{"/rva":1103080,"/size":0,"/vaddr":6443554024,"@id":"??_C@_0DE@CJAKDCPI@onecore?2shell?2lib?2calleridentit@"}
+{"/rva":1103032,"/size":0,"/vaddr":6443553976,"@id":"??_C@_0DE@CJAKDCPI@onecore?2shell?2lib?2calleridentit@"}
 {"/rva":1087624,"/size":0,"/vaddr":6443538568,"@id":"??_C@_1CK@IBHGFIBL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAx?$AAy@"}
-{"/rva":1096848,"/size":0,"/vaddr":6443547792,"@id":"??_C@_1FG@MEBHMGHH@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi?$AAl@"}
+{"/rva":1096752,"/size":0,"/vaddr":6443547696,"@id":"??_C@_1FG@MEBHMGHH@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi?$AAl@"}
 {"/rva":73952,"/size":0,"/vaddr":6442524896,"@id":"?AddRef@SSimpleWalker@@UEAAKXZ"}
 {"/rva":136076,"/size":0,"/vaddr":6442587020,"@id":"?AddToCache@MD_INTERFACE@@QEAAJPEAUMD_INTERFACE_CACHE@@@Z"}
 {"/rva":451524,"/size":0,"/vaddr":6442902468,"@id":"?AdviseData@CDefClient@@QEAAJPEAUHWND__@@GPEAXPEAH@Z"}
@@ -30,7 +30,7 @@
 {"/procedure_size":1414,"/rva":560936,"/size":1414,"/vaddr":6443011880,"@id":"CDragOperation::RuntimeClassInitialize"}
 {"/procedure_size":134,"/rva":703824,"/size":134,"/vaddr":6443154768,"@id":"CFont::FindConnectionPoint"}
 {"/procedure_size":511,"/rva":300528,"/size":511,"/vaddr":6442751472,"@id":"CLUAMoniker::GetDisplayName"}
-{"/rva":1167119,"/size":0,"/vaddr":6443618063,"@id":"CoRegisterSurrogate"}
+{"/rva":1167071,"/size":0,"/vaddr":6443618015,"@id":"CoRegisterSurrogate"}
 {"/procedure_size":253,"/rva":498888,"/size":253,"/vaddr":6442949832,"@id":"CreateClipDataObjectFromPersistedData"}
 {"/rva":825360,"/size":128,"/vaddr":6443276304,"@id":"IBindCtx_SetBindOptions_Proxy"}
 {"/rva":891424,"/size":0,"/vaddr":6443342368,"@id":"IDropTarget_ProxyInfo"}

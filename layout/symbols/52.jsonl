@@ -17,7 +17,7 @@
 {"/rva":649564,"/size":0,"/vaddr":6443100508,"@id":"?UtGetTempFileName@@YAJPEAG0@Z"}
 {"/rva":762704,"/size":0,"/vaddr":6443213648,"@id":"?WriteStorageProperties@@YAJPEAUIStorage@@AEBU_GUID@@GPEAG@Z"}
 {"/rva":17760,"/size":0,"/vaddr":6442468704,"@id":"?_IsRunning@CRunningObjectTable@@QEAAJPEAUIMoniker@@_N@Z"}
-{"/rva":1218904,"/size":0,"/vaddr":6443669848,"@id":"?g_fnRegisterBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@PEAPEAU2@K@ZEA"}
+{"/rva":1218912,"/size":0,"/vaddr":6443669856,"@id":"?g_fnRegisterBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@PEAPEAU2@K@ZEA"}
 {"/procedure_size":681,"/rva":65716,"/size":681,"/vaddr":6442516660,"@id":"CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::AgeOutEntries"}
 {"/rva":1086344,"/size":0,"/vaddr":6443537288,"@id":"CLSID_Charisma_30"}
 {"/rva":1087032,"/size":0,"/vaddr":6443537976,"@id":"CLSID_MSPowerPointSho"}
@@ -44,9 +44,9 @@
 {"/procedure_size":148,"/rva":551540,"/size":148,"/vaddr":6443002484,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::Concat"}
 {"/rva":921024,"/size":0,"/vaddr":6443371968,"@id":"_ISCMLocalActivatorStubVtbl"}
 {"/rva":1024496,"/size":0,"/vaddr":6443475440,"@id":"_RpcTransferSyntax#1"}
-{"/rva":1096160,"/size":0,"/vaddr":6443547104,"@id":"_TlgActivityPrivacyTag"}
-{"/rva":1219120,"/size":0,"/vaddr":6443670064,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxlnUlovzfgDCUhgwgbkvhUoryUlyquivUznwGEUhgwgbkvhOlyq@stdtypes"}
-{"/rva":1184216,"/size":0,"/vaddr":6443635160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":1096144,"/size":0,"/vaddr":6443547088,"@id":"_TlgActivityPrivacyTag"}
+{"/rva":1219128,"/size":0,"/vaddr":6443670072,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxlnUlovzfgDCUhgwgbkvhUoryUlyquivUznwGEUhgwgbkvhOlyq@stdtypes"}
+{"/rva":1184168,"/size":0,"/vaddr":6443635112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":163872,"/size":32,"/vaddr":6442614816,"@id":"__Interceptor_meth180"}
 {"/rva":166816,"/size":32,"/vaddr":6442617760,"@id":"__Interceptor_meth272"}
 {"/rva":188736,"/size":32,"/vaddr":6442639680,"@id":"__Interceptor_meth957"}

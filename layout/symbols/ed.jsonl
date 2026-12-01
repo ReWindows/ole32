@@ -5,10 +5,10 @@
 {"/rva":118408,"/size":0,"/vaddr":6442569352,"@id":"??1?$ComPtr@UIOleClassInfo@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":832056,"/size":0,"/vaddr":6443283000,"@id":"??_7CFontEventsCP@@6B@"}
 {"/rva":1017416,"/size":0,"/vaddr":6443468360,"@id":"??_C@_0BG@LHBHILIH@VARIANT_UserUnmarshal@"}
-{"/rva":1098008,"/size":0,"/vaddr":6443548952,"@id":"??_C@_0CA@LCGACFPC@com?2ole32?2comcat?2src?2comcat?4cpp@"}
+{"/rva":1097880,"/size":0,"/vaddr":6443548824,"@id":"??_C@_0CA@LCGACFPC@com?2ole32?2comcat?2src?2comcat?4cpp@"}
 {"/rva":1013848,"/size":0,"/vaddr":6443464792,"@id":"??_C@_1CO@PDLLBJLD@?$AAO?$AAl?$AAe?$AAD?$AAr?$AAo?$AAp?$AAT?$AAa?$AAr?$AAg?$AAe?$AAt?$AAI?$AAn@"}
-{"/rva":1095680,"/size":0,"/vaddr":6443546624,"@id":"??_C@_1EM@IPAFOBGG@?$AAD?$AAr?$AAo?$AAp?$AA?5?$AAT?$AAa?$AAr?$AAg?$AAe?$AAt?$AA?5?$AAi?$AAs?$AA?5@"}
-{"/rva":1021312,"/size":0,"/vaddr":6443472256,"@id":"??_C@_1O@CODHBPGA@?$AAB?$AAI?$AAT?$AAM?$AAA?$AAP@"}
+{"/rva":1095360,"/size":0,"/vaddr":6443546304,"@id":"??_C@_1EM@IPAFOBGG@?$AAD?$AAr?$AAo?$AAp?$AA?5?$AAT?$AAa?$AAr?$AAg?$AAe?$AAt?$AA?5?$AAi?$AAs?$AA?5@"}
+{"/rva":1021344,"/size":0,"/vaddr":6443472288,"@id":"??_C@_1O@CODHBPGA@?$AAB?$AAI?$AAT?$AAM?$AAA?$AAP@"}
 {"/rva":462232,"/size":0,"/vaddr":6442913176,"@id":"??_ECOAHolder@@EEAAPEAXI@Z"}
 {"/rva":194368,"/size":16,"/vaddr":6442645312,"@id":"?AddRef@CFont@@WCI@EAAKXZ"}
 {"/rva":191968,"/size":16,"/vaddr":6442642912,"@id":"?AddRef@Interceptor@@GCI@EAAKXZ"}
@@ -19,7 +19,7 @@
 {"/rva":115168,"/size":0,"/vaddr":6442566112,"@id":"?GetSizeMax@CFileMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
 {"/rva":304492,"/size":0,"/vaddr":6442755436,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIEnumGUID@@@Details@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":73968,"/size":0,"/vaddr":6442524912,"@id":"?IsRunning@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@1@Z"}
-{"/rva":1218464,"/size":0,"/vaddr":6443669408,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
+{"/rva":1218480,"/size":0,"/vaddr":6443669424,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/rva":1217920,"/size":0,"/vaddr":6443668864,"@id":"?wrapper@?1??Instance@OleClipboardTracing@@KAPEAV2@XZ@4V?$static_lazy@VOleClipboardTracing@@@details@wil@@A"}
 {"/procedure_size":241,"/rva":291828,"/size":241,"/vaddr":6442742772,"@id":"CAntiMoniker::Create"}
 {"/procedure_size":14,"/rva":429584,"/size":14,"/vaddr":6442880528,"@id":"CDdeObject::COleObjectImpl::IsUpToDate"}
@@ -30,7 +30,7 @@
 {"/procedure_size":83,"/rva":297824,"/size":83,"/vaddr":6442748768,"@id":"CObjrefMoniker::GetTimeOfLastChange"}
 {"/procedure_size":18,"/rva":407712,"/size":18,"/vaddr":6442858656,"@id":"CPackagerMoniker::Load"}
 {"/procedure_size":10,"/rva":256128,"/size":10,"/vaddr":6442707072,"@id":"CPointerMonikerCF_CreateInstance"}
-{"/rva":1160686,"/size":0,"/vaddr":6443611630,"@id":"CStdAsyncStubBuffer2_Disconnect"}
+{"/rva":1160638,"/size":0,"/vaddr":6443611582,"@id":"CStdAsyncStubBuffer2_Disconnect"}
 {"/rva":251776,"/size":16,"/vaddr":6442702720,"@id":"CoGetSystemWow64DirectoryW"}
 {"/procedure_size":66,"/rva":805664,"/size":66,"/vaddr":6443256608,"@id":"GetDefaultValueOfSubKey#1"}
 {"/rva":846440,"/size":0,"/vaddr":6443297384,"@id":"IEnumUnknown_ProxyInfo"}
@@ -40,7 +40,7 @@
 {"/procedure_size":596,"/rva":39616,"/size":596,"/vaddr":6442490560,"@id":"InsertEventEntryInLookUpTable"}
 {"/procedure_size":38,"/rva":11404,"/size":38,"/vaddr":6442462348,"@id":"Microsoft::WRL::ComPtr<Windows::ApplicationModel::Internal::DataTransfer::IClipboardBrokerProvider>::InternalRelease"}
 {"/procedure_size":60,"/rva":304200,"/size":60,"/vaddr":6442755144,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IUnknown>::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IUnknown>"}
-{"/rva":1180018,"/size":0,"/vaddr":6443630962,"@id":"ObjectStublessClient6#1"}
+{"/rva":1179970,"/size":0,"/vaddr":6443630914,"@id":"ObjectStublessClient6#1"}
 {"/procedure_size":122,"/rva":76172,"/size":122,"/vaddr":6442527116,"@id":"OleClipboardTracing::OleSetClipboardEtw"}
 {"/procedure_size":275,"/rva":96236,"/size":275,"/vaddr":6442547180,"@id":"StmToClipfmt"}
 {"/rva":119944,"/size":208,"/vaddr":6442570888,"@id":"TlgUnregisterAggregateProvider"}

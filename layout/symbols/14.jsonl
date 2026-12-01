@@ -2,7 +2,7 @@
 {"/rva":848384,"/size":0,"/vaddr":6443299328,"@id":"??_7CProcessPatternTbl@@6B@"}
 {"/rva":1088656,"/size":0,"/vaddr":6443539600,"@id":"??_C@_0BA@HEBEPDDD@StringFromGUID2@"}
 {"/rva":1088248,"/size":0,"/vaddr":6443539192,"@id":"??_C@_1BI@KDOCJHPE@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
-{"/rva":1093888,"/size":0,"/vaddr":6443544832,"@id":"??_C@_1EO@OIJGPNCD@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
+{"/rva":1094160,"/size":0,"/vaddr":6443545104,"@id":"??_C@_1EO@OIJGPNCD@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
 {"/rva":304320,"/size":0,"/vaddr":6442755264,"@id":"??_ECProcessPatternTbl@@UEAAPEAXI@Z"}
 {"/rva":361600,"/size":0,"/vaddr":6442812544,"@id":"??_GDISPATCH_CLIENT_FRAME@@EEAAPEAXI@Z"}
 {"/rva":131104,"/size":0,"/vaddr":6442582048,"@id":"??_GMD_INTERFACE@@AEAAPEAXI@Z"}
@@ -46,7 +46,7 @@
 {"/rva":828496,"/size":96,"/vaddr":6443279440,"@id":"IStorage_OpenStream_Proxy"}
 {"/rva":892256,"/size":0,"/vaddr":6443343200,"@id":"IUrlMon_Ndr64ProcTable"}
 {"/procedure_size":86,"/rva":650308,"/size":86,"/vaddr":6443101252,"@id":"UtReleaseStatData"}
-{"/rva":1183758,"/size":0,"/vaddr":6443634702,"@id":"WdtpInterfacePointer_UserSize64#1"}
+{"/rva":1183710,"/size":0,"/vaddr":6443634654,"@id":"WdtpInterfacePointer_UserSize64#1"}
 {"/procedure_size":6,"/rva":74880,"/size":6,"/vaddr":6442525824,"@id":"Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::View::GetTrustLevel"}
 {"/procedure_size":843,"/rva":312600,"/size":843,"/vaddr":6442763544,"@id":"WriteToRegDb"}
 {"/procedure_size":177,"/rva":672024,"/size":177,"/vaddr":6443122968,"@id":"XWinRT::FakeStl::swap<XWinRT::XHashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::KeyTraits,XWinRT::CElementTraits<IInspectable *> > >"}

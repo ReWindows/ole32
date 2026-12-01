@@ -32,7 +32,7 @@
 {"/procedure_size":101,"/rva":530568,"/size":101,"/vaddr":6442981512,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_d171dd235d7ccf127f18467165bcf888> >"}
 {"/procedure_size":120,"/rva":530784,"/size":120,"/vaddr":6442981728,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e5c40cffaeebcd7486ba9b9e983680d3> >"}
 {"/rva":305296,"/size":16,"/vaddr":6442756240,"@id":"CoFreeLibrary"}
-{"/rva":1163912,"/size":0,"/vaddr":6443614856,"@id":"CoGetClassVersion"}
+{"/rva":1163864,"/size":0,"/vaddr":6443614808,"@id":"CoGetClassVersion"}
 {"/rva":311712,"/size":28,"/vaddr":6442762656,"@id":"CoTreatAsClass"}
 {"/procedure_size":348,"/rva":476956,"/size":348,"/vaddr":6442927900,"@id":"CreateObjectDescriptor"}
 {"/rva":825184,"/size":176,"/vaddr":6443276128,"@id":"IBindCtx_GetBindOptions_Proxy"}
@@ -46,9 +46,9 @@
 {"/procedure_size":168,"/rva":799452,"/size":168,"/vaddr":6443250396,"@id":"Microsoft::WRL::Details::RuntimeClassBaseT<2>::AsIID<Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumUnknown,Microsoft::WRL::FtmBase> >"}
 {"/rva":151456,"/size":16,"/vaddr":6442602400,"@id":"ObjectStublessClient8"}
 {"/rva":567440,"/size":48,"/vaddr":6443018384,"@id":"OleCreateDragOperationInternal"}
-{"/rva":1096032,"/size":0,"/vaddr":6443546976,"@id":"_GUID_0000012c_0000_0000_c000_000000000046"}
+{"/rva":1096024,"/size":0,"/vaddr":6443546968,"@id":"_GUID_0000012c_0000_0000_c000_000000000046"}
 {"/rva":862432,"/size":0,"/vaddr":6443313376,"@id":"_IClipboardBrokerInternalStubVtbl"}
-{"/rva":1184816,"/size":0,"/vaddr":6443635760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":1184768,"/size":0,"/vaddr":6443635712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":158432,"/size":32,"/vaddr":6442609376,"@id":"__Interceptor_meth10"}
 {"/rva":167872,"/size":32,"/vaddr":6442618816,"@id":"__Interceptor_meth305"}
 {"/rva":170624,"/size":32,"/vaddr":6442621568,"@id":"__Interceptor_meth391"}

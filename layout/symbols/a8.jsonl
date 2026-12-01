@@ -1,5 +1,5 @@
 {"/rva":16208,"/size":0,"/vaddr":6442467152,"@id":"#ordinal800"}
-{"/rva":1095032,"/size":0,"/vaddr":6443545976,"@id":"??_C@_0BA@KPNPCMIM@DragDropSession@"}
+{"/rva":1094904,"/size":0,"/vaddr":6443545848,"@id":"??_C@_0BA@KPNPCMIM@DragDropSession@"}
 {"/rva":1091728,"/size":0,"/vaddr":6443542672,"@id":"??_C@_0BG@FEEBNKLP@OleIsCurrentClipboard@"}
 {"/rva":1058344,"/size":0,"/vaddr":6443509288,"@id":"??_C@_0BG@NEHBCIHM@IEnumConnectionPoints@"}
 {"/rva":1058184,"/size":0,"/vaddr":6443509128,"@id":"??_C@_0BM@GAGGJEID@IRestrictedErrorInfoContext@"}
@@ -22,14 +22,14 @@
 {"/rva":16960,"/size":0,"/vaddr":6442467904,"@id":"?Save@CItemMoniker@@UEAAJPEAUIStream@@H@Z"}
 {"/rva":609784,"/size":0,"/vaddr":6443060728,"@id":"?UtGetHEMFFromEMFStm@@YAJPEAUIStream@@PEAKPEAPEAUHENHMETAFILE__@@@Z"}
 {"/rva":566252,"/size":0,"/vaddr":6443017196,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
-{"/rva":1219068,"/size":0,"/vaddr":6443670012,"@id":"?gfCheckedMacPICTRegSetting@@3HA"}
-{"/rva":1216700,"/size":0,"/vaddr":6443667644,"@id":"?s_fInit@CFont@@2HA"}
+{"/rva":1219084,"/size":0,"/vaddr":6443670028,"@id":"?gfCheckedMacPICTRegSetting@@3HA"}
+{"/rva":1216688,"/size":0,"/vaddr":6443667632,"@id":"?s_fInit@CFont@@2HA"}
 {"/rva":1216300,"/size":0,"/vaddr":6443667244,"@id":"?uOleMessage@@3IA"}
 {"/procedure_size":97,"/rva":156600,"/size":97,"/vaddr":6442607544,"@id":"CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>"}
 {"/procedure_size":345,"/rva":263360,"/size":345,"/vaddr":6442714304,"@id":"CCompositeMoniker::BindToStorage"}
-{"/rva":1160320,"/size":0,"/vaddr":6443611264,"@id":"CLSIDFromOle1Class#1"}
+{"/rva":1160272,"/size":0,"/vaddr":6443611216,"@id":"CLSIDFromOle1Class#1"}
 {"/rva":333392,"/size":208,"/vaddr":6442784336,"@id":"HGLOBAL_UserMarshal64"}
-{"/rva":1173464,"/size":0,"/vaddr":6443624408,"@id":"HMONITOR_UserSize"}
+{"/rva":1173416,"/size":0,"/vaddr":6443624360,"@id":"HMONITOR_UserSize"}
 {"/rva":1087272,"/size":0,"/vaddr":6443538216,"@id":"IID_IMarshal2"}
 {"/procedure_size":52,"/rva":361840,"/size":52,"/vaddr":6442812784,"@id":"LEGACY_FRAME::`scalar deleting destructor'"}
 {"/rva":1092424,"/size":0,"/vaddr":6443543368,"@id":"OLE_DragDrop_Unregister_Start"}

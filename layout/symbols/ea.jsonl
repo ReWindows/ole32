@@ -20,8 +20,8 @@
 {"/procedure_size":190,"/rva":124560,"/size":190,"/vaddr":6442575504,"@id":"CDefObject::GetMoniker"}
 {"/procedure_size":294,"/rva":608192,"/size":294,"/vaddr":6443059136,"@id":"CEMfObject::Save"}
 {"/procedure_size":74,"/rva":741808,"/size":74,"/vaddr":6443192752,"@id":"CPictioFileStream::Release"}
-{"/rva":1162832,"/size":0,"/vaddr":6443613776,"@id":"CoDisableCallCancellation"}
-{"/rva":1167756,"/size":0,"/vaddr":6443618700,"@id":"CoSetCancelObject"}
+{"/rva":1162784,"/size":0,"/vaddr":6443613728,"@id":"CoDisableCallCancellation"}
+{"/rva":1167708,"/size":0,"/vaddr":6443618652,"@id":"CoSetCancelObject"}
 {"/procedure_size":510,"/rva":277424,"/size":510,"/vaddr":6442728368,"@id":"FileBindToObject"}
 {"/rva":864832,"/size":0,"/vaddr":6443315776,"@id":"IClipboardBrokerInternal_ServerInfo"}
 {"/rva":1065368,"/size":0,"/vaddr":6443516312,"@id":"IEnumSTATPROPSTG_FormatStringOffsetTable"}
@@ -34,7 +34,7 @@
 {"/procedure_size":16,"/rva":365504,"/size":16,"/vaddr":6442816448,"@id":"LEGACY_INTERCEPTOR::GetIID#1"}
 {"/procedure_size":38,"/rva":11404,"/size":38,"/vaddr":6442462348,"@id":"Microsoft::WRL::ComPtr<IOSTaskCompletion>::InternalRelease"}
 {"/procedure_size":88,"/rva":691088,"/size":88,"/vaddr":6443142032,"@id":"Microsoft::WRL::Details::WeakReferenceImpl::Resolve"}
-{"/rva":1177671,"/size":0,"/vaddr":6443628615,"@id":"NdrProxyForwardingFunction9"}
+{"/rva":1177623,"/size":0,"/vaddr":6443628567,"@id":"NdrProxyForwardingFunction9"}
 {"/procedure_size":74,"/rva":417496,"/size":74,"/vaddr":6442868440,"@id":"StringCopyWorkerA"}
 {"/rva":1015016,"/size":0,"/vaddr":6443465960,"@id":"_GUID_d1fb5a79_7706_11d1_adba_00c04fc2adc0"}
 {"/rva":1079242,"/size":0,"/vaddr":6443530186,"@id":"_TlgEvent#33"}

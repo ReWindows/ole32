@@ -43,7 +43,7 @@
 {"/procedure_size":99,"/rva":25548,"/size":99,"/vaddr":6442476492,"@id":"OAUTIL::OAUTIL"}
 {"/rva":1092328,"/size":0,"/vaddr":6443543272,"@id":"OLE_DragDrop_CreateDragOperationInternal_Start"}
 {"/rva":151536,"/size":16,"/vaddr":6442602480,"@id":"ObjectStublessClient10"}
-{"/rva":1179242,"/size":0,"/vaddr":6443630186,"@id":"ObjectStublessClient27"}
+{"/rva":1179194,"/size":0,"/vaddr":6443630138,"@id":"ObjectStublessClient27"}
 {"/rva":644576,"/size":144,"/vaddr":6443095520,"@id":"OleConvertIStorageToOLESTREAM"}
 {"/procedure_size":215,"/rva":550716,"/size":215,"/vaddr":6443001660,"@id":"OleDragDropTracing::CDragOperation_IsDropAllowed"}
 {"/procedure_size":53,"/rva":327620,"/size":53,"/vaddr":6442778564,"@id":"SetContextFlagsForAsyncCall"}
@@ -51,7 +51,7 @@
 {"/procedure_size":41,"/rva":30696,"/size":41,"/vaddr":6442481640,"@id":"XLOCK::FInit"}
 {"/rva":863440,"/size":0,"/vaddr":6443314384,"@id":"_IActivationFactoryStubVtbl"}
 {"/rva":1080173,"/size":0,"/vaddr":6443531117,"@id":"_TlgEvent#38"}
-{"/rva":1184476,"/size":0,"/vaddr":6443635420,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":1184428,"/size":0,"/vaddr":6443635372,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
 {"/rva":178048,"/size":32,"/vaddr":6442628992,"@id":"__Interceptor_meth623"}
 {"/rva":184000,"/size":32,"/vaddr":6442634944,"@id":"__Interceptor_meth809"}
 {"/rva":1282488,"/size":0,"/vaddr":6443733432,"@id":"__imp_StgCreatePropStg"}
@@ -71,8 +71,8 @@
 {"/rva":1068481,"/size":0,"/vaddr":6443519425,"@id":"__midl_frag842"}
 {"/rva":968632,"/size":0,"/vaddr":6443419576,"@id":"__midl_frag881"}
 {"/rva":1055880,"/size":0,"/vaddr":6443506824,"@id":"__midl_frag981"}
-{"/rva":1104540,"/size":0,"/vaddr":6443555484,"@id":"__real@3f400000"}
-{"/rva":1106968,"/size":0,"/vaddr":6443557912,"@id":"__rtc_taa"}
+{"/rva":1104496,"/size":0,"/vaddr":6443555440,"@id":"__real@3f400000"}
+{"/rva":1106920,"/size":0,"/vaddr":6443557864,"@id":"__rtc_taa"}
 {"/procedure_size":195,"/rva":87244,"/size":195,"/vaddr":6442538188,"@id":"wil::details::ReportFailure"}
 {"/procedure_size":89,"/rva":251136,"/size":89,"/vaddr":6442702080,"@id":"wil::details::WilDynamicLoadRaiseFailFastException"}
 {"/rva":995232,"/size":0,"/vaddr":6443446176,"@id":"api-ms-win-core-wow64-l1-1-1_NULL_THUNK_DATA"}

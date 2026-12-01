@@ -2,7 +2,7 @@
 {"/procedure_size":53,"/rva":533864,"/size":53,"/vaddr":6442984808,"@id":"<lambda_901244bbe6ff11f30bcc324ded8f1e54>::operator()"}
 {"/rva":978376,"/size":0,"/vaddr":6443429320,"@id":"??_7CPrivUnknown@CDefObject@@6B@"}
 {"/rva":1085960,"/size":0,"/vaddr":6443536904,"@id":"??_C@_0CH@OPHNODMB@onecore?2com?2combase?2class?2ole1g@"}
-{"/rva":1103440,"/size":0,"/vaddr":6443554384,"@id":"??_C@_0P@BGPEFIJM@LoadSystemProc@"}
+{"/rva":1103352,"/size":0,"/vaddr":6443554296,"@id":"??_C@_0P@BGPEFIJM@LoadSystemProc@"}
 {"/rva":1083344,"/size":0,"/vaddr":6443534288,"@id":"??_C@_15GANGMFKL@?$AA?$CF?$AAs@"}
 {"/rva":1083984,"/size":0,"/vaddr":6443534928,"@id":"??_C@_1CA@HOCCJBHB@?$AA?$CI?$AA?$CF?$AAS?$AA?$CJ?$AA?3?$AA?$CI?$AA?$CF?$AAS?$AA?$CJ?$AA?3?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5@"}
 {"/rva":1083928,"/size":0,"/vaddr":6443534872,"@id":"??_C@_1O@DMCNHCJH@?$AA?$CF?$AA?$CB?$AAI?$AAI?$AAD?$AA?$CB@"}
@@ -43,7 +43,7 @@
 {"/procedure_size":21,"/rva":143232,"/size":21,"/vaddr":6442594176,"@id":"LEGACY_INTERCEPTOR::AddRef"}
 {"/procedure_size":171,"/rva":671608,"/size":171,"/vaddr":6443122552,"@id":"Microsoft::WRL::Details::MakeAndInitialize<CEnumCategoriesOfCatalogClass,IEnumGUID,CEnumCategoriesOfCatalogClass &>"}
 {"/procedure_size":59,"/rva":395024,"/size":59,"/vaddr":6442845968,"@id":"OLEAUTOMATION_FUNCTIONS::IsSAFEARRAY"}
-{"/rva":1178546,"/size":0,"/vaddr":6443629490,"@id":"ObjectStublessClient19#1"}
+{"/rva":1178498,"/size":0,"/vaddr":6443629442,"@id":"ObjectStublessClient19#1"}
 {"/procedure_size":135,"/rva":648172,"/size":135,"/vaddr":6443099116,"@id":"StSave10ItemName"}
 {"/procedure_size":155,"/rva":339864,"/size":155,"/vaddr":6442790808,"@id":"WdtpRemotableHandle_UserSize"}
 {"/rva":854560,"/size":0,"/vaddr":6443305504,"@id":"_IAsyncInfoProxyVtbl"}
@@ -75,6 +75,6 @@
 {"/rva":73952,"/size":16,"/vaddr":6442524896,"@id":"_get_startup_argv_mode"}
 {"/rva":866656,"/size":0,"/vaddr":6443317600,"@id":"_mega_StubVtblList"}
 {"/procedure_size":86,"/rva":131260,"/size":86,"/vaddr":6442582204,"@id":"`vector destructor iterator'"}
-{"/rva":1220068,"/size":0,"/vaddr":6443671012,"@id":"staticcounter#1"}
+{"/rva":1220084,"/size":0,"/vaddr":6443671028,"@id":"staticcounter#1"}
 {"/procedure_size":262,"/rva":787264,"/size":262,"/vaddr":6443238208,"@id":"wil::details_abi::UsageIndexes::Record"}
 {"/procedure_size":51,"/rva":781456,"/size":51,"/vaddr":6443232400,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}

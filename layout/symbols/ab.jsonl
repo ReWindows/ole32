@@ -16,7 +16,7 @@
 {"/rva":413508,"/size":0,"/vaddr":6442864452,"@id":"?OnAck@CDdeObject@@QEAAHPEAVDDE_CHANNEL@@_J@Z"}
 {"/rva":194736,"/size":16,"/vaddr":6442645680,"@id":"?Release@CPicture@@W7EAAKXZ"}
 {"/rva":749232,"/size":0,"/vaddr":6443200176,"@id":"?SetSize@?$CArray@PEAVCPropertySection@@AEAPEAV1@@@QEAAJHH@Z"}
-{"/rva":1219064,"/size":0,"/vaddr":6443670008,"@id":"?gfLoggedMacPICTMsg@@3HA"}
+{"/rva":1219080,"/size":0,"/vaddr":6443670024,"@id":"?gfLoggedMacPICTMsg@@3HA"}
 {"/rva":422328,"/size":0,"/vaddr":6442873272,"@id":"?wTransferHandle@@YAJPEAPEAX0G@Z"}
 {"/rva":793592,"/size":0,"/vaddr":6443244536,"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"}
 {"/rva":1216028,"/size":0,"/vaddr":6443666972,"@id":"ApiSetExists_ext_ms_win_ntuser_window_l1_1_2"}
@@ -25,7 +25,7 @@
 {"/rva":340416,"/size":0,"/vaddr":6442791360,"@id":"CLIPFORMAT_UserFree#1"}
 {"/procedure_size":99,"/rva":605164,"/size":99,"/vaddr":6443056108,"@id":"CMfObject::ScalePictExt"}
 {"/procedure_size":54,"/rva":519516,"/size":54,"/vaddr":6442970460,"@id":"CPres::`scalar deleting destructor'"}
-{"/rva":1162363,"/size":0,"/vaddr":6443613307,"@id":"CoCreateInstance"}
+{"/rva":1162315,"/size":0,"/vaddr":6443613259,"@id":"CoCreateInstance"}
 {"/rva":257280,"/size":148,"/vaddr":6442708224,"@id":"CreatePointerMoniker"}
 {"/procedure_size":284,"/rva":634552,"/size":284,"/vaddr":6443085496,"@id":"GetPresentationObject"}
 {"/rva":340368,"/size":0,"/vaddr":6442791312,"@id":"HMENU_UserMarshal#1"}
@@ -35,7 +35,7 @@
 {"/procedure_size":59,"/rva":130224,"/size":59,"/vaddr":6442581168,"@id":"LEGACY_INTERCEPTOR::ReleaseRemoteInterceptor"}
 {"/rva":151712,"/size":16,"/vaddr":6442602656,"@id":"LPSAFEARRAY_UserSize64"}
 {"/procedure_size":81,"/rva":812384,"/size":81,"/vaddr":6443263328,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistration,Microsoft::WRL::FtmBase>::Release"}
-{"/rva":1176792,"/size":0,"/vaddr":6443627736,"@id":"NdrProxyForwardingFunction3#1"}
+{"/rva":1176744,"/size":0,"/vaddr":6443627688,"@id":"NdrProxyForwardingFunction3#1"}
 {"/rva":252192,"/size":16,"/vaddr":6442703136,"@id":"PropSysFreeStringStub"}
 {"/procedure_size":85,"/rva":97316,"/size":85,"/vaddr":6442548260,"@id":"StringCbLengthA"}
 {"/rva":1084016,"/size":0,"/vaddr":6443534960,"@id":"WPP_c0e4dd87b1523146a49921a43cd25160_Traceguids"}

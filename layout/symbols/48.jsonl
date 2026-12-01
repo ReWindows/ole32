@@ -27,7 +27,7 @@
 {"/procedure_size":101,"/rva":530460,"/size":101,"/vaddr":6442981404,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_c44edb339ff6223e663ad4cffd1e49bf> >"}
 {"/procedure_size":30,"/rva":545808,"/size":30,"/vaddr":6442996752,"@id":"ClipboardDataObjectTask::RunToTimeLimit"}
 {"/procedure_size":93,"/rva":446280,"/size":93,"/vaddr":6442897224,"@id":"DuplicateAtom"}
-{"/rva":1170475,"/size":0,"/vaddr":6443621419,"@id":"HACCEL_UserUnmarshal64"}
+{"/rva":1170427,"/size":0,"/vaddr":6443621371,"@id":"HACCEL_UserUnmarshal64"}
 {"/procedure_size":3,"/rva":73872,"/size":3,"/vaddr":6442524816,"@id":"HWND_UserFree64Ext"}
 {"/procedure_size":185,"/rva":764960,"/size":185,"/vaddr":6443215904,"@id":"HexStringToDword#1"}
 {"/rva":341424,"/size":64,"/vaddr":6442792368,"@id":"IEnumSTATPROPSTG_RemoteNext_Thunk"}
@@ -38,7 +38,7 @@
 {"/procedure_size":6,"/rva":73952,"/size":6,"/vaddr":6442524896,"@id":"SSimpleWalker::Release"}
 {"/procedure_size":88,"/rva":107824,"/size":88,"/vaddr":6442558768,"@id":"StringVPrintfWorkerW#1"}
 {"/rva":1092176,"/size":0,"/vaddr":6443543120,"@id":"WNF_EDP_PROCESS_TLS_INDEX"}
-{"/rva":1096048,"/size":0,"/vaddr":6443546992,"@id":"_GUID_0000012b_0000_0000_c000_000000000046"}
+{"/rva":1096008,"/size":0,"/vaddr":6443546952,"@id":"_GUID_0000012b_0000_0000_c000_000000000046"}
 {"/rva":863328,"/size":0,"/vaddr":6443314272,"@id":"_IAsyncInfoStubVtbl"}
 {"/rva":872288,"/size":0,"/vaddr":6443323232,"@id":"_IParseDisplayNameProxyVtbl"}
 {"/rva":1080928,"/size":0,"/vaddr":6443531872,"@id":"_TlgEvent#46"}

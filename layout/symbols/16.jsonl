@@ -1,13 +1,13 @@
 {"/rva":801920,"/size":0,"/vaddr":6443252864,"@id":"??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEBU_GUID@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEBU_GUID@@@Z"}
 {"/rva":981920,"/size":0,"/vaddr":6443432864,"@id":"??_7CAdviseSinkImpl@CDefClient@@6B@"}
 {"/rva":1084816,"/size":0,"/vaddr":6443535760,"@id":"??_C@_1BA@HJAKOBHD@?$AAN?$AAo?$AAt?$AAe?$AA?9?$AAI?$AAt@"}
-{"/rva":1100816,"/size":0,"/vaddr":6443551760,"@id":"??_C@_1BG@IEEFDCPG@?$AAS?$AAt?$AAd?$AAP?$AAi?$AAc?$AAt?$AAu?$AAr?$AAe@"}
+{"/rva":1100728,"/size":0,"/vaddr":6443551672,"@id":"??_C@_1BG@IEEFDCPG@?$AAS?$AAt?$AAd?$AAP?$AAi?$AAc?$AAt?$AAu?$AAr?$AAe@"}
 {"/rva":440160,"/size":0,"/vaddr":6442891104,"@id":"?Create@CDefClient@@SAJPEAVCDDEServer@@PEAUIUnknown@@PEAGHHHPEAPEAUHWND__@@@Z"}
 {"/rva":14288,"/size":0,"/vaddr":6442465232,"@id":"?Create@CItemMoniker@@SAPEAV1@PEBG0@Z"}
 {"/rva":446280,"/size":0,"/vaddr":6442897224,"@id":"?DuplicateAtom@@YAGG@Z"}
 {"/rva":279288,"/size":0,"/vaddr":6442730232,"@id":"?IsPathSeparator@@YAHG@Z"}
 {"/rva":624240,"/size":0,"/vaddr":6443075184,"@id":"?SetContainedObject@CDefLink@@UEAAJH@Z"}
-{"/rva":1219208,"/size":0,"/vaddr":6443670152,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
+{"/rva":1219216,"/size":0,"/vaddr":6443670160,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/procedure_size":38,"/rva":493492,"/size":38,"/vaddr":6442944436,"@id":"CArray<CFormatEtc>::GetItem"}
 {"/procedure_size":108,"/rva":690768,"/size":108,"/vaddr":6443141712,"@id":"CEnumCategoriesOfCatalogClass::Reset"}
 {"/procedure_size":154,"/rva":702272,"/size":154,"/vaddr":6443153216,"@id":"CFontEventsCP::Advise"}
@@ -24,7 +24,7 @@
 {"/procedure_size":18,"/rva":347600,"/size":18,"/vaddr":6442798544,"@id":"MarshallingChannel::AddRef"}
 {"/procedure_size":38,"/rva":11404,"/size":38,"/vaddr":6442462348,"@id":"Microsoft::WRL::ComPtr<IStorage>::InternalRelease"}
 {"/rva":852968,"/size":0,"/vaddr":6443303912,"@id":"NDR64_UserMarshalRoutines"}
-{"/rva":1176595,"/size":0,"/vaddr":6443627539,"@id":"NdrProxyForwardingFunction28"}
+{"/rva":1176547,"/size":0,"/vaddr":6443627491,"@id":"NdrProxyForwardingFunction28"}
 {"/rva":475664,"/size":144,"/vaddr":6442926608,"@id":"OleCreateLinkToFile"}
 {"/rva":19152,"/size":16,"/vaddr":6442470096,"@id":"StgCreateDocfileOnILockBytesStub"}
 {"/rva":989808,"/size":0,"/vaddr":6443440752,"@id":"Table"}

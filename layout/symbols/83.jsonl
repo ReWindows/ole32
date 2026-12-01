@@ -1,8 +1,8 @@
 {"/rva":252772,"/size":0,"/vaddr":6442703716,"@id":"??$ComTraceMessageT@PEBGPEAG@@YAXPEBD0HW4TraceLevel@@PEBG2PEAG@Z"}
 {"/rva":27568,"/size":0,"/vaddr":6442478512,"@id":"??3@YAXPEAX@Z"}
 {"/rva":1016962,"/size":0,"/vaddr":6443467906,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":1097328,"/size":0,"/vaddr":6443548272,"@id":"??_C@_1CG@LNEPHJMK@?$AAC?$AAF?$AA_?$AAD?$AAS?$AAP?$AAM?$AAE?$AAT?$AAA?$AAF?$AAI?$AAL?$AAE?$AAP@"}
-{"/rva":1095264,"/size":0,"/vaddr":6443546208,"@id":"??_C@_1EG@KKPFBDLE@?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAA?$AAr?$AAg?$AAs?$AA?4?$AAt?$AAa?$AAr?$AAg@"}
+{"/rva":1097160,"/size":0,"/vaddr":6443548104,"@id":"??_C@_1CG@LNEPHJMK@?$AAC?$AAF?$AA_?$AAD?$AAS?$AAP?$AAM?$AAE?$AAT?$AAA?$AAF?$AAI?$AAL?$AAE?$AAP@"}
+{"/rva":1095440,"/size":0,"/vaddr":6443546384,"@id":"??_C@_1EG@KKPFBDLE@?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAA?$AAr?$AAg?$AAs?$AA?4?$AAt?$AAa?$AAr?$AAg@"}
 {"/rva":1087856,"/size":0,"/vaddr":6443538800,"@id":"??_C@_1FM@LMOMHEC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":759916,"/size":0,"/vaddr":6443210860,"@id":"??_GCBindHost@@UEAAPEAXI@Z"}
 {"/rva":73952,"/size":0,"/vaddr":6442524896,"@id":"?AddRef@CCacheStream@@UEAAKXZ"}
@@ -30,9 +30,9 @@
 {"/procedure_size":391,"/rva":417908,"/size":391,"/vaddr":6442868852,"@id":"CDdeObject::UnAdviseOn"}
 {"/procedure_size":271,"/rva":619392,"/size":271,"/vaddr":6443070336,"@id":"CDefLink::GetExtent"}
 {"/procedure_size":407,"/rva":112784,"/size":407,"/vaddr":6442563728,"@id":"CFileMoniker::GetTimeOfLastChange"}
-{"/rva":1159889,"/size":0,"/vaddr":6443610833,"@id":"CLIPFORMAT_UserFree"}
+{"/rva":1159841,"/size":0,"/vaddr":6443610785,"@id":"CLIPFORMAT_UserFree"}
 {"/procedure_size":145,"/rva":445560,"/size":145,"/vaddr":6442896504,"@id":"CLSIDFromAtom"}
-{"/rva":1168120,"/size":0,"/vaddr":6443619064,"@id":"CoTaskMemFree"}
+{"/rva":1168072,"/size":0,"/vaddr":6443619016,"@id":"CoTaskMemFree"}
 {"/rva":1026560,"/size":0,"/vaddr":6443477504,"@id":"IRunAsClipboard_FormatStringOffsetTable"}
 {"/rva":343632,"/size":80,"/vaddr":6442794576,"@id":"IStorage_RemoteEnumElements_Thunk"}
 {"/rva":931008,"/size":0,"/vaddr":6443381952,"@id":"IViewObject_StubThunkTable"}

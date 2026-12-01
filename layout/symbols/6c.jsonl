@@ -4,7 +4,7 @@
 {"/rva":1014656,"/size":0,"/vaddr":6443465600,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":1020192,"/size":0,"/vaddr":6443471136,"@id":"??_C@_1EI@DBNKCABH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
 {"/rva":1014896,"/size":0,"/vaddr":6443465840,"@id":"??_C@_1GG@HENFDGCJ@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx@"}
-{"/rva":1100272,"/size":0,"/vaddr":6443551216,"@id":"??_C@_1HO@IAJEHKHD@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt@"}
+{"/rva":1099792,"/size":0,"/vaddr":6443550736,"@id":"??_C@_1HO@IAJEHKHD@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt@"}
 {"/rva":361840,"/size":0,"/vaddr":6442812784,"@id":"??_ELEGACY_FRAME@@MEAAPEAXI@Z"}
 {"/rva":95880,"/size":0,"/vaddr":6442546824,"@id":"?ANSIStmToStr@@YAJAEAVCStmBufRead@@PEAPEADPEAK@Z"}
 {"/rva":550716,"/size":0,"/vaddr":6443001660,"@id":"?CDragOperation_IsDropAllowed@OleDragDropTracing@@SAX_NPEBG@Z"}
@@ -25,7 +25,7 @@
 {"/procedure_size":299,"/rva":93800,"/size":299,"/vaddr":6442544744,"@id":"CDefObject::CDefObject"}
 {"/procedure_size":763,"/rva":557316,"/size":763,"/vaddr":6443008260,"@id":"CDragOperation::HandleMessages"}
 {"/procedure_size":94,"/rva":709424,"/size":94,"/vaddr":6443160368,"@id":"CFontEventsCP::QueryInterface"}
-{"/rva":1173961,"/size":0,"/vaddr":6443624905,"@id":"HPALETTE_UserUnmarshal"}
+{"/rva":1173913,"/size":0,"/vaddr":6443624857,"@id":"HPALETTE_UserUnmarshal"}
 {"/rva":1018512,"/size":0,"/vaddr":6443469456,"@id":"IID_IFont"}
 {"/rva":1013560,"/size":0,"/vaddr":6443464504,"@id":"IID_IOleObject"}
 {"/rva":916024,"/size":0,"/vaddr":6443366968,"@id":"ILanguageExceptionErrorInfo_ProxyInfo"}
@@ -39,9 +39,9 @@
 {"/rva":508352,"/size":1064,"/vaddr":6442959296,"@id":"OleGetClipboardWithEnterpriseInfo"}
 {"/procedure_size":153,"/rva":355720,"/size":153,"/vaddr":6442806664,"@id":"TestRegistryValue"}
 {"/procedure_size":190,"/rva":677952,"/size":190,"/vaddr":6443128896,"@id":"Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::First"}
-{"/rva":1099736,"/size":0,"/vaddr":6443550680,"@id":"_GUID_00000037_0000_0000_c000_000000000046"}
+{"/rva":1099704,"/size":0,"/vaddr":6443550648,"@id":"_GUID_00000037_0000_0000_c000_000000000046"}
 {"/rva":1082278,"/size":0,"/vaddr":6443533222,"@id":"_Tlgg_hClassActivationProviderProv_Meta"}
-{"/rva":1184756,"/size":0,"/vaddr":6443635700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":1184708,"/size":0,"/vaddr":6443635652,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/rva":162240,"/size":32,"/vaddr":6442613184,"@id":"__Interceptor_meth129"}
 {"/rva":163360,"/size":32,"/vaddr":6442614304,"@id":"__Interceptor_meth164"}
 {"/rva":164672,"/size":32,"/vaddr":6442615616,"@id":"__Interceptor_meth205"}
@@ -56,7 +56,7 @@
 {"/rva":1070212,"/size":0,"/vaddr":6443521156,"@id":"__midl_frag456#1"}
 {"/rva":1067008,"/size":0,"/vaddr":6443517952,"@id":"__midl_frag736"}
 {"/rva":1218704,"/size":0,"/vaddr":6443669648,"@id":"g_pfnResultLoggingCallback"}
-{"/rva":1218464,"/size":0,"/vaddr":6443669408,"@id":"s_failureId"}
+{"/rva":1218480,"/size":0,"/vaddr":6443669424,"@id":"s_failureId"}
 {"/procedure_size":153,"/rva":782356,"/size":153,"/vaddr":6443233300,"@id":"wil::details::FeatureStateManager::EnsureSubscribedToStateChangesUnderLock"}
 {"/procedure_size":159,"/rva":566304,"/size":159,"/vaddr":6443017248,"@id":"wil::details::static_lazy<DragDropLogging>::get"}
 {"/rva":994200,"/size":0,"/vaddr":6443445144,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

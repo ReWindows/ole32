@@ -2,7 +2,7 @@
 {"/rva":986688,"/size":0,"/vaddr":6443437632,"@id":"??_7CGdiCustodian@@6B@"}
 {"/rva":847808,"/size":0,"/vaddr":6443298752,"@id":"??_7type_info@@6B@"}
 {"/rva":1058808,"/size":0,"/vaddr":6443509752,"@id":"??_C@_0BG@DCCFBELN@ILocalSystemActivator@"}
-{"/rva":1022016,"/size":0,"/vaddr":6443472960,"@id":"??_C@_0DC@IJDPBKFL@CarefullyQueryNewInterfaceConte@"}
+{"/rva":1021968,"/size":0,"/vaddr":6443472912,"@id":"??_C@_0DC@IJDPBKFL@CarefullyQueryNewInterfaceConte@"}
 {"/rva":1058504,"/size":0,"/vaddr":6443509448,"@id":"??_C@_0O@IFFECENB@IPrivDragDrop@"}
 {"/rva":1090168,"/size":0,"/vaddr":6443541112,"@id":"??_C@_0P@DMEDMBEM@?$FLStdShowItem?$CI?$CC@"}
 {"/rva":1017768,"/size":0,"/vaddr":6443468712,"@id":"??_C@_1BK@MGMFAEKH@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
@@ -31,8 +31,8 @@
 {"/procedure_size":362,"/rva":402056,"/size":362,"/vaddr":6442853000,"@id":"CRotMonikerEnum::LoadResultFromScm"}
 {"/procedure_size":18,"/rva":31120,"/size":18,"/vaddr":6442482064,"@id":"CTrackingFileMoniker::Release"}
 {"/procedure_size":102,"/rva":531268,"/size":102,"/vaddr":6442982212,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_fde06876c4167ce29bb1eca24a889b37> >"}
-{"/rva":1164335,"/size":0,"/vaddr":6443615279,"@id":"CoGetInstanceFromFile"}
-{"/rva":1169420,"/size":0,"/vaddr":6443620364,"@id":"DcomChannelSetHResult"}
+{"/rva":1164287,"/size":0,"/vaddr":6443615231,"@id":"CoGetInstanceFromFile"}
+{"/rva":1169372,"/size":0,"/vaddr":6443620316,"@id":"DcomChannelSetHResult"}
 {"/rva":342896,"/size":0,"/vaddr":6442793840,"@id":"IFillLockBytes_RemoteFillAppend_Thunk"}
 {"/rva":1053352,"/size":0,"/vaddr":6443504296,"@id":"IID_ISurrogate"}
 {"/rva":883520,"/size":0,"/vaddr":6443334464,"@id":"IOleInPlaceObject_SyntaxInfo"}
@@ -64,4 +64,4 @@
 {"/rva":1219056,"/size":0,"/vaddr":6443670000,"@id":"hMsgHook"}
 {"/procedure_size":600,"/rva":247428,"/size":600,"/vaddr":6442698372,"@id":"wil::details_abi::SemaphoreValue::CreateFromValueInternal"}
 {"/procedure_size":41,"/rva":792856,"/size":41,"/vaddr":6443243800,"@id":"wil::details_abi::heap_buffer::ensure"}
-{"/rva":1151368,"/size":0,"/vaddr":6443602312,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1151320,"/size":0,"/vaddr":6443602264,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLN"}

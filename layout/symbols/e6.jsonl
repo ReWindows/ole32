@@ -3,7 +3,7 @@
 {"/rva":1058928,"/size":0,"/vaddr":6443509872,"@id":"??_C@_0BB@KEDGMPDK@IOleCacheControl@"}
 {"/rva":1059184,"/size":0,"/vaddr":6443510128,"@id":"??_C@_0BI@PBOAFJOO@IOleInPlaceActiveObject@"}
 {"/rva":1087792,"/size":0,"/vaddr":6443538736,"@id":"??_C@_1BM@DLGHCHBP@?$AAG?$AAe?$AAt?$AAI?$AAD?$AAs?$AAO?$AAf?$AAN?$AAa?$AAm?$AAe?$AAs@"}
-{"/rva":1103336,"/size":0,"/vaddr":6443554280,"@id":"??_C@_1M@PBCAJEEF@?$AAF?$AAL?$AAA?$AAG?$AAS@"}
+{"/rva":1103256,"/size":0,"/vaddr":6443554200,"@id":"??_C@_1M@PBCAJEEF@?$AAF?$AAL?$AAA?$AAG?$AAS@"}
 {"/rva":759916,"/size":0,"/vaddr":6443210860,"@id":"??_ECBindHost@@UEAAPEAXI@Z"}
 {"/rva":295952,"/size":0,"/vaddr":6442746896,"@id":"??_ECObjrefMoniker@@UEAAPEAXI@Z"}
 {"/rva":753840,"/size":0,"/vaddr":6443204784,"@id":"?Clone@CEnumConnectionsImpl@@UEAAJPEAPEAUIEnumConnections@@@Z"}
@@ -47,7 +47,7 @@
 {"/rva":252288,"/size":0,"/vaddr":6442703232,"@id":"StgCreatePropSetStg"}
 {"/procedure_size":5,"/rva":679552,"/size":5,"/vaddr":6443130496,"@id":"Windows::Foundation::Collections::IIterator_impl<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *,1>::GetMany"}
 {"/procedure_size":6,"/rva":74880,"/size":6,"/vaddr":6442525824,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::GetTrustLevel"}
-{"/rva":1106988,"/size":0,"/vaddr":6443557932,"@id":"_Init_thread_epoch"}
+{"/rva":1106940,"/size":0,"/vaddr":6443557884,"@id":"_Init_thread_epoch"}
 {"/rva":1075689,"/size":0,"/vaddr":6443526633,"@id":"_TlgEvent#6"}
 {"/rva":166368,"/size":32,"/vaddr":6442617312,"@id":"__Interceptor_meth258"}
 {"/rva":178720,"/size":32,"/vaddr":6442629664,"@id":"__Interceptor_meth644"}

@@ -13,7 +13,7 @@
 {"/rva":68408,"/size":0,"/vaddr":6442519352,"@id":"?SetAt@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@QEAAHAEBVMAP_KEY_GUID@@AEBQEAUINTERFACE_HELPER_CLSID@@@Z"}
 {"/rva":727068,"/size":0,"/vaddr":6443178012,"@id":"?_PictLoadDIBitmap@@YAJPEAVCPicture@@PEAUIStream@@J@Z"}
 {"/rva":68524,"/size":0,"/vaddr":6442519468,"@id":"?newAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXAEBVMAP_KEY_GUID@@AEBQEAUINTERFACE_HELPER_CLSID@@PEAPEAVAssoc@1@@Z"}
-{"/rva":1096520,"/size":0,"/vaddr":6443547464,"@id":"?szClsidRoot@@3QBGB"}
+{"/rva":1096480,"/size":0,"/vaddr":6443547424,"@id":"?szClsidRoot@@3QBGB"}
 {"/rva":1216016,"/size":0,"/vaddr":6443666960,"@id":"ApiSetExists_ext_ms_win_sxs_oleautomation_l1_1_0"}
 {"/procedure_size":53,"/rva":437180,"/size":53,"/vaddr":6442888124,"@id":"CDefClient::SetClientSite"}
 {"/procedure_size":247,"/rva":579792,"/size":247,"/vaddr":6443030736,"@id":"CDefObject::InitFromData"}
@@ -23,8 +23,8 @@
 {"/procedure_size":63,"/rva":731392,"/size":63,"/vaddr":6443182336,"@id":"CPicture::get_CurDC"}
 {"/rva":152304,"/size":12,"/vaddr":6442603248,"@id":"CStdStubBuffer2_Connect"}
 {"/procedure_size":55,"/rva":647688,"/size":55,"/vaddr":6443098632,"@id":"CStmBufWrite::Init"}
-{"/rva":1165738,"/size":0,"/vaddr":6443616682,"@id":"CoInvalidateRemoteMachineBindings"}
-{"/rva":1168595,"/size":0,"/vaddr":6443619539,"@id":"CoVrfGetThreadState"}
+{"/rva":1165690,"/size":0,"/vaddr":6443616634,"@id":"CoInvalidateRemoteMachineBindings"}
+{"/rva":1168547,"/size":0,"/vaddr":6443619491,"@id":"CoVrfGetThreadState"}
 {"/rva":318416,"/size":224,"/vaddr":6442769360,"@id":"HENHMETAFILE_UserSize64"}
 {"/procedure_size":34,"/rva":155420,"/size":34,"/vaddr":6442606364,"@id":"Microsoft::WRL::Details::SafeUnknownDecrementReference"}
 {"/rva":919120,"/size":0,"/vaddr":6443370064,"@id":"_IConnectionPointStubVtbl"}

@@ -19,7 +19,7 @@
 {"/rva":191776,"/size":16,"/vaddr":6442642720,"@id":"?Release@CLUAMoniker@@WCI@EAAKXZ"}
 {"/rva":582096,"/size":0,"/vaddr":6443033040,"@id":"?SetColorScheme@CDefObject@@UEAAJPEAUtagLOGPALETTE@@@Z"}
 {"/rva":583104,"/size":0,"/vaddr":6443034048,"@id":"?Unadvise@CDefObject@@UEAAJK@Z"}
-{"/rva":1219016,"/size":0,"/vaddr":6443669960,"@id":"?s_cfPreferredDropEffect@CBrokeredClipDataObject@@0GA"}
+{"/rva":1219032,"/size":0,"/vaddr":6443669976,"@id":"?s_cfPreferredDropEffect@CBrokeredClipDataObject@@0GA"}
 {"/procedure_size":403,"/rva":664864,"/size":403,"/vaddr":6443115808,"@id":"CComCat::IsCatalogClassOfCategories"}
 {"/procedure_size":130,"/rva":123616,"/size":130,"/vaddr":6442574560,"@id":"CDAHolder::`scalar deleting destructor'"}
 {"/procedure_size":199,"/rva":458532,"/size":199,"/vaddr":6442909476,"@id":"CDefClient::SendDevInfo"}
@@ -31,10 +31,10 @@
 {"/procedure_size":47,"/rva":480224,"/size":47,"/vaddr":6442931168,"@id":"COleCache::CCacheUnkImpl::AddRef"}
 {"/procedure_size":484,"/rva":736620,"/size":484,"/vaddr":6443187564,"@id":"COlePropertySheet::GetPageIDs"}
 {"/procedure_size":505,"/rva":750052,"/size":505,"/vaddr":6443200996,"@id":"CProperty::WriteToStream"}
-{"/rva":1160584,"/size":0,"/vaddr":6443611528,"@id":"CStdAsyncStubBuffer2_Connect"}
+{"/rva":1160536,"/size":0,"/vaddr":6443611480,"@id":"CStdAsyncStubBuffer2_Connect"}
 {"/procedure_size":110,"/rva":529532,"/size":110,"/vaddr":6442980476,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_828ba3180f084769e3a35cd5c8d78af3> >"}
 {"/procedure_size":353,"/rva":371040,"/size":353,"/vaddr":6442821984,"@id":"DISPATCH_FRAME::WalkFrame"}
-{"/rva":1170376,"/size":0,"/vaddr":6443621320,"@id":"HACCEL_UserSize64"}
+{"/rva":1170328,"/size":0,"/vaddr":6443621272,"@id":"HACCEL_UserSize64"}
 {"/rva":342960,"/size":80,"/vaddr":6442793904,"@id":"ILockBytes_RemoteWriteAt_Thunk"}
 {"/rva":1052496,"/size":0,"/vaddr":6443503440,"@id":"IOleInPlaceObject_FormatStringOffsetTable"}
 {"/rva":883680,"/size":0,"/vaddr":6443334624,"@id":"IOleInPlaceObject_Ndr64ProcTable"}

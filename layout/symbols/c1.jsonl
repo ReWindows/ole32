@@ -24,7 +24,7 @@
 {"/rva":73968,"/size":0,"/vaddr":6442524912,"@id":"?Send@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
 {"/rva":417300,"/size":0,"/vaddr":6442868244,"@id":"?StringCbCatA@@YAJPEAD_KPEBD@Z"}
 {"/rva":1216484,"/size":0,"/vaddr":6443667428,"@id":"?aStdCreate@@3GA"}
-{"/rva":1219192,"/size":0,"/vaddr":6443670136,"@id":"?g_wil_details_apiRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
+{"/rva":1219200,"/size":0,"/vaddr":6443670144,"@id":"?g_wil_details_apiRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
 {"/rva":713456,"/size":0,"/vaddr":6443164400,"@id":"?get_Bold@CFont@@UEAAJPEAH@Z"}
 {"/rva":968352,"/size":0,"/vaddr":6443419296,"@id":"AsyncIAdviseSink_Ndr64ProcTable"}
 {"/procedure_size":237,"/rva":480476,"/size":237,"/vaddr":6442931420,"@id":"CArray<CCacheNode>::DeleteItem"}
@@ -38,7 +38,7 @@
 {"/procedure_size":181,"/rva":55072,"/size":181,"/vaddr":6442506016,"@id":"CRunningObjectTable::IsInScm"}
 {"/procedure_size":68,"/rva":461120,"/size":68,"/vaddr":6442912064,"@id":"CSafeRefCount::`scalar deleting destructor'"}
 {"/procedure_size":90,"/rva":348536,"/size":90,"/vaddr":6442799480,"@id":"DISABLED_FEATURES::GetDisableDispatchForOle32"}
-{"/rva":1169976,"/size":0,"/vaddr":6443620920,"@id":"GetHGlobalFromStream"}
+{"/rva":1169928,"/size":0,"/vaddr":6443620872,"@id":"GetHGlobalFromStream"}
 {"/rva":1026944,"/size":0,"/vaddr":6443477888,"@id":"IID_IDragDropBroker"}
 {"/procedure_size":38,"/rva":11404,"/size":38,"/vaddr":6442462348,"@id":"Microsoft::WRL::ComPtr<IInspectable>::InternalRelease"}
 {"/procedure_size":268,"/rva":802448,"/size":268,"/vaddr":6443253392,"@id":"Microsoft::WRL::Details::MakeAndInitialize<RegistryVerbIterator,IOleVerbIterator,unsigned short const * &>"}

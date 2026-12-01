@@ -29,21 +29,21 @@
 {"/procedure_size":86,"/rva":125040,"/size":86,"/vaddr":6442575984,"@id":"COleCache::QueryInterface"}
 {"/procedure_size":141,"/rva":99672,"/size":141,"/vaddr":6442550616,"@id":"ClipfmtToStm"}
 {"/rva":251792,"/size":96,"/vaddr":6442702736,"@id":"DeletePatternAndExtensionTables"}
-{"/rva":1169703,"/size":0,"/vaddr":6443620647,"@id":"EnableHookObject"}
-{"/rva":1170423,"/size":0,"/vaddr":6443621367,"@id":"HACCEL_UserUnmarshal"}
+{"/rva":1169655,"/size":0,"/vaddr":6443620599,"@id":"EnableHookObject"}
+{"/rva":1170375,"/size":0,"/vaddr":6443621319,"@id":"HACCEL_UserUnmarshal"}
 {"/procedure_size":213,"/rva":717444,"/size":213,"/vaddr":6443168388,"@id":"HrCopyTo"}
 {"/rva":905128,"/size":0,"/vaddr":6443356072,"@id":"ILanguageExceptionTransform_ProxyInfo"}
 {"/rva":912208,"/size":0,"/vaddr":6443363152,"@id":"IPipeByte_Ndr64ProcTable"}
 {"/rva":901400,"/size":0,"/vaddr":6443352344,"@id":"IRemUnknownN_ProxyInfo"}
 {"/procedure_size":286,"/rva":802156,"/size":286,"/vaddr":6443253100,"@id":"Microsoft::WRL::Details::MakeAndInitialize<RegistryVerb,IOleVerb,unsigned short (&)[256],HKEY__ *,RegistryVerbIterator *>"}
-{"/rva":1179762,"/size":0,"/vaddr":6443630706,"@id":"ObjectStublessClient32"}
+{"/rva":1179714,"/size":0,"/vaddr":6443630658,"@id":"ObjectStublessClient32"}
 {"/procedure_size":201,"/rva":505380,"/size":201,"/vaddr":6442956324,"@id":"OleClipboardTracing::OleFlushClipboardEtw"}
 {"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"StgOpenStorage"}
 {"/procedure_size":329,"/rva":656984,"/size":329,"/vaddr":6443107928,"@id":"UtGetSizeAndExtentsFromPlaceableMFStm"}
 {"/procedure_size":52,"/rva":509592,"/size":52,"/vaddr":6442960536,"@id":"Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::CopyLocal<IDataObject>"}
 {"/rva":868504,"/size":0,"/vaddr":6443319448,"@id":"_ITimeAndNoticeControlProxyVtbl"}
-{"/rva":1184696,"/size":0,"/vaddr":6443635640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
-{"/rva":1185076,"/size":0,"/vaddr":6443636020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventlog-legacy-l1-1-0"}
+{"/rva":1184648,"/size":0,"/vaddr":6443635592,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":1185028,"/size":0,"/vaddr":6443635972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventlog-legacy-l1-1-0"}
 {"/rva":170976,"/size":32,"/vaddr":6442621920,"@id":"__Interceptor_meth402"}
 {"/rva":171488,"/size":32,"/vaddr":6442622432,"@id":"__Interceptor_meth418"}
 {"/rva":172160,"/size":32,"/vaddr":6442623104,"@id":"__Interceptor_meth439"}

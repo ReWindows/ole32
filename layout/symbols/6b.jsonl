@@ -30,9 +30,9 @@
 {"/procedure_size":84,"/rva":408080,"/size":84,"/vaddr":6442859024,"@id":"CPackagerMoniker::Release"}
 {"/procedure_size":6,"/rva":73968,"/size":6,"/vaddr":6442524912,"@id":"CStreamDummy::Stat"}
 {"/procedure_size":188,"/rva":812740,"/size":188,"/vaddr":6443263684,"@id":"ComClassIterator::RuntimeClassInitialize"}
-{"/rva":1170906,"/size":0,"/vaddr":6443621850,"@id":"HBRUSH_UserFree"}
+{"/rva":1170858,"/size":0,"/vaddr":6443621802,"@id":"HBRUSH_UserFree"}
 {"/rva":321184,"/size":192,"/vaddr":6442772128,"@id":"HMETAFILE_UserSize"}
-{"/rva":1173510,"/size":0,"/vaddr":6443624454,"@id":"HMONITOR_UserSize64"}
+{"/rva":1173462,"/size":0,"/vaddr":6443624406,"@id":"HMONITOR_UserSize64"}
 {"/rva":974864,"/size":0,"/vaddr":6443425808,"@id":"IAisCOMInfo___RpcClientInterface"}
 {"/rva":846584,"/size":0,"/vaddr":6443297528,"@id":"IEnumMoniker_ProxyInfo"}
 {"/rva":949840,"/size":0,"/vaddr":6443400784,"@id":"IEnumSTATPROPSETSTG_StubThunkTable"}
@@ -45,12 +45,12 @@
 {"/procedure_size":189,"/rva":115532,"/size":189,"/vaddr":6442566476,"@id":"OleRegGetString"}
 {"/procedure_size":58,"/rva":69240,"/size":58,"/vaddr":6442520184,"@id":"StringCchCopyW"}
 {"/rva":146064,"/size":80,"/vaddr":6442597008,"@id":"_DllMainCRTStartup"}
-{"/rva":1094768,"/size":0,"/vaddr":6443545712,"@id":"_GUID_0000000d_0000_0000_c000_000000000046"}
+{"/rva":1094752,"/size":0,"/vaddr":6443545696,"@id":"_GUID_0000000d_0000_0000_c000_000000000046"}
 {"/rva":1084200,"/size":0,"/vaddr":6443535144,"@id":"_GUID_000214f9_0000_0000_c000_000000000046"}
 {"/rva":868896,"/size":0,"/vaddr":6443319840,"@id":"_IEnumConnectionsProxyVtbl"}
 {"/rva":922592,"/size":0,"/vaddr":6443373536,"@id":"_IRunnableObjectStubVtbl"}
 {"/rva":1059752,"/size":0,"/vaddr":6443510696,"@id":"_RpcTransferSyntax#3"}
-{"/rva":1184336,"/size":0,"/vaddr":6443635280,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1184288,"/size":0,"/vaddr":6443635232,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":164864,"/size":32,"/vaddr":6442615808,"@id":"__Interceptor_meth211"}
 {"/rva":175008,"/size":32,"/vaddr":6442625952,"@id":"__Interceptor_meth528"}
 {"/rva":182688,"/size":32,"/vaddr":6442633632,"@id":"__Interceptor_meth768"}
@@ -78,7 +78,7 @@
 {"/rva":158139,"/size":12,"/vaddr":6442609083,"@id":"_local_unwind"}
 {"/procedure_size":27,"/rva":748342,"/size":27,"/vaddr":6443199286,"@id":"`CProperty::Set'::`1'::catch$0"}
 {"/procedure_size":80,"/rva":145216,"/size":80,"/vaddr":6442596160,"@id":"dllmain_crt_dispatch"}
-{"/rva":1219216,"/size":0,"/vaddr":6443670160,"@id":"machineStoreProbe"}
+{"/rva":1219224,"/size":0,"/vaddr":6443670168,"@id":"machineStoreProbe"}
 {"/procedure_size":5,"/rva":148040,"/size":5,"/vaddr":6442598984,"@id":"operator delete[]"}
 {"/procedure_size":562,"/rva":448756,"/size":562,"/vaddr":6442899700,"@id":"wCreateStgAroundNative"}
 {"/procedure_size":41,"/rva":251584,"/size":41,"/vaddr":6442702528,"@id":"wil_details_GetNtDllModuleHandle"}

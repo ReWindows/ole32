@@ -25,12 +25,12 @@
 {"/procedure_size":16,"/rva":75488,"/size":16,"/vaddr":6442526432,"@id":"CPicture::AddRef"}
 {"/procedure_size":167,"/rva":744060,"/size":167,"/vaddr":6443195004,"@id":"CProperty::Get"}
 {"/procedure_size":80,"/rva":120204,"/size":80,"/vaddr":6442571148,"@id":"CancelTimerCallbacksAndDeleteTimer"}
-{"/rva":1163397,"/size":0,"/vaddr":6443614341,"@id":"CoGetActivationState"}
+{"/rva":1163349,"/size":0,"/vaddr":6443614293,"@id":"CoGetActivationState"}
 {"/procedure_size":95,"/rva":67696,"/size":95,"/vaddr":6442518640,"@id":"EnumMap<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::next"}
 {"/procedure_size":53,"/rva":29744,"/size":53,"/vaddr":6442480688,"@id":"GetInternalSourceMarshalingContextAttribute"}
 {"/procedure_size":40,"/rva":826340,"/size":40,"/vaddr":6443277284,"@id":"IDataObject_SetData_Stub$filt$0"}
-{"/rva":1178720,"/size":0,"/vaddr":6443629664,"@id":"ObjectStublessClient21#1"}
-{"/rva":1182066,"/size":0,"/vaddr":6443633010,"@id":"RoGetAgileReference"}
+{"/rva":1178672,"/size":0,"/vaddr":6443629616,"@id":"ObjectStublessClient21#1"}
+{"/rva":1182018,"/size":0,"/vaddr":6443632962,"@id":"RoGetAgileReference"}
 {"/procedure_size":114,"/rva":430624,"/size":114,"/vaddr":6442881568,"@id":"StringCbPrintfA"}
 {"/rva":923712,"/size":0,"/vaddr":6443374656,"@id":"_IOleInPlaceSiteStubVtbl"}
 {"/rva":874944,"/size":0,"/vaddr":6443325888,"@id":"_IThumbnailExtractorProxyVtbl"}
@@ -50,7 +50,7 @@
 {"/rva":1067664,"/size":0,"/vaddr":6443518608,"@id":"__midl_frag627"}
 {"/rva":1064512,"/size":0,"/vaddr":6443515456,"@id":"__midl_frag63#1"}
 {"/rva":1214384,"/size":0,"/vaddr":6443665328,"@id":"__proc_attached"}
-{"/rva":1106952,"/size":0,"/vaddr":6443557896,"@id":"__rtc_iaa"}
+{"/rva":1106904,"/size":0,"/vaddr":6443557848,"@id":"__rtc_iaa"}
 {"/rva":152760,"/size":0,"/vaddr":6442603704,"@id":"__tailMerge_coml2_dll"}
 {"/rva":1214172,"/size":0,"/vaddr":6443665116,"@id":"iTopic"}
 {"/procedure_size":363,"/rva":794088,"/size":363,"/vaddr":6443245032,"@id":"wil_details_RecordUsageInPropertyCache"}

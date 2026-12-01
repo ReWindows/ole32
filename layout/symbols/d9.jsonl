@@ -14,7 +14,7 @@
 {"/rva":656088,"/size":0,"/vaddr":6443107032,"@id":"?UtGetHMFFromMFStm@@YAJPEAUIStream@@KHPEAPEAX@Z"}
 {"/rva":1216476,"/size":0,"/vaddr":6443667420,"@id":"?aOLE@@3GA"}
 {"/rva":1217552,"/size":0,"/vaddr":6443668496,"@id":"?g_extTbl@@3V?$ComPtr@VCProcessExtensionTbl@@@WRL@Microsoft@@A"}
-{"/rva":1218020,"/size":0,"/vaddr":6443668964,"@id":"?s_cFontObjs@CFont@@2HA"}
+{"/rva":1218024,"/size":0,"/vaddr":6443668968,"@id":"?s_cFontObjs@CFont@@2HA"}
 {"/rva":938784,"/size":0,"/vaddr":6443389728,"@id":"AsyncIPipeLong_ServerInfo"}
 {"/procedure_size":91,"/rva":531376,"/size":91,"/vaddr":6442982320,"@id":"CBrokeredClipDataObject::CBrokeredClipDataObject"}
 {"/procedure_size":124,"/rva":596976,"/size":124,"/vaddr":6443047920,"@id":"CEnumVerb::Clone"}
@@ -29,7 +29,7 @@
 {"/rva":936928,"/size":0,"/vaddr":6443387872,"@id":"IPrivDragDrop_ServerInfo"}
 {"/procedure_size":332,"/rva":135540,"/size":332,"/vaddr":6442586484,"@id":"Interceptor::SetMetaData"}
 {"/procedure_size":78,"/rva":509904,"/size":78,"/vaddr":6442960848,"@id":"MTAThreadPoolWorker<<lambda_b173016f23f9eac2b75c43dfe46ff2dd> >"}
-{"/rva":1176199,"/size":0,"/vaddr":6443627143,"@id":"NdrProxyForwardingFunction24"}
+{"/rva":1176151,"/size":0,"/vaddr":6443627095,"@id":"NdrProxyForwardingFunction24"}
 {"/procedure_size":89,"/rva":26112,"/size":89,"/vaddr":6442477056,"@id":"ProcessToken::~ProcessToken"}
 {"/procedure_size":5,"/rva":762688,"/size":5,"/vaddr":6443213632,"@id":"STGMEDIUM_UserUnmarshalExt"}
 {"/procedure_size":171,"/rva":417576,"/size":171,"/vaddr":6442868520,"@id":"TLSGetDdeClientWindow"}
@@ -56,4 +56,4 @@
 {"/rva":150402,"/size":0,"/vaddr":6442601346,"@id":"_crt_atexit"}
 {"/procedure_size":27,"/rva":757991,"/size":27,"/vaddr":6443208935,"@id":"`CBmpLoader::CrackCoreHeader'::`1'::catch$0"}
 {"/procedure_size":191,"/rva":787724,"/size":191,"/vaddr":6443238668,"@id":"wil::details::FeatureStateManager::RecordFeatureUsage"}
-{"/rva":1151384,"/size":0,"/vaddr":6443602328,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1151336,"/size":0,"/vaddr":6443602280,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

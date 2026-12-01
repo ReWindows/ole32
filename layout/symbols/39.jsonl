@@ -26,11 +26,11 @@
 {"/procedure_size":247,"/rva":121408,"/size":247,"/vaddr":6442572352,"@id":"CDefObject::GetData"}
 {"/procedure_size":402,"/rva":583280,"/size":402,"/vaddr":6443034224,"@id":"CDefObject::Update"}
 {"/procedure_size":62,"/rva":569424,"/size":62,"/vaddr":6443020368,"@id":"CDragDataObject::DUnadvise"}
-{"/rva":1159939,"/size":0,"/vaddr":6443610883,"@id":"CLIPFORMAT_UserFree64"}
+{"/rva":1159891,"/size":0,"/vaddr":6443610835,"@id":"CLIPFORMAT_UserFree64"}
 {"/procedure_size":145,"/rva":17760,"/size":145,"/vaddr":6442468704,"@id":"CRunningObjectTable::_IsRunning"}
 {"/procedure_size":749,"/rva":376256,"/size":749,"/vaddr":6442827200,"@id":"CallFrame::GetMarshalSizeMax"}
-{"/rva":1164581,"/size":0,"/vaddr":6443615525,"@id":"CoGetInterfaceAndReleaseStream"}
-{"/rva":1168002,"/size":0,"/vaddr":6443618946,"@id":"CoSwitchCallContext"}
+{"/rva":1164533,"/size":0,"/vaddr":6443615477,"@id":"CoGetInterfaceAndReleaseStream"}
+{"/rva":1167954,"/size":0,"/vaddr":6443618898,"@id":"CoSwitchCallContext"}
 {"/rva":355888,"/size":64,"/vaddr":6442806832,"@id":"ComPs_NdrDllRegisterProxy"}
 {"/procedure_size":84,"/rva":775136,"/size":84,"/vaddr":6443226080,"@id":"ComTrace::LogTokenInfo<void * &>"}
 {"/rva":855008,"/size":0,"/vaddr":6443305952,"@id":"IClipboardTaskCompletion_SyntaxInfo"}
@@ -38,8 +38,8 @@
 {"/rva":896384,"/size":0,"/vaddr":6443347328,"@id":"ILocalSystemActivator_ProxyInfo"}
 {"/procedure_size":9,"/rva":304492,"/size":9,"/vaddr":6442755436,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComClassIterator>::InternalAddRef"}
 {"/procedure_size":82,"/rva":511520,"/size":82,"/vaddr":6442962464,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,ITypeLibRegistration,Microsoft::WRL::FtmBase>::`scalar deleting destructor'"}
-{"/rva":1178894,"/size":0,"/vaddr":6443629838,"@id":"ObjectStublessClient23#1"}
-{"/rva":1180188,"/size":0,"/vaddr":6443631132,"@id":"ObjectStublessClient8#1"}
+{"/rva":1178846,"/size":0,"/vaddr":6443629790,"@id":"ObjectStublessClient23#1"}
+{"/rva":1180140,"/size":0,"/vaddr":6443631084,"@id":"ObjectStublessClient8#1"}
 {"/procedure_size":188,"/rva":21528,"/size":188,"/vaddr":6442472472,"@id":"OleCheckCallerForClipboardAccess"}
 {"/procedure_size":434,"/rva":477312,"/size":434,"/vaddr":6442928256,"@id":"SetBitOleStg"}
 {"/procedure_size":303,"/rva":398356,"/size":303,"/vaddr":6442849300,"@id":"SetKeyAndValue"}

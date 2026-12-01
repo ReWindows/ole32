@@ -19,8 +19,8 @@
 {"/procedure_size":9,"/rva":74992,"/size":9,"/vaddr":6442525936,"@id":"CEnumSTATDATA::AddRef"}
 {"/procedure_size":21,"/rva":406896,"/size":21,"/vaddr":6442857840,"@id":"CPackagerMoniker::CommonPrefixWith"}
 {"/procedure_size":135,"/rva":46128,"/size":135,"/vaddr":6442497072,"@id":"CSessionMoniker::ComposeWith"}
-{"/rva":1167280,"/size":0,"/vaddr":6443618224,"@id":"CoReleaseServerProcess"}
-{"/rva":1171388,"/size":0,"/vaddr":6443622332,"@id":"HDC_UserMarshal64"}
+{"/rva":1167232,"/size":0,"/vaddr":6443618176,"@id":"CoReleaseServerProcess"}
+{"/rva":1171340,"/size":0,"/vaddr":6443622284,"@id":"HDC_UserMarshal64"}
 {"/rva":911168,"/size":0,"/vaddr":6443362112,"@id":"IHandleHolder_Ndr64ProcTable"}
 {"/rva":1053568,"/size":0,"/vaddr":6443504512,"@id":"IOleCacheControl_FormatStringOffsetTable"}
 {"/rva":343440,"/size":64,"/vaddr":6442794384,"@id":"IRunnableObject_RemoteIsRunning_Thunk"}
@@ -44,7 +44,7 @@
 {"/rva":1064680,"/size":0,"/vaddr":6443515624,"@id":"__midl_frag25#2"}
 {"/rva":945760,"/size":0,"/vaddr":6443396704,"@id":"__midl_frag60"}
 {"/rva":954312,"/size":0,"/vaddr":6443405256,"@id":"__midl_frag754"}
-{"/rva":1219296,"/size":0,"/vaddr":6443670240,"@id":"buf"}
-{"/rva":1102320,"/size":0,"/vaddr":6443553264,"@id":"sc_DecodeValues"}
+{"/rva":1219312,"/size":0,"/vaddr":6443670256,"@id":"buf"}
+{"/rva":1102272,"/size":0,"/vaddr":6443553216,"@id":"sc_DecodeValues"}
 {"/procedure_size":51,"/rva":252928,"/size":51,"/vaddr":6442703872,"@id":"wil::TraceLoggingProvider::NotifyFailure"}
 {"/procedure_size":32,"/rva":248288,"/size":32,"/vaddr":6442699232,"@id":"wil::details_abi::SemaphoreValue::Destroy"}

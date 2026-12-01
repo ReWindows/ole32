@@ -24,10 +24,10 @@
 {"/procedure_size":15,"/rva":402848,"/size":15,"/vaddr":6442853792,"@id":"CRunningObjectTable::OnDisconnect"}
 {"/procedure_size":34,"/rva":698448,"/size":34,"/vaddr":6443149392,"@id":"CSCMergedEnum<IEnumGUID,_GUID>::Release"}
 {"/procedure_size":68,"/rva":542176,"/size":68,"/vaddr":6442993120,"@id":"ClipboardDataObjectTask::MTATaskCleanupWorker"}
-{"/rva":1164773,"/size":0,"/vaddr":6443615717,"@id":"CoGetModuleType"}
+{"/rva":1164725,"/size":0,"/vaddr":6443615669,"@id":"CoGetModuleType"}
 {"/rva":403728,"/size":100,"/vaddr":6442854672,"@id":"GetObjectFromRotByPath"}
 {"/rva":73872,"/size":0,"/vaddr":6442524816,"@id":"HICON_UserFree64#1"}
-{"/rva":1173815,"/size":0,"/vaddr":6443624759,"@id":"HPALETTE_UserMarshal64#1"}
+{"/rva":1173767,"/size":0,"/vaddr":6443624711,"@id":"HPALETTE_UserMarshal64#1"}
 {"/rva":824144,"/size":243,"/vaddr":6443275088,"@id":"IAdviseSink_OnDataChange_Proxy"}
 {"/rva":1055420,"/size":0,"/vaddr":6443506364,"@id":"IClassActivator_FormatStringOffsetTable"}
 {"/rva":976656,"/size":0,"/vaddr":6443427600,"@id":"IDispatch_In_Memory_ProxyInfo"}

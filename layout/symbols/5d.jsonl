@@ -26,13 +26,13 @@
 {"/procedure_size":112,"/rva":531820,"/size":112,"/vaddr":6442982764,"@id":"CWrapperBase<IEnumSTATSTG>::~CWrapperBase<IEnumSTATSTG>"}
 {"/procedure_size":416,"/rva":274884,"/size":416,"/vaddr":6442725828,"@id":"CalcFileMonikerHash"}
 {"/procedure_size":153,"/rva":798180,"/size":153,"/vaddr":6443249124,"@id":"CallerIdentity::GetPsmKeyFromProcessHandle"}
-{"/rva":1171041,"/size":0,"/vaddr":6443621985,"@id":"HBRUSH_UserMarshal64"}
+{"/rva":1170993,"/size":0,"/vaddr":6443621937,"@id":"HBRUSH_UserMarshal64"}
 {"/procedure_size":23,"/rva":825151,"/size":23,"/vaddr":6443276095,"@id":"IAdviseSink_OnViewChange_Proxy$filt$0"}
 {"/rva":937632,"/size":0,"/vaddr":6443388576,"@id":"IEnumConnections_ServerInfo"}
 {"/rva":928736,"/size":0,"/vaddr":6443379680,"@id":"IEnumOLEVERB_SyntaxInfo"}
 {"/rva":901616,"/size":0,"/vaddr":6443352560,"@id":"IRemUnknownN_Ndr64ProcTable"}
 {"/procedure_size":60,"/rva":670460,"/size":60,"/vaddr":6443121404,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::IMapView<HSTRING__ *,IInspectable *> >::As<Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >"}
-{"/rva":1176496,"/size":0,"/vaddr":6443627440,"@id":"NdrProxyForwardingFunction27"}
+{"/rva":1176448,"/size":0,"/vaddr":6443627392,"@id":"NdrProxyForwardingFunction27"}
 {"/procedure_size":69,"/rva":804192,"/size":69,"/vaddr":6443255136,"@id":"OleClassInfoDataFormatIterator::`scalar deleting destructor'"}
 {"/procedure_size":193,"/rva":386460,"/size":193,"/vaddr":6442837404,"@id":"WalkThroughAlias"}
 {"/procedure_size":122,"/rva":63212,"/size":122,"/vaddr":6442514156,"@id":"XSLOCK::LockShared"}

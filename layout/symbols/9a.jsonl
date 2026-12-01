@@ -15,7 +15,7 @@
 {"/rva":354572,"/size":0,"/vaddr":6442805516,"@id":"?RegisterUnregisterInterface@@YAJHUHREG@@AEBU_GUID@@PEBDPEBGJHH@Z"}
 {"/rva":192304,"/size":16,"/vaddr":6442643248,"@id":"?Release@Interceptor@@G7EAAKXZ"}
 {"/rva":436404,"/size":0,"/vaddr":6442887348,"@id":"?Revoke@CDDEServer@@QEAAJXZ"}
-{"/rva":1216680,"/size":0,"/vaddr":6443667624,"@id":"?s_hServerThreadEvent@ClipboardBrokerFactory@@0PEAXEA"}
+{"/rva":1216664,"/size":0,"/vaddr":6443667608,"@id":"?s_hServerThreadEvent@ClipboardBrokerFactory@@0PEAXEA"}
 {"/rva":419496,"/size":0,"/vaddr":6442870440,"@id":"?wClearWaitState@@YAHPEAVDDE_CHANNEL@@@Z"}
 {"/rva":420468,"/size":0,"/vaddr":6442871412,"@id":"?wGlobalAddAtom@@YAGPEBG@Z"}
 {"/procedure_size":195,"/rva":68204,"/size":195,"/vaddr":6442519148,"@id":"CALLFRAME_CACHE_ENTRY<INTERFACE_HELPER_CLSID>::AddToCache"}
@@ -34,11 +34,11 @@
 {"/procedure_size":760,"/rva":585412,"/size":760,"/vaddr":6443036356,"@id":"FIconFileFromClass"}
 {"/rva":328752,"/size":144,"/vaddr":6442779696,"@id":"FLAG_STGMEDIUM_UserSize"}
 {"/procedure_size":112,"/rva":704128,"/size":112,"/vaddr":6443155072,"@id":"FrEq"}
-{"/rva":1170755,"/size":0,"/vaddr":6443621699,"@id":"HBITMAP_UserSize64#1"}
+{"/rva":1170707,"/size":0,"/vaddr":6443621651,"@id":"HBITMAP_UserSize64#1"}
 {"/rva":342432,"/size":48,"/vaddr":6442793376,"@id":"IBindCtx_RemoteSetBindOptions_Thunk"}
 {"/rva":976512,"/size":0,"/vaddr":6443427456,"@id":"ITypeFactory_ProxyInfo"}
 {"/procedure_size":61,"/rva":427524,"/size":61,"/vaddr":6442878468,"@id":"NotEqual"}
-{"/rva":1178459,"/size":0,"/vaddr":6443629403,"@id":"ObjectStublessClient18#1"}
+{"/rva":1178411,"/size":0,"/vaddr":6443629355,"@id":"ObjectStublessClient18#1"}
 {"/procedure_size":182,"/rva":312280,"/size":182,"/vaddr":6442763224,"@id":"Ole10_StringFromCLSID"}
 {"/procedure_size":902,"/rva":653352,"/size":902,"/vaddr":6443104296,"@id":"UtConvertBitmapToDib"}
 {"/procedure_size":48,"/rva":19940,"/size":48,"/vaddr":6442470884,"@id":"Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::Initialize<IDataObject>"}

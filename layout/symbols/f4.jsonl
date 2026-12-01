@@ -2,10 +2,10 @@
 {"/rva":845048,"/size":0,"/vaddr":6443295992,"@id":"??_7CDefObject@@6BIRunnableObject@@@"}
 {"/rva":1027416,"/size":0,"/vaddr":6443478360,"@id":"??_C@_0BE@MFOBIFOJ@IWinRTDesktopBroker@"}
 {"/rva":1091000,"/size":0,"/vaddr":6443541944,"@id":"??_C@_0BM@MBNDKMND@RegistryKey?3?3ReadDWORDValue@"}
-{"/rva":1096168,"/size":0,"/vaddr":6443547112,"@id":"??_C@_0BO@LKMNGABJ@com?2ole32?2ole232?2drag?2ido?4cpp@"}
+{"/rva":1096296,"/size":0,"/vaddr":6443547240,"@id":"??_C@_0BO@LKMNGABJ@com?2ole32?2ole232?2drag?2ido?4cpp@"}
 {"/rva":1083360,"/size":0,"/vaddr":6443534304,"@id":"??_C@_15DAMPJCDE@?$AA?$CF?$AAc@"}
 {"/rva":1021048,"/size":0,"/vaddr":6443471992,"@id":"??_C@_1BM@NLAJPHAF@?$AAD?$AAd?$AAe?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAH?$AAw?$AAn?$AAd@"}
-{"/rva":1096560,"/size":0,"/vaddr":6443547504,"@id":"??_C@_1DO@IIFDLAEE@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi?$AAl@"}
+{"/rva":1096520,"/size":0,"/vaddr":6443547464,"@id":"??_C@_1DO@IIFDLAEE@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi?$AAl@"}
 {"/rva":1020816,"/size":0,"/vaddr":6443471760,"@id":"??_C@_1EI@BKIKEPEK@?$AAR?$AAe?$AAc?$AAu?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?5?$AAl?$AAi?$AAm?$AAi?$AAt@"}
 {"/rva":1019792,"/size":0,"/vaddr":6443470736,"@id":"??_C@_1EO@FIHMJCLF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":304272,"/size":0,"/vaddr":6442755216,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIEnumGUID@@@WRL@Microsoft@@UEAAPEAXI@Z"}
@@ -33,8 +33,8 @@
 {"/procedure_size":174,"/rva":766924,"/size":174,"/vaddr":6443217868,"@id":"CPageAllocator::Cleanup"}
 {"/procedure_size":192,"/rva":57392,"/size":192,"/vaddr":6442508336,"@id":"CSessionMoniker::BindToObject"}
 {"/procedure_size":174,"/rva":387884,"/size":174,"/vaddr":6442838828,"@id":"CallFrame::CopyEmbeddedPointers"}
-{"/rva":1167414,"/size":0,"/vaddr":6443618358,"@id":"CoRetireServer"}
-{"/rva":1168448,"/size":0,"/vaddr":6443619392,"@id":"CoUnmarshalInterface"}
+{"/rva":1167366,"/size":0,"/vaddr":6443618310,"@id":"CoRetireServer"}
+{"/rva":1168400,"/size":0,"/vaddr":6443619344,"@id":"CoUnmarshalInterface"}
 {"/rva":257188,"/size":92,"/vaddr":6442708132,"@id":"CreateOle1FileMoniker"}
 {"/procedure_size":56,"/rva":129024,"/size":56,"/vaddr":6442579968,"@id":"DefaultIBindStatusCallback::Release"}
 {"/rva":329040,"/size":192,"/vaddr":6442779984,"@id":"FLAG_STGMEDIUM_UserUnmarshal"}

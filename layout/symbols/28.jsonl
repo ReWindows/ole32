@@ -21,14 +21,14 @@
 {"/procedure_size":144,"/rva":304320,"/size":144,"/vaddr":6442755264,"@id":"CProcessPatternTbl::`scalar deleting destructor'"}
 {"/procedure_size":21,"/rva":277344,"/size":21,"/vaddr":6442728288,"@id":"CTrackingFileMoniker::EnableTracking"}
 {"/procedure_size":156,"/rva":531656,"/size":156,"/vaddr":6442982600,"@id":"ClipboardDataObjectTask::ClipboardDataObjectTask"}
-{"/rva":1162012,"/size":0,"/vaddr":6443612956,"@id":"CoAllowUnmarshalerCLSID"}
+{"/rva":1161964,"/size":0,"/vaddr":6443612908,"@id":"CoAllowUnmarshalerCLSID"}
 {"/procedure_size":274,"/rva":368112,"/size":274,"/vaddr":6442819056,"@id":"DISPATCH_CLIENT_FRAME::Marshal"}
 {"/rva":574384,"/size":224,"/vaddr":6443025328,"@id":"FrameWndFilterProc"}
 {"/procedure_size":23,"/rva":824101,"/size":23,"/vaddr":6443275045,"@id":"IAdviseSink_OnClose_Proxy$filt$0"}
 {"/rva":1054264,"/size":0,"/vaddr":6443505208,"@id":"IID_IRundown"}
 {"/rva":929536,"/size":0,"/vaddr":6443380480,"@id":"ILockBytes_StubThunkTable"}
-{"/rva":1177763,"/size":0,"/vaddr":6443628707,"@id":"ObjectStublessClient10#1"}
-{"/rva":1178981,"/size":0,"/vaddr":6443629925,"@id":"ObjectStublessClient24"}
+{"/rva":1177715,"/size":0,"/vaddr":6443628659,"@id":"ObjectStublessClient10#1"}
+{"/rva":1178933,"/size":0,"/vaddr":6443629877,"@id":"ObjectStublessClient24"}
 {"/rva":772388,"/size":144,"/vaddr":6443223332,"@id":"RtlReallocateLBlob"}
 {"/procedure_size":47,"/rva":715216,"/size":47,"/vaddr":6443166160,"@id":"SafeInt<unsigned long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator+<unsigned long>"}
 {"/rva":1021888,"/size":0,"/vaddr":6443472832,"@id":"_GUID_1bfebe90_fa8f_4d2d_9718_6a6e5fcb98db"}

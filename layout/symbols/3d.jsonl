@@ -1,9 +1,9 @@
 {"/rva":755492,"/size":0,"/vaddr":6443206436,"@id":"??1CSyncSync@@UEAA@XZ"}
-{"/rva":984440,"/size":0,"/vaddr":6443435384,"@id":"??_7?$RuntimeClass@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@"}
+{"/rva":984472,"/size":0,"/vaddr":6443435416,"@id":"??_7?$RuntimeClass@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@"}
 {"/rva":987816,"/size":0,"/vaddr":6443438760,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UITypeLibRegistrationReader@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":846136,"/size":0,"/vaddr":6443297080,"@id":"??_7CBindStatusCallback@@6BIBindStatusCallback@@@"}
 {"/rva":1085264,"/size":0,"/vaddr":6443536208,"@id":"??_C@_1BC@EGALGCD@?$AAH?$AAJ?$AAW?$AAI?$AAN?$AA1?$AA?4?$AA0@"}
-{"/rva":1094880,"/size":0,"/vaddr":6443545824,"@id":"??_C@_1CA@PJCNIAEC@?$AAI?$AAm?$AAm?$AAe?$AAr?$AAs?$AAi?$AAv?$AAe?$AAB?$AAr?$AAo?$AAk?$AAe?$AAr@"}
+{"/rva":1094920,"/size":0,"/vaddr":6443545864,"@id":"??_C@_1CA@PJCNIAEC@?$AAI?$AAm?$AAm?$AAe?$AAr?$AAs?$AAi?$AAv?$AAe?$AAB?$AAr?$AAo?$AAk?$AAe?$AAr@"}
 {"/rva":400768,"/size":0,"/vaddr":6442851712,"@id":"??_ECWriteInterfaceDataMarshalingStream@@UEAAPEAXI@Z"}
 {"/rva":996352,"/size":0,"/vaddr":6443447296,"@id":"??s_initCS$initializer$@ClipboardBrokerFactory@@0P6AXXZEA@@3P6AXXZEA"}
 {"/rva":75392,"/size":0,"/vaddr":6442526336,"@id":"?AddRef@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAKXZ"}
@@ -17,7 +17,7 @@
 {"/rva":435904,"/size":0,"/vaddr":6442886848,"@id":"?QueryInterface@CDdeServerCallMgr@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":27168,"/size":0,"/vaddr":6442478112,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
 {"/rva":143136,"/size":0,"/vaddr":6442594080,"@id":"?Release@Interceptor@@EEAAKXZ"}
-{"/rva":1218888,"/size":0,"/vaddr":6443669832,"@id":"?g_fnRevokeBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@@ZEA"}
+{"/rva":1218896,"/size":0,"/vaddr":6443669840,"@id":"?g_fnRevokeBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@@ZEA"}
 {"/rva":1216192,"/size":0,"/vaddr":6443667136,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":1218980,"/size":0,"/vaddr":6443669924,"@id":"?watchdogOnWhileDebugging@?1??TimerCallback@ClipboardWatchdog@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z@4_NC"}
 {"/rva":1216052,"/size":0,"/vaddr":6443666996,"@id":"ApiSetExists_ext_ms_win_gdi_draw_l1_1_1"}
@@ -44,7 +44,7 @@
 {"/rva":869184,"/size":0,"/vaddr":6443320128,"@id":"_IBlockingLockProxyVtbl"}
 {"/rva":868336,"/size":0,"/vaddr":6443319280,"@id":"_ILanguageExceptionErrorInfo2ProxyVtbl"}
 {"/rva":872128,"/size":0,"/vaddr":6443323072,"@id":"_IOleItemContainerProxyVtbl"}
-{"/rva":1184836,"/size":0,"/vaddr":6443635780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1184788,"/size":0,"/vaddr":6443635732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":167104,"/size":32,"/vaddr":6442618048,"@id":"__Interceptor_meth281"}
 {"/rva":188288,"/size":32,"/vaddr":6442639232,"@id":"__Interceptor_meth943"}
 {"/rva":189792,"/size":32,"/vaddr":6442640736,"@id":"__Interceptor_meth990"}
@@ -57,7 +57,7 @@
 {"/rva":1066885,"/size":0,"/vaddr":6443517829,"@id":"__midl_frag315#1"}
 {"/rva":954704,"/size":0,"/vaddr":6443405648,"@id":"__midl_frag761"}
 {"/rva":1068556,"/size":0,"/vaddr":6443519500,"@id":"__midl_frag947"}
-{"/rva":1106992,"/size":0,"/vaddr":6443557936,"@id":"_tls_end"}
+{"/rva":1106944,"/size":0,"/vaddr":6443557888,"@id":"_tls_end"}
 {"/rva":1216152,"/size":0,"/vaddr":6443667096,"@id":"g_ulAdditionalProbeSize"}
 {"/procedure_size":241,"/rva":249216,"/size":241,"/vaddr":6442700160,"@id":"wil::details::ThreadFailureCallbackHolder::GetThreadContext"}
 {"/rva":1282760,"/size":0,"/vaddr":6443733704,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLA"}

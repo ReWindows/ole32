@@ -19,10 +19,10 @@
 {"/rva":254800,"/size":0,"/vaddr":6442705744,"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"}
 {"/rva":723692,"/size":0,"/vaddr":6443174636,"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z"}
 {"/rva":1216492,"/size":0,"/vaddr":6443667436,"@id":"?aProtocols@@3GA"}
-{"/rva":1218984,"/size":0,"/vaddr":6443669928,"@id":"?g_InitOnceTaskCompletion@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":1219008,"/size":0,"/vaddr":6443669952,"@id":"?g_InitOnceTaskCompletion@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":1218688,"/size":0,"/vaddr":6443669632,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":1218752,"/size":0,"/vaddr":6443669696,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":1218328,"/size":0,"/vaddr":6443669272,"@id":"?s_InitOnce@DISABLED_FEATURES@@0T_RTL_RUN_ONCE@@A"}
+{"/rva":1218344,"/size":0,"/vaddr":6443669288,"@id":"?s_InitOnce@DISABLED_FEATURES@@0T_RTL_RUN_ONCE@@A"}
 {"/procedure_size":50,"/rva":292496,"/size":50,"/vaddr":6442743440,"@id":"CAntiMoniker::GetSizeMax"}
 {"/procedure_size":112,"/rva":293632,"/size":112,"/vaddr":6442744576,"@id":"CBindCtx::RevokeObjectBound"}
 {"/procedure_size":204,"/rva":431632,"/size":204,"/vaddr":6442882576,"@id":"CDdeConnectionTable::Add"}
@@ -43,7 +43,7 @@
 {"/rva":934912,"/size":0,"/vaddr":6443385856,"@id":"IOleCacheControl_ServerInfo"}
 {"/procedure_size":89,"/rva":559240,"/size":89,"/vaddr":6443010184,"@id":"IsNCDrop"}
 {"/procedure_size":48,"/rva":683436,"/size":48,"/vaddr":6443134380,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::Chunk>::InternalRelease"}
-{"/rva":1177186,"/size":0,"/vaddr":6443628130,"@id":"NdrProxyForwardingFunction4#1"}
+{"/rva":1177138,"/size":0,"/vaddr":6443628082,"@id":"NdrProxyForwardingFunction4#1"}
 {"/procedure_size":219,"/rva":380016,"/size":219,"/vaddr":6442830960,"@id":"ProxyInitialize"}
 {"/procedure_size":35,"/rva":155652,"/size":35,"/vaddr":6442606596,"@id":"SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::operator+=<unsigned __int64>"}
 {"/procedure_size":168,"/rva":649564,"/size":168,"/vaddr":6443100508,"@id":"UtGetTempFileName"}

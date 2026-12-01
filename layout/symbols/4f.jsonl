@@ -10,7 +10,7 @@
 {"/rva":611344,"/size":0,"/vaddr":6443062288,"@id":"?Load@CGenObject@@UEAAJPEAUIStream@@H@Z"}
 {"/rva":604528,"/size":0,"/vaddr":6443055472,"@id":"?MfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z"}
 {"/rva":368732,"/size":0,"/vaddr":6442819676,"@id":"?ProxyPreCheck@DISPATCH_CLIENT_FRAME@@QEAAJXZ"}
-{"/rva":1218176,"/size":0,"/vaddr":6443669120,"@id":"?wrapper@?1??Instance@DragDropLogging@@KAPEAV2@XZ@4V?$static_lazy@VDragDropLogging@@@details@wil@@A"}
+{"/rva":1218192,"/size":0,"/vaddr":6443669136,"@id":"?wrapper@?1??Instance@DragDropLogging@@KAPEAV2@XZ@4V?$static_lazy@VDragDropLogging@@@details@wil@@A"}
 {"/procedure_size":88,"/rva":442904,"/size":88,"/vaddr":6442893848,"@id":"CDDEServer::FindDocObj"}
 {"/procedure_size":36,"/rva":429392,"/size":36,"/vaddr":6442880336,"@id":"CDdeObject::COleObjectImpl::EnumAdvise"}
 {"/procedure_size":291,"/rva":621216,"/size":291,"/vaddr":6443072160,"@id":"CDefLink::GetUserType"}
@@ -21,7 +21,7 @@
 {"/procedure_size":273,"/rva":309664,"/size":273,"/vaddr":6442760608,"@id":"CPatternTbl::SearchForPattern"}
 {"/procedure_size":84,"/rva":822876,"/size":84,"/vaddr":6443273820,"@id":"CPlex::Create"}
 {"/rva":346960,"/size":112,"/vaddr":6442797904,"@id":"CallerLocalityIndicator_UserSize64"}
-{"/rva":1167855,"/size":0,"/vaddr":6443618799,"@id":"CoSetProxyBlanket"}
+{"/rva":1167807,"/size":0,"/vaddr":6443618751,"@id":"CoSetProxyBlanket"}
 {"/rva":1088008,"/size":0,"/vaddr":6443538952,"@id":"ComputeConformanceIncrements"}
 {"/procedure_size":162,"/rva":34932,"/size":162,"/vaddr":6442485876,"@id":"ComputeFlushPeriod"}
 {"/procedure_size":166,"/rva":445944,"/size":166,"/vaddr":6442896888,"@id":"CreateAnsiFromUnicode"}
@@ -62,4 +62,4 @@
 {"/rva":146532,"/size":164,"/vaddr":6442597476,"@id":"__report_securityfailure"}
 {"/rva":149340,"/size":340,"/vaddr":6442600284,"@id":"__scrt_fastfail"}
 {"/rva":1064264,"/size":0,"/vaddr":6443515208,"@id":"prop__MIDL_ExprFormatString"}
-{"/rva":1100848,"/size":0,"/vaddr":6443551792,"@id":"rgchMap"}
+{"/rva":1100800,"/size":0,"/vaddr":6443551744,"@id":"rgchMap"}

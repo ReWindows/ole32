@@ -34,7 +34,7 @@
 {"/procedure_size":91,"/rva":315012,"/size":91,"/vaddr":6442765956,"@id":"CUserMarshalInfo::CUserMarshalInfo"}
 {"/procedure_size":202,"/rva":365648,"/size":202,"/vaddr":6442816592,"@id":"DISPATCH_CLIENT_FRAME::GetMarshalSizeMax"}
 {"/procedure_size":20,"/rva":369728,"/size":20,"/vaddr":6442820672,"@id":"DISPATCH_SERVER_FRAME::ReleaseMarshalData"}
-{"/rva":1170948,"/size":0,"/vaddr":6443621892,"@id":"HBRUSH_UserFree64"}
+{"/rva":1170900,"/size":0,"/vaddr":6443621844,"@id":"HBRUSH_UserFree64"}
 {"/procedure_size":3,"/rva":73872,"/size":3,"/vaddr":6442524816,"@id":"HWND_UserFreeExt"}
 {"/rva":1014048,"/size":0,"/vaddr":6443464992,"@id":"IID_IRunnableObject"}
 {"/rva":903376,"/size":0,"/vaddr":6443354320,"@id":"IProcessInitControl_ProxyInfo"}

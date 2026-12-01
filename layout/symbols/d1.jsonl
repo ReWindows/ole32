@@ -26,7 +26,7 @@
 {"/procedure_size":237,"/rva":617376,"/size":237,"/vaddr":6443068320,"@id":"CDefLink::EnumVerbs"}
 {"/procedure_size":37,"/rva":545664,"/size":37,"/vaddr":6442996608,"@id":"CLimitedEnum<IEnumSTATSTG,tagSTATSTG>::Reset"}
 {"/procedure_size":379,"/rva":734568,"/size":379,"/vaddr":6443185512,"@id":"CPageHolder::CPageHolder"}
-{"/rva":1161180,"/size":0,"/vaddr":6443612124,"@id":"CStdAsyncStubBuffer_Invoke#1"}
+{"/rva":1161132,"/size":0,"/vaddr":6443612076,"@id":"CStdAsyncStubBuffer_Invoke#1"}
 {"/procedure_size":330,"/rva":138528,"/size":330,"/vaddr":6442589472,"@id":"CallFrame::WalkFrame"}
 {"/procedure_size":109,"/rva":541792,"/size":109,"/vaddr":6442992736,"@id":"ClipboardDataObjectTask::LinkCall"}
 {"/procedure_size":10,"/rva":820176,"/size":10,"/vaddr":6443271120,"@id":"CoDecMTAWorker"}

@@ -1,8 +1,8 @@
 {"/rva":799804,"/size":0,"/vaddr":6443250748,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistrationReader@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistrationReader@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":984384,"/size":0,"/vaddr":6443435328,"@id":"??_7CEnumCategories@@6B@"}
-{"/rva":1102240,"/size":0,"/vaddr":6443553184,"@id":"??_C@_0BC@GAPCKBI@ucschar?$FL0?$FN?5?$CB?$DN?5?8?$DN?8@"}
+{"/rva":1102144,"/size":0,"/vaddr":6443553088,"@id":"??_C@_0BC@GAPCKBI@ucschar?$FL0?$FN?5?$CB?$DN?5?8?$DN?8@"}
 {"/rva":1058080,"/size":0,"/vaddr":6443509024,"@id":"??_C@_0CB@OEMPHNAB@ILanguageExceptionStackBackTrac@"}
-{"/rva":1096760,"/size":0,"/vaddr":6443547704,"@id":"??_C@_0CF@MJJAJOOC@com?2ole32?2ole232?2stdimpl?2oregfm@"}
+{"/rva":1096848,"/size":0,"/vaddr":6443547792,"@id":"??_C@_0CF@MJJAJOOC@com?2ole32?2ole232?2stdimpl?2oregfm@"}
 {"/rva":461120,"/size":0,"/vaddr":6442912064,"@id":"??_GCSafeRefCount@@UEAAPEAXI@Z"}
 {"/rva":259312,"/size":0,"/vaddr":6442710256,"@id":"?CommonPrefixWith@CClassMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
 {"/rva":735560,"/size":0,"/vaddr":6443186504,"@id":"?DoModal@COlePropertySheet@@QEAAHXZ"}
@@ -26,7 +26,7 @@
 {"/procedure_size":212,"/rva":248048,"/size":212,"/vaddr":6442698992,"@id":"CStdClassFactory::CreateInstance"}
 {"/procedure_size":248,"/rva":288176,"/size":248,"/vaddr":6442739120,"@id":"ExtractUnicodeString"}
 {"/procedure_size":217,"/rva":634328,"/size":217,"/vaddr":6443085272,"@id":"GetMfBits"}
-{"/rva":1173763,"/size":0,"/vaddr":6443624707,"@id":"HPALETTE_UserMarshal#1"}
+{"/rva":1173715,"/size":0,"/vaddr":6443624659,"@id":"HPALETTE_UserMarshal#1"}
 {"/rva":932608,"/size":0,"/vaddr":6443383552,"@id":"IFillLockBytes_StubThunkTable"}
 {"/rva":935728,"/size":0,"/vaddr":6443386672,"@id":"IInterfaceFromWindowProp_ServerInfo"}
 {"/rva":896432,"/size":0,"/vaddr":6443347376,"@id":"ILocalSystemActivator_SyntaxInfo"}

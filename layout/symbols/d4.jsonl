@@ -28,9 +28,9 @@
 {"/procedure_size":108,"/rva":605272,"/size":108,"/vaddr":6443056216,"@id":"CMfObject::ScaleRectExt"}
 {"/procedure_size":112,"/rva":531940,"/size":112,"/vaddr":6442982884,"@id":"CWrapperBase<IStorage>::~CWrapperBase<IStorage>"}
 {"/procedure_size":83,"/rva":348444,"/size":83,"/vaddr":6442799388,"@id":"CallFrame::Free#1"}
-{"/rva":1164124,"/size":0,"/vaddr":6443615068,"@id":"CoGetCurrentLogicalThreadId"}
+{"/rva":1164076,"/size":0,"/vaddr":6443615020,"@id":"CoGetCurrentLogicalThreadId"}
 {"/rva":152704,"/size":16,"/vaddr":6442603648,"@id":"CoRegisterMessageFilter"}
-{"/rva":1167351,"/size":0,"/vaddr":6443618295,"@id":"CoResumeClassObjects"}
+{"/rva":1167303,"/size":0,"/vaddr":6443618247,"@id":"CoResumeClassObjects"}
 {"/procedure_size":1397,"/rva":784068,"/size":1397,"/vaddr":6443235012,"@id":"ComTrace::LogTokenSecurityAttribute"}
 {"/rva":928224,"/size":0,"/vaddr":6443379168,"@id":"IEnumMoniker_SyntaxInfo"}
 {"/rva":880912,"/size":0,"/vaddr":6443331856,"@id":"IRootStorage_Ndr64ProcTable"}
