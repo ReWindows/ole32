@@ -5,6 +5,7 @@
 {"@id":"?Draw@CCacheViewImpl@COleCache@@UEAAJKJPEAXPEAUtagDVTARGETDEVICE@@PEAUHDC__@@2PEBU_RECTL@@3P6AH_K@Z4@Z","symbol_ids":["?Draw@CCacheViewImpl@COleCache@@UEAAJKJPEAXPEAUtagDVTARGETDEVICE@@PEAUHDC__@@2PEBU_RECTL@@3P6AH_K@Z4@Z","COleCache::CCacheViewImpl::Draw"]}
 {"@id":"?GetMember@CPicture@@QEAAJKPEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetMember@CPicture@@QEAAJKPEAUtagSTGMEDIUM@@@Z","CPicture::GetMember"]}
 {"@id":"?Lock@CDDEServer@@QEAAXHPEAUHWND__@@@Z","symbol_ids":["?Lock@CDDEServer@@QEAAXHPEAUHWND__@@@Z","CDDEServer::Lock"]}
+{"@id":"?OurRtlAllocateStringRoutine@?A0x03f7df25@@YAPEAX_K@Z","symbol_ids":["?OurRtlAllocateStringRoutine@?A0x03f7df25@@YAPEAX_K@Z","SafeAllocaAllocateFromHeap","`anonymous namespace'::OurRtlAllocateStringRoutine"]}
 {"@id":"?Release@?$CWrapperBase@UIEnumFORMATETC@@@@UEAAKXZ","symbol_ids":["?Release@?$CWrapperBase@UIEnumFORMATETC@@@@UEAAKXZ","?Release@?$CWrapperBase@UIEnumSTATSTG@@@@UEAAKXZ","CWrapperBase<IEnumFORMATETC>::Release","CWrapperBase<IEnumSTATSTG>::Release"]}
 {"@id":"?Release@?$CWrapperBase@UIStorage@@@@UEAAKXZ","symbol_ids":["?Release@?$CWrapperBase@UIStorage@@@@UEAAKXZ","CWrapperBase<IStorage>::Release"]}
 {"@id":"?SetFormatAsHGlobal@@YAJGPEAX_K@Z","symbol_ids":["?SetFormatAsHGlobal@@YAJGPEAX_K@Z","SetFormatAsHGlobal"]}

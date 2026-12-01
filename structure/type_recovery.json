@@ -1,5 +1,5 @@
 {
-  "forward_references": 6211,
+  "forward_references": 6215,
   "note": "layouts are PDB-derived; alignment is not inferred",
   "parse_errors": 40,
   "pdb_stream_coverage": {
@@ -23,8 +23,8 @@
   "pe_this_dataflow_observations": 0,
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "recovered",
-  "pe_vftables": 270,
-  "records": 65155,
+  "pe_vftables": 269,
+  "records": 65171,
   "source": "pdb-tpi",
   "status": "recovered"
 }
