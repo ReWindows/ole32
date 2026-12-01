@@ -1,11 +1,2 @@
-{"@id":"CoFreeLibrary","symbol_ids":["CoFreeLibrary"]}
-{"@id":"sub_000159C8","symbol_ids":["sub_000159C8"]}
-{"@id":"sub_00038C60","symbol_ids":["sub_00038C60"]}
-{"@id":"sub_000421A0","symbol_ids":["sub_000421A0"]}
-{"@id":"sub_0004E760","symbol_ids":["sub_0004E760"]}
-{"@id":"sub_00054D90","symbol_ids":["sub_00054D90"]}
-{"@id":"sub_0006D8A0","symbol_ids":["sub_0006D8A0"]}
-{"@id":"sub_000D4170","symbol_ids":["sub_000D4170"]}
-{"@id":"sub_000D5350","symbol_ids":["sub_000D5350"]}
-{"@id":"sub_000D6050","symbol_ids":["sub_000D6050"]}
-{"@id":"sub_000D7666","symbol_ids":["sub_000D7666"]}
+{"@id":"CoFreeLibrary","symbol_ids":["CoFreeLibrary","CoFreeLibrary_Forwarder"]}
+{"@id":"CoTreatAsClass","symbol_ids":["CoTreatAsClass","CoTreatAsClass_Forwarder"]}
