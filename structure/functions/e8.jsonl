@@ -1,16 +1,1 @@
-{"@id":"??_ECSyncSync@@UEAAPEAXI@Z","symbol_ids":["??_ECSyncSync@@UEAAPEAXI@Z","??_GCSyncSync@@UEAAPEAXI@Z","CSyncSync::`scalar deleting destructor'"]}
-{"@id":"??_EDragDropTelemetry@@UEAAPEAXI@Z","symbol_ids":["??_EDragDropTelemetry@@UEAAPEAXI@Z","??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z","??_GDragDropTelemetry@@UEAAPEAXI@Z","??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z","DragDropTelemetry::`scalar deleting destructor'","wil::TraceLoggingProvider::`scalar deleting destructor'"]}
-{"@id":"?GetDisplayName@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","symbol_ids":["?GetDisplayName@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","CPackagerMoniker::GetDisplayName"]}
-{"@id":"?IsSystemMoniker@CLUAMoniker@@UEAAJPEAK@Z","symbol_ids":["?IsSystemMoniker@CLUAMoniker@@UEAAJPEAK@Z","CLUAMoniker::IsSystemMoniker"]}
-{"@id":"?Release@CFont@@WBI@EAAKXZ","symbol_ids":["?Release@CFont@@WBI@EAAKXZ"]}
-{"@id":"?StringCbLengthA@@YAJPEBD_KPEA_K@Z","symbol_ids":["?StringCbLengthA@@YAJPEBD_KPEA_K@Z","StringCbLengthA"]}
-{"@id":"?StringFromGuid@@YAXAEBU_GUID@@PEAG@Z","symbol_ids":["?StringFromGuid@@YAXAEBU_GUID@@PEAG@Z","StringFromGuid"]}
-{"@id":"?SysDestroyStream@SysInfo@@QEAAJK@Z","symbol_ids":["?SysDestroyStream@SysInfo@@QEAAJK@Z","SysInfo::SysDestroyStream"]}
-{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,TYPEINFOVTBL * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
-{"@id":"IClassFactory_CreateInstance_Proxy","symbol_ids":["IClassFactory_CreateInstance_Proxy"]}
-{"@id":"MonikerIntoGenObj","symbol_ids":["MonikerIntoGenObj"]}
-{"@id":"RegisterDragDrop","symbol_ids":["RegisterDragDrop"]}
-{"@id":"__Interceptor_meth132","symbol_ids":["__Interceptor_meth132"]}
-{"@id":"__Interceptor_meth621","symbol_ids":["__Interceptor_meth621"]}
-{"@id":"__Interceptor_meth797","symbol_ids":["__Interceptor_meth797"]}
-{"@id":"__Interceptor_meth955","symbol_ids":["__Interceptor_meth955"]}
+{"@id":"RegisterDragDrop","symbol_ids":["RegisterDragDrop","RegisterDragDrop_Forwarder"]}
