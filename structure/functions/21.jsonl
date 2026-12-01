@@ -1,2 +1,22 @@
-{"@id":"__imp_load_OleIsCurrentClipboard","symbol_ids":["__imp_load_OleIsCurrentClipboard"]}
-{"@id":"__imp_load_OleLockRunning","symbol_ids":["__imp_load_OleLockRunning"]}
+{"@id":"??1CCompositeMoniker@@UEAA@XZ","symbol_ids":["??1CCompositeMoniker@@UEAA@XZ","CCompositeMoniker::~CCompositeMoniker"]}
+{"@id":"?CopyFormatEtcDataArray@@YAXPEAUFORMATETCDATAARRAY@@0_KH@Z","symbol_ids":["?CopyFormatEtcDataArray@@YAXPEAUFORMATETCDATAARRAY@@0_KH@Z","CopyFormatEtcDataArray"]}
+{"@id":"?Create@CFrameFilter@@SAJPEAUtagOLEMENU@@PEAUHMENU__@@PEAUHWND__@@2PEAUIOleInPlaceFrame@@PEAUIOleInPlaceActiveObject@@@Z","symbol_ids":["?Create@CFrameFilter@@SAJPEAUtagOLEMENU@@PEAUHMENU__@@PEAUHWND__@@2PEAUIOleInPlaceFrame@@PEAUIOleInPlaceActiveObject@@@Z","CFrameFilter::Create"]}
+{"@id":"?CreateInstance@CLUAMoniker@@UEAAJAEBU_GUID@@PEAUIUnknown@@KKKPEAUtagMULTI_QI@@@Z","symbol_ids":["?CreateInstance@CLUAMoniker@@UEAAJAEBU_GUID@@PEAUIUnknown@@KKKPEAUtagMULTI_QI@@@Z","CLUAMoniker::CreateInstance"]}
+{"@id":"?DoVerb@CDefObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z","symbol_ids":["?DoVerb@CDefObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z","CDefObject::DoVerb"]}
+{"@id":"?EnumClassesOfCategories@CComCat@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z","symbol_ids":["?EnumClassesOfCategories@CComCat@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z","CComCat::EnumClassesOfCategories"]}
+{"@id":"?InternalAddRef@?$ComPtr@VReferencedRegistryKey@@@WRL@Microsoft@@IEBAXXZ","symbol_ids":["?InternalAddRef@?$ComPtr@VReferencedRegistryKey@@@WRL@Microsoft@@IEBAXXZ","Microsoft::WRL::ComPtr<ReferencedRegistryKey>::InternalAddRef"]}
+{"@id":"?OnProgress@DefaultIBindStatusCallback@@UEAAJKKKPEBG@Z","symbol_ids":["?OnProgress@DefaultIBindStatusCallback@@UEAAJKKKPEBG@Z","DefaultIBindStatusCallback::OnProgress"]}
+{"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIEnumGUID@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIEnumGUID@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumGUID>::QueryInterface"]}
+{"@id":"?QueryInterface@CInner@?$CAggregatable@V?$AdHocInterceptor@UIOleWindow@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIOleWindow@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CInner@?$CAggregatable@V?$AdHocInterceptor@UIOleWindow@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIOleWindow@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@UEAAJAEBU_GUID@@PEAPEAX@Z","CAggregatable<AdHocInterceptor<IOleWindow>,InterfaceList<AdHocInterceptorForwarders<IOleWindow,IOleWindow>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::CInner::QueryInterface"]}
+{"@id":"?SendReceive2@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z","symbol_ids":["?SendReceive2@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z","DDE_CHANNEL::SendReceive2"]}
+{"@id":"?SetDerivesFromIDispatch@MD_INTERFACE@@QEAAJH@Z","symbol_ids":["?SetDerivesFromIDispatch@MD_INTERFACE@@QEAAJH@Z","MD_INTERFACE::SetDerivesFromIDispatch"]}
+{"@id":"?TermConv@CDdeObject@@AEAAJPEAVDDE_CHANNEL@@H@Z","symbol_ids":["?TermConv@CDdeObject@@AEAAJPEAVDDE_CHANNEL@@H@Z","CDdeObject::TermConv"]}
+{"@id":"From","symbol_ids":["From"]}
+{"@id":"__Interceptor_meth1009","symbol_ids":["__Interceptor_meth1009"]}
+{"@id":"__Interceptor_meth485","symbol_ids":["__Interceptor_meth485"]}
+{"@id":"__Interceptor_meth487","symbol_ids":["__Interceptor_meth487"]}
+{"@id":"__Interceptor_meth513","symbol_ids":["__Interceptor_meth513"]}
+{"@id":"__Interceptor_meth568","symbol_ids":["__Interceptor_meth568"]}
+{"@id":"__Interceptor_meth845","symbol_ids":["__Interceptor_meth845"]}
+{"@id":"__imp_load_WindowsPromoteStringBuffer","symbol_ids":["__imp_load_WindowsPromoteStringBuffer"]}
+{"@id":"initialize_msvcrt_compatibility","symbol_ids":["initialize_msvcrt_compatibility"]}
