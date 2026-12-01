@@ -22,7 +22,7 @@
 {"/rva":848524,"/size":0,"/vaddr":6443299468,"@id":"?_GetMetaFileBitsSize@@YAPEAXPEAUHMETAFILE__@@PEAK@Z"}
 {"/rva":1147564,"/size":0,"/vaddr":6443598508,"@id":"?aOLE@@3GA"}
 {"/rva":1148640,"/size":0,"/vaddr":6443599584,"@id":"?g_extTbl@@3V?$ComPtr@VCProcessExtensionTbl@@@WRL@Microsoft@@A"}
-{"/rva":1149304,"/size":0,"/vaddr":6443600248,"@id":"?s_cFontObjs@CFont@@2HA"}
+{"/rva":1149568,"/size":0,"/vaddr":6443600512,"@id":"?s_cFontObjs@CFont@@2HA"}
 {"/procedure_size":48,"/rva":395200,"/size":48,"/vaddr":6442846144,"@id":"AdHocCallFrame<IElementBehavior,<lambda_d914c7f54183b33a257332a7d99c0d41> >::Unmarshal"}
 {"/procedure_size":59,"/rva":389344,"/size":59,"/vaddr":6442840288,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_4ca0b07237b8f95da55952ce2c79cfa1> >::Invoke"}
 {"/procedure_size":90,"/rva":391984,"/size":90,"/vaddr":6442842928,"@id":"AdHocInterceptorForwarders<IElementBehavior,IElementBehavior>::Notify"}

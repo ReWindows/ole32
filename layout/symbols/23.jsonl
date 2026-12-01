@@ -2,7 +2,7 @@
 {"/rva":723356,"/size":0,"/vaddr":6443174300,"@id":"??0CDefLink@@AEAA@PEAUIUnknown@@@Z"}
 {"/rva":80964,"/size":0,"/vaddr":6442531908,"@id":"??4iterator@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@@@QEAAAEAV01@AEBV01@@Z"}
 {"/rva":930000,"/size":0,"/vaddr":6443380944,"@id":"??_7OleClipboardTracing@@6B@"}
-{"/rva":1001640,"/size":0,"/vaddr":6443452584,"@id":"??_C@_1BK@OLKENOLG@?$AAS?$AAu?$AAm?$AAm?$AAa?$AAr?$AAy?$AAC?$AAo?$AAu?$AAn?$AAt@"}
+{"/rva":1001544,"/size":0,"/vaddr":6443452488,"@id":"??_C@_1BK@OLKENOLG@?$AAS?$AAu?$AAm?$AAm?$AAa?$AAr?$AAy?$AAC?$AAo?$AAu?$AAn?$AAt@"}
 {"/rva":383504,"/size":0,"/vaddr":6442834448,"@id":"??_E?$CAggregatable@V?$AdHocInterceptor@UIElementBehavior@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIElementBehavior@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAPEAXI@Z"}
 {"/rva":16220,"/size":0,"/vaddr":6442467164,"@id":"??_GCComCat@@AEAAPEAXI@Z"}
 {"/rva":104960,"/size":0,"/vaddr":6442555904,"@id":"?AddRef@?$AdHocCallFrame@UIElementBehavior@@V<lambda_b26c1a7a98add69a0d17b823be354735>@@@@UEAAKXZ"}
@@ -45,12 +45,12 @@
 {"/procedure_size":64,"/rva":645500,"/size":64,"/vaddr":6443096444,"@id":"DragDropTelemetryHelper::GetStringFromUIContext"}
 {"/procedure_size":125,"/rva":798112,"/size":125,"/vaddr":6443249056,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::ChunkView::First"}
 {"/procedure_size":25,"/rva":6080,"/size":25,"/vaddr":6442457024,"@id":"Windows::Internal::Details::`dynamic initializer for '_git''"}
-{"/rva":1002008,"/size":0,"/vaddr":6443452952,"@id":"_GUID_2bb8868f_5086_4b93_899a_b7ad8ac1d3a2"}
+{"/rva":1001936,"/size":0,"/vaddr":6443452880,"@id":"_GUID_2bb8868f_5086_4b93_899a_b7ad8ac1d3a2"}
 {"/rva":182272,"/size":32,"/vaddr":6442633216,"@id":"__Interceptor_meth382"}
 {"/rva":186304,"/size":32,"/vaddr":6442637248,"@id":"__Interceptor_meth508"}
 {"/rva":191168,"/size":32,"/vaddr":6442642112,"@id":"__Interceptor_meth660"}
 {"/rva":201280,"/size":32,"/vaddr":6442652224,"@id":"__Interceptor_meth976"}
-{"/rva":1004568,"/size":0,"/vaddr":6443455512,"@id":"__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1"}
+{"/rva":1004584,"/size":0,"/vaddr":6443455528,"@id":"__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1"}
 {"/rva":968032,"/size":0,"/vaddr":6443418976,"@id":"__imp_RegisterClipboardFormatW"}
 {"/rva":1218544,"/size":0,"/vaddr":6443669488,"@id":"__imp_StgPropertyLengthAsVariant"}
 {"/rva":128426,"/size":18,"/vaddr":6442579370,"@id":"__imp_load_LPSAFEARRAY_Size"}

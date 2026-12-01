@@ -42,7 +42,7 @@
 {"/rva":1106728,"/size":0,"/vaddr":6443557672,"@id":"DllDebugObjectRPCHook"}
 {"/rva":132784,"/size":16,"/vaddr":6442583728,"@id":"HENHMETAFILE_UserFree64"}
 {"/procedure_size":83,"/rva":19968,"/size":83,"/vaddr":6442470912,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IUnknown>::Release"}
-{"/rva":1004520,"/size":0,"/vaddr":6443455464,"@id":"Microsoft_Windows_OLE_PerfKeywords"}
+{"/rva":1004528,"/size":0,"/vaddr":6443455472,"@id":"Microsoft_Windows_OLE_PerfKeywords"}
 {"/rva":284768,"/size":0,"/vaddr":6442735712,"@id":"StgConvertVariantToProperty"}
 {"/procedure_size":190,"/rva":289072,"/size":190,"/vaddr":6442740016,"@id":"StringCchCopyExW"}
 {"/procedure_size":126,"/rva":290096,"/size":126,"/vaddr":6442741040,"@id":"StringVPrintfWorkerW"}

@@ -1,7 +1,7 @@
 {"/rva":285368,"/size":0,"/vaddr":6442736312,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z"}
 {"/rva":664356,"/size":0,"/vaddr":6443115300,"@id":"??0CDefObject@@AEAA@PEAUIUnknown@@@Z"}
 {"/rva":945400,"/size":0,"/vaddr":6443396344,"@id":"??_7CReadInterfaceDataFromInternalSourceMarshalingStream@@6B@"}
-{"/rva":1001800,"/size":0,"/vaddr":6443452744,"@id":"??_C@_1CE@PFGMJLDA@?$AAM?$AAi?$AAn?$AAE?$AAn?$AAt?$AAr?$AAi?$AAe?$AAs?$AAF?$AAl?$AAu?$AAs?$AAh@"}
+{"/rva":1001624,"/size":0,"/vaddr":6443452568,"@id":"??_C@_1CE@PFGMJLDA@?$AAM?$AAi?$AAn?$AAE?$AAn?$AAt?$AAr?$AAi?$AAe?$AAs?$AAF?$AAl?$AAu?$AAs?$AAh@"}
 {"/rva":992184,"/size":0,"/vaddr":6443443128,"@id":"??_C@_1DM@FNGMBHOK@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AAH?$AAe?$AAl?$AAp?$AAe?$AAr@"}
 {"/rva":616672,"/size":0,"/vaddr":6443067616,"@id":"??_E?$CWrapperBase@UIUnknown@@@@UEAAPEAXI@Z"}
 {"/rva":79668,"/size":0,"/vaddr":6442530612,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
@@ -48,11 +48,11 @@
 {"/procedure_size":80,"/rva":850264,"/size":80,"/vaddr":6443301208,"@id":"_PictFMemDC"}
 {"/rva":179296,"/size":32,"/vaddr":6442630240,"@id":"__Interceptor_meth289"}
 {"/rva":182240,"/size":32,"/vaddr":6442633184,"@id":"__Interceptor_meth381"}
-{"/rva":1004584,"/size":0,"/vaddr":6443455528,"@id":"__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2"}
+{"/rva":1004600,"/size":0,"/vaddr":6443455544,"@id":"__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2"}
 {"/rva":1218592,"/size":0,"/vaddr":6443669536,"@id":"__imp_EdpFreeContext"}
 {"/rva":969384,"/size":0,"/vaddr":6443420328,"@id":"__imp_LoadLibraryExW"}
 {"/rva":1216552,"/size":0,"/vaddr":6443667496,"@id":"__imp_SysFreeString"}
 {"/rva":971512,"/size":0,"/vaddr":6443422456,"@id":"__imp__Mtx_unlock"}
 {"/rva":1021106,"/size":0,"/vaddr":6443472050,"@id":"_tlgEvent#53"}
-{"/rva":1147792,"/size":0,"/vaddr":6443598736,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
+{"/rva":1147800,"/size":0,"/vaddr":6443598744,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
 {"/procedure_size":77,"/rva":164068,"/size":77,"/vaddr":6442615012,"@id":"wil::ResultException::ResultException#1"}

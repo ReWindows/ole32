@@ -41,7 +41,7 @@
 {"/procedure_size":49,"/rva":25616,"/size":49,"/vaddr":6442476560,"@id":"Microsoft::WRL::ComPtr<ICallingProcessInfo>::InternalRelease"}
 {"/procedure_size":62,"/rva":616864,"/size":62,"/vaddr":6443067808,"@id":"Microsoft::WRL::ComPtr<IStream>::Attach"}
 {"/procedure_size":273,"/rva":905128,"/size":273,"/vaddr":6443356072,"@id":"Microsoft::WRL::Details::MakeAndInitialize<RegistryDataFormatIterator,IOleDataFormatIterator,RegistryDataFormatIterator &>"}
-{"/rva":1031832,"/size":0,"/vaddr":6443482776,"@id":"OLE_DragDrop_Register_Start"}
+{"/rva":1031864,"/size":0,"/vaddr":6443482808,"@id":"OLE_DragDrop_Register_Start"}
 {"/procedure_size":57,"/rva":685320,"/size":57,"/vaddr":6443136264,"@id":"RoVariant::~RoVariant"}
 {"/procedure_size":163,"/rva":143660,"/size":163,"/vaddr":6442594604,"@id":"Windows::Foundation::ActivateInstance<Windows::Data::Json::IJsonObject>"}
 {"/rva":177568,"/size":32,"/vaddr":6442628512,"@id":"__Interceptor_meth235"}

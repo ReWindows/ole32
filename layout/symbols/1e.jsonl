@@ -40,7 +40,7 @@
 {"/procedure_size":108,"/rva":609764,"/size":108,"/vaddr":6443060708,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_85adfdbc59dc2fecc6c73766ac5726d0> >"}
 {"/procedure_size":249,"/rva":689988,"/size":249,"/vaddr":6443140932,"@id":"ExtractNameAndIndex"}
 {"/procedure_size":589,"/rva":59112,"/size":589,"/vaddr":6442510056,"@id":"GetMonikerCompareBuffer"}
-{"/rva":1039424,"/size":0,"/vaddr":6443490368,"@id":"IID_ITaskAdvise"}
+{"/rva":1039456,"/size":0,"/vaddr":6443490400,"@id":"IID_ITaskAdvise"}
 {"/procedure_size":62,"/rva":60888,"/size":62,"/vaddr":6442511832,"@id":"IsCompositeMoniker"}
 {"/procedure_size":19,"/rva":41240,"/size":19,"/vaddr":6442492184,"@id":"IsValidPtrOut"}
 {"/procedure_size":276,"/rva":582888,"/size":276,"/vaddr":6443033832,"@id":"MoniterBrokeredClipboardOwner"}
@@ -65,5 +65,5 @@
 {"/rva":132618,"/size":0,"/vaddr":6442583562,"@id":"__tailMerge_servicingcommon_dll"}
 {"/rva":123436,"/size":64,"/vaddr":6442574380,"@id":"_onexit"}
 {"/procedure_size":83,"/rva":450368,"/size":83,"/vaddr":6442901312,"@id":"wNormalize"}
-{"/rva":142692,"/size":368,"/vaddr":6442593636,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/rva":142704,"/size":368,"/vaddr":6442593648,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
 {"/rva":969208,"/size":0,"/vaddr":6443420152,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

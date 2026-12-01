@@ -34,7 +34,7 @@
 {"/rva":1144944,"/size":0,"/vaddr":6443595888,"@id":"?gdwOleVersion@@3KA"}
 {"/rva":1147288,"/size":0,"/vaddr":6443598232,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/rva":450368,"/size":0,"/vaddr":6442901312,"@id":"?wNormalize@@YAJPEAUtagFORMATETC@@0@Z"}
-{"/rva":1149264,"/size":0,"/vaddr":6443600208,"@id":"?z@?1??IsCriticalSectionZeroed@@YAHPEAU_RTL_CRITICAL_SECTION@@@Z@4U2@A"}
+{"/rva":1149528,"/size":0,"/vaddr":6443600472,"@id":"?z@?1??IsCriticalSectionZeroed@@YAHPEAU_RTL_CRITICAL_SECTION@@@Z@4U2@A"}
 {"/procedure_size":48,"/rva":386576,"/size":48,"/vaddr":6442837520,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_e225fcb61db02045a776fc8c7ed2b6cf> >::GetParam"}
 {"/procedure_size":48,"/rva":386048,"/size":48,"/vaddr":6442836992,"@id":"AdHocCallFrame<IOleWindow,<lambda_600bd29f17b036b93b7550065426cbdf> >::GetInfo"}
 {"/procedure_size":577,"/rva":323616,"/size":577,"/vaddr":6442774560,"@id":"CFileMoniker::ResolveShellLink"}
@@ -49,7 +49,7 @@
 {"/procedure_size":31,"/rva":803328,"/size":31,"/vaddr":6443254272,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::Internal::SimpleKeyValuePair<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,0> >::InternalRelease"}
 {"/procedure_size":53,"/rva":794048,"/size":53,"/vaddr":6443244992,"@id":"Microsoft::WRL::RuntimeClass<Windows::Foundation::Collections::IIterator<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::`scalar deleting destructor'"}
 {"/procedure_size":100,"/rva":95876,"/size":100,"/vaddr":6442546820,"@id":"OAUTIL::OAUTIL"}
-{"/rva":1031704,"/size":0,"/vaddr":6443482648,"@id":"OLE_DragDrop_CreateDragOperationInternal_Start"}
+{"/rva":1031736,"/size":0,"/vaddr":6443482680,"@id":"OLE_DragDrop_CreateDragOperationInternal_Start"}
 {"/rva":1115153,"/size":0,"/vaddr":6443566097,"@id":"ObjectStublessClient10"}
 {"/rva":1116632,"/size":0,"/vaddr":6443567576,"@id":"ObjectStublessClient27"}
 {"/rva":759472,"/size":144,"/vaddr":6443210416,"@id":"OleConvertIStorageToOLESTREAM"}

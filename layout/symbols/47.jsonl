@@ -3,7 +3,7 @@
 {"/rva":906288,"/size":0,"/vaddr":6443357232,"@id":"??$MakeAndInitialize@VTypeLibRegistrationEnumerator@@UIEnumUnknown@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIEnumUnknown@@AEAVTypeLibRegistrationEnumerator@@@Z"}
 {"/rva":868376,"/size":0,"/vaddr":6443319320,"@id":"??0CPropertySet@@QEAA@U_GUID@@@Z"}
 {"/rva":597156,"/size":0,"/vaddr":6443048100,"@id":"??1CPres@@QEAA@XZ"}
-{"/rva":965064,"/size":0,"/vaddr":6443416008,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@6B@"}
+{"/rva":964760,"/size":0,"/vaddr":6443415704,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@6B@"}
 {"/rva":946656,"/size":0,"/vaddr":6443397600,"@id":"??_7CEMfObject@@6B@"}
 {"/rva":962976,"/size":0,"/vaddr":6443413920,"@id":"??_7CEnumCategoriesOfCatalogClass@@6B@"}
 {"/rva":1026008,"/size":0,"/vaddr":6443476952,"@id":"??_C@_0DF@ELKEKEGL@com?2ole32?2com?2txf?2callframe?2AdH@"}
@@ -31,7 +31,7 @@
 {"/rva":779460,"/size":0,"/vaddr":6443230404,"@id":"?UtOlePresStmToContentsStm@@YAJPEAUIStorage@@PEAGPEAUIStream@@PEAI@Z"}
 {"/rva":161264,"/size":0,"/vaddr":6442612208,"@id":"?WasAlreadyReportedToTelemetry@DragDropSession_Initialize@DragDropTelemetry@@MEAA_NJ@Z"}
 {"/rva":1014450,"/size":0,"/vaddr":6443465394,"@id":"?_tlgEvent@?3??CClipClientDataWrapper_GetDataHere@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@V?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@67@@Z@4U<unnamed-type-_tlgEvent>@?3??12@SAXJ0123@Z@B"}
-{"/rva":1020774,"/size":0,"/vaddr":6443471718,"@id":"?_tlgEvent@?BA@??LogTokenSecurityAttribute@ComTrace@@QEAAXPEAXPEAU_TOKEN_SECURITY_ATTRIBUTE_V1@@@Z@4U<unnamed-type-_tlgEvent>@?BA@??12@QEAAX01@Z@B"}
+{"/rva":1020827,"/size":0,"/vaddr":6443471771,"@id":"?_tlgEvent@?BA@??LogTokenSecurityAttribute@ComTrace@@QEAAXPEAXPEAU_TOKEN_SECURITY_ATTRIBUTE_V1@@@Z@4U<unnamed-type-_tlgEvent>@?BA@??12@QEAAX01@Z@B"}
 {"/rva":1147376,"/size":0,"/vaddr":6443598320,"@id":"?aClose@@3GA"}
 {"/procedure_size":7,"/rva":104960,"/size":7,"/vaddr":6442555904,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_ab7661f9106dbe63888238c0c4789392> >::AddRef"}
 {"/procedure_size":48,"/rva":394496,"/size":48,"/vaddr":6442845440,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_c3d9c36ff6c5e276434071298f6b4b2c> >::SetParam"}

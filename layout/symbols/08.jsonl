@@ -1,6 +1,6 @@
 {"/rva":607684,"/size":0,"/vaddr":6443058628,"@id":"??$InvokeIfActive@V<lambda_32dfadbef8f2a61c0d809fa552c11f81>@@@ClipboardDataObjectTask@@QEAAJV<lambda_32dfadbef8f2a61c0d809fa552c11f81>@@@Z"}
 {"/rva":636428,"/size":0,"/vaddr":6443087372,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4@Z"}
-{"/rva":1040456,"/size":0,"/vaddr":6443491400,"@id":"??_C@_0CF@DPMBBOCH@TOKEN_SECURITY_ATTRIBUTE_TYPE_U@"}
+{"/rva":1040576,"/size":0,"/vaddr":6443491520,"@id":"??_C@_0CF@DPMBBOCH@TOKEN_SECURITY_ATTRIBUTE_TYPE_U@"}
 {"/rva":1035760,"/size":0,"/vaddr":6443486704,"@id":"??_C@_1BG@DFMNDGNF@?$AAI?$AAL?$AAE?$AAA?$AAF?$AA6?$AA?4?$AAE?$AAX?$AAE@"}
 {"/rva":616480,"/size":0,"/vaddr":6443067424,"@id":"??_E?$CWrapperBase@UIEnumSTATSTG@@@@UEAAPEAXI@Z"}
 {"/rva":426656,"/size":0,"/vaddr":6442877600,"@id":"??_GCAbstractStream@@MEAAPEAXI@Z"}
@@ -32,7 +32,7 @@
 {"/rva":395264,"/size":0,"/vaddr":6442846208,"@id":"?WalkFrame@?$AdHocCallFrame@UIPersist@@V<lambda_77a2b2d0129bbc926517a2760e67553c>@@@@UEAAJKPEAUICallFrameWalker@@@Z"}
 {"/rva":380832,"/size":0,"/vaddr":6442831776,"@id":"?_LocalFree@@YAXPEAX@Z"}
 {"/rva":1147600,"/size":0,"/vaddr":6443598544,"@id":"?aStdCreateFromTemplate@@3GA"}
-{"/rva":1149200,"/size":0,"/vaddr":6443600144,"@id":"?g_EnumCache@@3UEnumVerbCache@@A"}
+{"/rva":1149472,"/size":0,"/vaddr":6443600416,"@id":"?g_EnumCache@@3UEnumVerbCache@@A"}
 {"/rva":479776,"/size":0,"/vaddr":6442930720,"@id":"?wCompatibleClasses@@YAJGG@Z"}
 {"/procedure_size":7,"/rva":394576,"/size":7,"/vaddr":6442845520,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_eb81b7dcb3076a64e0db4008f1f3b137> >::SetStackLocation"}
 {"/procedure_size":95,"/rva":393424,"/size":95,"/vaddr":6442844368,"@id":"CAggregatable<AdHocInterceptor<IOleInPlaceObject>,InterfaceList<AdHocInterceptorForwarders<IOleInPlaceObject,IOleInPlaceObject>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::CInner::Release"}

@@ -31,7 +31,7 @@
 {"/procedure_size":105,"/rva":807680,"/size":105,"/vaddr":6443258624,"@id":"CEnumCategories::QueryInterface"}
 {"/procedure_size":45,"/rva":549088,"/size":45,"/vaddr":6443000032,"@id":"CEnumFormatEtc::AddRef"}
 {"/procedure_size":136,"/rva":597968,"/size":136,"/vaddr":6443048912,"@id":"CEnumFormatEtcDataArray::Clone"}
-{"/rva":1039440,"/size":0,"/vaddr":6443490384,"@id":"CLSID_JPEGFilter"}
+{"/rva":1039408,"/size":0,"/vaddr":6443490352,"@id":"CLSID_JPEGFilter"}
 {"/rva":1002384,"/size":0,"/vaddr":6443453328,"@id":"CLSID_PointerMoniker"}
 {"/procedure_size":7,"/rva":103744,"/size":7,"/vaddr":6442554688,"@id":"CPageHolder::AddRef"}
 {"/procedure_size":7,"/rva":107056,"/size":7,"/vaddr":6442558000,"@id":"CStreamDummy::Revert"}
@@ -44,7 +44,7 @@
 {"/procedure_size":27,"/rva":360896,"/size":27,"/vaddr":6442811840,"@id":"MarshallingChannel::QueryInterface"}
 {"/procedure_size":44,"/rva":699480,"/size":44,"/vaddr":6443150424,"@id":"Microsoft::WRL::ComPtr<CEnumFmt10>::Attach"}
 {"/procedure_size":128,"/rva":917264,"/size":128,"/vaddr":6443368208,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IOleVerb>::QueryInterface"}
-{"/rva":1031576,"/size":0,"/vaddr":6443482520,"@id":"OLE_DragDrop_DragOperation_Cancel_Start"}
+{"/rva":1031608,"/size":0,"/vaddr":6443482552,"@id":"OLE_DragDrop_DragOperation_Cancel_Start"}
 {"/procedure_size":428,"/rva":752136,"/size":428,"/vaddr":6443203080,"@id":"PresToNewOLE2Stm"}
 {"/rva":890464,"/size":224,"/vaddr":6443341408,"@id":"RegisterActiveObjectExt"}
 {"/procedure_size":76,"/rva":911968,"/size":76,"/vaddr":6443362912,"@id":"RegistryTypeLibRegistration::GetHelpDir"}

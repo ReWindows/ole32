@@ -3,9 +3,9 @@
 {"/rva":791580,"/size":0,"/vaddr":6443242524,"@id":"??0CEnumCategoriesOfCatalogClass@@QEAA@XZ"}
 {"/rva":546736,"/size":0,"/vaddr":6442997680,"@id":"??0CEnumStatData@@AEAA@AEAV0@@Z"}
 {"/rva":577296,"/size":148,"/vaddr":6443028240,"@id":"??R<lambda_50ee3ecffe8efbd463e6350e39328809>@@QEBAJXZ"}
-{"/rva":1040400,"/size":0,"/vaddr":6443491344,"@id":"??_C@_1BA@EHFBHEIB@?$AAA?$AAp?$AAp?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":1040384,"/size":0,"/vaddr":6443491328,"@id":"??_C@_1BA@EHFBHEIB@?$AAA?$AAp?$AAp?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":998744,"/size":0,"/vaddr":6443449688,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
-{"/rva":1042512,"/size":0,"/vaddr":6443493456,"@id":"??_C@_1DI@FFIFCLNP@?$AAH?$AAW?$AAN?$AAD?$AA?3?$AA?$CF?$AAp?$AA?5?$AAI?$AAt?$AAe?$AAm?$AA?3?$AA?$CF?$AAu@"}
+{"/rva":1042448,"/size":0,"/vaddr":6443493392,"@id":"??_C@_1DI@FFIFCLNP@?$AAH?$AAW?$AAN?$AAD?$AA?3?$AA?$CF?$AAp?$AA?5?$AAI?$AAt?$AAe?$AAm?$AA?3?$AA?$CF?$AAu@"}
 {"/rva":1034040,"/size":0,"/vaddr":6443484984,"@id":"??_C@_1DK@FDGBIIII@?$AAL?$AAo?$AAg?$AAi?$AAc?$AAa?$AAl?$AA?5?$AAP?$AAe?$AAr?$AAf?$AAo?$AAr?$AAm@"}
 {"/rva":210032,"/size":32,"/vaddr":6442660976,"@id":"?AddRef@CPicture@@W7EAAKXZ"}
 {"/rva":890828,"/size":0,"/vaddr":6443341772,"@id":"?FindThreadOrFree@XSLOCK@@AEAAPEAUOWNERENTRY@1@V?$OPAQUE_HANDLE@$00@@@Z"}
@@ -50,6 +50,6 @@
 {"/rva":1218576,"/size":0,"/vaddr":6443669520,"@id":"__imp_StgConvertPropertyToVariant"}
 {"/rva":129740,"/size":18,"/vaddr":6442580684,"@id":"__imp_load_ClearCleanupFlag"}
 {"/rva":135864,"/size":0,"/vaddr":6442586808,"@id":"__vcrt_uninitialize"}
-{"/rva":1149864,"/size":0,"/vaddr":6443600808,"@id":"pfnInitCommonControls"}
+{"/rva":1149856,"/size":0,"/vaddr":6443600800,"@id":"pfnInitCommonControls"}
 {"/rva":1150336,"/size":0,"/vaddr":6443601280,"@id":"szOriginalUNCName"}
 {"/procedure_size":124,"/rva":280440,"/size":124,"/vaddr":6442731384,"@id":"wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>"}

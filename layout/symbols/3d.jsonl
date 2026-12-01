@@ -2,8 +2,8 @@
 {"/rva":611420,"/size":0,"/vaddr":6443062364,"@id":"??$InvokeIfActive@V<lambda_d88a98539f99aa8d705874cde434eb96>@@@ClipboardDataObjectTask@@QEAAJV<lambda_d88a98539f99aa8d705874cde434eb96>@@@Z"}
 {"/rva":8860,"/size":0,"/vaddr":6442459804,"@id":"??1?$com_ptr_t@UIResourceReferenceHandler@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ"}
 {"/rva":882036,"/size":0,"/vaddr":6443332980,"@id":"??1CSyncSync@@UEAA@XZ"}
-{"/rva":962224,"/size":0,"/vaddr":6443413168,"@id":"??_7?$RuntimeClass@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@"}
-{"/rva":964856,"/size":0,"/vaddr":6443415800,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UITypeLibRegistrationReader@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
+{"/rva":962256,"/size":0,"/vaddr":6443413200,"@id":"??_7?$RuntimeClass@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@"}
+{"/rva":965480,"/size":0,"/vaddr":6443416424,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UITypeLibRegistrationReader@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":943504,"/size":0,"/vaddr":6443394448,"@id":"??_7CBindStatusCallback@@6BIBindStatusCallback@@@"}
 {"/rva":1034288,"/size":0,"/vaddr":6443485232,"@id":"??_C@_1CA@PJCNIAEC@?$AAI?$AAm?$AAm?$AAe?$AAr?$AAs?$AAi?$AAv?$AAe?$AAB?$AAr?$AAo?$AAk?$AAe?$AAr@"}
 {"/rva":426720,"/size":0,"/vaddr":6442877664,"@id":"??_ECWriteInterfaceDataMarshalingStream@@UEAAPEAXI@Z"}
@@ -21,8 +21,8 @@
 {"/rva":97660,"/size":0,"/vaddr":6442548604,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
 {"/rva":100848,"/size":0,"/vaddr":6442551792,"@id":"?Release@Interceptor@@EEAAKXZ"}
 {"/rva":395264,"/size":0,"/vaddr":6442846208,"@id":"?WalkFrame@?$AdHocCallFrame@UIOleInPlaceObject@@V<lambda_9f5ff7c0875bbd6db2722caf2496ccad>@@@@UEAAJKPEAUICallFrameWalker@@@Z"}
-{"/rva":1150272,"/size":0,"/vaddr":6443601216,"@id":"?g_fnRevokeBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@@ZEA"}
-{"/rva":1149768,"/size":0,"/vaddr":6443600712,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_SystrayCopilot@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_SystrayCopilot@@@details@3@XZ@4V453@A"}
+{"/rva":1150264,"/size":0,"/vaddr":6443601208,"@id":"?g_fnRevokeBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@@ZEA"}
+{"/rva":1149760,"/size":0,"/vaddr":6443600704,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_SystrayCopilot@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_SystrayCopilot@@@details@3@XZ@4V453@A"}
 {"/rva":101248,"/size":0,"/vaddr":6442552192,"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ"}
 {"/rva":1150368,"/size":0,"/vaddr":6443601312,"@id":"?watchdogOnWhileDebugging@?1??TimerCallback@ClipboardWatchdog@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z@4_NC"}
 {"/procedure_size":48,"/rva":394096,"/size":48,"/vaddr":6442845040,"@id":"AdHocCallFrame<IOleWindow,<lambda_524187a61b7f412a8ba870cd827a85c9> >::ReleaseMarshalData"}

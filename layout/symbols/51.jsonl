@@ -38,7 +38,7 @@
 {"/procedure_size":75,"/rva":794976,"/size":75,"/vaddr":6443245920,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> >::AddRef"}
 {"/rva":51408,"/size":112,"/vaddr":6442502352,"@id":"OleRun"}
 {"/procedure_size":21,"/rva":814064,"/size":21,"/vaddr":6443265008,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::ChunkElementIterator::get_HasCurrent"}
-{"/rva":1033040,"/size":0,"/vaddr":6443483984,"@id":"_GUID_00000029_0000_0000_c000_000000000046"}
+{"/rva":1033048,"/size":0,"/vaddr":6443483992,"@id":"_GUID_00000029_0000_0000_c000_000000000046"}
 {"/procedure_size":85,"/rva":865864,"/size":85,"/vaddr":6443316808,"@id":"_PropertySheet"}
 {"/rva":176032,"/size":32,"/vaddr":6442626976,"@id":"__Interceptor_meth187"}
 {"/rva":185344,"/size":32,"/vaddr":6442636288,"@id":"__Interceptor_meth478"}

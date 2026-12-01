@@ -11,7 +11,7 @@
 {"/rva":657392,"/size":0,"/vaddr":6443108336,"@id":"?DAdvise@CDragDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z"}
 {"/rva":105712,"/size":0,"/vaddr":6442556656,"@id":"?EnumVerbs@COleObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumOLEVERB@@@Z"}
 {"/rva":386112,"/size":0,"/vaddr":6442837056,"@id":"?GetMarshalSizeMax@?$AdHocCallFrame@UIOleInPlaceObject@@V<lambda_e225fcb61db02045a776fc8c7ed2b6cf>@@@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAK@Z"}
-{"/rva":1150592,"/size":0,"/vaddr":6443601536,"@id":"?ITA_DCWAIT@@3GA"}
+{"/rva":1150600,"/size":0,"/vaddr":6443601544,"@id":"?ITA_DCWAIT@@3GA"}
 {"/rva":700576,"/size":0,"/vaddr":6443151520,"@id":"?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z"}
 {"/rva":802440,"/size":0,"/vaddr":6443253384,"@id":"?Initialize@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@QEAAJPEAU?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@456@@Z"}
 {"/rva":105040,"/size":0,"/vaddr":6442555984,"@id":"?NoteChangeTime@CFilteredRunningObjectTable@@EEAAJKPEAU_FILETIME@@@Z"}
@@ -39,7 +39,7 @@
 {"/procedure_size":108,"/rva":607684,"/size":108,"/vaddr":6443058628,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_32dfadbef8f2a61c0d809fa552c11f81> >"}
 {"/procedure_size":4,"/rva":105440,"/size":4,"/vaddr":6442556384,"@id":"DDE_CHANNEL::IsConnected"}
 {"/rva":11248,"/size":104,"/vaddr":6442462192,"@id":"DestroyRunningObjectTable"}
-{"/rva":1039504,"/size":0,"/vaddr":6443490448,"@id":"IID_IDataTransfer"}
+{"/rva":1039472,"/size":0,"/vaddr":6443490416,"@id":"IID_IDataTransfer"}
 {"/rva":291452,"/size":156,"/vaddr":6442742396,"@id":"IsWppLevelEnabled"}
 {"/procedure_size":63,"/rva":101112,"/size":63,"/vaddr":6442552056,"@id":"Microsoft::WRL::Wrappers::HStringReference::CreateReference"}
 {"/rva":516032,"/size":368,"/vaddr":6442966976,"@id":"ReadOleStg"}

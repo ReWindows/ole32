@@ -29,7 +29,7 @@
 {"/rva":478928,"/size":0,"/vaddr":6442929872,"@id":"?ScanBoolArg@@YAPEADPEADPEAH@Z"}
 {"/rva":102896,"/size":0,"/vaddr":6442553840,"@id":"?TlgAggregateInternalRegisteredProviderEtwCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z"}
 {"/rva":571088,"/size":0,"/vaddr":6443022032,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":1149640,"/size":0,"/vaddr":6443600584,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1149328,"/size":0,"/vaddr":6443600272,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@3@XZ@4V453@A"}
 {"/procedure_size":104,"/rva":393152,"/size":104,"/vaddr":6442844096,"@id":"AdHocInterceptor<ISearchProtocol2>::RegisterSink"}
 {"/procedure_size":4,"/rva":107728,"/size":4,"/vaddr":6442558672,"@id":"CAbstractStream::Commit"}
 {"/procedure_size":1600,"/rva":307472,"/size":1600,"/vaddr":6442758416,"@id":"CCompositeMoniker::RelativePathTo"}

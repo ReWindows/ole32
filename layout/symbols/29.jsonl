@@ -28,7 +28,7 @@
 {"/rva":115964,"/size":0,"/vaddr":6442566908,"@id":"?UtCopyFormatEtc@@YAHPEAUtagFORMATETC@@0@Z"}
 {"/rva":245120,"/size":0,"/vaddr":6442696064,"@id":"?UtDupGlobal@@YAPEAXPEAXI@Z"}
 {"/rva":764076,"/size":0,"/vaddr":6443215020,"@id":"?WriteStringStreamA@@YAJAEAVCStmBufWrite@@PEBD@Z"}
-{"/rva":1149824,"/size":0,"/vaddr":6443600768,"@id":"?s_initCS@ClipboardBrokerFactory@@0VCriticalSection@Wrappers@WRL@Microsoft@@A"}
+{"/rva":1149816,"/size":0,"/vaddr":6443600760,"@id":"?s_initCS@ClipboardBrokerFactory@@0VCriticalSection@Wrappers@WRL@Microsoft@@A"}
 {"/rva":500368,"/size":0,"/vaddr":6442951312,"@id":"?wCreatePackageEx@@YAJPEAUIDataObject@@AEBU_GUID@@KKKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@2PEAUIOleClientSite@@PEAUIStorage@@HPEAPEAX@Z"}
 {"/procedure_size":48,"/rva":391920,"/size":48,"/vaddr":6442842864,"@id":"AdHocCallFrame<IOleWindow,<lambda_524187a61b7f412a8ba870cd827a85c9> >::Marshal"}
 {"/procedure_size":4,"/rva":103616,"/size":4,"/vaddr":6442554560,"@id":"CBindStatusCallback::OnObjectAvailable"}

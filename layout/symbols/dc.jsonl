@@ -5,8 +5,8 @@
 {"/rva":8860,"/size":0,"/vaddr":6442459804,"@id":"??1?$com_ptr_t@UIInterfaceRelated@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ"}
 {"/rva":1037452,"/size":0,"/vaddr":6443488396,"@id":"??_C@_01OGPIMHDM@?$DP@"}
 {"/rva":1029212,"/size":0,"/vaddr":6443480156,"@id":"??_C@_03OMAJBJCA@?$CC?$CJ?$FN@"}
-{"/rva":1041480,"/size":0,"/vaddr":6443492424,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
-{"/rva":1032720,"/size":0,"/vaddr":6443483664,"@id":"??_C@_1FA@NJNEDEKN@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAB?$AAr?$AAo?$AAk?$AAe@"}
+{"/rva":1041488,"/size":0,"/vaddr":6443492432,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":1032816,"/size":0,"/vaddr":6443483760,"@id":"??_C@_1FA@NJNEDEKN@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAB?$AAr?$AAo?$AAk?$AAe@"}
 {"/rva":1024528,"/size":0,"/vaddr":6443475472,"@id":"??_C@_1O@LNCGAHAG@?$AA?$CF?$AA?$CB?$AAs?$AAi?$AAd?$AA?$CB@"}
 {"/rva":102304,"/size":0,"/vaddr":6442553248,"@id":"?Acquire@Git@Details@Internal@Windows@@QEAAJXZ"}
 {"/rva":106240,"/size":0,"/vaddr":6442557184,"@id":"?AddRef@?$CWrapperBase@UIUnknown@@@@UEAAKXZ"}
@@ -24,7 +24,7 @@
 {"/rva":846104,"/size":0,"/vaddr":6443297048,"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z"}
 {"/rva":395264,"/size":0,"/vaddr":6442846208,"@id":"?WalkFrame@?$AdHocCallFrame@UIElementBehavior@@V<lambda_d914c7f54183b33a257332a7d99c0d41>@@@@UEAAJKPEAUICallFrameWalker@@@Z"}
 {"/rva":1147580,"/size":0,"/vaddr":6443598524,"@id":"?aProtocols@@3GA"}
-{"/rva":1150472,"/size":0,"/vaddr":6443601416,"@id":"?g_InitOnceTaskCompletion@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":1150448,"/size":0,"/vaddr":6443601392,"@id":"?g_InitOnceTaskCompletion@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":1147272,"/size":0,"/vaddr":6443598216,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":1148608,"/size":0,"/vaddr":6443599552,"@id":"?s_InitOnce@DISABLED_FEATURES@@0T_RTL_RUN_ONCE@@A"}
 {"/procedure_size":7,"/rva":103760,"/size":7,"/vaddr":6442554704,"@id":"AdHocCallFrame<IElementBehavior,<lambda_d914c7f54183b33a257332a7d99c0d41> >::Release"}

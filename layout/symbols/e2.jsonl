@@ -1,7 +1,7 @@
 {"/rva":925048,"/size":0,"/vaddr":6443375992,"@id":"??$ComTraceMessageT@PEAUHWND__@@IK@@YAXPEBD0HW4TraceLevel@@PEBGPEAUHWND__@@IK@Z"}
 {"/rva":636572,"/size":0,"/vaddr":6443087516,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapSz@G@@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapSz@G@@3@Z"}
 {"/rva":382864,"/size":0,"/vaddr":6442833808,"@id":"??1?$AdHocInterceptor@UISearchProtocol2@@@@UEAA@XZ"}
-{"/rva":1039072,"/size":0,"/vaddr":6443490016,"@id":"??_C@_1BA@HCGAPAAI@?$AAO?$AAl?$AAd?$AAF?$AAo?$AAn?$AAt@"}
+{"/rva":1038968,"/size":0,"/vaddr":6443489912,"@id":"??_C@_1BA@HCGAPAAI@?$AAO?$AAl?$AAd?$AAF?$AAo?$AAn?$AAt@"}
 {"/rva":999680,"/size":0,"/vaddr":6443450624,"@id":"??_C@_1CM@FOPLDNOJ@?$AAS?$AAu?$AAp?$AAp?$AAr?$AAe?$AAs?$AAs?$AAA?$AAS?$AAT?$AAA?$AAA?$AAu?$AAt@"}
 {"/rva":1024800,"/size":0,"/vaddr":6443475744,"@id":"??_C@_1CO@JDEABKMG@?$AA?$CF?$AA?$CB?$AAG?$AAU?$AAI?$AAD?$AA?$CB?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?$CF?$AA?$CB?$AAW?$AAI@"}
 {"/rva":794176,"/size":0,"/vaddr":6443245120,"@id":"??_E?$SimpleKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
@@ -44,7 +44,7 @@
 {"/procedure_size":122,"/rva":162124,"/size":122,"/vaddr":6442613068,"@id":"FindStringInMultiString"}
 {"/procedure_size":584,"/rva":594352,"/size":584,"/vaddr":6443045296,"@id":"GetPackagedPLMClipboardOwnerInternal"}
 {"/procedure_size":49,"/rva":25616,"/size":49,"/vaddr":6442476560,"@id":"Microsoft::WRL::ComPtr<IClipboardBrokerInternal>::InternalRelease"}
-{"/rva":1031592,"/size":0,"/vaddr":6443482536,"@id":"OLE_DragDrop_DragOperation_Cancel_Stop"}
+{"/rva":1031576,"/size":0,"/vaddr":6443482520,"@id":"OLE_DragDrop_DragOperation_Cancel_Stop"}
 {"/rva":284704,"/size":0,"/vaddr":6442735648,"@id":"ReadClassStm"}
 {"/procedure_size":1826,"/rva":569000,"/size":1826,"/vaddr":6443019944,"@id":"SetClipboardFormats"}
 {"/rva":516448,"/size":32,"/vaddr":6442967392,"@id":"SetDocumentBitStg"}

@@ -3,9 +3,9 @@
 {"/rva":868572,"/size":0,"/vaddr":6443319516,"@id":"??1CPropertySection@@QEAA@XZ"}
 {"/rva":962912,"/size":0,"/vaddr":6443413856,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIEnumGUID@@@WRL@Microsoft@@6B@"}
 {"/rva":957944,"/size":0,"/vaddr":6443408888,"@id":"??_7CProxyManagerImpl@CDdeObject@@6B@"}
-{"/rva":964760,"/size":0,"/vaddr":6443415704,"@id":"??_7RegistryTypeLibRegistration@@6BITypeLibRegistration@@@"}
+{"/rva":965648,"/size":0,"/vaddr":6443416592,"@id":"??_7RegistryTypeLibRegistration@@6BITypeLibRegistration@@@"}
 {"/rva":994160,"/size":0,"/vaddr":6443445104,"@id":"??_C@_0BE@BCJJFLPG@VARIANT_UserMarshal@"}
-{"/rva":1041384,"/size":0,"/vaddr":6443492328,"@id":"??_C@_0DE@CJAKDCPI@onecore?2shell?2lib?2calleridentit@"}
+{"/rva":1041376,"/size":0,"/vaddr":6443492320,"@id":"??_C@_0DE@CJAKDCPI@onecore?2shell?2lib?2calleridentit@"}
 {"/rva":1025232,"/size":0,"/vaddr":6443476176,"@id":"??_C@_1CK@IBHGFIBL@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAx?$AAy@"}
 {"/rva":1036480,"/size":0,"/vaddr":6443487424,"@id":"??_C@_1FG@MEBHMGHH@?$AAP?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi?$AAl@"}
 {"/rva":103744,"/size":0,"/vaddr":6442554688,"@id":"?AddRef@SSimpleWalker@@UEAAKXZ"}
@@ -53,7 +53,7 @@
 {"/rva":172864,"/size":32,"/vaddr":6442623808,"@id":"__Interceptor_meth88"}
 {"/rva":1146968,"/size":0,"/vaddr":6443597912,"@id":"__hmod__ext_ms_win_feclient_encryptedfile_l1_1_0_dll"}
 {"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"__imp_EtwTraceMessage"}
-{"/procedure_size":116,"/rva":141888,"/size":116,"/vaddr":6442592832,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_MTestUx14>::ReportUsage"}
+{"/procedure_size":116,"/rva":141900,"/size":116,"/vaddr":6442592844,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_MTestUx14>::ReportUsage"}
 {"/procedure_size":227,"/rva":93320,"/size":227,"/vaddr":6442544264,"@id":"wil::details::GetModuleInformation"}
 {"/rva":969320,"/size":0,"/vaddr":6443420264,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":1082320,"/size":0,"/vaddr":6443533264,"@id":"api-ms-win-core-registry-l2-1-0_NULL_THUNK_DATA_DLN"}

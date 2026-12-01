@@ -1,7 +1,7 @@
 {"/procedure_size":165,"/rva":556128,"/size":165,"/vaddr":6443007072,"@id":"<lambda_2aa60daf810bf981192e67453d2e1fb5>::operator()"}
 {"/rva":1149080,"/size":0,"/vaddr":6443600024,"@id":"?$TSS0@?1??Get@OleClipboardAggregateTelemetry@@CAAEAPEBU_tlgProvider_t@@XZ@4HA"}
 {"/rva":280672,"/size":0,"/vaddr":6442731616,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/rva":1037776,"/size":0,"/vaddr":6443488720,"@id":"??_C@_1NG@HHKOBGKF@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt@"}
+{"/rva":1038144,"/size":0,"/vaddr":6443489088,"@id":"??_C@_1NG@HHKOBGKF@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt@"}
 {"/rva":380256,"/size":0,"/vaddr":6442831200,"@id":"??_ENdrTypeInfo@@EEAAPEAXI@Z"}
 {"/rva":119304,"/size":0,"/vaddr":6442570248,"@id":"?AddToCache@?$CALLFRAME_CACHE_ENTRY@UNdrTypeInfo@@@@QEAAJPEAV?$CALLFRAME_CACHE@UNdrTypeInfo@@@@@Z"}
 {"/rva":314592,"/size":0,"/vaddr":6442765536,"@id":"?ComposeWith@CFileMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
@@ -65,5 +65,5 @@
 {"/rva":134148,"/size":18,"/vaddr":6442585092,"@id":"__imp_load_StgCreatePropStg"}
 {"/procedure_size":67,"/rva":662228,"/size":67,"/vaddr":6443113172,"@id":"wGetOleMenuPtr"}
 {"/procedure_size":41,"/rva":8860,"/size":41,"/vaddr":6442459804,"@id":"wil::com_ptr_t<Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *>,wil::err_returncode_policy>::~com_ptr_t<Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *>,wil::err_returncode_policy>"}
-{"/procedure_size":54,"/rva":142136,"/size":54,"/vaddr":6442593080,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::__private_IsEnabled"}
+{"/procedure_size":54,"/rva":142148,"/size":54,"/vaddr":6442593092,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::__private_IsEnabled"}
 {"/procedure_size":99,"/rva":282720,"/size":99,"/vaddr":6442733664,"@id":"wil::details::RtlNtStatusToDosErrorNoTeb"}

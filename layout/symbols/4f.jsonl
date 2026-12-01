@@ -15,7 +15,7 @@
 {"/rva":158832,"/size":0,"/vaddr":6442609776,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":394592,"/size":0,"/vaddr":6442845536,"@id":"?ShutDown@?$AdHocInterceptorForwarders@UISearchProtocol@@U1@@@UEAAJXZ"}
 {"/rva":395008,"/size":0,"/vaddr":6442845952,"@id":"?UIDeactivate@?$AdHocInterceptorForwarders@UIOleInPlaceObject@@U1@@@UEAAJXZ"}
-{"/rva":1149368,"/size":0,"/vaddr":6443600312,"@id":"?wrapper@?1??Instance@DragDropLogging@@KAPEAV2@XZ@4V?$static_lazy@VDragDropLogging@@@details@wil@@A"}
+{"/rva":1149632,"/size":0,"/vaddr":6443600576,"@id":"?wrapper@?1??Instance@DragDropLogging@@KAPEAV2@XZ@4V?$static_lazy@VDragDropLogging@@@details@wil@@A"}
 {"/procedure_size":48,"/rva":386576,"/size":48,"/vaddr":6442837520,"@id":"AdHocCallFrame<IOleWindow,<lambda_7f8f27448f522cea32614cee7579f563> >::GetParam"}
 {"/procedure_size":48,"/rva":386960,"/size":48,"/vaddr":6442837904,"@id":"AdHocInterceptor<IOleWindow>::GetStackSize"}
 {"/procedure_size":107,"/rva":473600,"/size":107,"/vaddr":6442924544,"@id":"CDDEServer::FindDocObj"}
@@ -56,6 +56,6 @@
 {"/rva":124716,"/size":340,"/vaddr":6442575660,"@id":"__scrt_fastfail"}
 {"/rva":1018356,"/size":0,"/vaddr":6443469300,"@id":"_tlgEvent#33"}
 {"/rva":1039144,"/size":0,"/vaddr":6443490088,"@id":"rgchMap"}
-{"/procedure_size":163,"/rva":141404,"/size":163,"/vaddr":6442592348,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_MTestUx15>::GetCurrentFeatureEnabledState"}
+{"/procedure_size":163,"/rva":141416,"/size":163,"/vaddr":6442592360,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_MTestUx15>::GetCurrentFeatureEnabledState"}
 {"/procedure_size":30,"/rva":379972,"/size":30,"/vaddr":6442830916,"@id":"wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HSTRING__ *,long (__cdecl*)(HSTRING__ *),&WindowsDeleteString,wistd::integral_constant<unsigned __int64,0>,HSTRING__ *,HSTRING__ *,0,std::nullptr_t> > >::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HSTRING__ *,long (__cdecl*)(HSTRING__ *),&WindowsDeleteString,wistd::integral_constant<unsigned __int64,0>,HSTRING__ *,HSTRING__ *,0,std::nullptr_t> > >"}
 {"/rva":1082112,"/size":0,"/vaddr":6443533056,"@id":"api-ms-win-core-com-private-l1-3-0_NULL_THUNK_DATA_DLN"}

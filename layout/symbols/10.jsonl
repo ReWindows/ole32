@@ -50,7 +50,7 @@
 {"/rva":971200,"/size":0,"/vaddr":6443422144,"@id":"__imp_HENHMETAFILE_UserSize64"}
 {"/rva":970568,"/size":0,"/vaddr":6443421512,"@id":"__imp_IsWow64Process"}
 {"/rva":134773,"/size":18,"/vaddr":6442585717,"@id":"__imp_load_EdpClearClipboardMetaData"}
-{"/rva":1042592,"/size":0,"/vaddr":6443493536,"@id":"__pfnDliFailureHook2"}
+{"/rva":1042600,"/size":0,"/vaddr":6443493544,"@id":"__pfnDliFailureHook2"}
 {"/rva":129824,"/size":0,"/vaddr":6442580768,"@id":"__tailMerge_api_ms_win_core_com_private_l1_3_1_dll"}
 {"/procedure_size":342,"/rva":449868,"/size":342,"/vaddr":6442900812,"@id":"wIsOldServer"}
 {"/procedure_size":74,"/rva":117448,"/size":74,"/vaddr":6442568392,"@id":"wil::com_ptr_t<ITypeInfo,wil::err_returncode_policy>::operator="}

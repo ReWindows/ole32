@@ -39,7 +39,7 @@
 {"/procedure_size":244,"/rva":748824,"/size":244,"/vaddr":6443199768,"@id":"GetMfBits"}
 {"/procedure_size":28,"/rva":350024,"/size":28,"/vaddr":6442800968,"@id":"Microsoft::WRL::Details::MakeAllocator<ClipboardDataObjectTask>::~MakeAllocator<ClipboardDataObjectTask>"}
 {"/procedure_size":39,"/rva":407152,"/size":39,"/vaddr":6442858096,"@id":"OAUTIL::SafeArrayLock"}
-{"/rva":1031624,"/size":0,"/vaddr":6443482568,"@id":"OLE_DragDrop_DragOperation_DoDrop_Stop"}
+{"/rva":1031592,"/size":0,"/vaddr":6443482536,"@id":"OLE_DragDrop_DragOperation_DoDrop_Stop"}
 {"/procedure_size":342,"/rva":919500,"/size":342,"/vaddr":6443370444,"@id":"RegistryDataFormatIterator::RuntimeClassInitialize"}
 {"/procedure_size":141,"/rva":424032,"/size":141,"/vaddr":6442874976,"@id":"SetValue"}
 {"/procedure_size":135,"/rva":766360,"/size":135,"/vaddr":6443217304,"@id":"UtCopyStatData"}

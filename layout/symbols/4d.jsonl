@@ -18,7 +18,7 @@
 {"/rva":394560,"/size":0,"/vaddr":6442845504,"@id":"?SetReturnValue@?$AdHocCallFrame@UIOleInPlaceObject@@V<lambda_4ca0b07237b8f95da55952ce2c79cfa1>@@@@UEAAXJ@Z"}
 {"/rva":591416,"/size":0,"/vaddr":6443042360,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":1021937,"/size":0,"/vaddr":6443472881,"@id":"?_tlgEvent@?FP@???R<lambda_f803babd1fd1b4d325116994aa827d32>@@QEBA@XZ@4U<unnamed-type-_tlgEvent>@?FP@???R1@QEBA@XZ@B"}
-{"/rva":1150448,"/size":0,"/vaddr":6443601392,"@id":"?g_TaskCompletionPresent@@3_NA"}
+{"/rva":1150456,"/size":0,"/vaddr":6443601400,"@id":"?g_TaskCompletionPresent@@3_NA"}
 {"/procedure_size":48,"/rva":385984,"/size":48,"/vaddr":6442836928,"@id":"AdHocCallFrame<IElementBehavior,<lambda_d914c7f54183b33a257332a7d99c0d41> >::GetIIDAndMethod"}
 {"/procedure_size":7,"/rva":103760,"/size":7,"/vaddr":6442554704,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_8cabb7dbc03479911dce050d042462ba> >::Release"}
 {"/procedure_size":52,"/rva":384672,"/size":52,"/vaddr":6442835616,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_f9b153e28317f47b008789014cb39e3f> >::Copy"}
@@ -32,7 +32,7 @@
 {"/procedure_size":177,"/rva":374960,"/size":177,"/vaddr":6442825904,"@id":"DISPATCH_SERVER_FRAME::Invoke"}
 {"/procedure_size":27,"/rva":378864,"/size":27,"/vaddr":6442829808,"@id":"DISPATCH_SERVER_FRAME::Unmarshal"}
 {"/rva":996336,"/size":0,"/vaddr":6443447280,"@id":"IID_IDataAdviseHolder"}
-{"/rva":1039472,"/size":0,"/vaddr":6443490416,"@id":"IID_IImageFilter"}
+{"/rva":1039488,"/size":0,"/vaddr":6443490432,"@id":"IID_IImageFilter"}
 {"/procedure_size":41,"/rva":223376,"/size":41,"/vaddr":6442674320,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IDataObject>::`scalar deleting destructor'"}
 {"/procedure_size":114,"/rva":686892,"/size":114,"/vaddr":6443137836,"@id":"OleRegGetDword#1"}
 {"/rva":572464,"/size":1440,"/vaddr":6443023408,"@id":"OleSetClipboard"}

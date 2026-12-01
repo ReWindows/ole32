@@ -52,7 +52,7 @@
 {"/rva":409312,"/size":68,"/vaddr":6442860256,"@id":"LPSAFEARRAY_UserFree"}
 {"/procedure_size":77,"/rva":79584,"/size":77,"/vaddr":6442530528,"@id":"Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"}
 {"/procedure_size":49,"/rva":25616,"/size":49,"/vaddr":6442476560,"@id":"Microsoft::WRL::ComPtr<IBindCtx>::InternalRelease"}
-{"/rva":1031688,"/size":0,"/vaddr":6443482632,"@id":"OLE_DragDrop_DragOperation_UpdatePosition_Stop"}
+{"/rva":1031656,"/size":0,"/vaddr":6443482600,"@id":"OLE_DragDrop_DragOperation_UpdatePosition_Stop"}
 {"/procedure_size":44,"/rva":908800,"/size":44,"/vaddr":6443359744,"@id":"OleClassInfoDataFormatIterator::~OleClassInfoDataFormatIterator"}
 {"/procedure_size":104,"/rva":640840,"/size":104,"/vaddr":6443091784,"@id":"OleDragDropTracing::DragDrop_DropTargetSupportsEvaluatingEdpPolicy"}
 {"/procedure_size":121,"/rva":587324,"/size":121,"/vaddr":6443038268,"@id":"ReleaseOleApartmentClipboardBrokerReference"}

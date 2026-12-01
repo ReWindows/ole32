@@ -34,7 +34,7 @@
 {"/rva":996528,"/size":0,"/vaddr":6443447472,"@id":"IID_IOleLink"}
 {"/procedure_size":34,"/rva":800416,"/size":34,"/vaddr":6443251360,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IIterator<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::GetTrustLevel"}
 {"/procedure_size":149,"/rva":808848,"/size":149,"/vaddr":6443259792,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IMapView<HSTRING__ *,IInspectable *>,Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::Release"}
-{"/rva":1031640,"/size":0,"/vaddr":6443482584,"@id":"OLE_DragDrop_DragOperation_SetDataObject_Start"}
+{"/rva":1031672,"/size":0,"/vaddr":6443482616,"@id":"OLE_DragDrop_DragOperation_SetDataObject_Start"}
 {"/rva":1117493,"/size":0,"/vaddr":6443568437,"@id":"ObjectStublessClient7"}
 {"/rva":112432,"/size":192,"/vaddr":6442563376,"@id":"PrivRegisterBindStatusCallback"}
 {"/procedure_size":137,"/rva":466732,"/size":137,"/vaddr":6442917676,"@id":"SendInitMsgToChildren"}
@@ -45,7 +45,7 @@
 {"/rva":181344,"/size":32,"/vaddr":6442632288,"@id":"__Interceptor_meth353"}
 {"/rva":184928,"/size":32,"/vaddr":6442635872,"@id":"__Interceptor_meth465"}
 {"/rva":196096,"/size":32,"/vaddr":6442647040,"@id":"__Interceptor_meth814"}
-{"/rva":1004600,"/size":0,"/vaddr":6443455544,"@id":"__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_3"}
+{"/rva":1004616,"/size":0,"/vaddr":6443455560,"@id":"__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_3"}
 {"/rva":1146976,"/size":0,"/vaddr":6443597920,"@id":"__hmod__api_ms_win_service_management_l1_1_0_dll"}
 {"/rva":1218720,"/size":0,"/vaddr":6443669664,"@id":"__imp_EdpGetEnterpriseIdForClipboard"}
 {"/rva":971472,"/size":0,"/vaddr":6443422416,"@id":"__imp_HENHMETAFILE_UserUnmarshal"}

@@ -48,4 +48,4 @@
 {"/rva":135647,"/size":0,"/vaddr":6442586591,"@id":"__tailMerge_api_ms_win_core_com_private_l1_2_0_dll"}
 {"/procedure_size":104,"/rva":496784,"/size":104,"/vaddr":6442947728,"@id":"wBindIfRunning"}
 {"/procedure_size":41,"/rva":8860,"/size":41,"/vaddr":6442459804,"@id":"wil::com_ptr_t<IMrtResourceManager,wil::err_returncode_policy>::~com_ptr_t<IMrtResourceManager,wil::err_returncode_policy>"}
-{"/rva":143060,"/size":172,"/vaddr":6442594004,"@id":"wil_details_MapReportingKind"}
+{"/rva":143072,"/size":160,"/vaddr":6442594016,"@id":"wil_details_MapReportingKind"}

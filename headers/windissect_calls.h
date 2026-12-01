@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1303243877U || rva >= image_size) return nullptr;
+if (live_timestamp != 3141285469U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ad8148dc887e368d18f25da6daa41c3457f7bc44634b47067809070bee36f089"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "28de21a978543b880a533ebf3deb2644bf38c6724e9690ce578a1b3746ae5e89"; }
 
 // RVA 0x1A50; ?Next@CEnumClassesOfCategories@@UEAAJKPEAU_GUID@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CEnumClassesOfCategories_Next(void* self, std::uint32_t p0, void* p1, void* p2) {
@@ -5839,10 +5839,10 @@ inline void lambda_120d0c6b51dc644cb63ed5c7fc62f6c3___lambda_invoker_cdecl() {
     target();
 }
 
-// RVA 0x22908; ?OnPastingData@CClipDataObject@@AEAAXPEBUtagSTGMEDIUM@@QEAUtagFORMATETC@@@Z; PDB internal.
+// RVA 0x22914; ?OnPastingData@CClipDataObject@@AEAAXPEBUtagSTGMEDIUM@@QEAUtagFORMATETC@@@Z; PDB internal.
 inline void CClipDataObject_OnPastingData(void* self, const void* p0, const void* p1) {
     using Fn = void (*)(void*, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22908U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22914U)));
     target(self, p0, p1);
 }
 

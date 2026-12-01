@@ -43,7 +43,7 @@
 {"/procedure_size":83,"/rva":143924,"/size":83,"/vaddr":6442594868,"@id":"Microsoft::WRL::ComPtr<Windows::Data::Json::IJsonArray>::As<Windows::Data::Json::IJsonValue>"}
 {"/procedure_size":433,"/rva":915732,"/size":433,"/vaddr":6443366676,"@id":"TypeLibRegistrationEnumerator::NextVersionKey"}
 {"/procedure_size":332,"/rva":718352,"/size":332,"/vaddr":6443169296,"@id":"UtGetHEMFFromEMFStm"}
-{"/rva":1079536,"/size":0,"/vaddr":6443530480,"@id":"_CTA1J"}
+{"/rva":1079496,"/size":0,"/vaddr":6443530440,"@id":"_CTA1J"}
 {"/rva":1122400,"/size":0,"/vaddr":6443573344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":202736,"/size":16,"/vaddr":6442653680,"@id":"__Interceptor_meth1022"}
 {"/rva":177088,"/size":32,"/vaddr":6442628032,"@id":"__Interceptor_meth220"}

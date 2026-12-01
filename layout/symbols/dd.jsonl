@@ -2,7 +2,7 @@
 {"/rva":698852,"/size":0,"/vaddr":6443149796,"@id":"??$Make@VCEnumFmt@@PEAUIOleDataFormatIterator@@AEAK@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCEnumFmt@@@12@$$QEAPEAUIOleDataFormatIterator@@AEAK@Z"}
 {"/rva":896244,"/size":0,"/vaddr":6443347188,"@id":"??$ReportFailure_GetLastError@$01@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":907784,"/size":0,"/vaddr":6443358728,"@id":"??0OleClassInfoDataFormatIterator@@QEAA@XZ"}
-{"/rva":965624,"/size":0,"/vaddr":6443416568,"@id":"??_7RegistryVerbIterator@@6B@"}
+{"/rva":965320,"/size":0,"/vaddr":6443416264,"@id":"??_7RegistryVerbIterator@@6B@"}
 {"/rva":999080,"/size":0,"/vaddr":6443450024,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
 {"/rva":1025912,"/size":0,"/vaddr":6443476856,"@id":"??_C@_1CC@HNFDFHLH@?$AAI?$AAE?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AAB?$AAe?$AAh?$AAa?$AAv?$AAi?$AAo@"}
 {"/rva":383248,"/size":0,"/vaddr":6442834192,"@id":"??_E?$AdHocInterceptor@UIPersist@@@@UEAAPEAXI@Z"}
@@ -39,11 +39,11 @@
 {"/rva":1105265,"/size":0,"/vaddr":6443556209,"@id":"CoTaskMemRealloc"}
 {"/procedure_size":612,"/rva":471584,"/size":612,"/vaddr":6442922528,"@id":"DocDispatchIncomingCall"}
 {"/rva":996768,"/size":0,"/vaddr":6443447712,"@id":"IID_ISupportErrorInfo"}
-{"/rva":1039488,"/size":0,"/vaddr":6443490432,"@id":"IID_ISyncAdvise"}
+{"/rva":1039504,"/size":0,"/vaddr":6443490448,"@id":"IID_ISyncAdvise"}
 {"/procedure_size":44,"/rva":795060,"/size":44,"/vaddr":6443246004,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > > >::Attach"}
 {"/procedure_size":106,"/rva":385280,"/size":106,"/vaddr":6442836224,"@id":"SimpleQIHelper<CAggregatable<AdHocInterceptor<IOleInPlaceObjectWindowless>,InterfaceList<AdHocInterceptorForwarders<IOleInPlaceObjectWindowless,IOleInPlaceObjectWindowless>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >,InterfaceList<Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> > >::FindInterface"}
 {"/rva":220016,"/size":32,"/vaddr":6442670960,"@id":"StgIsStorageFileStub"}
-{"/rva":1079424,"/size":0,"/vaddr":6443530368,"@id":"_TI1?AVSafeIntException@@"}
+{"/rva":1079464,"/size":0,"/vaddr":6443530408,"@id":"_TI1?AVSafeIntException@@"}
 {"/rva":183104,"/size":32,"/vaddr":6442634048,"@id":"__Interceptor_meth408"}
 {"/rva":196512,"/size":32,"/vaddr":6442647456,"@id":"__Interceptor_meth827"}
 {"/rva":1146872,"/size":0,"/vaddr":6443597816,"@id":"__hmod__api_ms_win_core_registry_l2_1_0_dll"}

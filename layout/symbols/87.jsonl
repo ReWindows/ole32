@@ -2,7 +2,7 @@
 {"/rva":280440,"/size":0,"/vaddr":6442731384,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":161792,"/size":0,"/vaddr":6442612736,"@id":"??1?$unique_ptr@UVerbList@@U?$function_deleter@P6AXPEAX@Z$1?PrivMemFree@@YAX0@Z@wil@@@wistd@@QEAA@XZ"}
 {"/rva":944512,"/size":0,"/vaddr":6443395456,"@id":"??_7?$CAggregatable@V?$AdHocInterceptor@UIPersistPropertyBag@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIPersistPropertyBag@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@6BICallInterceptor@@@"}
-{"/rva":1040840,"/size":0,"/vaddr":6443491784,"@id":"??_C@_0BG@DAJDLMBL@OpenClassesRootKeyExW@"}
+{"/rva":1041272,"/size":0,"/vaddr":6443492216,"@id":"??_C@_0BG@DAJDLMBL@OpenClassesRootKeyExW@"}
 {"/rva":1030368,"/size":0,"/vaddr":6443481312,"@id":"??_C@_1O@EKJBMENL@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAe@"}
 {"/rva":794112,"/size":0,"/vaddr":6443245056,"@id":"??_E?$RuntimeClass@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":1009088,"/size":0,"/vaddr":6443460032,"@id":"??_R2type_info@@8"}
@@ -26,7 +26,7 @@
 {"/procedure_size":28,"/rva":702448,"/size":28,"/vaddr":6443153392,"@id":"CEnumFmt::Reset"}
 {"/procedure_size":86,"/rva":9264,"/size":86,"/vaddr":6442460208,"@id":"CEnumFormatEtcDataArray::CEnumFormatEtcDataArray"}
 {"/procedure_size":33,"/rva":244960,"/size":33,"/vaddr":6442695904,"@id":"CInterfaceFromWindowProp::Release"}
-{"/rva":1039376,"/size":0,"/vaddr":6443490320,"@id":"CLSID_WaveletFilter"}
+{"/rva":1039440,"/size":0,"/vaddr":6443490384,"@id":"CLSID_WaveletFilter"}
 {"/procedure_size":349,"/rva":524192,"/size":349,"/vaddr":6442975136,"@id":"COleCache::AspectsUpdated"}
 {"/procedure_size":8,"/rva":230080,"/size":8,"/vaddr":6442681024,"@id":"CRunningObjectTable::GetTimeOfLastChange"}
 {"/procedure_size":338,"/rva":699956,"/size":338,"/vaddr":6443150900,"@id":"CreateEnumFormatEtc10"}

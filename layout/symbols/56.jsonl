@@ -52,9 +52,9 @@
 {"/procedure_size":30,"/rva":309848,"/size":30,"/vaddr":6442760792,"@id":"ULongSub"}
 {"/procedure_size":64,"/rva":774468,"/size":64,"/vaddr":6443225412,"@id":"UtPaletteSize"}
 {"/procedure_size":92,"/rva":794768,"/size":92,"/vaddr":6443245712,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::Chunk::AddPair"}
-{"/rva":1079408,"/size":0,"/vaddr":6443530352,"@id":"_CTA1?AVSafeIntException@@"}
+{"/rva":1079448,"/size":0,"/vaddr":6443530392,"@id":"_CTA1?AVSafeIntException@@"}
 {"/rva":1122000,"/size":0,"/vaddr":6443572944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":1004592,"/size":0,"/vaddr":6443455536,"@id":"__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_3"}
+{"/rva":1004576,"/size":0,"/vaddr":6443455520,"@id":"__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_3"}
 {"/rva":1146864,"/size":0,"/vaddr":6443597808,"@id":"__hmod__api_ms_win_eventlog_legacy_l1_1_0_dll"}
 {"/rva":969720,"/size":0,"/vaddr":6443420664,"@id":"__imp_CreateProcessW"}
 {"/rva":967104,"/size":0,"/vaddr":6443418048,"@id":"__imp_GetCurrentObject"}
