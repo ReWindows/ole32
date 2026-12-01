@@ -1,3 +1,18 @@
-{"@id":"FindExt","symbol_ids":["FindExt","FindExt_Forwarder"]}
-{"@id":"StgCreateStorageEx","symbol_ids":["StgCreateStorageEx","StgCreateStorageEx_Forwarder"]}
-{"@id":"__imp_load_OleFlushClipboard","symbol_ids":["__imp_load_OleFlushClipboard"]}
+{"@id":"??$Make@VCClipboardBrokerExternalReference@CClipboardBroker@@PEAV2@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBrokerExternalReference@CClipboardBroker@@@12@$$QEAPEAVCClipboardBroker@@@Z","symbol_ids":["??$Make@VCClipboardBrokerExternalReference@CClipboardBroker@@PEAV2@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBrokerExternalReference@CClipboardBroker@@@12@$$QEAPEAVCClipboardBroker@@@Z","Microsoft::WRL::Details::Make<CClipboardBroker::CClipboardBrokerExternalReference,CClipboardBroker * __ptr64>"]}
+{"@id":"??4iterator@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4iterator@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@QEAAAEAV01@AEBV01@@Z","MAP<XSLOCK,MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64>::iterator::operator="]}
+{"@id":"?CClipboardBroker_GetExternalReferenceEtw@OleClipboardTracing@@SAXJPEAPEAUIClipboardBroker@@@Z","symbol_ids":["?CClipboardBroker_GetExternalReferenceEtw@OleClipboardTracing@@SAXJPEAPEAUIClipboardBroker@@@Z","OleClipboardTracing::CClipboardBroker_GetExternalReferenceEtw"]}
+{"@id":"?CreateAndLoadPresObj@CCacheNode@@AEAAJH@Z","symbol_ids":["?CreateAndLoadPresObj@CCacheNode@@AEAAJH@Z","CCacheNode::CreateAndLoadPresObj"]}
+{"@id":"?EMfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEBUtagENHMETARECORD@@H_J@Z","symbol_ids":["?EMfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEBUtagENHMETARECORD@@H_J@Z","EMfCallbackFuncForDraw"]}
+{"@id":"?EnumDAdvise@CDataObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","symbol_ids":["?EnumDAdvise@CDataObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CDdeObject::CDataObjectImpl::EnumDAdvise"]}
+{"@id":"?FlushClipboard@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJXZ","symbol_ids":["?FlushClipboard@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJXZ","?QueryGetData@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@@Z","CClipboardBroker::CClipboardBrokerExternalReference::FlushClipboard","CFormatOnlyDataObject::QueryGetData"]}
+{"@id":"?FreePokeData@@YAXPEAX@Z","symbol_ids":["?FreePokeData@@YAXPEAX@Z","FreePokeData"]}
+{"@id":"?Init@DefaultIBindStatusCallback@@QEAAHPEBG@Z","symbol_ids":["?Init@DefaultIBindStatusCallback@@QEAAHPEBG@Z","DefaultIBindStatusCallback::Init"]}
+{"@id":"?MfToPres@@YAJPEAXPEAVCPres@@@Z","symbol_ids":["?MfToPres@@YAJPEAXPEAVCPres@@@Z","MfToPres"]}
+{"@id":"?ReadProp@@YAJPEAUIPropertyBag@@PEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z","symbol_ids":["?ReadProp@@YAJPEAUIPropertyBag@@PEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z","ReadProp"]}
+{"@id":"?get_Handle@CPicture@@UEAAJPEA_K@Z","symbol_ids":["?get_Handle@CPicture@@UEAAJPEA_K@Z","CPicture::get_Handle"]}
+{"@id":"FindExt","symbol_ids":["FindExt"]}
+{"@id":"IsAppExcludedFromOLELinkConversionRegistrySetting","symbol_ids":["IsAppExcludedFromOLELinkConversionRegistrySetting"]}
+{"@id":"StgCreatePropStg","symbol_ids":["StgCreatePropStg","StgCreatePropStgStub"]}
+{"@id":"StgCreateStorageEx","symbol_ids":["StgCreateStorageEx","StgCreateStorageExStub"]}
+{"@id":"__Interceptor_meth1006","symbol_ids":["__Interceptor_meth1006"]}
+{"@id":"__Interceptor_meth518","symbol_ids":["__Interceptor_meth518"]}
