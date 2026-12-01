@@ -14,6 +14,7 @@
 {"@id":"CStdStubBuffer_QueryInterface","symbol_ids":["CStdStubBuffer_QueryInterface"]}
 {"@id":"HACCEL_UserMarshal","symbol_ids":["HACCEL_UserMarshal","HACCEL_UserMarshal64","HDC_UserMarshal","HDC_UserMarshal64","HICON_UserMarshal","HICON_UserMarshal64","HMENU_UserMarshal","HMENU_UserMarshal64","HWND_UserMarshal","HWND_UserMarshal64"]}
 {"@id":"IStorage_RemoteCopyTo_Thunk","symbol_ids":["IStorage_RemoteCopyTo_Thunk"]}
+{"@id":"RunSyncOnMTAThread<<lambda_a83163306d25b2cec1836fa0b274ee57> >","symbol_ids":["RunSyncOnMTAThread<<lambda_a83163306d25b2cec1836fa0b274ee57> >"]}
 {"@id":"__Interceptor_meth634","symbol_ids":["__Interceptor_meth634"]}
 {"@id":"__Interceptor_meth645","symbol_ids":["__Interceptor_meth645"]}
 {"@id":"`CreateFontW'::`1'::dtor$0","symbol_ids":["`CreateFontW'::`1'::dtor$0"]}
