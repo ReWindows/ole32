@@ -303,57 +303,17 @@ pub unsafe fn MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_MD_INTERFACE_MAP_clas
     f()
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?DAdvise@CFont@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z
-pub unsafe fn CFont_DAdvise(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33440);
+/// Refcount | PDB Internal | ABI __cdecl | ?AddRef@CFontEventsCP@@UEAAKXZ
+pub unsafe fn CFontEventsCP_AddRef(this: *mut CFontEventsCP) -> u32 {
+    let address = crate::resolve(0x32e10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0, p1, p2, p3)
-}
-
-/// Method | PDB Internal | ABI __cdecl | ?DUnadvise@CFont@@UEAAJK@Z
-pub unsafe fn CFont_DUnadvise(this: *mut CFont, p0: u32) -> i32 {
-    let address = crate::resolve(0x33440);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, u32) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
-/// Method | PDB Internal | ABI __cdecl | ?EnumConnectionPoints@CFont@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z
-pub unsafe fn CFont_EnumConnectionPoints(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33440);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
-/// Method | PDB Internal | ABI __cdecl | ?EnumDAdvise@CFont@@UEAAJPEAPEAUIEnumSTATDATA@@@Z
-pub unsafe fn CFont_EnumDAdvise(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33440);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
-/// Method | PDB Internal | ABI __cdecl | ?EnumFormatEtc@CFont@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z
-pub unsafe fn CFont_EnumFormatEtc(this: *mut CFont, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33440);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0, p1)
-}
-
-/// Accessor | PDB Internal | ABI __cdecl | ?GetCanonicalFormatEtc@CFont@@UEAAJPEAUtagFORMATETC@@0@Z
-pub unsafe fn CFont_GetCanonicalFormatEtc(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33440);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0, p1)
+    let f: unsafe extern "C" fn(*mut CFontEventsCP) -> u32 = ::core::mem::transmute(address);
+    f(this)
 }
 
 /// Refcount | PDB Internal | ABI __cdecl | ?AddRef@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAKXZ
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_AddRef(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID) -> u32 {
-    let address = crate::resolve(0x33680);
+    let address = crate::resolve(0x336a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -361,39 +321,79 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_AddRef(this: *mut CSC
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetConnectionInterface@CFontEventsCP@@UEAAJPEAU_GUID@@@Z
 pub unsafe fn CFontEventsCP_GetConnectionInterface(this: *mut CFontEventsCP, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x336f0);
+    let address = crate::resolve(0x33710);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFontEventsCP, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
 }
 
-/// Accessor | PDB Internal | ABI __cdecl | ?SetHdc@CFont@@UEAAJPEAUHDC__@@@Z
-pub unsafe fn CFont_SetHdc(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x337a0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
-}
-
-/// Refcount | PDB Internal | ABI __cdecl | ?AddRef@CFontEventsCP@@UEAAKXZ
-pub unsafe fn CFontEventsCP_AddRef(this: *mut CFontEventsCP) -> u32 {
-    let address = crate::resolve(0x337b0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFontEventsCP) -> u32 = ::core::mem::transmute(address);
-    f(this)
-}
-
 /// Accessor | PDB Internal | ABI __cdecl | ?GetTypeInfoCount@CFont@@UEAAJPEAI@Z
 pub unsafe fn CFont_GetTypeInfoCount(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33820);
+    let address = crate::resolve(0x33720);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
+}
+
+/// Accessor | PDB Internal | ABI __cdecl | ?SetHdc@CFont@@UEAAJPEAUHDC__@@@Z
+pub unsafe fn CFont_SetHdc(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x337d0);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?DAdvise@CFont@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z
+pub unsafe fn CFont_DAdvise(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x33910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0, p1, p2, p3)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?DUnadvise@CFont@@UEAAJK@Z
+pub unsafe fn CFont_DUnadvise(this: *mut CFont, p0: u32) -> i32 {
+    let address = crate::resolve(0x33910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, u32) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?EnumConnectionPoints@CFont@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z
+pub unsafe fn CFont_EnumConnectionPoints(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x33910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?EnumDAdvise@CFont@@UEAAJPEAPEAUIEnumSTATDATA@@@Z
+pub unsafe fn CFont_EnumDAdvise(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x33910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?EnumFormatEtc@CFont@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z
+pub unsafe fn CFont_EnumFormatEtc(this: *mut CFont, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x33910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0, p1)
+}
+
+/// Accessor | PDB Internal | ABI __cdecl | ?GetCanonicalFormatEtc@CFont@@UEAAJPEAUtagFORMATETC@@0@Z
+pub unsafe fn CFont_GetCanonicalFormatEtc(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x33910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0, p1)
 }
 
 /// Method | PDB Internal | ABI __cdecl | ?Lookup@CMapKeyToValue@@QEBAHPEAXI0@Z
 pub unsafe fn CMapKeyToValue_Lookup(this: *const CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x40f20);
+    let address = crate::resolve(0x40f30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CMapKeyToValue, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -401,7 +401,7 @@ pub unsafe fn CMapKeyToValue_Lookup(this: *const CMapKeyToValue, p0: *mut ::core
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetAt@CMapKeyToValue@@QEAAHPEAXI0@Z
 pub unsafe fn CMapKeyToValue_SetAt(this: *mut CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x40f84);
+    let address = crate::resolve(0x40f94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CMapKeyToValue, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -409,7 +409,7 @@ pub unsafe fn CMapKeyToValue_SetAt(this: *mut CMapKeyToValue, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?RemoveKey@CMapKeyToValue@@QEAAHPEAXI@Z
 pub unsafe fn CMapKeyToValue_RemoveKey(this: *mut CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x41028);
+    let address = crate::resolve(0x41038);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CMapKeyToValue, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -417,7 +417,7 @@ pub unsafe fn CMapKeyToValue_RemoveKey(this: *mut CMapKeyToValue, p0: *mut ::cor
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetAssocValue@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAX@Z
 pub unsafe fn CMapKeyToValue_SetAssocValue(this: *const CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x410f4);
+    let address = crate::resolve(0x41104);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CMapKeyToValue, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -425,7 +425,7 @@ pub unsafe fn CMapKeyToValue_SetAssocValue(this: *const CMapKeyToValue, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?FreeAssocKey@CMapKeyToValue@@AEBAXPEAUCAssoc@1@@Z
 pub unsafe fn CMapKeyToValue_FreeAssocKey(this: *const CMapKeyToValue, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x41120);
+    let address = crate::resolve(0x41130);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CMapKeyToValue, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -433,7 +433,7 @@ pub unsafe fn CMapKeyToValue_FreeAssocKey(this: *const CMapKeyToValue, p0: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetAssocKeyPtr@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAPEAXPEAI@Z
 pub unsafe fn CMapKeyToValue_GetAssocKeyPtr(this: *const CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x41140);
+    let address = crate::resolve(0x41150);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CMapKeyToValue, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -441,7 +441,7 @@ pub unsafe fn CMapKeyToValue_GetAssocKeyPtr(this: *const CMapKeyToValue, p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?CompareAssocKey@CMapKeyToValue@@AEBAHPEAUCAssoc@1@PEAXI@Z
 pub unsafe fn CMapKeyToValue_CompareAssocKey(this: *const CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x41168);
+    let address = crate::resolve(0x41178);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CMapKeyToValue, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -449,7 +449,7 @@ pub unsafe fn CMapKeyToValue_CompareAssocKey(this: *const CMapKeyToValue, p0: *m
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetAssocAt@CMapKeyToValue@@AEBAPEAUCAssoc@1@PEAXIAEAI@Z
 pub unsafe fn CMapKeyToValue_GetAssocAt(this: *const CMapKeyToValue, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x411bc);
+    let address = crate::resolve(0x411cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CMapKeyToValue, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -457,7 +457,7 @@ pub unsafe fn CMapKeyToValue_GetAssocAt(this: *const CMapKeyToValue, p0: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?NewAssoc@CMapKeyToValue@@AEAAPEAUCAssoc@1@IPEAXI0@Z
 pub unsafe fn CMapKeyToValue_NewAssoc(this: *mut CMapKeyToValue, p0: u32, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x41264);
+    let address = crate::resolve(0x41274);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CMapKeyToValue, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -465,7 +465,7 @@ pub unsafe fn CMapKeyToValue_NewAssoc(this: *mut CMapKeyToValue, p0: u32, p1: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?InitHashTable@CMapKeyToValue@@AEAAHXZ
 pub unsafe fn CMapKeyToValue_InitHashTable(this: *mut CMapKeyToValue) -> i32 {
-    let address = crate::resolve(0x41370);
+    let address = crate::resolve(0x41380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CMapKeyToValue) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -473,7 +473,7 @@ pub unsafe fn CMapKeyToValue_InitHashTable(this: *mut CMapKeyToValue) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?FInit@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@UEAAHXZ
 pub unsafe fn MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID_FInit(this: *mut MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID) -> i32 {
-    let address = crate::resolve(0x41420);
+    let address = crate::resolve(0x41430);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -481,7 +481,7 @@ pub unsafe fn MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSI
 
 /// Method | PDB Internal | ABI __cdecl | ?FInit@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@@@UEAAHXZ
 pub unsafe fn MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_TYPEINFOVTBL_FInit(this: *mut MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_TYPEINFOVTBL) -> i32 {
-    let address = crate::resolve(0x41420);
+    let address = crate::resolve(0x41430);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_TYPEINFOVTBL) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -489,7 +489,7 @@ pub unsafe fn MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_TYPEINFOVTBL_FInit(th
 
 /// Method | PDB Internal | ABI __cdecl | ?grow@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ
 pub unsafe fn Map_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow_grow(this: *mut Map_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () {
-    let address = crate::resolve(0x5a8f4);
+    let address = crate::resolve(0x5aa14);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Map_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -497,7 +497,7 @@ pub unsafe fn Map_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MA
 
 /// Method | PDB Internal | ABI __cdecl | ?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ
 pub unsafe fn Map_class_MAP_KEY_GUID__struct_MD_INTERFACE____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow_grow(this: *mut Map_class_MAP_KEY_GUID__struct_MD_INTERFACE____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () {
-    let address = crate::resolve(0x5a9ac);
+    let address = crate::resolve(0x5aacc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Map_class_MAP_KEY_GUID__struct_MD_INTERFACE____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -505,7 +505,7 @@ pub unsafe fn Map_class_MAP_KEY_GUID__struct_MD_INTERFACE____struct_MAP_HASHER_c
 
 /// Method | PDB Internal | ABI __cdecl | ?reset@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAXXZ
 pub unsafe fn EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow_reset(this: *mut EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () {
-    let address = crate::resolve(0x5aa70);
+    let address = crate::resolve(0x5ab90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -513,7 +513,7 @@ pub unsafe fn EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struc
 
 /// Method | PDB Internal | ABI __cdecl | ?reset@?$EnumMap@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAXXZ
 pub unsafe fn EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow_reset(this: *mut EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () {
-    let address = crate::resolve(0x5aab0);
+    let address = crate::resolve(0x5abd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -521,7 +521,7 @@ pub unsafe fn EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASH
 
 /// Method | PDB Internal | ABI __cdecl | ?grow@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ
 pub unsafe fn Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow_grow(this: *mut Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () {
-    let address = crate::resolve(0x5f750);
+    let address = crate::resolve(0x5f7a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow) -> () = ::core::mem::transmute(address);
     f(this)
@@ -529,7 +529,7 @@ pub unsafe fn Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_c
 
 /// Method | PDB Internal | ABI __cdecl | ??$?0PEAUHSTRING__@@@?$AutoValue@PEAUHSTRING__@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@XWinRT@@QEAA@AEBQEAUHSTRING__@@PEAJ@Z
 pub unsafe fn XWinRT_AutoValue_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING_ctor_struct_HSTRING(this: *mut XWinRT_AutoValue_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x81e94);
+    let address = crate::resolve(0x81ed4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_AutoValue_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -537,7 +537,7 @@ pub unsafe fn XWinRT_AutoValue_struct_HSTRING_____struct_Windows__Foundation__Co
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CArray@U_GUID@@AEAU1@@@QEAA@XZ
 pub unsafe fn CArray_struct__GUID__struct__GUID_CArray_struct__GUID__struct__GUID(this: *mut CArray_struct__GUID__struct__GUID) -> () {
-    let address = crate::resolve(0x8a050);
+    let address = crate::resolve(0x8a000);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CArray_struct__GUID__struct__GUID) -> () = ::core::mem::transmute(address);
     f(this)
@@ -545,7 +545,7 @@ pub unsafe fn CArray_struct__GUID__struct__GUID_CArray_struct__GUID__struct__GUI
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_G?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAAPEAXI@Z
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_scalar_deleting_destructor(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xacfc4);
+    let address = crate::resolve(0xacfe4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -553,7 +553,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_scalar_deleting_destr
 
 /// Method | PDB Internal | ABI __cdecl | ?Clone@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJPEAPEAUIEnumGUID@@@Z
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Clone(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xad240);
+    let address = crate::resolve(0xad260);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -561,7 +561,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Clone(this: *mut CSCM
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAAJPEAPEAUIEnumGUID@@K@Z
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Initialize(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xad8bc);
+    let address = crate::resolve(0xad8dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -569,7 +569,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Initialize(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?Next@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJKPEAU_GUID@@PEAK@Z
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Next(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xadb20);
+    let address = crate::resolve(0xadb40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -577,7 +577,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Next(this: *mut CSCMe
 
 /// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_QueryInterface(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xadc20);
+    let address = crate::resolve(0xadc40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -585,7 +585,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_QueryInterface(this: 
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAKXZ
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Release(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID) -> u32 {
-    let address = crate::resolve(0xadd30);
+    let address = crate::resolve(0xadd50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -593,7 +593,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Release(this: *mut CS
 
 /// Method | PDB Internal | ABI __cdecl | ?Reset@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJXZ
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Reset(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID) -> i32 {
-    let address = crate::resolve(0xadd90);
+    let address = crate::resolve(0xaddb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -601,7 +601,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Reset(this: *mut CSCM
 
 /// Method | PDB Internal | ABI __cdecl | ?Skip@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJK@Z
 pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Skip(this: *mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, p0: u32) -> i32 {
-    let address = crate::resolve(0xadf60);
+    let address = crate::resolve(0xadf80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSCMergedEnum_struct_IEnumGUID__struct__GUID, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -609,7 +609,7 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_Skip(this: *mut CSCMe
 
 /// Method | PDB Internal | ABI __cdecl | ?AddRefHfont@CFont@@UEAAJPEAUHFONT__@@@Z
 pub unsafe fn CFont_AddRefHfont(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaea40);
+    let address = crate::resolve(0xaea60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -617,7 +617,7 @@ pub unsafe fn CFont_AddRefHfont(this: *mut CFont, p0: *mut ::core::ffi::c_void) 
 
 /// Method | PDB Internal | ABI __cdecl | ?Advise@CFontEventsCP@@UEAAJPEAUIUnknown@@PEAK@Z
 pub unsafe fn CFontEventsCP_Advise(this: *mut CFontEventsCP, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaead0);
+    let address = crate::resolve(0xaeaf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFontEventsCP, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -625,7 +625,7 @@ pub unsafe fn CFontEventsCP_Advise(this: *mut CFontEventsCP, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?Clone@CFont@@UEAAJPEAPEAUIFont@@@Z
 pub unsafe fn CFont_Clone(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaec40);
+    let address = crate::resolve(0xaec60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -633,7 +633,7 @@ pub unsafe fn CFont_Clone(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateMatchingFont@CFont@@QEAAJPEAPEAUHFONT__@@@Z
 pub unsafe fn CFont_CreateMatchingFont(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaee20);
+    let address = crate::resolve(0xaee40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -641,7 +641,7 @@ pub unsafe fn CFont_CreateMatchingFont(this: *mut CFont, p0: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?DiscardFont@CFont@@QEAAJHJ@Z
 pub unsafe fn CFont_DiscardFont(this: *mut CFont, p0: i32, p1: i32) -> i32 {
-    let address = crate::resolve(0xaefa8);
+    let address = crate::resolve(0xaefc8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -649,7 +649,7 @@ pub unsafe fn CFont_DiscardFont(this: *mut CFont, p0: i32, p1: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?EnumConnections@CFontEventsCP@@UEAAJPEAPEAUIEnumConnections@@@Z
 pub unsafe fn CFontEventsCP_EnumConnections(this: *mut CFontEventsCP, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf040);
+    let address = crate::resolve(0xaf060);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFontEventsCP, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -657,7 +657,7 @@ pub unsafe fn CFontEventsCP_EnumConnections(this: *mut CFontEventsCP, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?FindConnectionPoint@CFont@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z
 pub unsafe fn CFont_FindConnectionPoint(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf120);
+    let address = crate::resolve(0xaf140);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -665,7 +665,7 @@ pub unsafe fn CFont_FindConnectionPoint(this: *mut CFont, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?FindMatchingFont@CFont@@QEAAJPEAH@Z
 pub unsafe fn CFont_FindMatchingFont(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf1bc);
+    let address = crate::resolve(0xaf1dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -673,7 +673,7 @@ pub unsafe fn CFont_FindMatchingFont(this: *mut CFont, p0: *mut ::core::ffi::c_v
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetClassID@CFont@@UEAAJPEAU_GUID@@@Z
 pub unsafe fn CFont_GetClassID(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf2e0);
+    let address = crate::resolve(0xaf300);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -681,7 +681,7 @@ pub unsafe fn CFont_GetClassID(this: *mut CFont, p0: *mut ::core::ffi::c_void) -
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetConnectionPointContainer@CFontEventsCP@@UEAAJPEAPEAUIConnectionPointContainer@@@Z
 pub unsafe fn CFontEventsCP_GetConnectionPointContainer(this: *mut CFontEventsCP, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf300);
+    let address = crate::resolve(0xaf320);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFontEventsCP, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -689,7 +689,7 @@ pub unsafe fn CFontEventsCP_GetConnectionPointContainer(this: *mut CFontEventsCP
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetData@CFont@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z
 pub unsafe fn CFont_GetData(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf360);
+    let address = crate::resolve(0xaf380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -697,7 +697,7 @@ pub unsafe fn CFont_GetData(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDataHere@CFont@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z
 pub unsafe fn CFont_GetDataHere(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf360);
+    let address = crate::resolve(0xaf380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -705,7 +705,7 @@ pub unsafe fn CFont_GetDataHere(this: *mut CFont, p0: *mut ::core::ffi::c_void, 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetIDsOfNames@CFont@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z
 pub unsafe fn CFont_GetIDsOfNames(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf380);
+    let address = crate::resolve(0xaf3a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -713,7 +713,7 @@ pub unsafe fn CFont_GetIDsOfNames(this: *mut CFont, p0: *mut ::core::ffi::c_void
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z
 pub unsafe fn CFont_GetPropsetData(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf440);
+    let address = crate::resolve(0xaf460);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -721,7 +721,7 @@ pub unsafe fn CFont_GetPropsetData(this: *mut CFont, p0: *mut ::core::ffi::c_voi
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetSizeMax@CFont@@UEAAJPEAT_ULARGE_INTEGER@@@Z
 pub unsafe fn CFont_GetSizeMax(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf8e0);
+    let address = crate::resolve(0xaf900);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -729,7 +729,7 @@ pub unsafe fn CFont_GetSizeMax(this: *mut CFont, p0: *mut ::core::ffi::c_void) -
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetTypeInfo@CFont@@UEAAJIKPEAPEAUITypeInfo@@@Z
 pub unsafe fn CFont_GetTypeInfo(this: *mut CFont, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf900);
+    let address = crate::resolve(0xaf920);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -737,7 +737,7 @@ pub unsafe fn CFont_GetTypeInfo(this: *mut CFont, p0: u32, p1: u32, p2: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?Hdc@CFont@@QEAAPEAUHDC__@@XZ
 pub unsafe fn CFont_Hdc(this: *mut CFont) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xaf9a8);
+    let address = crate::resolve(0xaf9c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -745,7 +745,7 @@ pub unsafe fn CFont_Hdc(this: *mut CFont) -> *mut ::core::ffi::c_void {
 
 /// Method | PDB Internal | ABI __cdecl | ?Invoke@CFont@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z
 pub unsafe fn CFont_Invoke(this: *mut CFont, p0: i32, p1: *mut ::core::ffi::c_void, p2: u32, p3: u16, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaf9e0);
+    let address = crate::resolve(0xafa00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32, *mut ::core::ffi::c_void, u32, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -753,7 +753,7 @@ pub unsafe fn CFont_Invoke(this: *mut CFont, p0: i32, p1: *mut ::core::ffi::c_vo
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsEqual@CFont@@UEAAJPEAUIFont@@@Z
 pub unsafe fn CFont_IsEqual(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xafe70);
+    let address = crate::resolve(0xafe90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -761,7 +761,7 @@ pub unsafe fn CFont_IsEqual(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i
 
 /// Method | PDB Internal | ABI __cdecl | ?Load@CFont@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z
 pub unsafe fn CFont_Load(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xafff0);
+    let address = crate::resolve(0xb0010);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -769,7 +769,7 @@ pub unsafe fn CFont_Load(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?Load@CFont@@UEAAJPEAUIStream@@@Z
 pub unsafe fn CFont_Load_2(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb0300);
+    let address = crate::resolve(0xb0320);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -777,7 +777,7 @@ pub unsafe fn CFont_Load_2(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i3
 
 /// Method | PDB Internal | ABI __cdecl | ?NewFcr@CFont@@QEAAJPEAH@Z
 pub unsafe fn CFont_NewFcr(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb052c);
+    let address = crate::resolve(0xb054c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -785,7 +785,7 @@ pub unsafe fn CFont_NewFcr(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i3
 
 /// Method | PDB Internal | ABI __cdecl | ?Notify@CFontEventsCP@@QEAAJJ@Z
 pub unsafe fn CFontEventsCP_Notify(this: *mut CFontEventsCP, p0: i32) -> i32 {
-    let address = crate::resolve(0xb0650);
+    let address = crate::resolve(0xb0670);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFontEventsCP, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -793,7 +793,7 @@ pub unsafe fn CFontEventsCP_Notify(this: *mut CFontEventsCP, p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?QueryFontInfo@CFont@@QEAAJPEAUHFONT__@@PEAUtagTEXTMETRICW@@QEAG@Z
 pub unsafe fn CFont_QueryFontInfo(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb078c);
+    let address = crate::resolve(0xb07ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -801,39 +801,23 @@ pub unsafe fn CFont_QueryFontInfo(this: *mut CFont, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?QueryGetData@CFont@@UEAAJPEAUtagFORMATETC@@@Z
 pub unsafe fn CFont_QueryGetData(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb0810);
+    let address = crate::resolve(0xb0830);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
-}
-
-/// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CFontEventsCP@@UEAAJAEBU_GUID@@PEAPEAX@Z
-pub unsafe fn CFontEventsCP_QueryInterface(this: *mut CFontEventsCP, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb0850);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFontEventsCP, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(this, p0, p1)
 }
 
 /// Method | PDB Internal | ABI __cdecl | ?QueryTextMetrics@CFont@@UEAAJPEAUtagTEXTMETRICW@@@Z
 pub unsafe fn CFont_QueryTextMetrics(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb08d0);
+    let address = crate::resolve(0xb0870);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
 }
 
-/// Refcount | PDB Internal | ABI __cdecl | ?Release@CFontEventsCP@@UEAAKXZ
-pub unsafe fn CFontEventsCP_Release(this: *mut CFontEventsCP) -> u32 {
-    let address = crate::resolve(0xb09e0);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFontEventsCP) -> u32 = ::core::mem::transmute(address);
-    f(this)
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseHfont@CFont@@UEAAJPEAUHFONT__@@@Z
 pub unsafe fn CFont_ReleaseHfont(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb0a00);
+    let address = crate::resolve(0xb0980);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -841,7 +825,7 @@ pub unsafe fn CFont_ReleaseHfont(this: *mut CFont, p0: *mut ::core::ffi::c_void)
 
 /// Method | PDB Internal | ABI __cdecl | ?Save@CFont@@UEAAJPEAUIPropertyBag@@HH@Z
 pub unsafe fn CFont_Save(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let address = crate::resolve(0xb0b00);
+    let address = crate::resolve(0xb0a80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -849,7 +833,7 @@ pub unsafe fn CFont_Save(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: i32
 
 /// Method | PDB Internal | ABI __cdecl | ?Save@CFont@@UEAAJPEAUIStream@@H@Z
 pub unsafe fn CFont_Save_2(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xb0dc0);
+    let address = crate::resolve(0xb0d40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -857,7 +841,7 @@ pub unsafe fn CFont_Save_2(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: i
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetData@CFont@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z
 pub unsafe fn CFont_SetData(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xb0ef0);
+    let address = crate::resolve(0xb0e70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -865,7 +849,7 @@ pub unsafe fn CFont_SetData(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z
 pub unsafe fn CFont_SetPropsetData(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb0f68);
+    let address = crate::resolve(0xb0ee8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -873,15 +857,23 @@ pub unsafe fn CFont_SetPropsetData(this: *mut CFont, p0: *mut ::core::ffi::c_voi
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetRatio@CFont@@UEAAJJJ@Z
 pub unsafe fn CFont_SetRatio(this: *mut CFont, p0: i32, p1: i32) -> i32 {
-    let address = crate::resolve(0xb1350);
+    let address = crate::resolve(0xb12d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
 }
 
+/// Method | PDB Internal | ABI __cdecl | ?Unadvise@CFontEventsCP@@UEAAJK@Z
+pub unsafe fn CFontEventsCP_Unadvise(this: *mut CFontEventsCP, p0: u32) -> i32 {
+    let address = crate::resolve(0xb1320);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFontEventsCP, u32) -> i32 = ::core::mem::transmute(address);
+    f(this, p0)
+}
+
 /// Method | PDB Internal | ABI __cdecl | ?UpdateFont@CFont@@QEAAJXZ
 pub unsafe fn CFont_UpdateFont(this: *mut CFont) -> i32 {
-    let address = crate::resolve(0xb139c);
+    let address = crate::resolve(0xb13a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -889,7 +881,7 @@ pub unsafe fn CFont_UpdateFont(this: *mut CFont) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateFr@CFont@@QEAAJPEAUHFONT__@@PEAUtagTEXTMETRICW@@QEAG@Z
 pub unsafe fn CFont_UpdateFr(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1624);
+    let address = crate::resolve(0xb1628);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -897,7 +889,7 @@ pub unsafe fn CFont_UpdateFr(this: *mut CFont, p0: *mut ::core::ffi::c_void, p1:
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Bold@CFont@@UEAAJPEAH@Z
 pub unsafe fn CFont_get_Bold(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb17e0);
+    let address = crate::resolve(0xb17f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -905,7 +897,7 @@ pub unsafe fn CFont_get_Bold(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Charset@CFont@@UEAAJPEAF@Z
 pub unsafe fn CFont_get_Charset(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1840);
+    let address = crate::resolve(0xb1850);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -913,7 +905,7 @@ pub unsafe fn CFont_get_Charset(this: *mut CFont, p0: *mut ::core::ffi::c_void) 
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Italic@CFont@@UEAAJPEAH@Z
 pub unsafe fn CFont_get_Italic(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb18a0);
+    let address = crate::resolve(0xb18b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -921,7 +913,7 @@ pub unsafe fn CFont_get_Italic(this: *mut CFont, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Name@CFont@@UEAAJPEAPEAG@Z
 pub unsafe fn CFont_get_Name(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb18f0);
+    let address = crate::resolve(0xb1900);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -929,7 +921,7 @@ pub unsafe fn CFont_get_Name(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Size@CFont@@UEAAJPEATtagCY@@@Z
 pub unsafe fn CFont_get_Size(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1990);
+    let address = crate::resolve(0xb19a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -937,7 +929,7 @@ pub unsafe fn CFont_get_Size(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Strikethrough@CFont@@UEAAJPEAH@Z
 pub unsafe fn CFont_get_Strikethrough(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb19f0);
+    let address = crate::resolve(0xb1a00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -945,7 +937,7 @@ pub unsafe fn CFont_get_Strikethrough(this: *mut CFont, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Underline@CFont@@UEAAJPEAH@Z
 pub unsafe fn CFont_get_Underline(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1a40);
+    let address = crate::resolve(0xb1a50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -953,7 +945,7 @@ pub unsafe fn CFont_get_Underline(this: *mut CFont, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Weight@CFont@@UEAAJPEAF@Z
 pub unsafe fn CFont_get_Weight(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1a90);
+    let address = crate::resolve(0xb1aa0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -961,7 +953,7 @@ pub unsafe fn CFont_get_Weight(this: *mut CFont, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?get_hFont@CFont@@UEAAJPEAPEAUHFONT__@@@Z
 pub unsafe fn CFont_get_hFont(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1af0);
+    let address = crate::resolve(0xb1b00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -969,7 +961,7 @@ pub unsafe fn CFont_get_hFont(this: *mut CFont, p0: *mut ::core::ffi::c_void) ->
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Bold@CFont@@UEAAJH@Z
 pub unsafe fn CFont_put_Bold(this: *mut CFont, p0: i32) -> i32 {
-    let address = crate::resolve(0xb1b40);
+    let address = crate::resolve(0xb1b50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -977,7 +969,7 @@ pub unsafe fn CFont_put_Bold(this: *mut CFont, p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Charset@CFont@@UEAAJF@Z
 pub unsafe fn CFont_put_Charset(this: *mut CFont, p0: i16) -> i32 {
-    let address = crate::resolve(0xb1b80);
+    let address = crate::resolve(0xb1b90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i16) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -985,7 +977,7 @@ pub unsafe fn CFont_put_Charset(this: *mut CFont, p0: i16) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Italic@CFont@@UEAAJH@Z
 pub unsafe fn CFont_put_Italic(this: *mut CFont, p0: i32) -> i32 {
-    let address = crate::resolve(0xb1bd0);
+    let address = crate::resolve(0xb1be0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -993,7 +985,7 @@ pub unsafe fn CFont_put_Italic(this: *mut CFont, p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Name@CFont@@UEAAJPEAG@Z
 pub unsafe fn CFont_put_Name(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1c20);
+    let address = crate::resolve(0xb1c30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1001,7 +993,7 @@ pub unsafe fn CFont_put_Name(this: *mut CFont, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Strikethrough@CFont@@UEAAJH@Z
 pub unsafe fn CFont_put_Strikethrough(this: *mut CFont, p0: i32) -> i32 {
-    let address = crate::resolve(0xb1d50);
+    let address = crate::resolve(0xb1d60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1009,7 +1001,7 @@ pub unsafe fn CFont_put_Strikethrough(this: *mut CFont, p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Underline@CFont@@UEAAJH@Z
 pub unsafe fn CFont_put_Underline(this: *mut CFont, p0: i32) -> i32 {
-    let address = crate::resolve(0xb1da0);
+    let address = crate::resolve(0xb1db0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1017,7 +1009,7 @@ pub unsafe fn CFont_put_Underline(this: *mut CFont, p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Weight@CFont@@UEAAJF@Z
 pub unsafe fn CFont_put_Weight(this: *mut CFont, p0: i16) -> i32 {
-    let address = crate::resolve(0xb1df0);
+    let address = crate::resolve(0xb1e00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFont, i16) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1025,23 +1017,31 @@ pub unsafe fn CFont_put_Weight(this: *mut CFont, p0: i16) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetSize@?$CArray@U_GUID@@AEAU1@@@QEAAJHH@Z
 pub unsafe fn CArray_struct__GUID__struct__GUID_SetSize(this: *mut CArray_struct__GUID__struct__GUID, p0: i32, p1: i32) -> i32 {
-    let address = crate::resolve(0xb7954);
+    let address = crate::resolve(0xb7964);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CArray_struct__GUID__struct__GUID, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?Unadvise@CFontEventsCP@@UEAAJK@Z
-pub unsafe fn CFontEventsCP_Unadvise(this: *mut CFontEventsCP, p0: u32) -> i32 {
-    let address = crate::resolve(0xbb8a0);
+/// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CFontEventsCP@@UEAAJAEBU_GUID@@PEAPEAX@Z
+pub unsafe fn CFontEventsCP_QueryInterface(this: *mut CFontEventsCP, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0xbb830);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut CFontEventsCP, u32) -> i32 = ::core::mem::transmute(address);
-    f(this, p0)
+    let f: unsafe extern "C" fn(*mut CFontEventsCP, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(this, p0, p1)
+}
+
+/// Refcount | PDB Internal | ABI __cdecl | ?Release@CFontEventsCP@@UEAAKXZ
+pub unsafe fn CFontEventsCP_Release(this: *mut CFontEventsCP) -> u32 {
+    let address = crate::resolve(0xbb910);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut CFontEventsCP) -> u32 = ::core::mem::transmute(address);
+    f(this)
 }
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertAt@CArrayFValue@@QEAAHHPEAXH@Z
 pub unsafe fn CArrayFValue_InsertAt(this: *mut CArrayFValue, p0: i32, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xbe618);
+    let address = crate::resolve(0xbe638);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CArrayFValue, i32, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)

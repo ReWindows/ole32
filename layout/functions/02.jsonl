@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85116,"/size":37,"@id":"??1Git@Details@Internal@Windows@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342816,"/size":112,"@id":"??_GCPunkForRelease@@AEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342912,"/size":112,"@id":"??_GCPunkForRelease@@AEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35060,"/size":17,"@id":"?GetPv@CRgPv@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154700,"/size":71,"@id":"?LoadOleAut32@OLEAUTOMATION_FUNCTIONS@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524064,"/size":65,"@id":"?QueryGetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524128,"/size":65,"@id":"?QueryGetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209488,"/size":16,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIDragDropBroker@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206816,"/size":16,"@id":"?QueryInterface@CMonikerFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501324,"/size":158,"@id":"?ShiftToEnd@?$CArray@VCCacheNode@@@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433796,"/size":182,"@id":"?UpdateAdviseCounts@CDdeObject@@AEAAJGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371116,"/size":175,"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682044,"/size":155,"@id":"?wWriteFmtUserType@@YAJPEAUIStorage@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346848,"/size":144,"@id":"ASYNC_STGMEDIUM_UserUnmarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413056,"/size":100,"@id":"GetObjectFromRotByPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206848,"/size":16,"@id":"?QueryInterface@CMonikerFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501212,"/size":158,"@id":"?ShiftToEnd@?$CArray@VCCacheNode@@@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433748,"/size":182,"@id":"?UpdateAdviseCounts@CDdeObject@@AEAAJGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371404,"/size":175,"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681948,"/size":155,"@id":"?wWriteFmtUserType@@YAJPEAUIStorage@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346944,"/size":144,"@id":"ASYNC_STGMEDIUM_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413136,"/size":100,"@id":"GetObjectFromRotByPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8800,"/size":296,"@id":"IAdviseSink_OnDataChange_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168000,"/size":16,"@id":"ObjectStublessClient22"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173064,"/size":156,"@id":"__GSHandlerCheck_SEH"}
@@ -22,5 +22,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198096,"/size":32,"@id":"__Interceptor_meth777"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":32,"@id":"__Interceptor_meth948"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169328,"/size":32,"@id":"__imp_load_PropSysAllocString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394395,"/size":69,"@id":"`CallFrame::Marshal'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394475,"/size":69,"@id":"`CallFrame::Marshal'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":25,"@id":"`dynamic initializer for 'g_sys''"}
