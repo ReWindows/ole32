@@ -1,23 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":579344,"/size":68,"@id":"<lambda_276c39db18535f17382b3e205d26374d>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806256,"/size":114,"@id":"??_ETypeLibRegistrationEnumerator@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364528,"/size":30,"@id":"?CLIPFORMAT_UserFreeExt@@YAXPEAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317344,"/size":268,"@id":"?ComposeWith@CAntiMoniker@@EEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151756,"/size":101,"@id":"?CopyString@@YAPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721056,"/size":129,"@id":"?EnumReqCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808592,"/size":71,"@id":"?GetWin32Path@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":221,"@id":"?Locate@COleCache@@AEAAPEAVCCacheNode@@KJPEAUtagDVTARGETDEVICE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786384,"/size":194,"@id":"?MonikerLoadTypeLib@@YAJPEBGPEAPEAUITypeLib@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485856,"/size":94,"@id":"?QueryInterface@CEnumSTATDATA@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42288,"/size":185,"@id":"?QueryInterface@CMonikerFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139808,"/size":135,"@id":"?QueryInterface@CUrlMonWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452052,"/size":293,"@id":"?SetTargetDevice@CDdeObject@@AEAAJPEBUtagDVTARGETDEVICE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754604,"/size":128,"@id":"?_ResetOrigDC@@YAXPEAUHDC__@@HPEAUtagRECT@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560288,"/size":120,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_6e0410ca1fda1f3971b44c738324a8db> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598608,"/size":40,"@id":"DragDropSetFDT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367504,"/size":64,"@id":"IOleInPlaceActiveObject_RemoteResizeBorder_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161744,"/size":16,"@id":"ObjectStublessClient18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55952,"/size":82,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179680,"/size":32,"@id":"__Interceptor_meth264"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201184,"/size":32,"@id":"__Interceptor_meth936"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164111,"/size":18,"@id":"__imp_load_StgCreateDocfileOnILockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208445,"/size":16,"@id":"`CFont::CFont'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":224,"@id":"DragDropSetFDT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29503,"/size":18,"@id":"__imp_load_StgCreateDocfileOnILockBytes"}
