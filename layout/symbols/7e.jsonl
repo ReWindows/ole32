@@ -1,5 +1,5 @@
-{"/rva":904128,"/size":0,"/vaddr":6443355072,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
-{"/rva":906808,"/size":0,"/vaddr":6443357752,"@id":"??_C@_1BA@IKDJPKNC@?$AAP?$AAe?$AAn?$AAD?$AAa?$AAt?$AAa@"}
+{"/rva":904104,"/size":0,"/vaddr":6443355048,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":906792,"/size":0,"/vaddr":6443357736,"@id":"??_C@_1BA@IKDJPKNC@?$AAP?$AAe?$AAn?$AAD?$AAa?$AAt?$AAa@"}
 {"/rva":937368,"/size":0,"/vaddr":6443388312,"@id":"??_C@_1BA@JIHHIEDE@?$AAT?$AAy?$AAp?$AAe?$AAL?$AAi?$AAb@"}
 {"/rva":539184,"/size":0,"/vaddr":6442990128,"@id":"??_E?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAPEAXI@Z"}
 {"/rva":540928,"/size":0,"/vaddr":6442991872,"@id":"?Commit@CReadOnlyStream@@UEAAJK@Z"}
@@ -31,7 +31,7 @@
 {"/procedure_size":34,"/rva":540880,"/size":34,"/vaddr":6442991824,"@id":"CReadOnlyStorage::RenameElement"}
 {"/procedure_size":89,"/rva":712464,"/size":89,"/vaddr":6443163408,"@id":"CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::QueryInterface"}
 {"/procedure_size":127,"/rva":10284,"/size":127,"/vaddr":6442461228,"@id":"ExtractAggregateFieldTypes"}
-{"/rva":909152,"/size":0,"/vaddr":6443360096,"@id":"IErrorInfo_FormatStringOffsetTable"}
+{"/rva":909136,"/size":0,"/vaddr":6443360080,"@id":"IErrorInfo_FormatStringOffsetTable"}
 {"/procedure_size":39,"/rva":11260,"/size":39,"/vaddr":6442462204,"@id":"Microsoft::WRL::ComPtr<ITypeLibRegistrationReader>::InternalRelease"}
 {"/procedure_size":41,"/rva":329216,"/size":41,"/vaddr":6442780160,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IClipboardBrokerInternal>::`scalar deleting destructor'"}
 {"/procedure_size":50,"/rva":729940,"/size":50,"/vaddr":6443180884,"@id":"SafeInt<long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator*<long>"}

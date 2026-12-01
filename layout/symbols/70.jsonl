@@ -2,7 +2,7 @@
 {"/rva":642324,"/size":0,"/vaddr":6443093268,"@id":"??0CGenericObject@@QEAA@XZ"}
 {"/rva":686964,"/size":0,"/vaddr":6443137908,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
 {"/rva":842528,"/size":0,"/vaddr":6443293472,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
-{"/rva":919520,"/size":0,"/vaddr":6443370464,"@id":"??_C@_09INICDEMI@CoInstall@"}
+{"/rva":919504,"/size":0,"/vaddr":6443370448,"@id":"??_C@_09INICDEMI@CoInstall@"}
 {"/rva":539312,"/size":0,"/vaddr":6442990256,"@id":"??_GCLimitedWritableStream@@UEAAPEAXI@Z"}
 {"/rva":177904,"/size":0,"/vaddr":6442628848,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
 {"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
@@ -41,5 +41,5 @@
 {"/rva":161622,"/size":18,"/vaddr":6442612566,"@id":"__imp_load_CLSIDFromProgID"}
 {"/rva":161658,"/size":18,"/vaddr":6442612602,"@id":"__imp_load_CLSIDFromString"}
 {"/rva":164391,"/size":18,"/vaddr":6442615335,"@id":"__imp_load_InternalIrotNoteChangeTime"}
-{"/rva":914724,"/size":0,"/vaddr":6443365668,"@id":"_tlgEvent#28"}
+{"/rva":914708,"/size":0,"/vaddr":6443365652,"@id":"_tlgEvent#28"}
 {"/procedure_size":36,"/rva":804248,"/size":36,"/vaddr":6443255192,"@id":"wistd::unique_ptr<unsigned short,wil::function_deleter<void * (__cdecl*)(void *),&LocalFree> >::reset"}

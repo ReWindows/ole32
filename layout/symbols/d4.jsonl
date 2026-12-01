@@ -18,7 +18,7 @@
 {"/rva":757496,"/size":0,"/vaddr":6443208440,"@id":"?SiteTranslateAccelerator@COlePropertySheet@@QEAAJPEAUtagMSG@@H@Z"}
 {"/rva":726928,"/size":0,"/vaddr":6443177872,"@id":"?Unadvise@CFontEventsCP@@UEAAJK@Z"}
 {"/rva":1046112,"/size":0,"/vaddr":6443497056,"@id":"?__hInner@?1???0StaticHandle@DragDropLogging@@QEAA@XZ@4U_tlgProvider_t@@A"}
-{"/rva":915520,"/size":0,"/vaddr":6443366464,"@id":"?_tlgEvent@?NH@???R<lambda_c872922831fd730eeb00b9f94a70a074>@@QEBAJXZ@4U<unnamed-type-_tlgEvent>@?NH@???R1@QEBAJXZ@B"}
+{"/rva":915504,"/size":0,"/vaddr":6443366448,"@id":"?_tlgEvent@?NH@???R<lambda_c872922831fd730eeb00b9f94a70a074>@@QEBAJXZ@4U<unnamed-type-_tlgEvent>@?NH@???R1@QEBAJXZ@B"}
 {"/rva":1051300,"/size":0,"/vaddr":6443502244,"@id":"?aStdHostNames@@3GA"}
 {"/procedure_size":170,"/rva":785272,"/size":170,"/vaddr":6443236216,"@id":"CArrayFValue::InsertAt"}
 {"/procedure_size":20,"/rva":303568,"/size":20,"/vaddr":6442754512,"@id":"CBaseMoniker::Enum"}
@@ -30,9 +30,9 @@
 {"/procedure_size":120,"/rva":615928,"/size":120,"/vaddr":6443066872,"@id":"CMfObject::ScaleRectExt"}
 {"/procedure_size":112,"/rva":536456,"/size":112,"/vaddr":6442987400,"@id":"CWrapperBase<IStorage>::~CWrapperBase<IStorage>"}
 {"/procedure_size":90,"/rva":340620,"/size":90,"/vaddr":6442791564,"@id":"CallFrame::Free#1"}
-{"/rva":1001948,"/size":0,"/vaddr":6443452892,"@id":"CoGetCurrentLogicalThreadId"}
+{"/rva":1001932,"/size":0,"/vaddr":6443452876,"@id":"CoGetCurrentLogicalThreadId"}
 {"/rva":163888,"/size":12,"/vaddr":6442614832,"@id":"CoRegisterMessageFilter"}
-{"/rva":1005175,"/size":0,"/vaddr":6443456119,"@id":"CoResumeClassObjects"}
+{"/rva":1005159,"/size":0,"/vaddr":6443456103,"@id":"CoResumeClassObjects"}
 {"/procedure_size":1051,"/rva":796012,"/size":1051,"/vaddr":6443246956,"@id":"ComTrace::LogTokenSecurityAttribute"}
 {"/procedure_size":411,"/rva":651612,"/size":411,"/vaddr":6443102556,"@id":"Read20OleStream"}
 {"/procedure_size":43,"/rva":816276,"/size":43,"/vaddr":6443267220,"@id":"RegistryDataFormatIterator::RegistryDataFormatIterator"}

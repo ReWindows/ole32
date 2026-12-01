@@ -2,7 +2,7 @@
 {"/rva":520852,"/size":0,"/vaddr":6442971796,"@id":"??$MakeAndInitialize@VClipboardDataObjectTask@@V1@K@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@$$QEAK@Z"}
 {"/rva":815592,"/size":0,"/vaddr":6443266536,"@id":"??$MakeAndInitialize@VTypeLibRegistrationEnumerator@@UIEnumUnknown@@$$V@Details@WRL@Microsoft@@YAJPEAPEAUIEnumUnknown@@@Z"}
 {"/rva":869744,"/size":0,"/vaddr":6443320688,"@id":"??_7CEnumConnectionsImpl@@6B@"}
-{"/rva":936376,"/size":0,"/vaddr":6443387320,"@id":"??_C@_0BC@OJMNEBCG@ucschar?$FL1?$FN?5?$CB?$DN?5?8?$DN?8@"}
+{"/rva":936296,"/size":0,"/vaddr":6443387240,"@id":"??_C@_0BC@OJMNEBCG@ucschar?$FL1?$FN?5?$CB?$DN?5?8?$DN?8@"}
 {"/rva":424160,"/size":0,"/vaddr":6442875104,"@id":"?Advise@COleObjectImpl@CDdeObject@@UEAAJPEAUIAdviseSink@@PEAK@Z"}
 {"/rva":121392,"/size":0,"/vaddr":6442572336,"@id":"?CClipDataObject_GetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@W4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z"}
 {"/rva":492324,"/size":0,"/vaddr":6442943268,"@id":"?CreateEnumStatData@CEnumStatData@@SAPEAUIEnumSTATDATA@@PEAV?$CArray@VCCacheNode@@@@@Z"}
@@ -28,10 +28,10 @@
 {"/procedure_size":323,"/rva":548192,"/size":323,"/vaddr":6442999136,"@id":"CLimitedWritableStorage::OpenStream"}
 {"/procedure_size":192,"/rva":42592,"/size":192,"/vaddr":6442493536,"@id":"CMarshalImplPStream::MarshalInterface"}
 {"/procedure_size":316,"/rva":543664,"/size":316,"/vaddr":6442994608,"@id":"CReadOnlyStorage::EnumElements"}
-{"/rva":998805,"/size":0,"/vaddr":6443449749,"@id":"CStdAsyncStubBuffer_Connect"}
-{"/rva":1004282,"/size":0,"/vaddr":6443455226,"@id":"CoQueryClientBlanket"}
+{"/rva":998789,"/size":0,"/vaddr":6443449733,"@id":"CStdAsyncStubBuffer_Connect"}
+{"/rva":1004266,"/size":0,"/vaddr":6443455210,"@id":"CoQueryClientBlanket"}
 {"/rva":65536,"/size":0,"/vaddr":6442516480,"@id":"DllGetClassObject"}
-{"/rva":1012293,"/size":0,"/vaddr":6443463237,"@id":"HWND_UserUnmarshal"}
+{"/rva":1012277,"/size":0,"/vaddr":6443463221,"@id":"HWND_UserUnmarshal"}
 {"/procedure_size":39,"/rva":11260,"/size":39,"/vaddr":6442462204,"@id":"Microsoft::WRL::ComPtr<IComClassInfo>::InternalRelease"}
 {"/procedure_size":29,"/rva":788344,"/size":29,"/vaddr":6443239288,"@id":"RtlpMatchBase64Whitespace"}
 {"/procedure_size":95,"/rva":818240,"/size":95,"/vaddr":6443269184,"@id":"TypeLibRegistrationEnumerator::Clone"}

@@ -3,7 +3,7 @@
 {"/rva":168840,"/size":0,"/vaddr":6442619784,"@id":"??$invoke@P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@wistd@@YAX$$QEAP6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZAEAPEAU1@@Z"}
 {"/rva":85248,"/size":0,"/vaddr":6442536192,"@id":"??0MD_METHOD@@QEAA@XZ"}
 {"/rva":716180,"/size":0,"/vaddr":6443167124,"@id":"??1CFont@@QEAA@XZ"}
-{"/rva":935896,"/size":0,"/vaddr":6443386840,"@id":"??_C@_0BB@JAPLBLOO@CreateURLMoniker@"}
+{"/rva":935792,"/size":0,"/vaddr":6443386736,"@id":"??_C@_0BB@JAPLBLOO@CreateURLMoniker@"}
 {"/rva":898032,"/size":0,"/vaddr":6443348976,"@id":"??_C@_1BC@NHAHDJOE@?$AAC?$AAO?$AAN?$AAT?$AAE?$AAN?$AAT?$AAS@"}
 {"/rva":339976,"/size":0,"/vaddr":6442790920,"@id":"?Alloc@CallFrame@@QEAAPEAX_K@Z"}
 {"/rva":419456,"/size":0,"/vaddr":6442870400,"@id":"?Disconnect@CProxyManagerImpl@CDdeObject@@UEAAXXZ"}
@@ -28,12 +28,12 @@
 {"/rva":667440,"/size":0,"/vaddr":6443118384,"@id":"?UtGetIconData@@YAJPEAUIDataObject@@AEBU_GUID@@PEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
 {"/rva":803484,"/size":0,"/vaddr":6443254428,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":1048924,"/size":0,"/vaddr":6443499868,"@id":"?g_cfEmbeddedObject@@3GA"}
-{"/rva":1049048,"/size":0,"/vaddr":6443499992,"@id":"?s_cFcr@CFont@@2HA"}
+{"/rva":1049060,"/size":0,"/vaddr":6443500004,"@id":"?s_cFcr@CFont@@2HA"}
 {"/procedure_size":138,"/rva":426720,"/size":138,"/vaddr":6442877664,"@id":"CDdeObject::COleObjectImpl::Unadvise"}
 {"/procedure_size":248,"/rva":457176,"/size":248,"/vaddr":6442908120,"@id":"CDefClient::SendTerminateMsg"}
 {"/procedure_size":263,"/rva":631888,"/size":263,"/vaddr":6443082832,"@id":"CDefLink::GetSourceDisplayName"}
 {"/procedure_size":595,"/rva":620016,"/size":595,"/vaddr":6443070960,"@id":"CEMfObject::UpdateSizes"}
-{"/rva":922312,"/size":0,"/vaddr":6443373256,"@id":"CLSID_Note_It"}
+{"/rva":922296,"/size":0,"/vaddr":6443373240,"@id":"CLSID_Note_It"}
 {"/procedure_size":140,"/rva":785536,"/size":140,"/vaddr":6443236480,"@id":"CMapKeyToValue::GetAssocAt"}
 {"/procedure_size":15,"/rva":85680,"/size":15,"/vaddr":6442536624,"@id":"CPackagerMoniker::GetClassID"}
 {"/procedure_size":5,"/rva":394608,"/size":5,"/vaddr":6442845552,"@id":"CWriteInterfaceDataMarshalingStream::~CWriteInterfaceDataMarshalingStream"}

@@ -3,7 +3,7 @@
 {"/rva":557560,"/size":0,"/vaddr":6443008504,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":840128,"/size":0,"/vaddr":6443291072,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIClipboardBroker@@@WRL@Microsoft@@6B@"}
 {"/rva":870696,"/size":0,"/vaddr":6443321640,"@id":"??_7OleClassInfoVerbIterator@@6B@"}
-{"/rva":928896,"/size":0,"/vaddr":6443379840,"@id":"??_C@_1EE@ONJDOIPL@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
+{"/rva":928944,"/size":0,"/vaddr":6443379888,"@id":"??_C@_1EE@ONJDOIPL@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
 {"/rva":817888,"/size":0,"/vaddr":6443268832,"@id":"??_ETypeLibRegistrationEnumerator@@UEAAPEAXI@Z"}
 {"/rva":779824,"/size":0,"/vaddr":6443230768,"@id":"?CLIPFORMAT_UserFreeExt@@YAXPEAKPEAG@Z"}
 {"/rva":317952,"/size":0,"/vaddr":6442768896,"@id":"?ComposeWith@CAntiMoniker@@EEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
@@ -26,21 +26,21 @@
 {"/procedure_size":112,"/rva":512584,"/size":112,"/vaddr":6442963528,"@id":"CDragDropBroker::CDragDropBroker"}
 {"/procedure_size":10,"/rva":85072,"/size":10,"/vaddr":6442536016,"@id":"CLUAMoniker::IsSystemMoniker"}
 {"/procedure_size":18,"/rva":402800,"/size":18,"/vaddr":6442853744,"@id":"CPackagerMoniker::Save"}
-{"/rva":1004594,"/size":0,"/vaddr":6443455538,"@id":"CoRegisterChannelHook"}
+{"/rva":1004578,"/size":0,"/vaddr":6443455522,"@id":"CoRegisterChannelHook"}
 {"/rva":575920,"/size":44,"/vaddr":6443026864,"@id":"DragDropSetFDT"}
-{"/rva":1011538,"/size":0,"/vaddr":6443462482,"@id":"HPALETTE_UserFree64"}
-{"/rva":1011966,"/size":0,"/vaddr":6443462910,"@id":"HRGN_UserSize"}
+{"/rva":1011522,"/size":0,"/vaddr":6443462466,"@id":"HPALETTE_UserFree64"}
+{"/rva":1011950,"/size":0,"/vaddr":6443462894,"@id":"HRGN_UserSize"}
 {"/rva":1048440,"/size":0,"/vaddr":6443499384,"@id":"HotPatchSpareGlobal3"}
 {"/procedure_size":5,"/rva":512716,"/size":5,"/vaddr":6442963660,"@id":"Microsoft::WRL::ComPtr<IDropTarget>::~ComPtr<IDropTarget>"}
 {"/procedure_size":9,"/rva":329340,"/size":9,"/vaddr":6442780284,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumGUID>::InternalAddRef"}
 {"/procedure_size":49,"/rva":169468,"/size":49,"/vaddr":6442620412,"@id":"Microsoft::WRL::Details::SafeUnknownIncrementReference"}
-{"/rva":1016443,"/size":0,"/vaddr":6443467387,"@id":"ObjectStublessClient18"}
+{"/rva":1016427,"/size":0,"/vaddr":6443467371,"@id":"ObjectStublessClient18"}
 {"/rva":276864,"/size":32,"/vaddr":6442727808,"@id":"PropStgNameToFmtIdStub"}
 {"/procedure_size":522,"/rva":108640,"/size":522,"/vaddr":6442559584,"@id":"ReadCompObjStm"}
 {"/procedure_size":161,"/rva":827736,"/size":161,"/vaddr":6443278680,"@id":"RegistryVerb::RuntimeClassInitialize"}
 {"/procedure_size":158,"/rva":788380,"/size":158,"/vaddr":6443239324,"@id":"RtlpSmartLBlobWritingContextResizePolicy"}
 {"/procedure_size":83,"/rva":79176,"/size":83,"/vaddr":6442530120,"@id":"StringCopyWorkerW"}
-{"/rva":1021214,"/size":0,"/vaddr":6443472158,"@id":"UpdateProcessTracing"}
+{"/rva":1021198,"/size":0,"/vaddr":6443472142,"@id":"UpdateProcessTracing"}
 {"/procedure_size":55,"/rva":691440,"/size":55,"/vaddr":6443142384,"@id":"Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::Iterator::EnsureVersionMatches"}
 {"/procedure_size":103,"/rva":689336,"/size":103,"/vaddr":6443140280,"@id":"XWinRT::SecureVersionTag::TagManager::ChangeVersion"}
 {"/rva":191968,"/size":32,"/vaddr":6442642912,"@id":"__Interceptor_meth264"}

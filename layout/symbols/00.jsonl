@@ -3,7 +3,7 @@
 {"/rva":870160,"/size":0,"/vaddr":6443321104,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerbIterator@@@WRL@Microsoft@@6B@"}
 {"/rva":867168,"/size":0,"/vaddr":6443318112,"@id":"??_7CComCat@@6BICatRegister@@@"}
 {"/rva":844480,"/size":0,"/vaddr":6443295424,"@id":"??_7CSessionMoniker@@6BIROTData@@@"}
-{"/rva":925688,"/size":0,"/vaddr":6443376632,"@id":"??_C@_1BM@OLGGCOPB@?$AAU?$AAs?$AAe?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAL?$AAi?$AAn?$AAk@"}
+{"/rva":925672,"/size":0,"/vaddr":6443376616,"@id":"??_C@_1BM@OLGGCOPB@?$AAU?$AAs?$AAe?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAL?$AAi?$AAn?$AAk@"}
 {"/rva":688000,"/size":0,"/vaddr":6443138944,"@id":"??_G?$RuntimeClass@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":689336,"/size":0,"/vaddr":6443140280,"@id":"?ChangeVersion@TagManager@SecureVersionTag@XWinRT@@QEAAJXZ"}
 {"/rva":692136,"/size":0,"/vaddr":6443143080,"@id":"?Force@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@AEAAJXZ"}
@@ -14,12 +14,12 @@
 {"/rva":24020,"/size":0,"/vaddr":6442474964,"@id":"?SetAssocValue@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAX@Z"}
 {"/rva":551808,"/size":0,"/vaddr":6443002752,"@id":"?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z"}
 {"/rva":369712,"/size":0,"/vaddr":6442820656,"@id":"?UnmarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z"}
-{"/rva":1051580,"/size":0,"/vaddr":6443502524,"@id":"?g_GLBOPT_RoFlags@@3KA"}
+{"/rva":1051572,"/size":0,"/vaddr":6443502516,"@id":"?g_GLBOPT_RoFlags@@3KA"}
 {"/rva":414244,"/size":0,"/vaddr":6442865188,"@id":"?wAtomFromCLSID@@YAGAEBU_GUID@@@Z"}
 {"/rva":469728,"/size":0,"/vaddr":6442920672,"@id":"?wValidateCreateParams@@YAJKKKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@0PEAUIOleClientSite@@PEAUIStorage@@@Z"}
 {"/procedure_size":64,"/rva":319588,"/size":64,"/vaddr":6442770532,"@id":"CBindCtx::CObjList::`scalar deleting destructor'"}
 {"/procedure_size":126,"/rva":412192,"/size":126,"/vaddr":6442863136,"@id":"CDdeObject::SendOnDataChange"}
-{"/rva":922088,"/size":0,"/vaddr":6443373032,"@id":"CLSID_Package"}
+{"/rva":922072,"/size":0,"/vaddr":6443373016,"@id":"CLSID_Package"}
 {"/procedure_size":253,"/rva":106688,"/size":253,"/vaddr":6442557632,"@id":"COleCache::CCacheViewImpl::Draw"}
 {"/procedure_size":6,"/rva":85488,"/size":6,"/vaddr":6442536432,"@id":"CallFrame::SetStackLocation"}
 {"/procedure_size":108,"/rva":532316,"/size":108,"/vaddr":6442983260,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_301f3587bff926b4515b80b83f6cb3c1> >"}
@@ -46,8 +46,8 @@
 {"/rva":876112,"/size":0,"/vaddr":6443327056,"@id":"__imp_OpenThreadToken"}
 {"/rva":164890,"/size":18,"/vaddr":6442615834,"@id":"__imp_load_InternalCAggIdSetHandler"}
 {"/rva":162348,"/size":20,"/vaddr":6442613292,"@id":"__imp_load_ObjectStublessClient6"}
-{"/rva":930464,"/size":0,"/vaddr":6443381408,"@id":"vKeyMap"}
+{"/rva":930432,"/size":0,"/vaddr":6443381376,"@id":"vKeyMap"}
 {"/procedure_size":11,"/rva":168804,"/size":11,"/vaddr":6442619748,"@id":"wil::assign_null_to_opt_param<char const *>"}
 {"/procedure_size":315,"/rva":274312,"/size":315,"/vaddr":6442725256,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize"}
 {"/rva":876928,"/size":0,"/vaddr":6443327872,"@id":"api-ms-win-core-threadpool-legacy-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":991416,"/size":0,"/vaddr":6443442360,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":991400,"/size":0,"/vaddr":6443442344,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLB"}

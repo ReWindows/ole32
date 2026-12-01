@@ -35,8 +35,8 @@
 {"/procedure_size":67,"/rva":712560,"/size":67,"/vaddr":6443163504,"@id":"CsCatInfo::QueryInterface"}
 {"/procedure_size":184,"/rva":353200,"/size":184,"/vaddr":6442804144,"@id":"DISPATCH_SERVER_FRAME::GetMarshalSizeMax"}
 {"/rva":166128,"/size":16,"/vaddr":6442617072,"@id":"HMETAFILEPICT_UserUnmarshal"}
-{"/rva":1016095,"/size":0,"/vaddr":6443467039,"@id":"ObjectStublessClient14"}
-{"/rva":1017139,"/size":0,"/vaddr":6443468083,"@id":"ObjectStublessClient26"}
+{"/rva":1016079,"/size":0,"/vaddr":6443467023,"@id":"ObjectStublessClient14"}
+{"/rva":1017123,"/size":0,"/vaddr":6443468067,"@id":"ObjectStublessClient26"}
 {"/rva":665072,"/size":300,"/vaddr":6443116016,"@id":"UtGetDvtd32Info"}
 {"/rva":205376,"/size":32,"/vaddr":6442656320,"@id":"__Interceptor_meth683"}
 {"/rva":1115048,"/size":0,"/vaddr":6443565992,"@id":"__imp_ClearCleanupFlag"}
@@ -48,4 +48,4 @@
 {"/procedure_size":74,"/rva":352555,"/size":74,"/vaddr":6442803499,"@id":"`DISPATCH_CLIENT_FRAME::FreeParam'::`1'::filt$0"}
 {"/procedure_size":25,"/rva":5584,"/size":25,"/vaddr":6442456528,"@id":"`dynamic initializer for 'g_processToken''"}
 {"/procedure_size":118,"/rva":557424,"/size":118,"/vaddr":6443008368,"@id":"wil::ActivityBase<DragDropLogging,1,35184372088832,5,0,_TlgReflectorTag_Param0IsProviderType>::ActivityData<DragDropLogging,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<DragDropLogging,_TlgReflectorTag_Param0IsProviderType>"}
-{"/rva":989840,"/size":0,"/vaddr":6443440784,"@id":"OLEAUT32_NULL_THUNK_DATA_DLB"}
+{"/rva":989824,"/size":0,"/vaddr":6443440768,"@id":"OLEAUT32_NULL_THUNK_DATA_DLB"}

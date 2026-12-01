@@ -1,7 +1,7 @@
 {"/rva":841160,"/size":0,"/vaddr":6443292104,"@id":"??_7CFont@@6BIFontDisp@@@"}
 {"/rva":853816,"/size":0,"/vaddr":6443304760,"@id":"??_7COleCache@@6BIPersistStorage@@@"}
-{"/rva":936904,"/size":0,"/vaddr":6443387848,"@id":"??_C@_0CL@NPCADHLH@TOKEN_SECURITY_ATTRIBUTE_TYPE_O@"}
-{"/rva":925232,"/size":0,"/vaddr":6443376176,"@id":"??_C@_1CM@MOIDBDJG@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?5?$AAA?$AAp?$AAp?$AAl?$AAi@"}
+{"/rva":936824,"/size":0,"/vaddr":6443387768,"@id":"??_C@_0CL@NPCADHLH@TOKEN_SECURITY_ATTRIBUTE_TYPE_O@"}
+{"/rva":925216,"/size":0,"/vaddr":6443376160,"@id":"??_C@_1CM@MOIDBDJG@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?5?$AAA?$AAp?$AAp?$AAl?$AAi@"}
 {"/rva":513104,"/size":0,"/vaddr":6442964048,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIClipboardTaskCompletion@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":339876,"/size":0,"/vaddr":6442790820,"@id":"??_GAssoc@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAPEAXI@Z"}
 {"/rva":42400,"/size":0,"/vaddr":6442493344,"@id":"??_GOleClipboardTracing@@UEAAPEAXI@Z"}
@@ -19,8 +19,8 @@
 {"/rva":766256,"/size":0,"/vaddr":6443217200,"@id":"?SetSize@?$CArray@PEAVCProperty@@AEAPEAV1@@@QEAAJHH@Z"}
 {"/rva":118388,"/size":0,"/vaddr":6442569332,"@id":"?StRead@@YAJPEAUIStream@@PEAXK@Z"}
 {"/rva":769216,"/size":0,"/vaddr":6443220160,"@id":"?_PictStuffBMIH@@YAJPEAVCPicture@@PEAUIImageFilter@@@Z"}
-{"/rva":916156,"/size":0,"/vaddr":6443367100,"@id":"?_tlgEvent@?IO@???R<lambda_c872922831fd730eeb00b9f94a70a074>@@QEBAJXZ@4U<unnamed-type-_tlgEvent>@?IO@???R1@QEBAJXZ@B"}
-{"/rva":917666,"/size":0,"/vaddr":6443368610,"@id":"?provider_Meta@?1???0OleClipboardAggregateTelemetry@@AEAA@XZ@4U<unnamed-type-provider_Meta>@?1???01@AEAA@XZ@B"}
+{"/rva":916140,"/size":0,"/vaddr":6443367084,"@id":"?_tlgEvent@?IO@???R<lambda_c872922831fd730eeb00b9f94a70a074>@@QEBAJXZ@4U<unnamed-type-_tlgEvent>@?IO@???R1@QEBAJXZ@B"}
+{"/rva":917650,"/size":0,"/vaddr":6443368594,"@id":"?provider_Meta@?1???0OleClipboardAggregateTelemetry@@AEAA@XZ@4U<unnamed-type-provider_Meta>@?1???01@AEAA@XZ@B"}
 {"/rva":465292,"/size":0,"/vaddr":6442916236,"@id":"?wGetEnumFormatEtc@@YAJPEAUIDataObject@@KPEAPEAUIEnumFORMATETC@@@Z"}
 {"/rva":468124,"/size":0,"/vaddr":6442919068,"@id":"?wQueryEmbedFormats@@YAGPEAUIDataObject@@PEAG@Z"}
 {"/procedure_size":125,"/rva":490024,"/size":125,"/vaddr":6442940968,"@id":"CArray<CStatData>::~CArray<CStatData>"}
@@ -39,7 +39,7 @@
 {"/rva":188160,"/size":32,"/vaddr":6442639104,"@id":"__Interceptor_meth145"}
 {"/rva":185408,"/size":32,"/vaddr":6442636352,"@id":"__Interceptor_meth59"}
 {"/rva":214816,"/size":32,"/vaddr":6442665760,"@id":"__Interceptor_meth978"}
-{"/rva":906520,"/size":0,"/vaddr":6443357464,"@id":"__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_1"}
+{"/rva":906504,"/size":0,"/vaddr":6443357448,"@id":"__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_1"}
 {"/rva":877896,"/size":0,"/vaddr":6443328840,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":877136,"/size":0,"/vaddr":6443328080,"@id":"__imp_wcschr"}
 {"/rva":1046224,"/size":0,"/vaddr":6443497168,"@id":"__scrt_ucrt_dll_is_in_use"}

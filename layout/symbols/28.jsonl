@@ -3,7 +3,7 @@
 {"/rva":489444,"/size":0,"/vaddr":6442940388,"@id":"??0CEnumStatData@@AEAA@PEAV?$CArray@VCCacheNode@@@@@Z"}
 {"/rva":864888,"/size":0,"/vaddr":6443315832,"@id":"??_7CUnknownImpl@CDefClient@@6B@"}
 {"/rva":903088,"/size":0,"/vaddr":6443354032,"@id":"??_C@_0CI@GMIJMIBJ@com?2ole32?2ole232?2clipbrd?2clipbr@"}
-{"/rva":918888,"/size":0,"/vaddr":6443369832,"@id":"??_C@_1CM@HFJIHHIE@?$AA?$CF?$AA?$CB?$AAW?$AAh?$AAi?$AAc?$AAh?$AAT?$AAy?$AAp?$AAe?$AAO?$AAf?$AAR?$AAu@"}
+{"/rva":918872,"/size":0,"/vaddr":6443369816,"@id":"??_C@_1CM@HFJIHHIE@?$AA?$CF?$AA?$CB?$AAW?$AAh?$AAi?$AAc?$AAh?$AAT?$AAy?$AAp?$AAe?$AAO?$AAf?$AAR?$AAu@"}
 {"/rva":710496,"/size":0,"/vaddr":6443161440,"@id":"?EnumCategories@CsCatInfo@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z"}
 {"/rva":320320,"/size":0,"/vaddr":6442771264,"@id":"?GetMarshalSizeMax@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/rva":779984,"/size":0,"/vaddr":6443230928,"@id":"?HPALETTE_UserMarshalExt@@YAPEAEPEAKPEAEPEAPEAUHPALETTE__@@@Z"}
@@ -21,10 +21,10 @@
 {"/procedure_size":53,"/rva":329264,"/size":53,"/vaddr":6442780208,"@id":"CProcessPatternTbl::`scalar deleting destructor'"}
 {"/procedure_size":21,"/rva":303536,"/size":21,"/vaddr":6442754480,"@id":"CTrackingFileMoniker::EnableTracking"}
 {"/procedure_size":163,"/rva":536164,"/size":163,"/vaddr":6442987108,"@id":"ClipboardDataObjectTask::ClipboardDataObjectTask"}
-{"/rva":999836,"/size":0,"/vaddr":6443450780,"@id":"CoAllowUnmarshalerCLSID"}
+{"/rva":999820,"/size":0,"/vaddr":6443450764,"@id":"CoAllowUnmarshalerCLSID"}
 {"/procedure_size":281,"/rva":355504,"/size":281,"/vaddr":6442806448,"@id":"DISPATCH_CLIENT_FRAME::Marshal"}
 {"/rva":583648,"/size":240,"/vaddr":6443034592,"@id":"FrameWndFilterProc"}
-{"/rva":1016965,"/size":0,"/vaddr":6443467909,"@id":"ObjectStublessClient24"}
+{"/rva":1016949,"/size":0,"/vaddr":6443467893,"@id":"ObjectStublessClient24"}
 {"/rva":789172,"/size":144,"/vaddr":6443240116,"@id":"RtlReallocateLBlob"}
 {"/procedure_size":48,"/rva":730100,"/size":48,"/vaddr":6443181044,"@id":"SafeInt<unsigned long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator+<unsigned long>"}
 {"/rva":904440,"/size":0,"/vaddr":6443355384,"@id":"_GUID_1bfebe90_fa8f_4d2d_9718_6a6e5fcb98db"}

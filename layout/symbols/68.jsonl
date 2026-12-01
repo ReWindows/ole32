@@ -13,11 +13,11 @@
 {"/rva":216672,"/size":16,"/vaddr":6442667616,"@id":"?Release@CBindStatusCallback@@W7EAAKXZ"}
 {"/rva":324304,"/size":0,"/vaddr":6442775248,"@id":"?Save@CObjrefMoniker@@UEAAJPEAUIStream@@H@Z"}
 {"/rva":706960,"/size":0,"/vaddr":6443157904,"@id":"?Skip@CEnumCategoriesOfClass@@UEAAJK@Z"}
-{"/rva":916293,"/size":0,"/vaddr":6443367237,"@id":"?_tlgEvent@?DP@???R<lambda_c872922831fd730eeb00b9f94a70a074>@@QEBAJXZ@4U<unnamed-type-_tlgEvent>@?DP@???R1@QEBAJXZ@B"}
+{"/rva":916277,"/size":0,"/vaddr":6443367221,"@id":"?_tlgEvent@?DP@???R<lambda_c872922831fd730eeb00b9f94a70a074>@@QEBAJXZ@4U<unnamed-type-_tlgEvent>@?DP@???R1@QEBAJXZ@B"}
 {"/procedure_size":208,"/rva":288640,"/size":208,"/vaddr":6442739584,"@id":"CBindStatusCallback::Wait"}
 {"/procedure_size":107,"/rva":295536,"/size":107,"/vaddr":6442746480,"@id":"CCompositeMonikerEnum::QueryInterface"}
 {"/procedure_size":7,"/rva":84832,"/size":7,"/vaddr":6442535776,"@id":"CFilteredRunningObjectTable::NoteChangeTime"}
-{"/rva":921576,"/size":0,"/vaddr":6443372520,"@id":"CLSID_ServerDemo"}
+{"/rva":921560,"/size":0,"/vaddr":6443372504,"@id":"CLSID_ServerDemo"}
 {"/procedure_size":111,"/rva":479632,"/size":111,"/vaddr":6442930576,"@id":"COleCache::CCacheDataImpl::EnumFormatEtc"}
 {"/procedure_size":225,"/rva":711984,"/size":225,"/vaddr":6443162928,"@id":"CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::Next"}
 {"/procedure_size":23,"/rva":326576,"/size":23,"/vaddr":6442777520,"@id":"CSessionMoniker::GetSizeMax"}
@@ -37,6 +37,6 @@
 {"/rva":875336,"/size":0,"/vaddr":6443326280,"@id":"__imp_FindFirstFileW"}
 {"/rva":874400,"/size":0,"/vaddr":6443325344,"@id":"__imp_GetClipboardData"}
 {"/rva":1115392,"/size":0,"/vaddr":6443566336,"@id":"__imp_RoActivateInstance"}
-{"/rva":913868,"/size":0,"/vaddr":6443364812,"@id":"_tlgEvent#24"}
+{"/rva":913852,"/size":0,"/vaddr":6443364796,"@id":"_tlgEvent#24"}
 {"/rva":1049041,"/size":0,"/vaddr":6443499985,"@id":"isContainerDragOperation"}
 {"/procedure_size":185,"/rva":446568,"/size":185,"/vaddr":6442897512,"@id":"wFileBind"}

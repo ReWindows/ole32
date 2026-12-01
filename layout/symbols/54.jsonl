@@ -2,11 +2,11 @@
 {"/rva":793084,"/size":0,"/vaddr":6443244028,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
 {"/rva":37516,"/size":0,"/vaddr":6442488460,"@id":"??1COleStaticMutexSem@@QEAA@XZ"}
 {"/rva":855472,"/size":0,"/vaddr":6443306416,"@id":"??_7CClassMonikerFactory@@6BIParseDisplayName@@@"}
-{"/rva":866632,"/size":0,"/vaddr":6443317576,"@id":"??_7CPrivUnknown@CDefLink@@6B@"}
-{"/rva":918320,"/size":0,"/vaddr":6443369264,"@id":"??_C@_0BC@BJHLKOJC@InitializeTracing@"}
+{"/rva":866488,"/size":0,"/vaddr":6443317432,"@id":"??_7CPrivUnknown@CDefLink@@6B@"}
+{"/rva":918304,"/size":0,"/vaddr":6443369248,"@id":"??_C@_0BC@BJHLKOJC@InitializeTracing@"}
 {"/rva":897296,"/size":0,"/vaddr":6443348240,"@id":"??_C@_1BO@HEJNPFLF@?$AAO?$AAl?$AAe?$AAD?$AAd?$AAe?$AAW?$AAn?$AAd?$AAC?$AAl?$AAa?$AAs?$AAs@"}
-{"/rva":925912,"/size":0,"/vaddr":6443376856,"@id":"??_C@_1CI@CGKOOPPI@?$AAD?$AAs?$AAp?$AAE?$AAn?$AAh?$AAa?$AAn?$AAc?$AAe?$AAd?$AAM?$AAe?$AAt?$AAa@"}
-{"/rva":919688,"/size":0,"/vaddr":6443370632,"@id":"??_C@_1O@POKAANMG@?$AAC?$AAl?$AAs?$AAi?$AAd?$AA?2@"}
+{"/rva":925896,"/size":0,"/vaddr":6443376840,"@id":"??_C@_1CI@CGKOOPPI@?$AAD?$AAs?$AAp?$AAE?$AAn?$AAh?$AAa?$AAn?$AAc?$AAe?$AAd?$AAM?$AAe?$AAt?$AAa@"}
+{"/rva":919672,"/size":0,"/vaddr":6443370616,"@id":"??_C@_1O@POKAANMG@?$AAC?$AAl?$AAs?$AAi?$AAd?$AA?2@"}
 {"/rva":691388,"/size":0,"/vaddr":6443142332,"@id":"?EnsureInitialized@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@AEAAJXZ"}
 {"/rva":329340,"/size":0,"/vaddr":6442780284,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIEnumFORMATETC@@@Details@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":337212,"/size":0,"/vaddr":6442788156,"@id":"?Ole10_CLSIDFromString@@YAJPEBGPEAU_GUID@@H@Z"}
@@ -16,7 +16,7 @@
 {"/rva":825680,"/size":0,"/vaddr":6443276624,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIOleVerbIterator@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":737516,"/size":0,"/vaddr":6443188460,"@id":"?SaveOriginal@CPicture@@QEAAJPEAUIStream@@PEAJ@Z"}
 {"/procedure_size":114,"/rva":459552,"/size":114,"/vaddr":6442910496,"@id":"CDAHolder::EnumAdvise"}
-{"/rva":922264,"/size":0,"/vaddr":6443373208,"@id":"CLSID_MSWorksChart"}
+{"/rva":922248,"/size":0,"/vaddr":6443373192,"@id":"CLSID_MSWorksChart"}
 {"/procedure_size":80,"/rva":748672,"/size":80,"/vaddr":6443199616,"@id":"CPicture::set_hPal#1"}
 {"/procedure_size":186,"/rva":767360,"/size":186,"/vaddr":6443218304,"@id":"CPropertySection::WriteNameDictToStream"}
 {"/rva":337104,"/size":32,"/vaddr":6442788048,"@id":"CoIsOle1Class"}
@@ -24,7 +24,7 @@
 {"/rva":162822,"/size":12,"/vaddr":6442613766,"@id":"EventWriteTransfer"}
 {"/procedure_size":37,"/rva":23028,"/size":37,"/vaddr":6442473972,"@id":"FailureLikelyToIndicateBrokerAbnormalTermination"}
 {"/procedure_size":111,"/rva":439856,"/size":111,"/vaddr":6442890800,"@id":"FreePokeData"}
-{"/rva":1010525,"/size":0,"/vaddr":6443461469,"@id":"HMENU_UserSize"}
+{"/rva":1010509,"/size":0,"/vaddr":6443461453,"@id":"HMENU_UserSize"}
 {"/procedure_size":32,"/rva":24216,"/size":32,"/vaddr":6442475160,"@id":"Microsoft::WRL::ComPtr<IComCatalogSCM>::InternalRelease"}
 {"/procedure_size":5,"/rva":513424,"/size":5,"/vaddr":6442964368,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistration,Microsoft::WRL::FtmBase>::AddRef"}
 {"/rva":609472,"/size":1624,"/vaddr":6443060416,"@id":"OleRegEnumVerbs"}

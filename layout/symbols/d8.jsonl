@@ -28,7 +28,7 @@
 {"/procedure_size":221,"/rva":738352,"/size":221,"/vaddr":6443189296,"@id":"CPicture::SelectPicture"}
 {"/procedure_size":77,"/rva":738256,"/size":77,"/vaddr":6443189200,"@id":"CPicture::SelectPicture#1"}
 {"/procedure_size":588,"/rva":763884,"/size":588,"/vaddr":6443214828,"@id":"CPropertySet::ReadFromStream"}
-{"/rva":999716,"/size":0,"/vaddr":6443450660,"@id":"CoAddRefServerProcess"}
+{"/rva":999700,"/size":0,"/vaddr":6443450644,"@id":"CoAddRefServerProcess"}
 {"/procedure_size":282,"/rva":351856,"/size":282,"/vaddr":6442802800,"@id":"DISPATCH_SERVER_FRAME::Free"}
 {"/rva":855168,"/size":0,"/vaddr":6443306112,"@id":"GS_ExceptionPointers"}
 {"/rva":1050992,"/size":0,"/vaddr":6443501936,"@id":"IAisCOMInfo__MIDL_AutoBindHandle"}
@@ -41,8 +41,8 @@
 {"/procedure_size":307,"/rva":90812,"/size":307,"/vaddr":6442541756,"@id":"SetClipboardDataObject"}
 {"/procedure_size":133,"/rva":668364,"/size":133,"/vaddr":6443119308,"@id":"UtGetHDIBFromDIBFileStm"}
 {"/procedure_size":250,"/rva":697584,"/size":250,"/vaddr":6443148528,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::ChunkView::Lookup"}
-{"/rva":1051572,"/size":0,"/vaddr":6443502516,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUohgirmtUfnlwvRmlmgwooUlyquivUznwGEUhgwrmxOlyq@lstring-nontdll"}
-{"/rva":983920,"/size":0,"/vaddr":6443434864,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":1051564,"/size":0,"/vaddr":6443502508,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUohgirmtUfnlwvRmlmgwooUlyquivUznwGEUhgwrmxOlyq@lstring-nontdll"}
+{"/rva":983904,"/size":0,"/vaddr":6443434848,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":196416,"/size":32,"/vaddr":6442647360,"@id":"__Interceptor_meth403"}
 {"/rva":197600,"/size":32,"/vaddr":6442648544,"@id":"__Interceptor_meth440"}
 {"/rva":200960,"/size":32,"/vaddr":6442651904,"@id":"__Interceptor_meth545"}

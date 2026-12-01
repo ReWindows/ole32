@@ -31,7 +31,7 @@
 {"/rva":37696,"/size":0,"/vaddr":6442488640,"@id":"MIDL_user_free"}
 {"/procedure_size":118,"/rva":384000,"/size":118,"/vaddr":6442834944,"@id":"OLEAUTOMATION_FUNCTIONS::SafeArrayMarshal"}
 {"/procedure_size":206,"/rva":75936,"/size":206,"/vaddr":6442526880,"@id":"SysInfo::Uninit"}
-{"/rva":1021897,"/size":0,"/vaddr":6443472841,"@id":"WdtpInterfacePointer_UserUnmarshal64"}
+{"/rva":1021881,"/size":0,"/vaddr":6443472825,"@id":"WdtpInterfacePointer_UserUnmarshal64"}
 {"/procedure_size":31,"/rva":693856,"/size":31,"/vaddr":6443144800,"@id":"Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::View::GetRuntimeClassName"}
 {"/rva":195584,"/size":32,"/vaddr":6442646528,"@id":"__Interceptor_meth377"}
 {"/rva":203936,"/size":32,"/vaddr":6442654880,"@id":"__Interceptor_meth638"}

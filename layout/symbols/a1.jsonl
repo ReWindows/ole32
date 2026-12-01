@@ -3,8 +3,8 @@
 {"/rva":490308,"/size":0,"/vaddr":6442941252,"@id":"??4CStatData@@QEAAAEBV0@AEBV0@@Z"}
 {"/rva":839784,"/size":0,"/vaddr":6443290728,"@id":"??_7CClipClientDataWrapper@@6BIDataObject@@@"}
 {"/rva":841728,"/size":0,"/vaddr":6443292672,"@id":"??_7CPointerMoniker@@6BIROTData@@@"}
-{"/rva":932112,"/size":0,"/vaddr":6443383056,"@id":"??_C@_1BC@PFLJLCBJ@?$AAO?$AAL?$AAE?$AA2?$AAL?$AAi?$AAn?$AAk@"}
-{"/rva":920720,"/size":0,"/vaddr":6443371664,"@id":"??_C@_1BK@FKCIBFIO@?$AAM?$AAS?$AAW?$AAo?$AAr?$AAk?$AAs?$AAC?$AAh?$AAa?$AAr?$AAt@"}
+{"/rva":932104,"/size":0,"/vaddr":6443383048,"@id":"??_C@_1BC@PFLJLCBJ@?$AAO?$AAL?$AAE?$AA2?$AAL?$AAi?$AAn?$AAk@"}
+{"/rva":920704,"/size":0,"/vaddr":6443371648,"@id":"??_C@_1BK@FKCIBFIO@?$AAM?$AAS?$AAW?$AAo?$AAr?$AAk?$AAs?$AAC?$AAh?$AAa?$AAr?$AAt@"}
 {"/rva":897072,"/size":0,"/vaddr":6443348016,"@id":"??_C@_1EI@IGIMJNMH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":289416,"/size":0,"/vaddr":6442740360,"@id":"?AllButFirst@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ"}
 {"/rva":774204,"/size":0,"/vaddr":6443225148,"@id":"?BuildPalette@CBmpLoader@@AEAAJPEAPEAUHPALETTE__@@@Z"}
@@ -27,7 +27,7 @@
 {"/procedure_size":48,"/rva":730540,"/size":48,"/vaddr":6443181484,"@id":"CGdiCustodian::AddObj"}
 {"/procedure_size":211,"/rva":41824,"/size":211,"/vaddr":6442492768,"@id":"CMarshalImplPStream::GetMarshalSizeMax"}
 {"/procedure_size":7,"/rva":86432,"/size":7,"/vaddr":6442537376,"@id":"CPicture::MarshalInterface"}
-{"/rva":1006659,"/size":0,"/vaddr":6443457603,"@id":"CoWaitForMultipleObjects"}
+{"/rva":1006643,"/size":0,"/vaddr":6443457587,"@id":"CoWaitForMultipleObjects"}
 {"/procedure_size":290,"/rva":398372,"/size":290,"/vaddr":6442849316,"@id":"DdeIsRunning"}
 {"/procedure_size":22,"/rva":516076,"/size":22,"/vaddr":6442967020,"@id":"Microsoft::WRL::Details::RaiseException"}
 {"/procedure_size":33,"/rva":686964,"/size":33,"/vaddr":6443137908,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> >::~RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> >"}

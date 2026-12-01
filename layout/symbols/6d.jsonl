@@ -6,7 +6,7 @@
 {"/rva":855984,"/size":0,"/vaddr":6443306928,"@id":"??_7CFilteredRunningObjectTable@@6B@"}
 {"/rva":862904,"/size":0,"/vaddr":6443313848,"@id":"??_7ComPsClassFactory@@6BIClassFactory@@@"}
 {"/rva":854936,"/size":0,"/vaddr":6443305880,"@id":"??_7DefaultIBindStatusCallback@@6BIBindStatusCallback@@@"}
-{"/rva":922680,"/size":0,"/vaddr":6443373624,"@id":"??_C@_1BI@BOKOHFKN@?$AAG?$AAe?$AAt?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":922664,"/size":0,"/vaddr":6443373608,"@id":"??_C@_1BI@BOKOHFKN@?$AAG?$AAe?$AAt?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":479036,"/size":0,"/vaddr":6442929980,"@id":"?DeleteItem@?$CArray@VCCacheNode@@@@QEAAHK@Z"}
 {"/rva":85936,"/size":0,"/vaddr":6442536880,"@id":"?EnumDAdvise@CClipClientDataWrapper@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
 {"/rva":795060,"/size":0,"/vaddr":6443246004,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
@@ -39,7 +39,7 @@
 {"/procedure_size":165,"/rva":787672,"/size":165,"/vaddr":6443238616,"@id":"RtlpDecodeCharsUntilNotMatchPredicate"}
 {"/rva":166448,"/size":16,"/vaddr":6442617392,"@id":"STGMEDIUM_UserMarshal"}
 {"/rva":860672,"/size":0,"/vaddr":6443311616,"@id":"_ITypeFactoryStubVtbl"}
-{"/rva":1022920,"/size":0,"/vaddr":6443473864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sidebyside-l1-1-0"}
+{"/rva":1022904,"/size":0,"/vaddr":6443473848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sidebyside-l1-1-0"}
 {"/rva":215840,"/size":32,"/vaddr":6442666784,"@id":"__Interceptor_meth1010"}
 {"/rva":191552,"/size":32,"/vaddr":6442642496,"@id":"__Interceptor_meth251"}
 {"/rva":196832,"/size":32,"/vaddr":6442647776,"@id":"__Interceptor_meth416"}
@@ -56,4 +56,4 @@
 {"/rva":874544,"/size":0,"/vaddr":6443325488,"@id":"__imp_RegisterClassW"}
 {"/rva":877016,"/size":0,"/vaddr":6443327960,"@id":"__imp__wcsnicmp"}
 {"/rva":791128,"/size":344,"/vaddr":6443242072,"@id":"_resetstkoflw_static"}
-{"/rva":915628,"/size":0,"/vaddr":6443366572,"@id":"_tlgEvent#37"}
+{"/rva":915612,"/size":0,"/vaddr":6443366556,"@id":"_tlgEvent#37"}

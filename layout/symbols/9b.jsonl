@@ -22,10 +22,10 @@
 {"/procedure_size":96,"/rva":102220,"/size":96,"/vaddr":6442553164,"@id":"COleCache::SaveTOC"}
 {"/procedure_size":123,"/rva":483728,"/size":123,"/vaddr":6442934672,"@id":"COleCache::Uncache"}
 {"/procedure_size":219,"/rva":49568,"/size":219,"/vaddr":6442500512,"@id":"CRunningObjectTable::Create"}
-{"/rva":1000541,"/size":0,"/vaddr":6443451485,"@id":"CoDecodeProxy"}
+{"/rva":1000525,"/size":0,"/vaddr":6443451469,"@id":"CoDecodeProxy"}
 {"/procedure_size":137,"/rva":10140,"/size":137,"/vaddr":6442461084,"@id":"ComputeEventEntryHash"}
 {"/procedure_size":7,"/rva":84832,"/size":7,"/vaddr":6442535776,"@id":"DDE_CHANNEL::ContextInvoke"}
-{"/rva":1012390,"/size":0,"/vaddr":6443463334,"@id":"HkOleRegisterObject"}
+{"/rva":1012374,"/size":0,"/vaddr":6443463318,"@id":"HkOleRegisterObject"}
 {"/rva":154576,"/size":96,"/vaddr":6442605520,"@id":"IsRoInitializeASTAAllowedInDesktop"}
 {"/procedure_size":49,"/rva":354816,"/size":49,"/vaddr":6442805760,"@id":"LEGACY_FRAME::InnerRelease"}
 {"/procedure_size":214,"/rva":122964,"/size":214,"/vaddr":6442573908,"@id":"UtDupGlobal"}
@@ -33,7 +33,7 @@
 {"/rva":197248,"/size":32,"/vaddr":6442648192,"@id":"__Interceptor_meth429"}
 {"/rva":212032,"/size":32,"/vaddr":6442662976,"@id":"__Interceptor_meth891"}
 {"/rva":873216,"/size":0,"/vaddr":6443324160,"@id":"__imp_DeleteEnhMetaFile"}
-{"/rva":914333,"/size":0,"/vaddr":6443365277,"@id":"_tlgEvent#26"}
-{"/rva":940816,"/size":0,"/vaddr":6443391760,"@id":"_tls_start"}
+{"/rva":914317,"/size":0,"/vaddr":6443365261,"@id":"_tlgEvent#26"}
+{"/rva":940800,"/size":0,"/vaddr":6443391744,"@id":"_tls_start"}
 {"/procedure_size":12,"/rva":715742,"/size":12,"/vaddr":6443166686,"@id":"`SysInfo::SysCreateStream'::`1'::dtor$0"}
 {"/procedure_size":10,"/rva":168824,"/size":10,"/vaddr":6442619768,"@id":"wil::assign_to_opt_param<unsigned int>"}

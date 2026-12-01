@@ -18,16 +18,16 @@
 {"/procedure_size":35,"/rva":395616,"/size":35,"/vaddr":6442846560,"@id":"CFilteredRunningObjectTable::GetTimeOfLastChange"}
 {"/procedure_size":136,"/rva":716656,"/size":136,"/vaddr":6443167600,"@id":"CFont::AddRefHfont"}
 {"/procedure_size":12,"/rva":779824,"/size":12,"/vaddr":6443230768,"@id":"CLIPFORMAT_UserFreeExt"}
-{"/rva":922152,"/size":0,"/vaddr":6443373096,"@id":"CLSID_PhotoPaint"}
+{"/rva":922136,"/size":0,"/vaddr":6443373080,"@id":"CLSID_PhotoPaint"}
 {"/procedure_size":279,"/rva":18156,"/size":279,"/vaddr":6442469100,"@id":"CPicture::~CPicture"}
 {"/procedure_size":184,"/rva":765812,"/size":184,"/vaddr":6443216756,"@id":"CPropertySection::Set"}
 {"/procedure_size":342,"/rva":547840,"/size":342,"/vaddr":6442998784,"@id":"CReadOnlyStorage::OpenStorage"}
 {"/procedure_size":112,"/rva":536336,"/size":112,"/vaddr":6442987280,"@id":"CWrapperBase<IEnumSTATSTG>::~CWrapperBase<IEnumSTATSTG>"}
 {"/procedure_size":424,"/rva":300956,"/size":424,"/vaddr":6442751900,"@id":"CalcFileMonikerHash"}
 {"/procedure_size":178,"/rva":807760,"/size":178,"/vaddr":6443258704,"@id":"CallerIdentity::GetPsmKeyFromProcessHandle"}
-{"/rva":1008865,"/size":0,"/vaddr":6443459809,"@id":"HBRUSH_UserMarshal64"}
+{"/rva":1008849,"/size":0,"/vaddr":6443459793,"@id":"HBRUSH_UserMarshal64"}
 {"/procedure_size":60,"/rva":683664,"/size":60,"/vaddr":6443134608,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::IMapView<HSTRING__ *,IInspectable *> >::As<Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >"}
-{"/rva":1014480,"/size":0,"/vaddr":6443465424,"@id":"NdrProxyForwardingFunction27"}
+{"/rva":1014464,"/size":0,"/vaddr":6443465408,"@id":"NdrProxyForwardingFunction27"}
 {"/procedure_size":76,"/rva":817088,"/size":76,"/vaddr":6443268032,"@id":"OleClassInfoDataFormatIterator::`scalar deleting destructor'"}
 {"/procedure_size":194,"/rva":388804,"/size":194,"/vaddr":6442839748,"@id":"WalkThroughAlias"}
 {"/procedure_size":141,"/rva":72148,"/size":141,"/vaddr":6442523092,"@id":"XSLOCK::LockShared"}

@@ -2,15 +2,15 @@
 {"/rva":854392,"/size":0,"/vaddr":6443305336,"@id":"??_7CDefObject@@6BIDataObject@@@"}
 {"/rva":861544,"/size":0,"/vaddr":6443312488,"@id":"??_7CTrackingFileMoniker@@6B@"}
 {"/rva":852928,"/size":0,"/vaddr":6443303872,"@id":"??_7Interceptor@@6BINdrVersion@@@"}
-{"/rva":919536,"/size":0,"/vaddr":6443370480,"@id":"??_C@_0BO@KHDNPHFN@com?2ole32?2com?2class?2coapi?4cxx@"}
-{"/rva":922328,"/size":0,"/vaddr":6443373272,"@id":"??_C@_0CC@OAAGGPMG@onecore?2com?2combase?2util?2hash?4c@"}
-{"/rva":924768,"/size":0,"/vaddr":6443375712,"@id":"??_C@_1EA@PLOGKMAH@?$AA?2?$AAp?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi@"}
-{"/rva":921408,"/size":0,"/vaddr":6443372352,"@id":"??_C@_1FG@PEHCMGIL@?$AA?$HL?$AA0?$AA0?$AA0?$AA4?$AA?$CF?$AA0?$AA2?$AAX?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA0@"}
+{"/rva":919520,"/size":0,"/vaddr":6443370464,"@id":"??_C@_0BO@KHDNPHFN@com?2ole32?2com?2class?2coapi?4cxx@"}
+{"/rva":922312,"/size":0,"/vaddr":6443373256,"@id":"??_C@_0CC@OAAGGPMG@onecore?2com?2combase?2util?2hash?4c@"}
+{"/rva":924752,"/size":0,"/vaddr":6443375696,"@id":"??_C@_1EA@PLOGKMAH@?$AA?2?$AAp?$AAr?$AAo?$AAt?$AAo?$AAc?$AAo?$AAl?$AA?2?$AAS?$AAt?$AAd?$AAF?$AAi@"}
+{"/rva":921392,"/size":0,"/vaddr":6443372336,"@id":"??_C@_1FG@PEHCMGIL@?$AA?$HL?$AA0?$AA0?$AA0?$AA4?$AA?$CF?$AA0?$AA2?$AAX?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA0@"}
 {"/rva":817184,"/size":0,"/vaddr":6443268128,"@id":"??_EOleClassInfoVerb@@UEAAPEAXI@Z"}
 {"/rva":318216,"/size":0,"/vaddr":6442769160,"@id":"?Create@CAntiMoniker@@SAPEAUIMoniker@@K@Z"}
 {"/rva":578208,"/size":0,"/vaddr":6443029152,"@id":"?DAdvise@CDragDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z"}
 {"/rva":85824,"/size":0,"/vaddr":6442536768,"@id":"?EnumVerbs@COleObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumOLEVERB@@@Z"}
-{"/rva":1051560,"/size":0,"/vaddr":6443502504,"@id":"?ITA_DCWAIT@@3GA"}
+{"/rva":1051548,"/size":0,"/vaddr":6443502492,"@id":"?ITA_DCWAIT@@3GA"}
 {"/rva":604080,"/size":0,"/vaddr":6443055024,"@id":"?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z"}
 {"/rva":696204,"/size":0,"/vaddr":6443147148,"@id":"?Initialize@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@QEAAJPEAU?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@456@@Z"}
 {"/rva":84832,"/size":0,"/vaddr":6442535776,"@id":"?NoteChangeTime@CFilteredRunningObjectTable@@EEAAJKPEAU_FILETIME@@@Z"}
@@ -32,7 +32,7 @@
 {"/procedure_size":108,"/rva":532432,"/size":108,"/vaddr":6442983376,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_32dfadbef8f2a61c0d809fa552c11f81> >"}
 {"/procedure_size":4,"/rva":84688,"/size":4,"/vaddr":6442535632,"@id":"DDE_CHANNEL::IsConnected"}
 {"/rva":27696,"/size":92,"/vaddr":6442478640,"@id":"DestroyRunningObjectTable"}
-{"/rva":935408,"/size":0,"/vaddr":6443386352,"@id":"IID_IDataTransfer"}
+{"/rva":935360,"/size":0,"/vaddr":6443386304,"@id":"IID_IDataTransfer"}
 {"/procedure_size":63,"/rva":25644,"/size":63,"/vaddr":6442476588,"@id":"Microsoft::WRL::Wrappers::HStringReference::CreateReference"}
 {"/rva":118000,"/size":312,"/vaddr":6442568944,"@id":"ReadOleStg"}
 {"/rva":166288,"/size":16,"/vaddr":6442617232,"@id":"SNB_UserFree"}
@@ -50,6 +50,6 @@
 {"/rva":874920,"/size":0,"/vaddr":6443325864,"@id":"__imp_ReleaseDC"}
 {"/rva":1114688,"/size":0,"/vaddr":6443565632,"@id":"__imp_StgOpenStorage"}
 {"/rva":878496,"/size":0,"/vaddr":6443329440,"@id":"__xi_z"}
-{"/rva":1046392,"/size":0,"/vaddr":6443497336,"@id":"szIconSourceNext"}
+{"/rva":1046360,"/size":0,"/vaddr":6443497304,"@id":"szIconSourceNext"}
 {"/procedure_size":348,"/rva":279880,"/size":348,"/vaddr":6442730824,"@id":"wil::TraceLoggingProvider::ReportTraceLoggingFailure"}
 {"/rva":878392,"/size":0,"/vaddr":6443329336,"@id":"wil::details::g_featureStateManager$initializer$"}

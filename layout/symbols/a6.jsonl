@@ -1,10 +1,10 @@
 {"/procedure_size":75,"/rva":138880,"/size":75,"/vaddr":6442589824,"@id":"<lambda_f8a79a44bba2ee3470b25df359f31864>::<lambda_invoker_cdecl>"}
 {"/rva":537444,"/size":60,"/vaddr":6442988388,"@id":"??R<lambda_1bddd38f1c2c61820f0511b0dcb5aeed>@@QEBAJXZ"}
 {"/rva":894808,"/size":0,"/vaddr":6443345752,"@id":"??_C@_0BK@DBKGMDAC@LPSAFEARRAY_UserUnmarshal@"}
-{"/rva":924232,"/size":0,"/vaddr":6443375176,"@id":"??_C@_0CI@CLPMOJLM@CFilteredRunningObjectTable?3?3Ge@"}
-{"/rva":920616,"/size":0,"/vaddr":6443371560,"@id":"??_C@_1BC@CFEJHAAD@?$AAS?$AAr?$AAv?$AAr?$AAT?$AAe?$AAs?$AAt@"}
+{"/rva":924216,"/size":0,"/vaddr":6443375160,"@id":"??_C@_0CI@CLPMOJLM@CFilteredRunningObjectTable?3?3Ge@"}
+{"/rva":920600,"/size":0,"/vaddr":6443371544,"@id":"??_C@_1BC@CFEJHAAD@?$AAS?$AAr?$AAv?$AAr?$AAT?$AAe?$AAs?$AAt@"}
 {"/rva":898416,"/size":0,"/vaddr":6443349360,"@id":"??_C@_1BK@JKBHGHPP@?$AAc?$AAo?$AAm?$AAc?$AAt?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":925128,"/size":0,"/vaddr":6443376072,"@id":"??_C@_1CC@LFBBPPP@?$AAS?$AAt?$AAd?$AAD?$AAo?$AAc?$AAD?$AAi?$AAm?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":925112,"/size":0,"/vaddr":6443376056,"@id":"??_C@_1CC@LFBBPPP@?$AAS?$AAt?$AAd?$AAD?$AAo?$AAc?$AAD?$AAi?$AAm?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":329216,"/size":0,"/vaddr":6442780160,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":687936,"/size":0,"/vaddr":6443138880,"@id":"??_G?$RuntimeClass@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":84912,"/size":0,"/vaddr":6442535856,"@id":"?AddRef@CSessionMoniker@@UEAAKXZ"}
@@ -40,7 +40,7 @@
 {"/rva":876672,"/size":0,"/vaddr":6443327616,"@id":"__imp_EnterCriticalSection"}
 {"/rva":1114312,"/size":0,"/vaddr":6443565256,"@id":"__imp_ExtractIconW"}
 {"/rva":155308,"/size":14,"/vaddr":6442606252,"@id":"__local_stdio_printf_options"}
-{"/rva":938480,"/size":0,"/vaddr":6443389424,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
+{"/rva":938464,"/size":0,"/vaddr":6443389408,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
 {"/procedure_size":144,"/rva":417868,"/size":144,"/vaddr":6442868812,"@id":"wTimedGetMessage"}
 {"/procedure_size":53,"/rva":42452,"/size":53,"/vaddr":6442493396,"@id":"wil::TraceLoggingProvider::~TraceLoggingProvider"}
 {"/procedure_size":13,"/rva":168840,"/size":13,"/vaddr":6442619784,"@id":"wistd::invoke<void (__cdecl*)(__WIL__WNF_USER_SUBSCRIPTION *),__WIL__WNF_USER_SUBSCRIPTION * &>"}

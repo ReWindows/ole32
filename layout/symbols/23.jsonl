@@ -1,8 +1,8 @@
 {"/rva":623728,"/size":0,"/vaddr":6443074672,"@id":"??0CDefLink@@AEAA@PEAUIUnknown@@@Z"}
 {"/rva":686296,"/size":0,"/vaddr":6443137240,"@id":"??0CEnumClassesOfCategories@@QEAA@XZ"}
 {"/rva":844704,"/size":0,"/vaddr":6443295648,"@id":"??_7OleClipboardTracing@@6B@"}
-{"/rva":909296,"/size":0,"/vaddr":6443360240,"@id":"??_C@_0L@GKPPDCBH@IErrorInfo@"}
-{"/rva":920984,"/size":0,"/vaddr":6443371928,"@id":"??_C@_1BC@GDMDMLGH@?$AAC?$AAh?$AAa?$AAr?$AAi?$AAs?$AAm?$AAa@"}
+{"/rva":909280,"/size":0,"/vaddr":6443360224,"@id":"??_C@_0L@GKPPDCBH@IErrorInfo@"}
+{"/rva":920968,"/size":0,"/vaddr":6443371912,"@id":"??_C@_1BC@GDMDMLGH@?$AAC?$AAh?$AAa?$AAr?$AAi?$AAs?$AAm?$AAa@"}
 {"/rva":672828,"/size":0,"/vaddr":6443123772,"@id":"??_GCComCat@@AEAAPEAXI@Z"}
 {"/rva":138996,"/size":0,"/vaddr":6442589940,"@id":"?AgeOutEntries@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ"}
 {"/rva":808248,"/size":0,"/vaddr":6443259192,"@id":"?GetCallingProcessType@CallerIdentity@@YAJPEAW4PROCESS_UICONTEXT@@@Z"}
@@ -39,13 +39,13 @@
 {"/rva":199776,"/size":32,"/vaddr":6442650720,"@id":"__Interceptor_meth508"}
 {"/rva":204640,"/size":32,"/vaddr":6442655584,"@id":"__Interceptor_meth660"}
 {"/rva":214752,"/size":32,"/vaddr":6442665696,"@id":"__Interceptor_meth976"}
-{"/rva":906504,"/size":0,"/vaddr":6443357448,"@id":"__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1"}
+{"/rva":906488,"/size":0,"/vaddr":6443357432,"@id":"__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1"}
 {"/rva":874496,"/size":0,"/vaddr":6443325440,"@id":"__imp_RegisterClipboardFormatW"}
 {"/rva":1115584,"/size":0,"/vaddr":6443566528,"@id":"__imp_StgPropertyLengthAsVariant"}
 {"/rva":162684,"/size":18,"/vaddr":6442613628,"@id":"__imp_load_LPSAFEARRAY_Size"}
 {"/rva":877088,"/size":0,"/vaddr":6443328032,"@id":"__imp_wcscpy_s"}
 {"/rva":155604,"/size":28,"/vaddr":6442606548,"@id":"__local_stdio_scanf_options"}
 {"/rva":898624,"/size":0,"/vaddr":6443349568,"@id":"_pRawDllMain"}
-{"/rva":935648,"/size":0,"/vaddr":6443386592,"@id":"rghrDosToHresult"}
+{"/rva":935616,"/size":0,"/vaddr":6443386560,"@id":"rghrDosToHresult"}
 {"/procedure_size":20,"/rva":178480,"/size":20,"/vaddr":6442629424,"@id":"wil::details::EnabledStateManager::InvalidateFeatureStateCache"}
 {"/procedure_size":87,"/rva":797520,"/size":87,"/vaddr":6443248464,"@id":"wil::details::NtStatusToHr"}

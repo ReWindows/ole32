@@ -1,9 +1,9 @@
 {"/procedure_size":54,"/rva":537980,"/size":54,"/vaddr":6442988924,"@id":"<lambda_40922ab18465b876057f1185cc36db8e>::operator()"}
 {"/rva":853352,"/size":0,"/vaddr":6443304296,"@id":"??_7LEGACY_INTERCEPTOR@@6BICallFrameEvents@@@"}
-{"/rva":919616,"/size":0,"/vaddr":6443370560,"@id":"??_C@_0O@OKOAKNL@MatchOneEntry@"}
-{"/rva":923440,"/size":0,"/vaddr":6443374384,"@id":"??_C@_1BI@HBBNJOML@?$AAD?$AAa?$AAt?$AAa?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AAs@"}
+{"/rva":919600,"/size":0,"/vaddr":6443370544,"@id":"??_C@_0O@OKOAKNL@MatchOneEntry@"}
+{"/rva":923424,"/size":0,"/vaddr":6443374368,"@id":"??_C@_1BI@HBBNJOML@?$AAD?$AAa?$AAt?$AAa?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AAs@"}
 {"/rva":896176,"/size":0,"/vaddr":6443347120,"@id":"??_C@_1DG@NHPLEPLP@?$AAE?$AAn?$AAt?$AAe?$AAr?$AAp?$AAr?$AAi?$AAs?$AAe?$AAD?$AAa?$AAt?$AAa?$AAP@"}
-{"/rva":931704,"/size":0,"/vaddr":6443382648,"@id":"??_C@_1O@PGBEHDLB@?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
+{"/rva":931608,"/size":0,"/vaddr":6443382552,"@id":"??_C@_1O@PGBEHDLB@?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
 {"/rva":580160,"/size":0,"/vaddr":6443031104,"@id":"??_ECFrameFilter@@UEAAPEAXI@Z"}
 {"/rva":339824,"/size":0,"/vaddr":6442790768,"@id":"??_G?$CALLFRAME_CACHE_ENTRY@UINTERFACE_HELPER_CLSID@@@@UEAAPEAXI@Z"}
 {"/rva":111280,"/size":0,"/vaddr":6442562224,"@id":"?CleanupFn@COleCache@@EEAAXXZ"}
@@ -32,12 +32,12 @@
 {"/procedure_size":99,"/rva":586960,"/size":99,"/vaddr":6443037904,"@id":"CDefObject::EnumAdvise"}
 {"/procedure_size":93,"/rva":460224,"/size":93,"/vaddr":6442911168,"@id":"CEnumSTATDATA::Skip"}
 {"/procedure_size":351,"/rva":123312,"/size":351,"/vaddr":6442574256,"@id":"CFileMoniker::Save"}
-{"/rva":997872,"/size":0,"/vaddr":6443448816,"@id":"CLIPFORMAT_UserMarshal64"}
+{"/rva":997856,"/size":0,"/vaddr":6443448800,"@id":"CLIPFORMAT_UserMarshal64"}
 {"/rva":895896,"/size":0,"/vaddr":6443346840,"@id":"CLSID_CompositeMoniker"}
 {"/procedure_size":203,"/rva":786080,"/size":203,"/vaddr":6443237024,"@id":"CMapKeyToValue::RemoveKey"}
 {"/procedure_size":68,"/rva":614420,"/size":68,"/vaddr":6443065364,"@id":"CMfObject::GetHmfp"}
 {"/procedure_size":133,"/rva":323936,"/size":133,"/vaddr":6442774880,"@id":"CObjrefMoniker::IsEqual"}
-{"/rva":998905,"/size":0,"/vaddr":6443449849,"@id":"CStdAsyncStubBuffer_Disconnect"}
+{"/rva":998889,"/size":0,"/vaddr":6443449833,"@id":"CStdAsyncStubBuffer_Disconnect"}
 {"/procedure_size":31,"/rva":773408,"/size":31,"/vaddr":6443224352,"@id":"CSyncSync::OnShareFinished"}
 {"/procedure_size":214,"/rva":290560,"/size":214,"/vaddr":6442741504,"@id":"ComposeWithEnum"}
 {"/procedure_size":12,"/rva":780048,"/size":12,"/vaddr":6443230992,"@id":"HPALETTE_UserUnmarshalExt"}
@@ -45,7 +45,7 @@
 {"/rva":1051360,"/size":0,"/vaddr":6443502304,"@id":"IAisAxISInfo__MIDL_AutoBindHandle"}
 {"/rva":470592,"/size":560,"/vaddr":6442921536,"@id":"OleCreateEx"}
 {"/procedure_size":237,"/rva":367200,"/size":237,"/vaddr":6442818144,"@id":"SSimpleWalker::OnWalkInterface"}
-{"/rva":983536,"/size":0,"/vaddr":6443434480,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_eventlog_legacy_l1_1_0_dll"}
+{"/rva":983520,"/size":0,"/vaddr":6443434464,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_eventlog_legacy_l1_1_0_dll"}
 {"/rva":215520,"/size":32,"/vaddr":6442666464,"@id":"__Interceptor_meth1000"}
 {"/rva":191008,"/size":32,"/vaddr":6442641952,"@id":"__Interceptor_meth234"}
 {"/rva":191648,"/size":32,"/vaddr":6442642592,"@id":"__Interceptor_meth254"}
@@ -58,7 +58,7 @@
 {"/rva":873640,"/size":0,"/vaddr":6443324584,"@id":"__imp_GlobalFree"}
 {"/rva":167432,"/size":18,"/vaddr":6442618376,"@id":"__imp_load_GetHGlobalFromILockBytes"}
 {"/rva":1047976,"/size":0,"/vaddr":6443498920,"@id":"__scrt_native_startup_lock"}
-{"/rva":913641,"/size":0,"/vaddr":6443364585,"@id":"_tlgEvent#21"}
+{"/rva":913581,"/size":0,"/vaddr":6443364525,"@id":"_tlgEvent#21"}
 {"/procedure_size":43,"/rva":362713,"/size":43,"/vaddr":6442813657,"@id":"`CallFrame::Free'::`1'::fin$0"}
 {"/procedure_size":12,"/rva":221456,"/size":12,"/vaddr":6442672400,"@id":"`OleClipboardAggregateTelemetry::Get'::`2'::`dynamic atexit destructor for 'instance''"}
 {"/procedure_size":72,"/rva":5440,"/size":72,"/vaddr":6442456384,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

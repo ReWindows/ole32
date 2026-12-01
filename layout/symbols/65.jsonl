@@ -30,7 +30,7 @@
 {"/procedure_size":14,"/rva":84656,"/size":14,"/vaddr":6442535600,"@id":"CEnumConnectionsImpl::AddRef"}
 {"/procedure_size":22,"/rva":315968,"/size":22,"/vaddr":6442766912,"@id":"CItemMoniker::IsSystemMoniker"}
 {"/rva":893840,"/size":0,"/vaddr":6443344784,"@id":"CLSID_ComActivator"}
-{"/rva":922296,"/size":0,"/vaddr":6443373240,"@id":"CLSID_ImportServer"}
+{"/rva":922280,"/size":0,"/vaddr":6443373224,"@id":"CLSID_ImportServer"}
 {"/procedure_size":116,"/rva":761748,"/size":116,"/vaddr":6443212692,"@id":"CPropertySection::GetID"}
 {"/procedure_size":34,"/rva":540928,"/size":34,"/vaddr":6442991872,"@id":"CReadOnlyStream::SetSize"}
 {"/procedure_size":183,"/rva":109168,"/size":183,"/vaddr":6442560112,"@id":"CStmBufRead::Read"}
@@ -56,5 +56,5 @@
 {"/procedure_size":238,"/rva":488572,"/size":238,"/vaddr":6442939516,"@id":"wGetData"}
 {"/procedure_size":13,"/rva":168840,"/size":13,"/vaddr":6442619784,"@id":"wistd::invoke<int (__cdecl*)(void *),void * &>"}
 {"/rva":875928,"/size":0,"/vaddr":6443326872,"@id":"api-ms-win-core-marshal-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":991472,"/size":0,"/vaddr":6443442416,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":991256,"/size":0,"/vaddr":6443442200,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":991456,"/size":0,"/vaddr":6443442400,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":991240,"/size":0,"/vaddr":6443442184,"@id":"ext-ms-win-edputil-policy-l1-1-0_NULL_THUNK_DATA_DLB"}

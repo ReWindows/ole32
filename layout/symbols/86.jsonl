@@ -37,7 +37,7 @@
 {"/rva":84736,"/size":0,"/vaddr":6442535680,"@id":"SetWOWThunkGlobalPtr"}
 {"/procedure_size":71,"/rva":653768,"/size":71,"/vaddr":6443104712,"@id":"SizedDataToOLE1Stm"}
 {"/procedure_size":62,"/rva":412520,"/size":62,"/vaddr":6442863464,"@id":"StringCbCopyA"}
-{"/rva":983472,"/size":0,"/vaddr":6443434416,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_private_l1_3_0_dll"}
+{"/rva":983456,"/size":0,"/vaddr":6443434400,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_private_l1_3_0_dll"}
 {"/rva":191232,"/size":32,"/vaddr":6442642176,"@id":"__Interceptor_meth241"}
 {"/rva":204320,"/size":32,"/vaddr":6442655264,"@id":"__Interceptor_meth650"}
 {"/rva":208320,"/size":32,"/vaddr":6442659264,"@id":"__Interceptor_meth775"}

@@ -5,7 +5,7 @@
 {"/rva":863976,"/size":0,"/vaddr":6443314920,"@id":"??_7COleObjectImpl@CDdeObject@@6B@"}
 {"/rva":854592,"/size":0,"/vaddr":6443305536,"@id":"??_7CReadInterfaceDataWithSourceAttributesMarshalingStream@@6B@"}
 {"/rva":853016,"/size":0,"/vaddr":6443303960,"@id":"??_7Interceptor@@6BIInterfaceRelated@@@"}
-{"/rva":918196,"/size":0,"/vaddr":6443369140,"@id":"??_C@_04HIBGFPH@NULL@"}
+{"/rva":918180,"/size":0,"/vaddr":6443369124,"@id":"??_C@_04HIBGFPH@NULL@"}
 {"/rva":902440,"/size":0,"/vaddr":6443353384,"@id":"??_C@_1BI@KMLKLJDO@?$AA?$CF?$AA?$CB?$AAW?$AAI?$AAN?$AAE?$AAR?$AAR?$AAO?$AAR?$AA?$CB@"}
 {"/rva":329216,"/size":0,"/vaddr":6442780160,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleDataFormatIterator@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":49072,"/size":0,"/vaddr":6442500016,"@id":"?CheckUninitDde@@YAXH@Z"}
@@ -26,7 +26,7 @@
 {"/rva":858848,"/size":0,"/vaddr":6443309792,"@id":"DataObjectFormats::c_clipboardOrdinalInfo"}
 {"/rva":440560,"/size":1300,"/vaddr":6442891504,"@id":"DocWndProc"}
 {"/procedure_size":69,"/rva":395400,"/size":69,"/vaddr":6442846344,"@id":"GetLocalRunningObjectForDde"}
-{"/rva":1011639,"/size":0,"/vaddr":6443462583,"@id":"HPALETTE_UserMarshal64"}
+{"/rva":1011623,"/size":0,"/vaddr":6443462567,"@id":"HPALETTE_UserMarshal64"}
 {"/rva":900800,"/size":0,"/vaddr":6443351744,"@id":"IID_IPictureDisp"}
 {"/rva":900672,"/size":0,"/vaddr":6443351616,"@id":"IID_IPropertyPageSite"}
 {"/procedure_size":134,"/rva":47412,"/size":134,"/vaddr":6442498356,"@id":"OleClipboardLock::Lock"}
@@ -39,8 +39,8 @@
 {"/rva":211936,"/size":32,"/vaddr":6442662880,"@id":"__Interceptor_meth888"}
 {"/rva":877536,"/size":0,"/vaddr":6443328480,"@id":"__imp_SNB_UserFree64"}
 {"/rva":167823,"/size":18,"/vaddr":6442618767,"@id":"__imp_load_EdpSetSourceIsEnlightenedForClipboard"}
-{"/rva":924600,"/size":0,"/vaddr":6443375544,"@id":"achStdOpenDocument"}
+{"/rva":924584,"/size":0,"/vaddr":6443375528,"@id":"achStdOpenDocument"}
 {"/procedure_size":42,"/rva":43632,"/size":42,"/vaddr":6442494576,"@id":"wil::details::ReleaseMutex"}
-{"/rva":919720,"/size":0,"/vaddr":6443370664,"@id":"wszAutoTreatAs"}
+{"/rva":919704,"/size":0,"/vaddr":6443370648,"@id":"wszAutoTreatAs"}
 {"/rva":1114304,"/size":0,"/vaddr":6443565248,"@id":"OLEAUT32_NULL_THUNK_DATA_DLA"}
 {"/rva":876160,"/size":0,"/vaddr":6443327104,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

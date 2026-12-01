@@ -1,8 +1,8 @@
 {"/procedure_size":99,"/rva":170788,"/size":99,"/vaddr":6442621732,"@id":"<lambda_0af4e0d39f1baf150bffc82cb6b60ba7>::operator()"}
 {"/rva":532432,"/size":0,"/vaddr":6442983376,"@id":"??$InvokeIfActive@V<lambda_32dfadbef8f2a61c0d809fa552c11f81>@@@ClipboardDataObjectTask@@QEAAJV<lambda_32dfadbef8f2a61c0d809fa552c11f81>@@@Z"}
 {"/rva":555908,"/size":0,"/vaddr":6443006852,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4@Z"}
-{"/rva":936736,"/size":0,"/vaddr":6443387680,"@id":"??_C@_0CF@DPMBBOCH@TOKEN_SECURITY_ATTRIBUTE_TYPE_U@"}
-{"/rva":930712,"/size":0,"/vaddr":6443381656,"@id":"??_C@_1BG@DFMNDGNF@?$AAI?$AAL?$AAE?$AAA?$AAF?$AA6?$AA?4?$AAE?$AAX?$AAE@"}
+{"/rva":936784,"/size":0,"/vaddr":6443387728,"@id":"??_C@_0CF@DPMBBOCH@TOKEN_SECURITY_ATTRIBUTE_TYPE_U@"}
+{"/rva":930672,"/size":0,"/vaddr":6443381616,"@id":"??_C@_1BG@DFMNDGNF@?$AAI?$AAL?$AAE?$AAA?$AAF?$AA6?$AA?4?$AAE?$AAX?$AAE@"}
 {"/rva":539184,"/size":0,"/vaddr":6442990128,"@id":"??_E?$CWrapperBase@UIEnumSTATSTG@@@@UEAAPEAXI@Z"}
 {"/rva":394624,"/size":0,"/vaddr":6442845568,"@id":"??_GCAbstractStream@@MEAAPEAXI@Z"}
 {"/rva":513264,"/size":0,"/vaddr":6442964208,"@id":"??_GCClipboardBrokerExternalReference@CClipboardBroker@@EEAAPEAXI@Z"}
@@ -30,7 +30,7 @@
 {"/procedure_size":40,"/rva":492476,"/size":40,"/vaddr":6442943420,"@id":"CArray<CStatData>::GetItem"}
 {"/procedure_size":105,"/rva":29760,"/size":105,"/vaddr":6442480704,"@id":"CBindCtx::GetBindOptions"}
 {"/procedure_size":8,"/rva":85744,"/size":8,"/vaddr":6442536688,"@id":"CDdeServerCallMgr::DebugServerQueryInterface"}
-{"/rva":921512,"/size":0,"/vaddr":6443372456,"@id":"CLSID_CharPres_30"}
+{"/rva":921496,"/size":0,"/vaddr":6443372440,"@id":"CLSID_CharPres_30"}
 {"/procedure_size":441,"/rva":5648,"/size":441,"/vaddr":6442456592,"@id":"CLUAMoniker::CreateInstance"}
 {"/procedure_size":127,"/rva":551472,"/size":127,"/vaddr":6443002416,"@id":"CLimitedWritableStorage::SetElementTimes"}
 {"/procedure_size":7,"/rva":86496,"/size":7,"/vaddr":6442537440,"@id":"CPictioFileStream::Revert"}

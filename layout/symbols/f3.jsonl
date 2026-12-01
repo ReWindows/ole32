@@ -4,9 +4,9 @@
 {"/rva":172504,"/size":0,"/vaddr":6442623448,"@id":"??0XSLOCK@@QEAA@XZ"}
 {"/rva":537300,"/size":36,"/vaddr":6442988244,"@id":"??R<lambda_0a18120dc7dcec8cb07768015f9b0617>@@QEBAJXZ"}
 {"/rva":840384,"/size":0,"/vaddr":6443291328,"@id":"??_7CPicture@@6BIPersistStream@@@"}
-{"/rva":936896,"/size":0,"/vaddr":6443387840,"@id":"??_C@_07NFANNNEC@UNKNOWN@"}
-{"/rva":920048,"/size":0,"/vaddr":6443370992,"@id":"??_C@_1BC@HIPLFNDP@?$AAE?$AAq?$AAu?$AAa?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":920392,"/size":0,"/vaddr":6443371336,"@id":"??_C@_1M@JNLAPPHP@?$AAC?$AAS?$AAh?$AAo?$AAw@"}
+{"/rva":936912,"/size":0,"/vaddr":6443387856,"@id":"??_C@_07NFANNNEC@UNKNOWN@"}
+{"/rva":920032,"/size":0,"/vaddr":6443370976,"@id":"??_C@_1BC@HIPLFNDP@?$AAE?$AAq?$AAu?$AAa?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":920376,"/size":0,"/vaddr":6443371320,"@id":"??_C@_1M@JNLAPPHP@?$AAC?$AAS?$AAh?$AAo?$AAw@"}
 {"/rva":709508,"/size":0,"/vaddr":6443160452,"@id":"??_G?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAAPEAXI@Z"}
 {"/rva":817376,"/size":0,"/vaddr":6443268320,"@id":"??_GReferencedRegistryKey@@UEAAPEAXI@Z"}
 {"/rva":216864,"/size":16,"/vaddr":6442667808,"@id":"?AddRef@CMonikerFactory@@W7EAAKXZ"}
@@ -22,8 +22,8 @@
 {"/procedure_size":107,"/rva":835264,"/size":107,"/vaddr":6443286208,"@id":"CDataAdviseCache::ClientToDelegate"}
 {"/procedure_size":14,"/rva":86112,"/size":14,"/vaddr":6442537056,"@id":"CDefObject::CAdvSinkImpl::AddRef"}
 {"/procedure_size":125,"/rva":673620,"/size":125,"/vaddr":6443124564,"@id":"CEnumClassesOfCategories::`scalar deleting destructor'"}
-{"/rva":1003022,"/size":0,"/vaddr":6443453966,"@id":"CoGetSystemSecurityPermissions"}
-{"/rva":1003896,"/size":0,"/vaddr":6443454840,"@id":"CoMarshalInterThreadInterfaceInStream"}
+{"/rva":1003006,"/size":0,"/vaddr":6443453950,"@id":"CoGetSystemSecurityPermissions"}
+{"/rva":1003880,"/size":0,"/vaddr":6443454824,"@id":"CoMarshalInterThreadInterfaceInStream"}
 {"/procedure_size":145,"/rva":427392,"/size":145,"/vaddr":6442878336,"@id":"DDE_CHANNEL::SendReceive2"}
 {"/procedure_size":136,"/rva":500860,"/size":136,"/vaddr":6442951804,"@id":"FlushTextViaGetData"}
 {"/procedure_size":249,"/rva":90368,"/size":249,"/vaddr":6442541312,"@id":"GetDataFromDescriptor"}

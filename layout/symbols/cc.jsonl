@@ -1,4 +1,4 @@
-{"/rva":907064,"/size":0,"/vaddr":6443358008,"@id":"??_C@_1O@CHLDAPBG@?$AAB?$AAi?$AAt?$AAm?$AAa?$AAp@"}
+{"/rva":907048,"/size":0,"/vaddr":6443357992,"@id":"??_C@_1O@CHLDAPBG@?$AAB?$AAi?$AAt?$AAm?$AAa?$AAp@"}
 {"/rva":687936,"/size":0,"/vaddr":6443138880,"@id":"??_E?$RuntimeClass@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":624080,"/size":0,"/vaddr":6443075024,"@id":"??_GCDefLink@@EEAAPEAXI@Z"}
 {"/rva":84816,"/size":0,"/vaddr":6442535760,"@id":"?AddRef@InterfaceWalkerFree@@UEAAKXZ"}
@@ -19,9 +19,9 @@
 {"/procedure_size":84,"/rva":431084,"/size":84,"/vaddr":6442882028,"@id":"CDDEServer::HandleInitMsg"}
 {"/procedure_size":170,"/rva":772192,"/size":170,"/vaddr":6443223136,"@id":"CEnumConnectionsImpl::Next"}
 {"/procedure_size":12,"/rva":724512,"/size":12,"/vaddr":6443175456,"@id":"CFontEventsCP::Release"}
-{"/rva":921560,"/size":0,"/vaddr":6443372504,"@id":"CLSID_Draw"}
+{"/rva":921544,"/size":0,"/vaddr":6443372488,"@id":"CLSID_Draw"}
 {"/rva":895928,"/size":0,"/vaddr":6443346872,"@id":"CLSID_FileMoniker"}
-{"/rva":922024,"/size":0,"/vaddr":6443372968,"@id":"CLSID_MSGraph"}
+{"/rva":922008,"/size":0,"/vaddr":6443372952,"@id":"CLSID_MSGraph"}
 {"/rva":162496,"/size":12,"/vaddr":6442613440,"@id":"CStdStubBuffer_Connect"}
 {"/procedure_size":49,"/rva":550032,"/size":49,"/vaddr":6443000976,"@id":"CWrapperBase<IEnumSTATSTG>::Release"}
 {"/procedure_size":327,"/rva":645464,"/size":327,"/vaddr":6443096408,"@id":"GetGenericPresentation"}
@@ -46,5 +46,5 @@
 {"/procedure_size":12,"/rva":4960,"/size":12,"/vaddr":6442455904,"@id":"`dynamic initializer for 'g_oaUtil''"}
 {"/rva":1049144,"/size":0,"/vaddr":6443500088,"@id":"size"}
 {"/rva":1046424,"/size":0,"/vaddr":6443497368,"@id":"szIconOnly"}
-{"/rva":990776,"/size":0,"/vaddr":6443441720,"@id":"api-ms-win-core-com-private-l1-1-1_NULL_THUNK_DATA_DLB"}
-{"/rva":985448,"/size":0,"/vaddr":6443436392,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":990760,"/size":0,"/vaddr":6443441704,"@id":"api-ms-win-core-com-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":985432,"/size":0,"/vaddr":6443436376,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA_DLN"}

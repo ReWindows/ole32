@@ -2,9 +2,9 @@
 {"/rva":146308,"/size":0,"/vaddr":6442597252,"@id":"??$Set@UMD_INTERFACE@@@@YAXAEAPEAUMD_INTERFACE@@PEAU0@@Z"}
 {"/rva":18156,"/size":0,"/vaddr":6442469100,"@id":"??1CPicture@@QEAA@XZ"}
 {"/rva":903604,"/size":0,"/vaddr":6443354548,"@id":"??_C@_03HKPIJKPH@?$CFlX@"}
-{"/rva":925368,"/size":0,"/vaddr":6443376312,"@id":"??_C@_1BG@NAOAMJEP@?$AAC?$AAD?$AAD?$AAE?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
-{"/rva":933624,"/size":0,"/vaddr":6443384568,"@id":"??_C@_1CI@DHJIOBFA@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAd?$AA?5?$AAC?$AAa?$AAt?$AAe?$AAg?$AAo@"}
-{"/rva":926304,"/size":0,"/vaddr":6443377248,"@id":"??_C@_1CM@FDOPKMKH@?$AAO?$AAl?$AAe?$AAI?$AAs?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAl?$AAi@"}
+{"/rva":925352,"/size":0,"/vaddr":6443376296,"@id":"??_C@_1BG@NAOAMJEP@?$AAC?$AAD?$AAD?$AAE?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
+{"/rva":933528,"/size":0,"/vaddr":6443384472,"@id":"??_C@_1CI@DHJIOBFA@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAd?$AA?5?$AAC?$AAa?$AAt?$AAe?$AAg?$AAo@"}
+{"/rva":926288,"/size":0,"/vaddr":6443377232,"@id":"??_C@_1CM@FDOPKMKH@?$AAO?$AAl?$AAe?$AAI?$AAs?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAl?$AAi@"}
 {"/rva":85872,"/size":0,"/vaddr":6442536816,"@id":"?AddRef@CMfObject@@UEAAKXZ"}
 {"/rva":779888,"/size":0,"/vaddr":6443230832,"@id":"?CLIPFORMAT_UserSizeExt@@YAKPEAKKPEAG@Z"}
 {"/rva":77808,"/size":0,"/vaddr":6442528752,"@id":"?CanBeAgedOut@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAHK@Z"}
@@ -27,7 +27,7 @@
 {"/procedure_size":155,"/rva":711640,"/size":155,"/vaddr":6443162584,"@id":"CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::Initialize"}
 {"/procedure_size":78,"/rva":54656,"/size":78,"/vaddr":6442505600,"@id":"CSessionMoniker::`scalar deleting destructor'"}
 {"/procedure_size":826,"/rva":642780,"/size":826,"/vaddr":6443093724,"@id":"FindPresStream"}
-{"/rva":929392,"/size":0,"/vaddr":6443380336,"@id":"IID_CBrokeredClipDataObject"}
+{"/rva":929352,"/size":0,"/vaddr":6443380296,"@id":"IID_CBrokeredClipDataObject"}
 {"/rva":900784,"/size":0,"/vaddr":6443351728,"@id":"IID_IFontDisp"}
 {"/procedure_size":401,"/rva":342592,"/size":401,"/vaddr":6442793536,"@id":"Interceptor::ReleaseMarshalData"}
 {"/procedure_size":53,"/rva":688000,"/size":53,"/vaddr":6443138944,"@id":"Microsoft::WRL::RuntimeClass<Windows::Foundation::Collections::IMapView<HSTRING__ *,IInspectable *>,Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::`scalar deleting destructor'"}

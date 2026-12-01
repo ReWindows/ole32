@@ -1,6 +1,6 @@
 {"/rva":813112,"/size":0,"/vaddr":6443264056,"@id":"??$MakeAndInitialize@VComClassIterator@@UIComClassIterator@@$$V@Details@WRL@Microsoft@@YAJPEAPEAUIComClassIterator@@@Z"}
 {"/rva":580008,"/size":0,"/vaddr":6443030952,"@id":"??1CFrameFilter@@UEAA@XZ"}
-{"/rva":903696,"/size":0,"/vaddr":6443354640,"@id":"??_C@_19CHLDDIME@?$AAS?$AAi?$AAz?$AAe@"}
+{"/rva":903664,"/size":0,"/vaddr":6443354608,"@id":"??_C@_19CHLDDIME@?$AAS?$AAi?$AAz?$AAe@"}
 {"/rva":898344,"/size":0,"/vaddr":6443349288,"@id":"??_C@_1BM@IBJOBPNE@?$AA_?$AAB?$AAS?$AAC?$AAB?$AA_?$AAH?$AAo?$AAl?$AAd?$AAe?$AAr?$AA_@"}
 {"/rva":902128,"/size":0,"/vaddr":6443353072,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
 {"/rva":895512,"/size":0,"/vaddr":6443346456,"@id":"??_C@_1DK@EOBHHLBI@?$AAM?$AAa?$AAx?$AAi?$AAm?$AAu?$AAm?$AAA?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AAA@"}
@@ -24,8 +24,8 @@
 {"/procedure_size":430,"/rva":730596,"/size":430,"/vaddr":6443181540,"@id":"CPicture::CallbackFuncForDraw"}
 {"/procedure_size":809,"/rva":762456,"/size":809,"/vaddr":6443213400,"@id":"CProperty::ReadFromStream"}
 {"/procedure_size":81,"/rva":295664,"/size":81,"/vaddr":6442746608,"@id":"CTrackingFileMoniker::QueryInterface"}
-{"/rva":1003316,"/size":0,"/vaddr":6443454260,"@id":"CoIncrementMTAUsage"}
-{"/rva":1008999,"/size":0,"/vaddr":6443459943,"@id":"HBRUSH_UserUnmarshal"}
+{"/rva":1003300,"/size":0,"/vaddr":6443454244,"@id":"CoIncrementMTAUsage"}
+{"/rva":1008983,"/size":0,"/vaddr":6443459927,"@id":"HBRUSH_UserUnmarshal"}
 {"/rva":166016,"/size":16,"/vaddr":6442616960,"@id":"HENHMETAFILE_UserUnmarshal64"}
 {"/rva":899408,"/size":0,"/vaddr":6443350352,"@id":"IID_IClassFactory"}
 {"/procedure_size":192,"/rva":795488,"/size":192,"/vaddr":6443246432,"@id":"IsUIAccessToken"}
@@ -46,6 +46,6 @@
 {"/rva":873304,"/size":0,"/vaddr":6443324248,"@id":"__imp_SetTextColor"}
 {"/rva":161922,"/size":18,"/vaddr":6442612866,"@id":"__imp_load_CoInitializeEx"}
 {"/rva":164264,"/size":0,"/vaddr":6442615208,"@id":"__tailMerge_api_ms_win_core_com_private_l1_3_0_dll"}
-{"/rva":984024,"/size":0,"/vaddr":6443434968,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":984008,"/size":0,"/vaddr":6443434952,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
 {"/rva":876192,"/size":0,"/vaddr":6443327136,"@id":"api-ms-win-core-psm-key-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":878224,"/size":0,"/vaddr":6443329168,"@id":"ntdll_NULL_THUNK_DATA"}

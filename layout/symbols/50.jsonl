@@ -1,4 +1,4 @@
-{"/rva":937160,"/size":0,"/vaddr":6443388104,"@id":"??_C@_1CI@KMDDIBEL@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CF?$AA?$CB?$AAW?$AAI?$AAN?$AAE?$AAR@"}
+{"/rva":937064,"/size":0,"/vaddr":6443388008,"@id":"??_C@_1CI@KMDDIBEL@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CF?$AA?$CB?$AAW?$AAI?$AAN?$AAE?$AAR@"}
 {"/rva":688156,"/size":0,"/vaddr":6443139100,"@id":"??_GCEnumCategories@@QEAAPEAXI@Z"}
 {"/rva":84816,"/size":0,"/vaddr":6442535760,"@id":"?AddRef@CPageHolder@@UEAAKXZ"}
 {"/rva":370036,"/size":0,"/vaddr":6442820980,"@id":"?AddRefInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -21,11 +21,11 @@
 {"/procedure_size":93,"/rva":777824,"/size":93,"/vaddr":6443228768,"@id":"CPicture::Create"}
 {"/procedure_size":65,"/rva":298944,"/size":65,"/vaddr":6442749888,"@id":"DefaultIBindStatusCallback::OnStopBinding"}
 {"/procedure_size":79,"/rva":689248,"/size":79,"/vaddr":6443140192,"@id":"Microsoft::WRL::Details::ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<1>,1,IWeakReferenceSource,Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::CanCastTo"}
-{"/rva":1016008,"/size":0,"/vaddr":6443466952,"@id":"ObjectStublessClient13"}
+{"/rva":1015992,"/size":0,"/vaddr":6443466936,"@id":"ObjectStublessClient13"}
 {"/procedure_size":53,"/rva":558560,"/size":53,"/vaddr":6443009504,"@id":"OleDragDropTracing::`scalar deleting destructor'"}
 {"/rva":277328,"/size":0,"/vaddr":6442728272,"@id":"StgIsStorageILockBytes"}
 {"/rva":878352,"/size":0,"/vaddr":6443329296,"@id":"Windows::Internal::Details::_git$initializer$"}
-{"/rva":924464,"/size":0,"/vaddr":6443375408,"@id":"_GUID_0000014a_0000_0000_c000_000000000046"}
+{"/rva":924448,"/size":0,"/vaddr":6443375392,"@id":"_GUID_0000014a_0000_0000_c000_000000000046"}
 {"/rva":205760,"/size":32,"/vaddr":6442656704,"@id":"__Interceptor_meth695"}
 {"/rva":209632,"/size":32,"/vaddr":6442660576,"@id":"__Interceptor_meth816"}
 {"/rva":1048208,"/size":0,"/vaddr":6443499152,"@id":"__hmod__api_ms_win_core_com_private_l1_1_1_dll"}

@@ -1,6 +1,6 @@
 {"/rva":27844,"/size":0,"/vaddr":6442478788,"@id":"??1CRunningObjectTable@@QEAA@XZ"}
-{"/rva":925208,"/size":0,"/vaddr":6443376152,"@id":"??_C@_0BD@DCHEODDH@?$CC?0?$CFlu?0TRUE?0FALSE?$CJ?$FN@"}
-{"/rva":920656,"/size":0,"/vaddr":6443371600,"@id":"??_C@_1CG@OPCDINAC@?$AAM?$AAS?$AA_?$AAC?$AAl?$AAi?$AAp?$AAA?$AAr?$AAt?$AA_?$AAG?$AAa?$AAl?$AAl@"}
+{"/rva":925192,"/size":0,"/vaddr":6443376136,"@id":"??_C@_0BD@DCHEODDH@?$CC?0?$CFlu?0TRUE?0FALSE?$CJ?$FN@"}
+{"/rva":920640,"/size":0,"/vaddr":6443371584,"@id":"??_C@_1CG@OPCDINAC@?$AAM?$AAS?$AA_?$AAC?$AAl?$AAi?$AAp?$AAA?$AAr?$AAt?$AA_?$AAG?$AAa?$AAl?$AAl@"}
 {"/rva":895168,"/size":0,"/vaddr":6443346112,"@id":"??_C@_1CI@GPKEJGOO@?$AAO?$AAl?$AAe?$AAC?$AAl?$AAi?$AAp?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAO@"}
 {"/rva":86288,"/size":0,"/vaddr":6442537232,"@id":"?AddRef@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"}
 {"/rva":459440,"/size":0,"/vaddr":6442910384,"@id":"?Clone@CEnumSTATDATA@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
@@ -21,7 +21,7 @@
 {"/rva":493824,"/size":0,"/vaddr":6442944768,"@id":"?Skip@CEnumFormatEtc@@UEAAJK@Z"}
 {"/rva":659284,"/size":0,"/vaddr":6443110228,"@id":"?UtGetHMFPICTFromMSDrawNativeStm@@YAJPEAUIStream@@KPEAPEAX@Z"}
 {"/rva":373908,"/size":0,"/vaddr":6442824852,"@id":"?Walk@OAUTIL@@QEAAJKPEAUtagDISPPARAMS@@@Z"}
-{"/rva":1051448,"/size":0,"/vaddr":6443502392,"@id":"?s_cfDropDescription@CBrokeredClipDataObject@@0GA"}
+{"/rva":1051444,"/size":0,"/vaddr":6443502388,"@id":"?s_cfDropDescription@CBrokeredClipDataObject@@0GA"}
 {"/procedure_size":18,"/rva":24800,"/size":18,"/vaddr":6442475744,"@id":"CClipClientDataWrapper::EnumFormatEtc"}
 {"/procedure_size":91,"/rva":45820,"/size":91,"/vaddr":6442496764,"@id":"CClipDataObject::CClipDataObject"}
 {"/procedure_size":401,"/rva":55440,"/size":401,"/vaddr":6442506384,"@id":"CCompositeMoniker::Reduce"}
@@ -53,4 +53,4 @@
 {"/rva":878032,"/size":0,"/vaddr":6443328976,"@id":"__imp_ZwDeleteValueKey"}
 {"/rva":164499,"/size":18,"/vaddr":6442615443,"@id":"__imp_load_InternalIsProcessInitialized"}
 {"/rva":160794,"/size":12,"/vaddr":6442611738,"@id":"_o__initialize_onexit_table"}
-{"/rva":930896,"/size":0,"/vaddr":6443381840,"@id":"szAuxUserTypeKey"}
+{"/rva":930864,"/size":0,"/vaddr":6443381808,"@id":"szAuxUserTypeKey"}

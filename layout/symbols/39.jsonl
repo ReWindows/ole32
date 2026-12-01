@@ -25,11 +25,11 @@
 {"/procedure_size":236,"/rva":132656,"/size":236,"/vaddr":6442583600,"@id":"CDefObject::GetData"}
 {"/procedure_size":403,"/rva":592624,"/size":403,"/vaddr":6443043568,"@id":"CDefObject::Update"}
 {"/procedure_size":63,"/rva":578336,"/size":63,"/vaddr":6443029280,"@id":"CDragDataObject::DUnadvise"}
-{"/rva":997763,"/size":0,"/vaddr":6443448707,"@id":"CLIPFORMAT_UserFree64"}
+{"/rva":997747,"/size":0,"/vaddr":6443448691,"@id":"CLIPFORMAT_UserFree64"}
 {"/procedure_size":147,"/rva":25152,"/size":147,"/vaddr":6442476096,"@id":"CRunningObjectTable::_IsRunning"}
 {"/procedure_size":792,"/rva":364032,"/size":792,"/vaddr":6442814976,"@id":"CallFrame::GetMarshalSizeMax"}
-{"/rva":1002405,"/size":0,"/vaddr":6443453349,"@id":"CoGetInterfaceAndReleaseStream"}
-{"/rva":1005826,"/size":0,"/vaddr":6443456770,"@id":"CoSwitchCallContext"}
+{"/rva":1002389,"/size":0,"/vaddr":6443453333,"@id":"CoGetInterfaceAndReleaseStream"}
+{"/rva":1005810,"/size":0,"/vaddr":6443456754,"@id":"CoSwitchCallContext"}
 {"/rva":348320,"/size":64,"/vaddr":6442799264,"@id":"ComPs_NdrDllRegisterProxy"}
 {"/procedure_size":85,"/rva":791608,"/size":85,"/vaddr":6443242552,"@id":"ComTrace::LogTokenInfo<void * &>"}
 {"/procedure_size":9,"/rva":329340,"/size":9,"/vaddr":6442780284,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComClassIterator>::InternalAddRef"}

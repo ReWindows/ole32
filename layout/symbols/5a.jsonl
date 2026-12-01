@@ -1,6 +1,6 @@
 {"/rva":36620,"/size":0,"/vaddr":6442487564,"@id":"??1OAUTIL@@QEAA@XZ"}
-{"/rva":866768,"/size":0,"/vaddr":6443317712,"@id":"??_7CDefLink@@6BIRunnableObject@@@"}
-{"/rva":869800,"/size":0,"/vaddr":6443320744,"@id":"??_7CSyncSync@@6BISyncAdvise@@@"}
+{"/rva":866576,"/size":0,"/vaddr":6443317520,"@id":"??_7CDefLink@@6BIRunnableObject@@@"}
+{"/rva":869808,"/size":0,"/vaddr":6443320752,"@id":"??_7CSyncSync@@6BISyncAdvise@@@"}
 {"/rva":901648,"/size":0,"/vaddr":6443352592,"@id":"??_C@_1EE@HAOPKKMN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAs?$AAs@"}
 {"/rva":793952,"/size":0,"/vaddr":6443244896,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":593400,"/size":0,"/vaddr":6443044344,"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z"}
@@ -23,8 +23,8 @@
 {"/procedure_size":135,"/rva":589728,"/size":135,"/vaddr":6443040672,"@id":"CDefObject::CAdvSinkImpl::OnRename"}
 {"/procedure_size":34,"/rva":540928,"/size":34,"/vaddr":6442991872,"@id":"CLimitedWritableStorage::SetClass"}
 {"/procedure_size":221,"/rva":330408,"/size":221,"/vaddr":6442781352,"@id":"CProcessExtensionTbl::CProcessExtensionTbl"}
-{"/rva":1002880,"/size":0,"/vaddr":6443453824,"@id":"CoGetStandardMarshal"}
-{"/rva":1005888,"/size":0,"/vaddr":6443456832,"@id":"CoTaskMemAlloc"}
+{"/rva":1002864,"/size":0,"/vaddr":6443453808,"@id":"CoGetStandardMarshal"}
+{"/rva":1005872,"/size":0,"/vaddr":6443456816,"@id":"CoTaskMemAlloc"}
 {"/procedure_size":416,"/rva":350320,"/size":416,"/vaddr":6442801264,"@id":"DISPATCH_SERVER_FRAME::Copy"}
 {"/rva":899920,"/size":0,"/vaddr":6443350864,"@id":"IID_IROTData"}
 {"/procedure_size":99,"/rva":702352,"/size":99,"/vaddr":6443153296,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IWeakReference>::QueryInterface"}

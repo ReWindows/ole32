@@ -3,11 +3,11 @@
 {"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"??0CPicture@@QEAA@K@Z"}
 {"/rva":842736,"/size":0,"/vaddr":6443293680,"@id":"??_7CEnumFormatEtcDataArray@@6B@"}
 {"/rva":857096,"/size":0,"/vaddr":6443308040,"@id":"??_7CMfObject@@6B@"}
-{"/rva":869432,"/size":0,"/vaddr":6443320376,"@id":"??_7CsCatInfo@@6B@"}
-{"/rva":904520,"/size":0,"/vaddr":6443355464,"@id":"??_C@_0DC@IAFOLCAO@onecore?2com?2combase?2common?2inte@"}
+{"/rva":869376,"/size":0,"/vaddr":6443320320,"@id":"??_7CsCatInfo@@6B@"}
+{"/rva":904576,"/size":0,"/vaddr":6443355520,"@id":"??_C@_0DC@IAFOLCAO@onecore?2com?2combase?2common?2inte@"}
 {"/rva":902208,"/size":0,"/vaddr":6443353152,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
 {"/rva":895960,"/size":0,"/vaddr":6443346904,"@id":"??_C@_1BA@GIKDDGPH@?$AAC?$AAo?$AAn?$AAs?$AAo?$AAl?$AAe@"}
-{"/rva":929728,"/size":0,"/vaddr":6443380672,"@id":"??_C@_1CE@FGMMOHBM@?$AAD?$AAr?$AAa?$AAg?$AAD?$AAr?$AAo?$AAp?$AA_?$AAE?$AAd?$AAp?$AAS?$AAt?$AAa@"}
+{"/rva":929776,"/size":0,"/vaddr":6443380720,"@id":"??_C@_1CE@FGMMOHBM@?$AAD?$AAr?$AAa?$AAg?$AAD?$AAr?$AAo?$AAp?$AA_?$AAE?$AAd?$AAp?$AAS?$AAt?$AAa@"}
 {"/rva":901568,"/size":0,"/vaddr":6443352512,"@id":"??_C@_1EO@PCHFFKDO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":24608,"/size":0,"/vaddr":6442475552,"@id":"??_ECPointerMoniker@@UEAAPEAXI@Z"}
 {"/rva":111424,"/size":0,"/vaddr":6442562368,"@id":"??_GCDefObject@@EEAAPEAXI@Z"}
@@ -29,7 +29,7 @@
 {"/procedure_size":17,"/rva":86304,"/size":17,"/vaddr":6442537248,"@id":"CFont::AddRef"}
 {"/procedure_size":137,"/rva":622688,"/size":137,"/vaddr":6443073632,"@id":"CGenObject::Load"}
 {"/procedure_size":56,"/rva":327632,"/size":56,"/vaddr":6442778576,"@id":"CHlprDialog::ShowDialog"}
-{"/rva":921848,"/size":0,"/vaddr":6443372792,"@id":"CLSID_Equation"}
+{"/rva":921832,"/size":0,"/vaddr":6443372776,"@id":"CLSID_Equation"}
 {"/procedure_size":79,"/rva":760516,"/size":79,"/vaddr":6443211460,"@id":"CPropertySet::AddSection"}
 {"/procedure_size":156,"/rva":394944,"/size":156,"/vaddr":6442845888,"@id":"CRotMonikerEnum::Clone"}
 {"/procedure_size":108,"/rva":533136,"/size":108,"/vaddr":6442984080,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_5c690cab17f385c97bf7142c1739781b> >"}

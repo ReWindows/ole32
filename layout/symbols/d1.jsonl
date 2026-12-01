@@ -1,10 +1,10 @@
 {"/rva":498580,"/size":0,"/vaddr":6442949524,"@id":"??0unique_hglobal_locked@wil@@QEAA@AEAUtagSTGMEDIUM@@@Z"}
 {"/rva":861576,"/size":0,"/vaddr":6443312520,"@id":"??_7CTrackingCompositeMoniker@@6B@"}
 {"/rva":839880,"/size":0,"/vaddr":6443290824,"@id":"??_7GitPtr@Internal@Windows@@6B@"}
-{"/rva":925792,"/size":0,"/vaddr":6443376736,"@id":"??_C@_09PELFMEHK@value?3?$CFls@"}
+{"/rva":925776,"/size":0,"/vaddr":6443376720,"@id":"??_C@_09PELFMEHK@value?3?$CFls@"}
 {"/rva":895832,"/size":0,"/vaddr":6443346776,"@id":"??_C@_0N@KICGPLAC@Unknown?5File@"}
 {"/rva":902464,"/size":0,"/vaddr":6443353408,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs@"}
-{"/rva":921192,"/size":0,"/vaddr":6443372136,"@id":"??_C@_1M@LBGMBANL@?$AAC?$AAl?$AAs?$AAi?$AAd@"}
+{"/rva":921176,"/size":0,"/vaddr":6443372120,"@id":"??_C@_1M@LBGMBANL@?$AAC?$AAl?$AAs?$AAi?$AAd@"}
 {"/rva":329216,"/size":0,"/vaddr":6442780160,"@id":"??_ECClipboardBrokerMTAHelper@CClipboardBroker@@UEAAPEAXI@Z"}
 {"/rva":56080,"/size":0,"/vaddr":6442507024,"@id":"??_GCCompositeMoniker@@UEAAPEAXI@Z"}
 {"/rva":816992,"/size":0,"/vaddr":6443267936,"@id":"??_GComClassIterator@@UEAAPEAXI@Z"}
@@ -33,7 +33,7 @@
 {"/procedure_size":70,"/rva":732616,"/size":70,"/vaddr":6443183560,"@id":"InHighContrastMode"}
 {"/procedure_size":103,"/rva":832480,"/size":103,"/vaddr":6443283424,"@id":"Microsoft::WRL::Details::Make<CFormatOnlyDataObject,IDataObject *>"}
 {"/procedure_size":5,"/rva":513424,"/size":5,"/vaddr":6442964368,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistrationReader,Microsoft::WRL::FtmBase>::AddRef"}
-{"/rva":1014776,"/size":0,"/vaddr":6443465720,"@id":"NdrProxyForwardingFunction3"}
+{"/rva":1014760,"/size":0,"/vaddr":6443465704,"@id":"NdrProxyForwardingFunction3"}
 {"/procedure_size":358,"/rva":498944,"/size":358,"/vaddr":6442949888,"@id":"OleClipboardTracing::CClipClientDataWrapper_GetData"}
 {"/rva":80844,"/size":468,"/vaddr":6442531788,"@id":"RegOpenOtherKeyExW"}
 {"/procedure_size":53,"/rva":359104,"/size":53,"/vaddr":6442810048,"@id":"TYPEINFOVTBL::`scalar deleting destructor'"}

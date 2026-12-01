@@ -4,12 +4,12 @@
 {"/rva":869504,"/size":0,"/vaddr":6443320448,"@id":"??_7CStreamDummy@@6B@"}
 {"/rva":870536,"/size":0,"/vaddr":6443321480,"@id":"??_7OleClassInfoVerb@@6B@"}
 {"/rva":857304,"/size":0,"/vaddr":6443308248,"@id":"??_7WeakReferenceImpl@Details@WRL@Microsoft@@6B@"}
-{"/rva":906592,"/size":0,"/vaddr":6443357536,"@id":"??_C@_1BA@LEPJIIOK@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn@"}
-{"/rva":931528,"/size":0,"/vaddr":6443382472,"@id":"??_C@_1BK@ICMLPJFM@?$AAC?$AAF?$AA_?$AAD?$AAS?$AAP?$AAB?$AAI?$AAT?$AAM?$AAA?$AAP@"}
-{"/rva":925520,"/size":0,"/vaddr":6443376464,"@id":"??_C@_1BK@LDKEKHCG@?$AAS?$AAr?$AAv?$AAr?$AAW?$AAn?$AAd?$AAC?$AAl?$AAa?$AAs?$AAs@"}
-{"/rva":933544,"/size":0,"/vaddr":6443384488,"@id":"??_C@_1CO@CIMABPOH@?$AAI?$AAm?$AAp?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AAe?$AAd?$AA?5?$AAC?$AAa?$AAt@"}
-{"/rva":927568,"/size":0,"/vaddr":6443378512,"@id":"??_C@_1EC@LNBCNHFI@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAB?$AAr?$AAo?$AAk?$AAe@"}
-{"/rva":918624,"/size":0,"/vaddr":6443369568,"@id":"??_C@_1FE@CLPMLNIC@?$AA?$CF?$AA?$CB?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?3?$AA?3?$AAF?$AAo?$AAu?$AAn@"}
+{"/rva":906576,"/size":0,"/vaddr":6443357520,"@id":"??_C@_1BA@LEPJIIOK@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn@"}
+{"/rva":931576,"/size":0,"/vaddr":6443382520,"@id":"??_C@_1BK@ICMLPJFM@?$AAC?$AAF?$AA_?$AAD?$AAS?$AAP?$AAB?$AAI?$AAT?$AAM?$AAA?$AAP@"}
+{"/rva":925504,"/size":0,"/vaddr":6443376448,"@id":"??_C@_1BK@LDKEKHCG@?$AAS?$AAr?$AAv?$AAr?$AAW?$AAn?$AAd?$AAC?$AAl?$AAa?$AAs?$AAs@"}
+{"/rva":933568,"/size":0,"/vaddr":6443384512,"@id":"??_C@_1CO@CIMABPOH@?$AAI?$AAm?$AAp?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AAe?$AAd?$AA?5?$AAC?$AAa?$AAt@"}
+{"/rva":927408,"/size":0,"/vaddr":6443378352,"@id":"??_C@_1EC@LNBCNHFI@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAB?$AAr?$AAo?$AAk?$AAe@"}
+{"/rva":918608,"/size":0,"/vaddr":6443369552,"@id":"??_C@_1FE@CLPMLNIC@?$AA?$CF?$AA?$CB?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?3?$AA?3?$AAF?$AAo?$AAu?$AAn@"}
 {"/rva":220032,"/size":16,"/vaddr":6442670976,"@id":"?AddRef@CPicture@@WCI@EAAKXZ"}
 {"/rva":272784,"/size":0,"/vaddr":6442723728,"@id":"?CreateInstance@CStdClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":524496,"/size":0,"/vaddr":6442975440,"@id":"?DUnadvise@CClipDataObject@@UEAAJK@Z"}
@@ -21,9 +21,9 @@
 {"/rva":40368,"/size":0,"/vaddr":6442491312,"@id":"?Release@CallFrame@@UEAAKXZ"}
 {"/rva":85648,"/size":0,"/vaddr":6442536592,"@id":"?Reset@CEnumConnectionsImpl@@UEAAJXZ"}
 {"/rva":640432,"/size":0,"/vaddr":6443091376,"@id":"?UnbindSource@CDefLink@@UEAAJXZ"}
-{"/rva":917282,"/size":0,"/vaddr":6443368226,"@id":"?__hInner_Meta@?1???0StaticHandle@ComTrace@@QEAA@XZ@4U<unnamed-type-__hInner_Meta>@?1???012@QEAA@XZ@B"}
+{"/rva":917266,"/size":0,"/vaddr":6443368210,"@id":"?__hInner_Meta@?1???0StaticHandle@ComTrace@@QEAA@XZ@4U<unnamed-type-__hInner_Meta>@?1???012@QEAA@XZ@B"}
 {"/rva":1048656,"/size":0,"/vaddr":6443499600,"@id":"?_cfPersistPropset@@3GA"}
-{"/rva":911316,"/size":0,"/vaddr":6443362260,"@id":"?_tlgEvent@?3??CClipboardBroker_FlushClipboardEtw@OleClipboardTracing@@SAXJ@Z@4U<unnamed-type-_tlgEvent>@?3??12@SAXJ@Z@B"}
+{"/rva":911407,"/size":0,"/vaddr":6443362351,"@id":"?_tlgEvent@?3??CClipboardBroker_FlushClipboardEtw@OleClipboardTracing@@SAXJ@Z@4U<unnamed-type-_tlgEvent>@?3??12@SAXJ@Z@B"}
 {"/rva":73692,"/size":0,"/vaddr":6442524636,"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUTYPEINFOVTBL@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z"}
 {"/rva":1050832,"/size":0,"/vaddr":6443501776,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":104216,"/size":0,"/vaddr":6442555160,"@id":"?wCoIsOle1Class@@YAHAEBU_GUID@@@Z"}
@@ -47,6 +47,6 @@
 {"/rva":877712,"/size":0,"/vaddr":6443328656,"@id":"__imp_HMETAFILEPICT_UserSize"}
 {"/rva":872976,"/size":0,"/vaddr":6443323920,"@id":"__imp_PatBlt"}
 {"/rva":168711,"/size":18,"/vaddr":6442619655,"@id":"__imp_load_InternalGetWindowPropInterface2"}
-{"/rva":916592,"/size":0,"/vaddr":6443367536,"@id":"_tlgEvent#52"}
+{"/rva":916576,"/size":0,"/vaddr":6443367520,"@id":"_tlgEvent#52"}
 {"/procedure_size":12,"/rva":4816,"/size":12,"/vaddr":6442455760,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
 {"/procedure_size":92,"/rva":126708,"/size":92,"/vaddr":6442577652,"@id":"wil::details_abi::SemaphoreValue::TryGetPointer"}

@@ -2,9 +2,9 @@
 {"/rva":171228,"/size":0,"/vaddr":6442622172,"@id":"??$?9UIDropTarget@@U0@@WRL@Microsoft@@YA_NAEBV?$ComPtr@UIDropTarget@@@01@0@Z"}
 {"/rva":534004,"/size":0,"/vaddr":6442984948,"@id":"??$InvokeIfActive@V<lambda_85adfdbc59dc2fecc6c73766ac5726d0>@@@ClipboardDataObjectTask@@QEAAJV<lambda_85adfdbc59dc2fecc6c73766ac5726d0>@@@Z"}
 {"/rva":170468,"/size":0,"/vaddr":6442621412,"@id":"??$RunSyncOnMTAThread@V<lambda_0af4e0d39f1baf150bffc82cb6b60ba7>@@@@YAJV<lambda_0af4e0d39f1baf150bffc82cb6b60ba7>@@@Z"}
-{"/rva":929600,"/size":0,"/vaddr":6443380544,"@id":"??_C@_0BA@KPNPCMIM@DragDropSession@"}
-{"/rva":926464,"/size":0,"/vaddr":6443377408,"@id":"??_C@_0BG@FEEBNKLP@OleIsCurrentClipboard@"}
-{"/rva":919236,"/size":0,"/vaddr":6443370180,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
+{"/rva":929536,"/size":0,"/vaddr":6443380480,"@id":"??_C@_0BA@KPNPCMIM@DragDropSession@"}
+{"/rva":926448,"/size":0,"/vaddr":6443377392,"@id":"??_C@_0BG@FEEBNKLP@OleIsCurrentClipboard@"}
+{"/rva":919220,"/size":0,"/vaddr":6443370164,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
 {"/rva":404676,"/size":0,"/vaddr":6442855620,"@id":"?ChangeTopic@CDdeObject@@AEAAJPEAD@Z"}
 {"/rva":627096,"/size":0,"/vaddr":6443078040,"@id":"?Create@CDefLink@@SAPEAUIUnknown@@PEAU2@@Z"}
 {"/rva":458176,"/size":0,"/vaddr":6442909120,"@id":"?DoOle20Advise@CDefClient@@QEAAJW4OLE_NOTIFICATION@@G@Z"}
@@ -22,16 +22,16 @@
 {"/rva":75936,"/size":0,"/vaddr":6442526880,"@id":"?Uninit@SysInfo@@SAXPEAU1@_N@Z"}
 {"/rva":620964,"/size":0,"/vaddr":6443071908,"@id":"?UtGetHEMFFromEMFStm@@YAJPEAUIStream@@PEAKPEAPEAUHENHMETAFILE__@@@Z"}
 {"/rva":574624,"/size":0,"/vaddr":6443025568,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
-{"/rva":914333,"/size":0,"/vaddr":6443365277,"@id":"?_tlgEvent@?CB@??DropCancelled@DragDropSession@DragDropTelemetry@@QEAAXXZ@4U<unnamed-type-_tlgEvent>@?CB@??123@QEAAXXZ@B"}
-{"/rva":1051500,"/size":0,"/vaddr":6443502444,"@id":"?gfCheckedMacPICTRegSetting@@3HA"}
-{"/rva":1049044,"/size":0,"/vaddr":6443499988,"@id":"?s_fInit@CFont@@2HA"}
+{"/rva":914317,"/size":0,"/vaddr":6443365261,"@id":"?_tlgEvent@?CB@??DropCancelled@DragDropSession@DragDropTelemetry@@QEAAXXZ@4U<unnamed-type-_tlgEvent>@?CB@??123@QEAAXXZ@B"}
+{"/rva":1051484,"/size":0,"/vaddr":6443502428,"@id":"?gfCheckedMacPICTRegSetting@@3HA"}
+{"/rva":1049056,"/size":0,"/vaddr":6443500000,"@id":"?s_fInit@CFont@@2HA"}
 {"/rva":1048648,"/size":0,"/vaddr":6443499592,"@id":"?uOleMessage@@3IA"}
 {"/procedure_size":145,"/rva":169756,"/size":145,"/vaddr":6442620700,"@id":"CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>"}
 {"/procedure_size":331,"/rva":289536,"/size":331,"/vaddr":6442740480,"@id":"CCompositeMoniker::BindToStorage"}
-{"/rva":1009760,"/size":0,"/vaddr":6443460704,"@id":"HGLOBAL_UserMarshal64"}
-{"/rva":1011288,"/size":0,"/vaddr":6443462232,"@id":"HMONITOR_UserSize"}
+{"/rva":1009744,"/size":0,"/vaddr":6443460688,"@id":"HGLOBAL_UserMarshal64"}
+{"/rva":1011272,"/size":0,"/vaddr":6443462216,"@id":"HMONITOR_UserSize"}
 {"/procedure_size":53,"/rva":349136,"/size":53,"/vaddr":6442800080,"@id":"LEGACY_FRAME::`scalar deleting destructor'"}
-{"/rva":927120,"/size":0,"/vaddr":6443378064,"@id":"OLE_DragDrop_Unregister_Start"}
+{"/rva":927136,"/size":0,"/vaddr":6443378080,"@id":"OLE_DragDrop_Unregister_Start"}
 {"/rva":93824,"/size":16,"/vaddr":6442544768,"@id":"OleIsCurrentClipboard"}
 {"/rva":166432,"/size":16,"/vaddr":6442617376,"@id":"STGMEDIUM_UserFree64"}
 {"/rva":184512,"/size":32,"/vaddr":6442635456,"@id":"__Interceptor_meth31"}
@@ -44,5 +44,5 @@
 {"/rva":874512,"/size":0,"/vaddr":6443325456,"@id":"__imp_SetWindowWord"}
 {"/rva":1114240,"/size":0,"/vaddr":6443565184,"@id":"__imp_SysStringByteLen"}
 {"/rva":877112,"/size":0,"/vaddr":6443328056,"@id":"__imp_wcstol"}
-{"/rva":911489,"/size":0,"/vaddr":6443362433,"@id":"_tlgEvent#9"}
+{"/rva":911473,"/size":0,"/vaddr":6443362417,"@id":"_tlgEvent#9"}
 {"/procedure_size":165,"/rva":793428,"/size":165,"/vaddr":6443244372,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>"}

@@ -36,7 +36,7 @@
 {"/rva":576416,"/size":288,"/vaddr":6443027360,"@id":"OleRevokeDropTargetInternal"}
 {"/procedure_size":330,"/rva":66752,"/size":330,"/vaddr":6442517696,"@id":"RegisterOLEAtoms"}
 {"/procedure_size":140,"/rva":701760,"/size":140,"/vaddr":6443152704,"@id":"Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::View::QueryInterface"}
-{"/rva":983632,"/size":0,"/vaddr":6443434576,"@id":"__DELAY_IMPORT_DESCRIPTOR_ADVAPI32_dll"}
+{"/rva":983616,"/size":0,"/vaddr":6443434560,"@id":"__DELAY_IMPORT_DESCRIPTOR_ADVAPI32_dll"}
 {"/rva":187328,"/size":32,"/vaddr":6442638272,"@id":"__Interceptor_meth119"}
 {"/rva":188288,"/size":32,"/vaddr":6442639232,"@id":"__Interceptor_meth149"}
 {"/rva":193024,"/size":32,"/vaddr":6442643968,"@id":"__Interceptor_meth297"}
@@ -47,10 +47,10 @@
 {"/rva":877064,"/size":0,"/vaddr":6443328008,"@id":"__imp__o_memcpy_s"}
 {"/rva":167486,"/size":139,"/vaddr":6442618430,"@id":"__imp_load_EdpGetSourceIsEnlightenedForClipboard"}
 {"/rva":162594,"/size":18,"/vaddr":6442613538,"@id":"__imp_load_SafeArrayDestroy"}
-{"/rva":936200,"/size":0,"/vaddr":6443387144,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":936168,"/size":0,"/vaddr":6443387112,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":156592,"/size":40,"/vaddr":6442607536,"@id":"__security_check_cookie"}
-{"/rva":912805,"/size":0,"/vaddr":6443363749,"@id":"_tlgEvent#16"}
-{"/rva":916543,"/size":0,"/vaddr":6443367487,"@id":"_tlgEvent#51"}
+{"/rva":912789,"/size":0,"/vaddr":6443363733,"@id":"_tlgEvent#16"}
+{"/rva":916527,"/size":0,"/vaddr":6443367471,"@id":"_tlgEvent#51"}
 {"/rva":1051376,"/size":0,"/vaddr":6443502320,"@id":"packagedappinfo__MIDL_AutoBindHandle"}
 {"/procedure_size":69,"/rva":794464,"/size":69,"/vaddr":6443245408,"@id":"wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy"}
 {"/procedure_size":66,"/rva":794540,"/size":66,"/vaddr":6443245484,"@id":"wil::details::EnsureCoalescedTimer_SetTimer"}

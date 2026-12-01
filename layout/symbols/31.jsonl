@@ -23,13 +23,13 @@
 {"/procedure_size":70,"/rva":551616,"/size":70,"/vaddr":6443002560,"@id":"CLimitedWritableStream::SetSize"}
 {"/procedure_size":21,"/rva":320464,"/size":21,"/vaddr":6442771408,"@id":"CPointerMoniker::Hash"}
 {"/procedure_size":216,"/rva":282496,"/size":216,"/vaddr":6442733440,"@id":"FindMaximalFileMoniker"}
-{"/rva":1010084,"/size":0,"/vaddr":6443461028,"@id":"HICON_UserMarshal"}
+{"/rva":1010068,"/size":0,"/vaddr":6443461012,"@id":"HICON_UserMarshal"}
 {"/rva":1048472,"/size":0,"/vaddr":6443499416,"@id":"HotPatchSpareGlobal6"}
 {"/procedure_size":54,"/rva":369976,"/size":54,"/vaddr":6442820920,"@id":"InterfaceWalkerFree::InterfaceWalkerFree"}
 {"/procedure_size":62,"/rva":77552,"/size":62,"/vaddr":6442528496,"@id":"MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::iterator::operator++"}
 {"/procedure_size":97,"/rva":342048,"/size":97,"/vaddr":6442792992,"@id":"MarshallingChannel::InnerRelease"}
 {"/procedure_size":153,"/rva":815592,"/size":153,"/vaddr":6443266536,"@id":"Microsoft::WRL::Details::MakeAndInitialize<TypeLibRegistrationEnumerator,IEnumUnknown>"}
-{"/rva":903056,"/size":0,"/vaddr":6443354000,"@id":"OLE_DragDrop_DoDragDrop_Start"}
+{"/rva":903072,"/size":0,"/vaddr":6443354016,"@id":"OLE_DragDrop_DoDragDrop_Start"}
 {"/rva":657424,"/size":444,"/vaddr":6443108368,"@id":"OleConvertOLESTREAMToIStorageEx"}
 {"/procedure_size":43,"/rva":144748,"/size":43,"/vaddr":6442595692,"@id":"Release<IUnknown>"}
 {"/procedure_size":219,"/rva":667632,"/size":219,"/vaddr":6443118576,"@id":"UtIsFormatSupported"}

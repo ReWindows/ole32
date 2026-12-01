@@ -6,7 +6,7 @@
 {"/rva":536828,"/size":0,"/vaddr":6442987772,"@id":"??1CBrokeredClipDataObject@@AEAA@XZ"}
 {"/rva":853320,"/size":0,"/vaddr":6443304264,"@id":"??_7DISPATCH_INTERCEPTOR@@6BIInterceptorBase@@@"}
 {"/rva":842528,"/size":0,"/vaddr":6443293472,"@id":"??_7DragDropTelemetry@@6B@"}
-{"/rva":923304,"/size":0,"/vaddr":6443374248,"@id":"??_C@_1BG@JGJBEACC@?$AAI?$AAn?$AAs?$AAe?$AAr?$AAt?$AAa?$AAb?$AAl?$AAe@"}
+{"/rva":923288,"/size":0,"/vaddr":6443374232,"@id":"??_C@_1BG@JGJBEACC@?$AAI?$AAn?$AAs?$AAe?$AAr?$AAt?$AAa?$AAb?$AAl?$AAe@"}
 {"/rva":903560,"/size":0,"/vaddr":6443354504,"@id":"??_C@_1CK@OEKPKBNA@?$AAC?$AAo?$AAm?$AAp?$AAo?$AAn?$AAe?$AAn?$AAt?$AA?5?$AAC?$AAa?$AAt?$AAe?$AAg@"}
 {"/rva":501304,"/size":0,"/vaddr":6442952248,"@id":"?FlushViaUser32Render@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z"}
 {"/rva":693024,"/size":0,"/vaddr":6443143968,"@id":"?GetIids@?$SimpleKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
@@ -33,13 +33,13 @@
 {"/procedure_size":129,"/rva":833360,"/size":129,"/vaddr":6443284304,"@id":"CPrivDragDrop::GetEnterpriseDropTargetStatus"}
 {"/procedure_size":116,"/rva":531960,"/size":116,"/vaddr":6442982904,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_857927a93fbdbf954257c5a12af5e448> >"}
 {"/rva":216240,"/size":32,"/vaddr":6442667184,"@id":"ComInvokeCheckICall"}
-{"/rva":1011441,"/size":0,"/vaddr":6443462385,"@id":"HMONITOR_UserUnmarshal64"}
-{"/rva":935280,"/size":0,"/vaddr":6443386224,"@id":"IID_IPicture2"}
-{"/rva":936248,"/size":0,"/vaddr":6443387192,"@id":"IID_IShellLinkW"}
+{"/rva":1011425,"/size":0,"/vaddr":6443462369,"@id":"HMONITOR_UserUnmarshal64"}
+{"/rva":935248,"/size":0,"/vaddr":6443386192,"@id":"IID_IPicture2"}
+{"/rva":936216,"/size":0,"/vaddr":6443387160,"@id":"IID_IShellLinkW"}
 {"/procedure_size":39,"/rva":11260,"/size":39,"/vaddr":6442462204,"@id":"Microsoft::WRL::ComPtr<IClipboardProtectionServices>::InternalRelease"}
 {"/rva":99216,"/size":448,"/vaddr":6442550160,"@id":"OleRegGetUserType"}
 {"/procedure_size":168,"/rva":508260,"/size":168,"/vaddr":6442959204,"@id":"RenderCurrentFormat"}
-{"/rva":983600,"/size":0,"/vaddr":6443434544,"@id":"__DELAY_IMPORT_DESCRIPTOR_coml2_dll"}
+{"/rva":983584,"/size":0,"/vaddr":6443434528,"@id":"__DELAY_IMPORT_DESCRIPTOR_coml2_dll"}
 {"/rva":215968,"/size":32,"/vaddr":6442666912,"@id":"__Interceptor_meth1014"}
 {"/rva":216160,"/size":32,"/vaddr":6442667104,"@id":"__Interceptor_meth1020"}
 {"/rva":197440,"/size":32,"/vaddr":6442648384,"@id":"__Interceptor_meth435"}

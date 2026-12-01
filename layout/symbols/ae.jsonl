@@ -4,7 +4,7 @@
 {"/rva":853200,"/size":0,"/vaddr":6443304144,"@id":"??_7?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@6B@"}
 {"/rva":867472,"/size":0,"/vaddr":6443318416,"@id":"??_7Iterator@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@6B?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@345@@"}
 {"/rva":895848,"/size":0,"/vaddr":6443346792,"@id":"??_C@_1BG@BKCKBLDC@?$AAE?$AAl?$AAe?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?3@"}
-{"/rva":921072,"/size":0,"/vaddr":6443372016,"@id":"??_C@_1BI@EHGKGMCI@?$AAD?$AAe?$AAs?$AAi?$AAg?$AAn?$AAe?$AAr?$AA_?$AA4?$AA0@"}
+{"/rva":921056,"/size":0,"/vaddr":6443372000,"@id":"??_C@_1BI@EHGKGMCI@?$AAD?$AAe?$AAs?$AAi?$AAg?$AAn?$AAe?$AAr?$AA_?$AA4?$AA0@"}
 {"/rva":539248,"/size":0,"/vaddr":6442990192,"@id":"??_GCLimitedWritableStorage@@UEAAPEAXI@Z"}
 {"/rva":818028,"/size":0,"/vaddr":6443268972,"@id":"?Attach@?$ComPtr@VOleClassInfoDataFormatIterator@@@WRL@Microsoft@@QEAAXPEAVOleClassInfoDataFormatIterator@@@Z"}
 {"/rva":85888,"/size":0,"/vaddr":6442536832,"@id":"?DAdvise@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z"}
@@ -26,7 +26,7 @@
 {"/procedure_size":160,"/rva":430692,"/size":160,"/vaddr":6442881636,"@id":"FindClient"}
 {"/procedure_size":152,"/rva":665520,"/size":152,"/vaddr":6443116464,"@id":"FindFormatIndex"}
 {"/procedure_size":544,"/rva":505568,"/size":544,"/vaddr":6442956512,"@id":"GetOwnerLink"}
-{"/rva":1011587,"/size":0,"/vaddr":6443462531,"@id":"HPALETTE_UserMarshal"}
+{"/rva":1011571,"/size":0,"/vaddr":6443462515,"@id":"HPALETTE_UserMarshal"}
 {"/procedure_size":53,"/rva":37104,"/size":53,"/vaddr":6442488048,"@id":"MAP<XSLOCK,MAP_KEY_GUID,MD_INTERFACE *>::FInit"}
 {"/rva":807360,"/size":204,"/vaddr":6443258304,"@id":"QueryClassesRootValueW"}
 {"/rva":277088,"/size":32,"/vaddr":6442728032,"@id":"StgCreatePropSetStgStub"}

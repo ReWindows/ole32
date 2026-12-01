@@ -2406,8 +2406,8 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const CEMfObject::`vftable'", rva: 0xD1470, first_slot: 12195, slot_count: 13, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::Details::WeakReferenceImpl::`vftable'", rva: 0xD14D8, first_slot: 12208, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const CPictioFileStream::`vftable'", rva: 0xD1500, first_slot: 12213, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const CBindHost::`vftable'{for `IBindHost'}", rva: 0xD1570, first_slot: 12227, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const CBindHost::`vftable'{for `CUnknown'}", rva: 0xD15A0, first_slot: 12233, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CBindHost::`vftable'{for `CUnknown'}", rva: 0xD1570, first_slot: 12227, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CBindHost::`vftable'{for `IBindHost'}", rva: 0xD1578, first_slot: 12228, slot_count: 6, confidence: "likely" },
     VTableInfo { name: "const CUnknown::`vftable'", rva: 0xD15A8, first_slot: 12234, slot_count: 1, confidence: "likely" },
     VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0xD15B0, first_slot: 12235, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)>::`vftable'", rva: 0xD15D8, first_slot: 12240, slot_count: 5, confidence: "likely" },
@@ -2460,35 +2460,35 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const CDefClient::COleClientSiteImpl::`vftable'", rva: 0xD32D8, first_slot: 12679, slot_count: 9, confidence: "likely" },
     VTableInfo { name: "const CEnumFormatEtc::`vftable'", rva: 0xD3320, first_slot: 12688, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const CEnumStatData::`vftable'", rva: 0xD3358, first_slot: 12695, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0xD3390, first_slot: 12702, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IClipboardBrokerInternal>::`vftable'", rva: 0xD33D8, first_slot: 12711, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::`vftable'{for `IDragDropBroker'}", rva: 0xD3400, first_slot: 12716, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IClipboardBrokerInternal>::`vftable'", rva: 0xD3390, first_slot: 12702, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::`vftable'{for `IDragDropBroker'}", rva: 0xD33B8, first_slot: 12707, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0xD33E8, first_slot: 12713, slot_count: 9, confidence: "likely" },
     VTableInfo { name: "const CDragDropBroker::`vftable'{for `IDragDropBroker'}", rva: 0xD3430, first_slot: 12722, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IClipboardTaskCompletion, class Microsoft::WRL::FtmBase>::`vftable'{for `IClipboardTaskCompletion'}", rva: 0xD3460, first_slot: 12728, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IClipboardTaskCompletion, class Microsoft::WRL::FtmBase>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0xD3488, first_slot: 12733, slot_count: 9, confidence: "likely" },
-    VTableInfo { name: "const CWrapperBase<struct IStream>::`vftable'", rva: 0xD34D0, first_slot: 12742, slot_count: 15, confidence: "likely" },
-    VTableInfo { name: "const CWrapperBase<struct IUnknown>::`vftable'", rva: 0xD3548, first_slot: 12757, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CWrapperBase<struct IStorage>::`vftable'", rva: 0xD3568, first_slot: 12761, slot_count: 19, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IClipboardTaskCompletion, class Microsoft::WRL::FtmBase>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0xD3460, first_slot: 12728, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IClipboardTaskCompletion, class Microsoft::WRL::FtmBase>::`vftable'{for `IClipboardTaskCompletion'}", rva: 0xD34A8, first_slot: 12737, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CWrapperBase<struct IUnknown>::`vftable'", rva: 0xD34D0, first_slot: 12742, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const CWrapperBase<struct IStorage>::`vftable'", rva: 0xD34F0, first_slot: 12746, slot_count: 19, confidence: "likely" },
+    VTableInfo { name: "const CWrapperBase<struct IStream>::`vftable'", rva: 0xD3588, first_slot: 12765, slot_count: 15, confidence: "likely" },
     VTableInfo { name: "const CWrapperBase<struct IEnumFORMATETC>::`vftable'", rva: 0xD3600, first_slot: 12780, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CBrokeredClipDataObject::`vftable'{for `IImpersonateClipboardOwner'}", rva: 0xD3640, first_slot: 12788, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CBrokeredClipDataObject::`vftable'{for `IDataObject'}", rva: 0xD3660, first_slot: 12792, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CBrokeredClipDataObject::`vftable'{for `IDataObject'}", rva: 0xD3640, first_slot: 12788, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const CBrokeredClipDataObject::`vftable'{for `IImpersonateClipboardOwner'}", rva: 0xD36A0, first_slot: 12800, slot_count: 4, confidence: "likely" },
     VTableInfo { name: "const ClipboardDataObjectTask::`vftable'{for `IClipboardTaskCompletion'}", rva: 0xD36C0, first_slot: 12804, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IDragOperationInternal>::`vftable'", rva: 0xD36E8, first_slot: 12809, slot_count: 8, confidence: "likely" },
     VTableInfo { name: "const DragDropTelemetry::DragDropSession::`vftable'", rva: 0xD3728, first_slot: 12817, slot_count: 3, confidence: "likely" },
     VTableInfo { name: "const CDragDataObject::`vftable'", rva: 0xD3740, first_slot: 12820, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const CFrameFilter::`vftable'", rva: 0xD37A0, first_slot: 12832, slot_count: 2, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IEnumFORMATETC>::`vftable'", rva: 0xD37B0, first_slot: 12834, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CEnumFmt::`vftable'", rva: 0xD37F0, first_slot: 12842, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CEnumFmt10::`vftable'", rva: 0xD3830, first_slot: 12850, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const CEnumFmt10::`vftable'", rva: 0xD37F0, first_slot: 12842, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const CEnumFmt::`vftable'", rva: 0xD3840, first_slot: 12852, slot_count: 8, confidence: "likely" },
     VTableInfo { name: "const CEnumVerb::`vftable'", rva: 0xD3880, first_slot: 12860, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::CAdvSinkImpl::`vftable'", rva: 0xD38B8, first_slot: 12867, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::`vftable'{for `IPersistStorage'}", rva: 0xD38F8, first_slot: 12875, slot_count: 10, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::CPrivUnknown::`vftable'", rva: 0xD3948, first_slot: 12885, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::`vftable'{for `IOleLink'}", rva: 0xD3960, first_slot: 12888, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::`vftable'{for `IRunnableObject'}", rva: 0xD39D0, first_slot: 12902, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::`vftable'{for `IDataObject'}", rva: 0xD3A10, first_slot: 12910, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::`vftable'{for `IOleObject'}", rva: 0xD3A70, first_slot: 12922, slot_count: 24, confidence: "likely" },
-    VTableInfo { name: "const CDefLink::`vftable'{for `CRefExportCount'}", rva: 0xD3B30, first_slot: 12946, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::CPrivUnknown::`vftable'", rva: 0xD38B8, first_slot: 12867, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::CAdvSinkImpl::`vftable'", rva: 0xD38D0, first_slot: 12870, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::`vftable'{for `IRunnableObject'}", rva: 0xD3910, first_slot: 12878, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::`vftable'{for `IPersistStorage'}", rva: 0xD3950, first_slot: 12886, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::`vftable'{for `IOleObject'}", rva: 0xD39A0, first_slot: 12896, slot_count: 24, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::`vftable'{for `IOleLink'}", rva: 0xD3A60, first_slot: 12920, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::`vftable'{for `CRefExportCount'}", rva: 0xD3AD0, first_slot: 12934, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const CDefLink::`vftable'{for `IDataObject'}", rva: 0xD3AE8, first_slot: 12937, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const CComCat::CInnerUnk::`vftable'", rva: 0xD3B48, first_slot: 12949, slot_count: 3, confidence: "likely" },
     VTableInfo { name: "const CComCat::`vftable'{for `ICatRegister'}", rva: 0xD3B60, first_slot: 12952, slot_count: 9, confidence: "likely" },
     VTableInfo { name: "const CComCat::`vftable'{for `ICatInformation'}", rva: 0xD3BA8, first_slot: 12961, slot_count: 9, confidence: "likely" },
@@ -2521,20 +2521,20 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkElementIterator::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, struct IWeakReferenceSource>'}", rva: 0xD4220, first_slot: 13168, slot_count: 4, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> >::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, struct IWeakReferenceSource>'}", rva: 0xD4240, first_slot: 13172, slot_count: 4, confidence: "likely" },
     VTableInfo { name: "const CEnumClassesOfCategories::`vftable'", rva: 0xD4260, first_slot: 13176, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::`vftable'{for `Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *>'}", rva: 0xD4298, first_slot: 13183, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::`vftable'", rva: 0xD42F0, first_slot: 13194, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::`vftable'", rva: 0xD4298, first_slot: 13183, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::`vftable'{for `Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *>'}", rva: 0xD42F0, first_slot: 13194, slot_count: 11, confidence: "likely" },
     VTableInfo { name: "const Windows::Foundation::Collections::Internal::HashMap<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultHash<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::View::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, struct Windows::Foundation::Collections::IIterable<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >'}", rva: 0xD4348, first_slot: 13205, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const Windows::Foundation::Collections::Internal::SimpleKeyValuePair<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, 0>::`vftable'{for `Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *>'}", rva: 0xD4380, first_slot: 13212, slot_count: 9, confidence: "likely" },
     VTableInfo { name: "const CSCMergedEnum<struct IEnumGUID, struct _GUID>::`vftable'", rva: 0xD43C8, first_slot: 13221, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::`vftable'", rva: 0xD4400, first_slot: 13228, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CsCatInfo::`vftable'", rva: 0xD4438, first_slot: 13235, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CsCatInfo::`vftable'", rva: 0xD4400, first_slot: 13228, slot_count: 9, confidence: "likely" },
+    VTableInfo { name: "const CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::`vftable'", rva: 0xD4448, first_slot: 13237, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const CStreamDummy::`vftable'", rva: 0xD4480, first_slot: 13244, slot_count: 14, confidence: "likely" },
     VTableInfo { name: "const CGdiCustodian::`vftable'", rva: 0xD44F0, first_slot: 13258, slot_count: 4, confidence: "likely" },
     VTableInfo { name: "const CPageHolder::`vftable'", rva: 0xD4510, first_slot: 13262, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const CClassObj::`vftable'", rva: 0xD4548, first_slot: 13269, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const CEnumConnectionsImpl::`vftable'", rva: 0xD4570, first_slot: 13274, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CSyncSync::`vftable'{for `ISyncAdvise'}", rva: 0xD45A8, first_slot: 13281, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CSyncSync::`vftable'{for `CUnknown'}", rva: 0xD45E0, first_slot: 13288, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CSyncSync::`vftable'{for `CUnknown'}", rva: 0xD45A8, first_slot: 13281, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CSyncSync::`vftable'{for `ISyncAdvise'}", rva: 0xD45B0, first_slot: 13282, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ITypeLibRegistration, class Microsoft::WRL::FtmBase>::`vftable'{for `ITypeLibRegistration'}", rva: 0xD45E8, first_slot: 13289, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IOleVerb>::`vftable'", rva: 0xD4648, first_slot: 13301, slot_count: 7, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct IComClassIterator>::`vftable'", rva: 0xD4680, first_slot: 13308, slot_count: 7, confidence: "likely" },
@@ -14788,13 +14788,13 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD1500, slot: 11, byte_offset: 88, target_rva: 0x151E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD1500, slot: 12, byte_offset: 96, target_rva: 0x14B60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD1500, slot: 13, byte_offset: 104, target_rva: 0x14B60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD1570, slot: 0, byte_offset: 0, target_rva: 0xBE080, target_id: Some("?QueryInterface@CBindHost@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBindHost::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD1570, slot: 1, byte_offset: 8, target_rva: 0x14BB0, target_id: Some("?AddRef@CBindHost@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBindHost::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD1570, slot: 2, byte_offset: 16, target_rva: 0xBCDF0, target_id: Some("?Release@CBindHost@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBindHost::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD1570, slot: 3, byte_offset: 24, target_rva: 0xBDEF0, target_id: Some("?CreateMoniker@CBindHost@@UEAAJPEAGPEAUIBindCtx@@PEAPEAUIMoniker@@K@Z"), target_name: Some("public: virtual long __cdecl CBindHost::CreateMoniker(unsigned short *, struct IBindCtx *, struct IMoniker * *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD1570, slot: 4, byte_offset: 32, target_rva: 0xBDF20, target_id: Some("?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBindHost::MonikerBindToStorage(struct IMoniker *, struct IBindCtx *, struct IBindStatusCallback *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD1570, slot: 5, byte_offset: 40, target_rva: 0x14B60, target_id: Some("?MonikerBindToObject@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBindHost::MonikerBindToObject(struct IMoniker *, struct IBindCtx *, struct IBindStatusCallback *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD15A0, slot: 0, byte_offset: 0, target_rva: 0x35CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1570, slot: 0, byte_offset: 0, target_rva: 0x35CE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1578, slot: 0, byte_offset: 0, target_rva: 0xBE080, target_id: Some("?QueryInterface@CBindHost@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBindHost::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1578, slot: 1, byte_offset: 8, target_rva: 0x14BB0, target_id: Some("?AddRef@CBindHost@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBindHost::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1578, slot: 2, byte_offset: 16, target_rva: 0xBCDF0, target_id: Some("?Release@CBindHost@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBindHost::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1578, slot: 3, byte_offset: 24, target_rva: 0xBDEF0, target_id: Some("?CreateMoniker@CBindHost@@UEAAJPEAGPEAUIBindCtx@@PEAPEAUIMoniker@@K@Z"), target_name: Some("public: virtual long __cdecl CBindHost::CreateMoniker(unsigned short *, struct IBindCtx *, struct IMoniker * *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1578, slot: 4, byte_offset: 32, target_rva: 0xBDF20, target_id: Some("?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBindHost::MonikerBindToStorage(struct IMoniker *, struct IBindCtx *, struct IBindStatusCallback *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD1578, slot: 5, byte_offset: 40, target_rva: 0x14B60, target_id: Some("?MonikerBindToObject@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBindHost::MonikerBindToObject(struct IMoniker *, struct IBindCtx *, struct IBindStatusCallback *, struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD15A8, slot: 0, byte_offset: 0, target_rva: 0xBE5C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD15B0, slot: 0, byte_offset: 0, target_rva: 0xC1D30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD15B0, slot: 1, byte_offset: 8, target_rva: 0xC4440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -15263,84 +15263,84 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD3358, slot: 4, byte_offset: 32, target_rva: 0x78980, target_id: Some("?Skip@CEnumStatData@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumStatData::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3358, slot: 5, byte_offset: 40, target_rva: 0x788D0, target_id: Some("?Reset@CEnumStatData@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumStatData::Reset(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3358, slot: 6, byte_offset: 48, target_rva: 0x78240, target_id: Some("?Clone@CEnumStatData@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"), target_name: Some("public: virtual long __cdecl CEnumStatData::Clone(struct IEnumSTATDATA * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 0, byte_offset: 0, target_rva: 0x355F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 1, byte_offset: 8, target_rva: 0x355E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 2, byte_offset: 16, target_rva: 0x35600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 3, byte_offset: 24, target_rva: 0x7B910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 4, byte_offset: 32, target_rva: 0x7B070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 5, byte_offset: 40, target_rva: 0x7BB70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 6, byte_offset: 48, target_rva: 0x7C500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 7, byte_offset: 56, target_rva: 0x7C140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3390, slot: 8, byte_offset: 64, target_rva: 0x7A200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD33D8, slot: 0, byte_offset: 0, target_rva: 0x7DF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD33D8, slot: 1, byte_offset: 8, target_rva: 0x50670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD33D8, slot: 2, byte_offset: 16, target_rva: 0x7E0F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD33D8, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD33D8, slot: 4, byte_offset: 32, target_rva: 0x50600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3400, slot: 0, byte_offset: 0, target_rva: 0x7DFE0, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3400, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3400, slot: 2, byte_offset: 16, target_rva: 0x7E150, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3400, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3400, slot: 4, byte_offset: 32, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3400, slot: 5, byte_offset: 40, target_rva: 0x7D450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3390, slot: 0, byte_offset: 0, target_rva: 0x7DF70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3390, slot: 1, byte_offset: 8, target_rva: 0x50670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3390, slot: 2, byte_offset: 16, target_rva: 0x7E0F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3390, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3390, slot: 4, byte_offset: 32, target_rva: 0x50600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33B8, slot: 0, byte_offset: 0, target_rva: 0x7DFE0, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33B8, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33B8, slot: 2, byte_offset: 16, target_rva: 0x7E150, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct IDragDropBroker, class Microsoft::WRL::FtmBase>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33B8, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33B8, slot: 4, byte_offset: 32, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33B8, slot: 5, byte_offset: 40, target_rva: 0x7D450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 0, byte_offset: 0, target_rva: 0x355F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 1, byte_offset: 8, target_rva: 0x355E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 2, byte_offset: 16, target_rva: 0x35600, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 3, byte_offset: 24, target_rva: 0x7B910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 4, byte_offset: 32, target_rva: 0x7B070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 5, byte_offset: 40, target_rva: 0x7BB70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 6, byte_offset: 48, target_rva: 0x7C500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 7, byte_offset: 56, target_rva: 0x7C140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD33E8, slot: 8, byte_offset: 64, target_rva: 0x7A200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3430, slot: 0, byte_offset: 0, target_rva: 0x7DFE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3430, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3430, slot: 2, byte_offset: 16, target_rva: 0x7E150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3430, slot: 3, byte_offset: 24, target_rva: 0x7E010, target_id: Some("?RegisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@PEAUIDropTarget@@H@Z"), target_name: Some("public: virtual long __cdecl CDragDropBroker::RegisterDropTarget(struct HWND__*, struct IDropTarget *, int)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3430, slot: 4, byte_offset: 32, target_rva: 0x7E740, target_id: Some("?UnregisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@@Z"), target_name: Some("public: virtual long __cdecl CDragDropBroker::UnregisterDropTarget(struct HWND__*)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3430, slot: 5, byte_offset: 40, target_rva: 0x7D450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3460, slot: 0, byte_offset: 0, target_rva: 0x86190, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct IClipboardTaskCompletion, class Microsoft::WRL::FtmBase>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3460, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3460, slot: 2, byte_offset: 16, target_rva: 0x81860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3460, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3460, slot: 4, byte_offset: 32, target_rva: 0x7D450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 0, byte_offset: 0, target_rva: 0x35650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 1, byte_offset: 8, target_rva: 0x355E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 2, byte_offset: 16, target_rva: 0x35670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 3, byte_offset: 24, target_rva: 0x7B910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 4, byte_offset: 32, target_rva: 0x7B070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 5, byte_offset: 40, target_rva: 0x7BB70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 6, byte_offset: 48, target_rva: 0x7C500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 7, byte_offset: 56, target_rva: 0x7C140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3488, slot: 8, byte_offset: 64, target_rva: 0x7A200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 0, byte_offset: 0, target_rva: 0x35650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 1, byte_offset: 8, target_rva: 0x355E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 2, byte_offset: 16, target_rva: 0x35670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 3, byte_offset: 24, target_rva: 0x7B910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 4, byte_offset: 32, target_rva: 0x7B070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 5, byte_offset: 40, target_rva: 0x7BB70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 6, byte_offset: 48, target_rva: 0x7C500, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 7, byte_offset: 56, target_rva: 0x7C140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3460, slot: 8, byte_offset: 64, target_rva: 0x7A200, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34A8, slot: 0, byte_offset: 0, target_rva: 0x86190, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct IClipboardTaskCompletion, class Microsoft::WRL::FtmBase>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34A8, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34A8, slot: 2, byte_offset: 16, target_rva: 0x81860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34A8, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34A8, slot: 4, byte_offset: 32, target_rva: 0x7D450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD34D0, slot: 0, byte_offset: 0, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIStream@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 2, byte_offset: 16, target_rva: 0x86510, target_id: Some("?Release@?$CWrapperBase@UIStream@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 4, byte_offset: 32, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 5, byte_offset: 40, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 7, byte_offset: 56, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 8, byte_offset: 64, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 9, byte_offset: 72, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 11, byte_offset: 88, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 12, byte_offset: 96, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 13, byte_offset: 104, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD34D0, slot: 14, byte_offset: 112, target_rva: 0x83AB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3548, slot: 0, byte_offset: 0, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3548, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIUnknown@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IUnknown>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3548, slot: 2, byte_offset: 16, target_rva: 0x86550, target_id: Some("?Release@?$CWrapperBase@UIUnknown@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IUnknown>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3548, slot: 3, byte_offset: 24, target_rva: 0x83AF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 0, byte_offset: 0, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIStorage@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStorage>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 2, byte_offset: 16, target_rva: 0x864D0, target_id: Some("?Release@?$CWrapperBase@UIStorage@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStorage>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 4, byte_offset: 32, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 5, byte_offset: 40, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 7, byte_offset: 56, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 8, byte_offset: 64, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 9, byte_offset: 72, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 11, byte_offset: 88, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 12, byte_offset: 96, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 13, byte_offset: 104, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 14, byte_offset: 112, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 15, byte_offset: 120, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 16, byte_offset: 128, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 17, byte_offset: 136, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3568, slot: 18, byte_offset: 144, target_rva: 0x83A70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34D0, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIUnknown@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IUnknown>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34D0, slot: 2, byte_offset: 16, target_rva: 0x86550, target_id: Some("?Release@?$CWrapperBase@UIUnknown@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IUnknown>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34D0, slot: 3, byte_offset: 24, target_rva: 0x83AF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 0, byte_offset: 0, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIStorage@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStorage>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 2, byte_offset: 16, target_rva: 0x864D0, target_id: Some("?Release@?$CWrapperBase@UIStorage@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStorage>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 4, byte_offset: 32, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 5, byte_offset: 40, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 7, byte_offset: 56, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 8, byte_offset: 64, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 9, byte_offset: 72, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 11, byte_offset: 88, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 12, byte_offset: 96, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 13, byte_offset: 104, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 14, byte_offset: 112, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 15, byte_offset: 120, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 16, byte_offset: 128, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 17, byte_offset: 136, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD34F0, slot: 18, byte_offset: 144, target_rva: 0x83A70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 0, byte_offset: 0, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIStream@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 2, byte_offset: 16, target_rva: 0x86510, target_id: Some("?Release@?$CWrapperBase@UIStream@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 3, byte_offset: 24, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 4, byte_offset: 32, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 5, byte_offset: 40, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 7, byte_offset: 56, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 8, byte_offset: 64, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 9, byte_offset: 72, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 10, byte_offset: 80, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 11, byte_offset: 88, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 12, byte_offset: 96, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 13, byte_offset: 104, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3588, slot: 14, byte_offset: 112, target_rva: 0x83AB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3600, slot: 0, byte_offset: 0, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3600, slot: 1, byte_offset: 8, target_rva: 0x15030, target_id: Some("?AddRef@?$CWrapperBase@UIEnumFORMATETC@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IEnumFORMATETC>::AddRef(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3600, slot: 2, byte_offset: 16, target_rva: 0x86490, target_id: Some("?Release@?$CWrapperBase@UIEnumFORMATETC@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CWrapperBase<struct IEnumFORMATETC>::Release(void)"), ambiguous: false, this_adjustment: None },
@@ -15349,22 +15349,22 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD3600, slot: 5, byte_offset: 40, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3600, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3600, slot: 7, byte_offset: 56, target_rva: 0x83A30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3640, slot: 0, byte_offset: 0, target_rva: 0x35660, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3640, slot: 1, byte_offset: 8, target_rva: 0x35640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3640, slot: 2, byte_offset: 16, target_rva: 0x35680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3640, slot: 3, byte_offset: 24, target_rva: 0x85560, target_id: Some("?InvokeAsClipboard@CBrokeredClipDataObject@@UEAAJPEAUIRunAsClipboard@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::InvokeAsClipboard(struct IRunAsClipboard *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 0, byte_offset: 0, target_rva: 0x861A0, target_id: Some("?QueryInterface@CBrokeredClipDataObject@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 1, byte_offset: 8, target_rva: 0x14BB0, target_id: Some("?AddRef@CBrokeredClipDataObject@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBrokeredClipDataObject::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 2, byte_offset: 16, target_rva: 0x86590, target_id: Some("?Release@CBrokeredClipDataObject@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBrokeredClipDataObject::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 3, byte_offset: 24, target_rva: 0x84FD0, target_id: Some("?GetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::GetData(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 4, byte_offset: 32, target_rva: 0x85310, target_id: Some("?GetDataHere@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::GetDataHere(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 5, byte_offset: 40, target_rva: 0x86000, target_id: Some("?QueryGetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::QueryGetData(struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 6, byte_offset: 48, target_rva: 0x84F30, target_id: Some("?GetCanonicalFormatEtc@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@0@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::GetCanonicalFormatEtc(struct tagFORMATETC *, struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 7, byte_offset: 56, target_rva: 0x86840, target_id: Some("?SetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::SetData(struct tagFORMATETC *, struct tagSTGMEDIUM *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 8, byte_offset: 64, target_rva: 0x84D00, target_id: Some("?EnumFormatEtc@CBrokeredClipDataObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::EnumFormatEtc(unsigned long, struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 9, byte_offset: 72, target_rva: 0x84A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 10, byte_offset: 80, target_rva: 0x84A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3660, slot: 11, byte_offset: 88, target_rva: 0x84A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 0, byte_offset: 0, target_rva: 0x861A0, target_id: Some("?QueryInterface@CBrokeredClipDataObject@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 1, byte_offset: 8, target_rva: 0x14BB0, target_id: Some("?AddRef@CBrokeredClipDataObject@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBrokeredClipDataObject::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 2, byte_offset: 16, target_rva: 0x86590, target_id: Some("?Release@CBrokeredClipDataObject@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBrokeredClipDataObject::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 3, byte_offset: 24, target_rva: 0x84FD0, target_id: Some("?GetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::GetData(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 4, byte_offset: 32, target_rva: 0x85310, target_id: Some("?GetDataHere@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::GetDataHere(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 5, byte_offset: 40, target_rva: 0x86000, target_id: Some("?QueryGetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::QueryGetData(struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 6, byte_offset: 48, target_rva: 0x84F30, target_id: Some("?GetCanonicalFormatEtc@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@0@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::GetCanonicalFormatEtc(struct tagFORMATETC *, struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 7, byte_offset: 56, target_rva: 0x86840, target_id: Some("?SetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::SetData(struct tagFORMATETC *, struct tagSTGMEDIUM *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 8, byte_offset: 64, target_rva: 0x84D00, target_id: Some("?EnumFormatEtc@CBrokeredClipDataObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::EnumFormatEtc(unsigned long, struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 9, byte_offset: 72, target_rva: 0x84A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 10, byte_offset: 80, target_rva: 0x84A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3640, slot: 11, byte_offset: 88, target_rva: 0x84A50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD36A0, slot: 0, byte_offset: 0, target_rva: 0x35660, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD36A0, slot: 1, byte_offset: 8, target_rva: 0x35640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD36A0, slot: 2, byte_offset: 16, target_rva: 0x35680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD36A0, slot: 3, byte_offset: 24, target_rva: 0x85560, target_id: Some("?InvokeAsClipboard@CBrokeredClipDataObject@@UEAAJPEAUIRunAsClipboard@@@Z"), target_name: Some("public: virtual long __cdecl CBrokeredClipDataObject::InvokeAsClipboard(struct IRunAsClipboard *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD36C0, slot: 0, byte_offset: 0, target_rva: 0x86190, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD36C0, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD36C0, slot: 2, byte_offset: 16, target_rva: 0x81860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -15406,21 +15406,21 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD37F0, slot: 0, byte_offset: 0, target_rva: 0x93EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD37F0, slot: 1, byte_offset: 8, target_rva: 0x50670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD37F0, slot: 2, byte_offset: 16, target_rva: 0x8ADF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD37F0, slot: 3, byte_offset: 24, target_rva: 0x93BC0, target_id: Some("?Next@CEnumFmt@@UEAAJKPEAUtagFORMATETC@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt::Next(unsigned long, struct tagFORMATETC *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD37F0, slot: 4, byte_offset: 32, target_rva: 0x93FA0, target_id: Some("?Skip@CEnumFmt@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD37F0, slot: 5, byte_offset: 40, target_rva: 0x623B0, target_id: Some("?Reset@CEnumFmt@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumFmt::Reset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD37F0, slot: 6, byte_offset: 48, target_rva: 0x934A0, target_id: Some("?Clone@CEnumFmt@@UEAAJPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt::Clone(struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD37F0, slot: 7, byte_offset: 56, target_rva: 0x93350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 0, byte_offset: 0, target_rva: 0x93EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 1, byte_offset: 8, target_rva: 0x50670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 2, byte_offset: 16, target_rva: 0x8ADF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 3, byte_offset: 24, target_rva: 0x93B10, target_id: Some("?Next@CEnumFmt10@@UEAAJKPEAUtagFORMATETC@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Next(unsigned long, struct tagFORMATETC *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 4, byte_offset: 32, target_rva: 0x93F20, target_id: Some("?Skip@CEnumFmt10@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 5, byte_offset: 40, target_rva: 0x150A0, target_id: Some("?Reset@CEnumFmt10@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Reset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 6, byte_offset: 48, target_rva: 0x933D0, target_id: Some("?Clone@CEnumFmt10@@UEAAJPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Clone(struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 7, byte_offset: 56, target_rva: 0x932E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 8, byte_offset: 64, target_rva: 0x937B0, target_id: Some("?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::InitFromRegDb(struct HKEY__*)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3830, slot: 9, byte_offset: 72, target_rva: 0x93A70, target_id: Some("?InitFromScratch@CEnumFmt10@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumFmt10::InitFromScratch(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 3, byte_offset: 24, target_rva: 0x93B10, target_id: Some("?Next@CEnumFmt10@@UEAAJKPEAUtagFORMATETC@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Next(unsigned long, struct tagFORMATETC *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 4, byte_offset: 32, target_rva: 0x93F20, target_id: Some("?Skip@CEnumFmt10@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 5, byte_offset: 40, target_rva: 0x150A0, target_id: Some("?Reset@CEnumFmt10@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Reset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 6, byte_offset: 48, target_rva: 0x933D0, target_id: Some("?Clone@CEnumFmt10@@UEAAJPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::Clone(struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 7, byte_offset: 56, target_rva: 0x932E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 8, byte_offset: 64, target_rva: 0x937B0, target_id: Some("?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt10::InitFromRegDb(struct HKEY__*)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD37F0, slot: 9, byte_offset: 72, target_rva: 0x93A70, target_id: Some("?InitFromScratch@CEnumFmt10@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumFmt10::InitFromScratch(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 0, byte_offset: 0, target_rva: 0x93EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 1, byte_offset: 8, target_rva: 0x50670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 2, byte_offset: 16, target_rva: 0x8ADF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 3, byte_offset: 24, target_rva: 0x93BC0, target_id: Some("?Next@CEnumFmt@@UEAAJKPEAUtagFORMATETC@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt::Next(unsigned long, struct tagFORMATETC *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 4, byte_offset: 32, target_rva: 0x93FA0, target_id: Some("?Skip@CEnumFmt@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 5, byte_offset: 40, target_rva: 0x623B0, target_id: Some("?Reset@CEnumFmt@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumFmt::Reset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 6, byte_offset: 48, target_rva: 0x934A0, target_id: Some("?Clone@CEnumFmt@@UEAAJPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CEnumFmt::Clone(struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3840, slot: 7, byte_offset: 56, target_rva: 0x93350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD3880, slot: 0, byte_offset: 0, target_rva: 0x945D0, target_id: Some("?QueryInterface@CEnumVerb@@EEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("private: virtual long __cdecl CEnumVerb::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3880, slot: 1, byte_offset: 8, target_rva: 0x14AB0, target_id: Some("?AddRef@CEnumVerb@@EEAAKXZ"), target_name: Some("private: virtual unsigned long __cdecl CEnumVerb::AddRef(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3880, slot: 2, byte_offset: 16, target_rva: 0x94650, target_id: Some("?Release@CEnumVerb@@EEAAKXZ"), target_name: Some("private: virtual unsigned long __cdecl CEnumVerb::Release(void)"), ambiguous: false, this_adjustment: None },
@@ -15428,88 +15428,88 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD3880, slot: 4, byte_offset: 32, target_rva: 0x946C0, target_id: Some("?Skip@CEnumVerb@@EEAAJK@Z"), target_name: Some("private: virtual long __cdecl CEnumVerb::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3880, slot: 5, byte_offset: 40, target_rva: 0x14E90, target_id: Some("?Reset@CEnumVerb@@EEAAJXZ"), target_name: Some("private: virtual long __cdecl CEnumVerb::Reset(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3880, slot: 6, byte_offset: 48, target_rva: 0x94460, target_id: Some("?Clone@CEnumVerb@@EEAAJPEAPEAUIEnumOLEVERB@@@Z"), target_name: Some("private: virtual long __cdecl CEnumVerb::Clone(struct IEnumOLEVERB * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 0, byte_offset: 0, target_rva: 0x901C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 1, byte_offset: 8, target_rva: 0x15060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 2, byte_offset: 16, target_rva: 0x90240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 3, byte_offset: 24, target_rva: 0x9B360, target_id: Some("?OnDataChange@CAdvSinkImpl@CDefLink@@UEAAXPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnDataChange(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 4, byte_offset: 32, target_rva: 0x14B00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 5, byte_offset: 40, target_rva: 0x9B3D0, target_id: Some("?OnRename@CAdvSinkImpl@CDefLink@@UEAAXPEAUIMoniker@@@Z"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnRename(struct IMoniker *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 6, byte_offset: 48, target_rva: 0x9B4A0, target_id: Some("?OnSave@CAdvSinkImpl@CDefLink@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnSave(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38B8, slot: 7, byte_offset: 56, target_rva: 0x9B2C0, target_id: Some("?OnClose@CAdvSinkImpl@CDefLink@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnClose(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 0, byte_offset: 0, target_rva: 0x357C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 1, byte_offset: 8, target_rva: 0x35780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 2, byte_offset: 16, target_rva: 0x35800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 3, byte_offset: 24, target_rva: 0x99BA0, target_id: Some("?GetClassID@CDefLink@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetClassID(struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 4, byte_offset: 32, target_rva: 0x9AA30, target_id: Some("?IsDirty@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::IsDirty(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 5, byte_offset: 40, target_rva: 0x9A930, target_id: Some("?InitNew@CDefLink@@UEAAJPEAUIStorage@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::InitNew(struct IStorage *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 6, byte_offset: 48, target_rva: 0x9AF30, target_id: Some("?Load@CDefLink@@UEAAJPEAUIStorage@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Load(struct IStorage *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 7, byte_offset: 56, target_rva: 0x9B900, target_id: Some("?Save@CDefLink@@UEAAJPEAUIStorage@@H@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Save(struct IStorage *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 8, byte_offset: 64, target_rva: 0x9BCB0, target_id: Some("?SaveCompleted@CDefLink@@UEAAJPEAUIStorage@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SaveCompleted(struct IStorage *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD38F8, slot: 9, byte_offset: 72, target_rva: 0x9A7F0, target_id: Some("?HandsOffStorage@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::HandsOffStorage(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3948, slot: 0, byte_offset: 0, target_rva: 0x9B650, target_id: Some("?QueryInterface@CPrivUnknown@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDefLink::CPrivUnknown::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3948, slot: 1, byte_offset: 8, target_rva: 0x15080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3948, slot: 2, byte_offset: 16, target_rva: 0x9B850, target_id: Some("?Release@CPrivUnknown@CDefLink@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDefLink::CPrivUnknown::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 0, byte_offset: 0, target_rva: 0x357A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 1, byte_offset: 8, target_rva: 0x35760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 2, byte_offset: 16, target_rva: 0x357E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 3, byte_offset: 24, target_rva: 0x9C2F0, target_id: Some("?SetUpdateOptions@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetUpdateOptions(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 4, byte_offset: 32, target_rva: 0x9A640, target_id: Some("?GetUpdateOptions@CDefLink@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetUpdateOptions(unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 5, byte_offset: 40, target_rva: 0x9C1A0, target_id: Some("?SetSourceMoniker@CDefLink@@UEAAJPEAUIMoniker@@AEBU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetSourceMoniker(struct IMoniker *, struct _GUID const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 6, byte_offset: 48, target_rva: 0x9A560, target_id: Some("?GetSourceMoniker@CDefLink@@UEAAJPEAPEAUIMoniker@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetSourceMoniker(struct IMoniker * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 7, byte_offset: 56, target_rva: 0x9C080, target_id: Some("?SetSourceDisplayName@CDefLink@@UEAAJPEBG@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetSourceDisplayName(unsigned short const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 8, byte_offset: 64, target_rva: 0x9A450, target_id: Some("?GetSourceDisplayName@CDefLink@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetSourceDisplayName(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 9, byte_offset: 72, target_rva: 0x98980, target_id: Some("?BindToSource@CDefLink@@UEAAJKPEAUIBindCtx@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::BindToSource(unsigned long, struct IBindCtx *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 10, byte_offset: 80, target_rva: 0x98820, target_id: Some("?BindIfRunning@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::BindIfRunning(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 11, byte_offset: 88, target_rva: 0x999E0, target_id: Some("?GetBoundSource@CDefLink@@UEAAJPEAPEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetBoundSource(struct IUnknown * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 12, byte_offset: 96, target_rva: 0x9C5B0, target_id: Some("?UnbindSource@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::UnbindSource(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3960, slot: 13, byte_offset: 104, target_rva: 0x9C7B0, target_id: Some("?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Update(struct IBindCtx *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 0, byte_offset: 0, target_rva: 0x357B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 1, byte_offset: 8, target_rva: 0x35770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 2, byte_offset: 16, target_rva: 0x357F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 3, byte_offset: 24, target_rva: 0x9A400, target_id: Some("?GetRunningClass@CDefLink@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetRunningClass(struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 4, byte_offset: 32, target_rva: 0x9B860, target_id: Some("?Run@CDefLink@@UEAAJPEAUIBindCtx@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Run(struct IBindCtx *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 5, byte_offset: 40, target_rva: 0x9AB90, target_id: Some("?IsRunning@CDefLink@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDefLink::IsRunning(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 6, byte_offset: 48, target_rva: 0x9B290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD39D0, slot: 7, byte_offset: 56, target_rva: 0x9B290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 0, byte_offset: 0, target_rva: 0x9B630, target_id: Some("?QueryInterface@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDefLink::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 1, byte_offset: 8, target_rva: 0x98660, target_id: Some("?AddRef@CDefLink@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDefLink::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 2, byte_offset: 16, target_rva: 0x9B830, target_id: Some("?Release@CDefLink@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDefLink::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 3, byte_offset: 24, target_rva: 0x99D50, target_id: Some("?GetData@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetData(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 4, byte_offset: 32, target_rva: 0x99EB0, target_id: Some("?GetDataHere@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetDataHere(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 5, byte_offset: 40, target_rva: 0x9B530, target_id: Some("?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::QueryGetData(struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 6, byte_offset: 48, target_rva: 0x99AA0, target_id: Some("?GetCanonicalFormatEtc@CDefLink@@UEAAJPEAUtagFORMATETC@@0@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetCanonicalFormatEtc(struct tagFORMATETC *, struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 7, byte_offset: 56, target_rva: 0x9BE80, target_id: Some("?SetData@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetData(struct tagFORMATETC *, struct tagSTGMEDIUM *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 8, byte_offset: 64, target_rva: 0x996F0, target_id: Some("?EnumFormatEtc@CDefLink@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumFormatEtc(unsigned long, struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 9, byte_offset: 72, target_rva: 0x99290, target_id: Some("?DAdvise@CDefLink@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::DAdvise(struct tagFORMATETC *, unsigned long, struct IAdviseSink *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 10, byte_offset: 80, target_rva: 0x993A0, target_id: Some("?DUnadvise@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::DUnadvise(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A10, slot: 11, byte_offset: 88, target_rva: 0x996A0, target_id: Some("?EnumDAdvise@CDefLink@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumDAdvise(struct IEnumSTATDATA * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 0, byte_offset: 0, target_rva: 0x35790, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 1, byte_offset: 8, target_rva: 0x35750, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 2, byte_offset: 16, target_rva: 0x357D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 3, byte_offset: 24, target_rva: 0x9BD80, target_id: Some("?SetClientSite@CDefLink@@UEAAJPEAUIOleClientSite@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetClientSite(struct IOleClientSite *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 4, byte_offset: 32, target_rva: 0x99BE0, target_id: Some("?GetClientSite@CDefLink@@UEAAJPEAPEAUIOleClientSite@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetClientSite(struct IOleClientSite * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 5, byte_offset: 40, target_rva: 0x9BE50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 6, byte_offset: 48, target_rva: 0x990D0, target_id: Some("?Close@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Close(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 7, byte_offset: 56, target_rva: 0x9BFB0, target_id: Some("?SetMoniker@CDefLink@@UEAAJKPEAUIMoniker@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetMoniker(unsigned long, struct IMoniker *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 8, byte_offset: 64, target_rva: 0x9A270, target_id: Some("?GetMoniker@CDefLink@@UEAAJKKPEAPEAUIMoniker@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetMoniker(unsigned long, unsigned long, struct IMoniker * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 9, byte_offset: 72, target_rva: 0x9A860, target_id: Some("?InitFromData@CDefLink@@UEAAJPEAUIDataObject@@HK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::InitFromData(struct IDataObject *, int, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 10, byte_offset: 80, target_rva: 0x99C90, target_id: Some("?GetClipboardData@CDefLink@@UEAAJKPEAPEAUIDataObject@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetClipboardData(unsigned long, struct IDataObject * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 11, byte_offset: 88, target_rva: 0x99440, target_id: Some("?DoVerb@CDefLink@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::DoVerb(long, struct tagMSG *, struct IOleClientSite *, long, struct HWND__*, struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 12, byte_offset: 96, target_rva: 0x99810, target_id: Some("?EnumVerbs@CDefLink@@UEAAJPEAPEAUIEnumOLEVERB@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumVerbs(struct IEnumOLEVERB * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 13, byte_offset: 104, target_rva: 0x9C960, target_id: Some("?Update@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::Update(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 14, byte_offset: 112, target_rva: 0x9ABD0, target_id: Some("?IsUpToDate@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::IsUpToDate(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 15, byte_offset: 120, target_rva: 0x9A680, target_id: Some("?GetUserClassID@CDefLink@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetUserClassID(struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 16, byte_offset: 128, target_rva: 0x9A6D0, target_id: Some("?GetUserType@CDefLink@@UEAAJKPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetUserType(unsigned long, unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 17, byte_offset: 136, target_rva: 0x9BF80, target_id: Some("?SetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetExtent(unsigned long, struct tagSIZE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 18, byte_offset: 144, target_rva: 0x99FD0, target_id: Some("?GetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetExtent(unsigned long, struct tagSIZE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 19, byte_offset: 152, target_rva: 0x98680, target_id: Some("?Advise@CDefLink@@UEAAJPEAUIAdviseSink@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Advise(struct IAdviseSink *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 20, byte_offset: 160, target_rva: 0x9C500, target_id: Some("?Unadvise@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Unadvise(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 21, byte_offset: 168, target_rva: 0x99640, target_id: Some("?EnumAdvise@CDefLink@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumAdvise(struct IEnumSTATDATA * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 22, byte_offset: 176, target_rva: 0x9A0E0, target_id: Some("?GetMiscStatus@CDefLink@@UEAAJKPEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetMiscStatus(unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3A70, slot: 23, byte_offset: 184, target_rva: 0x9BE50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3B30, slot: 0, byte_offset: 0, target_rva: 0x985D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3B30, slot: 1, byte_offset: 8, target_rva: 0x98FB0, target_id: Some("?CleanupFn@CDefLink@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl CDefLink::CleanupFn(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD3B30, slot: 2, byte_offset: 16, target_rva: 0x9AA80, target_id: Some("?IsReallyRunning@CDefLink@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDefLink::IsReallyRunning(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38B8, slot: 0, byte_offset: 0, target_rva: 0x9B650, target_id: Some("?QueryInterface@CPrivUnknown@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDefLink::CPrivUnknown::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38B8, slot: 1, byte_offset: 8, target_rva: 0x15080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38B8, slot: 2, byte_offset: 16, target_rva: 0x9B850, target_id: Some("?Release@CPrivUnknown@CDefLink@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDefLink::CPrivUnknown::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 0, byte_offset: 0, target_rva: 0x901C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 1, byte_offset: 8, target_rva: 0x15060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 2, byte_offset: 16, target_rva: 0x90240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 3, byte_offset: 24, target_rva: 0x9B360, target_id: Some("?OnDataChange@CAdvSinkImpl@CDefLink@@UEAAXPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnDataChange(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 4, byte_offset: 32, target_rva: 0x14B00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 5, byte_offset: 40, target_rva: 0x9B3D0, target_id: Some("?OnRename@CAdvSinkImpl@CDefLink@@UEAAXPEAUIMoniker@@@Z"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnRename(struct IMoniker *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 6, byte_offset: 48, target_rva: 0x9B4A0, target_id: Some("?OnSave@CAdvSinkImpl@CDefLink@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnSave(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD38D0, slot: 7, byte_offset: 56, target_rva: 0x9B2C0, target_id: Some("?OnClose@CAdvSinkImpl@CDefLink@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CDefLink::CAdvSinkImpl::OnClose(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 0, byte_offset: 0, target_rva: 0x357B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 1, byte_offset: 8, target_rva: 0x35770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 2, byte_offset: 16, target_rva: 0x357F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 3, byte_offset: 24, target_rva: 0x9A400, target_id: Some("?GetRunningClass@CDefLink@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetRunningClass(struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 4, byte_offset: 32, target_rva: 0x9B860, target_id: Some("?Run@CDefLink@@UEAAJPEAUIBindCtx@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Run(struct IBindCtx *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 5, byte_offset: 40, target_rva: 0x9AB90, target_id: Some("?IsRunning@CDefLink@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDefLink::IsRunning(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 6, byte_offset: 48, target_rva: 0x9B290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3910, slot: 7, byte_offset: 56, target_rva: 0x9B290, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 0, byte_offset: 0, target_rva: 0x357C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 1, byte_offset: 8, target_rva: 0x35780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 2, byte_offset: 16, target_rva: 0x35800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 3, byte_offset: 24, target_rva: 0x99BA0, target_id: Some("?GetClassID@CDefLink@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetClassID(struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 4, byte_offset: 32, target_rva: 0x9AA30, target_id: Some("?IsDirty@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::IsDirty(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 5, byte_offset: 40, target_rva: 0x9A930, target_id: Some("?InitNew@CDefLink@@UEAAJPEAUIStorage@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::InitNew(struct IStorage *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 6, byte_offset: 48, target_rva: 0x9AF30, target_id: Some("?Load@CDefLink@@UEAAJPEAUIStorage@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Load(struct IStorage *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 7, byte_offset: 56, target_rva: 0x9B900, target_id: Some("?Save@CDefLink@@UEAAJPEAUIStorage@@H@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Save(struct IStorage *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 8, byte_offset: 64, target_rva: 0x9BCB0, target_id: Some("?SaveCompleted@CDefLink@@UEAAJPEAUIStorage@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SaveCompleted(struct IStorage *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3950, slot: 9, byte_offset: 72, target_rva: 0x9A7F0, target_id: Some("?HandsOffStorage@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::HandsOffStorage(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 0, byte_offset: 0, target_rva: 0x35790, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 1, byte_offset: 8, target_rva: 0x35750, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 2, byte_offset: 16, target_rva: 0x357D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 3, byte_offset: 24, target_rva: 0x9BD80, target_id: Some("?SetClientSite@CDefLink@@UEAAJPEAUIOleClientSite@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetClientSite(struct IOleClientSite *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 4, byte_offset: 32, target_rva: 0x99BE0, target_id: Some("?GetClientSite@CDefLink@@UEAAJPEAPEAUIOleClientSite@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetClientSite(struct IOleClientSite * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 5, byte_offset: 40, target_rva: 0x9BE50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 6, byte_offset: 48, target_rva: 0x990D0, target_id: Some("?Close@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Close(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 7, byte_offset: 56, target_rva: 0x9BFB0, target_id: Some("?SetMoniker@CDefLink@@UEAAJKPEAUIMoniker@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetMoniker(unsigned long, struct IMoniker *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 8, byte_offset: 64, target_rva: 0x9A270, target_id: Some("?GetMoniker@CDefLink@@UEAAJKKPEAPEAUIMoniker@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetMoniker(unsigned long, unsigned long, struct IMoniker * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 9, byte_offset: 72, target_rva: 0x9A860, target_id: Some("?InitFromData@CDefLink@@UEAAJPEAUIDataObject@@HK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::InitFromData(struct IDataObject *, int, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 10, byte_offset: 80, target_rva: 0x99C90, target_id: Some("?GetClipboardData@CDefLink@@UEAAJKPEAPEAUIDataObject@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetClipboardData(unsigned long, struct IDataObject * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 11, byte_offset: 88, target_rva: 0x99440, target_id: Some("?DoVerb@CDefLink@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::DoVerb(long, struct tagMSG *, struct IOleClientSite *, long, struct HWND__*, struct tagRECT const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 12, byte_offset: 96, target_rva: 0x99810, target_id: Some("?EnumVerbs@CDefLink@@UEAAJPEAPEAUIEnumOLEVERB@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumVerbs(struct IEnumOLEVERB * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 13, byte_offset: 104, target_rva: 0x9C960, target_id: Some("?Update@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::Update(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 14, byte_offset: 112, target_rva: 0x9ABD0, target_id: Some("?IsUpToDate@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::IsUpToDate(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 15, byte_offset: 120, target_rva: 0x9A680, target_id: Some("?GetUserClassID@CDefLink@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetUserClassID(struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 16, byte_offset: 128, target_rva: 0x9A6D0, target_id: Some("?GetUserType@CDefLink@@UEAAJKPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetUserType(unsigned long, unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 17, byte_offset: 136, target_rva: 0x9BF80, target_id: Some("?SetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetExtent(unsigned long, struct tagSIZE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 18, byte_offset: 144, target_rva: 0x99FD0, target_id: Some("?GetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetExtent(unsigned long, struct tagSIZE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 19, byte_offset: 152, target_rva: 0x98680, target_id: Some("?Advise@CDefLink@@UEAAJPEAUIAdviseSink@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Advise(struct IAdviseSink *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 20, byte_offset: 160, target_rva: 0x9C500, target_id: Some("?Unadvise@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Unadvise(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 21, byte_offset: 168, target_rva: 0x99640, target_id: Some("?EnumAdvise@CDefLink@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumAdvise(struct IEnumSTATDATA * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 22, byte_offset: 176, target_rva: 0x9A0E0, target_id: Some("?GetMiscStatus@CDefLink@@UEAAJKPEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetMiscStatus(unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD39A0, slot: 23, byte_offset: 184, target_rva: 0x9BE50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 0, byte_offset: 0, target_rva: 0x357A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 1, byte_offset: 8, target_rva: 0x35760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 2, byte_offset: 16, target_rva: 0x357E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 3, byte_offset: 24, target_rva: 0x9C2F0, target_id: Some("?SetUpdateOptions@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetUpdateOptions(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 4, byte_offset: 32, target_rva: 0x9A640, target_id: Some("?GetUpdateOptions@CDefLink@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetUpdateOptions(unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 5, byte_offset: 40, target_rva: 0x9C1A0, target_id: Some("?SetSourceMoniker@CDefLink@@UEAAJPEAUIMoniker@@AEBU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetSourceMoniker(struct IMoniker *, struct _GUID const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 6, byte_offset: 48, target_rva: 0x9A560, target_id: Some("?GetSourceMoniker@CDefLink@@UEAAJPEAPEAUIMoniker@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetSourceMoniker(struct IMoniker * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 7, byte_offset: 56, target_rva: 0x9C080, target_id: Some("?SetSourceDisplayName@CDefLink@@UEAAJPEBG@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetSourceDisplayName(unsigned short const *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 8, byte_offset: 64, target_rva: 0x9A450, target_id: Some("?GetSourceDisplayName@CDefLink@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetSourceDisplayName(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 9, byte_offset: 72, target_rva: 0x98980, target_id: Some("?BindToSource@CDefLink@@UEAAJKPEAUIBindCtx@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::BindToSource(unsigned long, struct IBindCtx *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 10, byte_offset: 80, target_rva: 0x98820, target_id: Some("?BindIfRunning@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::BindIfRunning(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 11, byte_offset: 88, target_rva: 0x999E0, target_id: Some("?GetBoundSource@CDefLink@@UEAAJPEAPEAUIUnknown@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetBoundSource(struct IUnknown * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 12, byte_offset: 96, target_rva: 0x9C5B0, target_id: Some("?UnbindSource@CDefLink@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CDefLink::UnbindSource(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3A60, slot: 13, byte_offset: 104, target_rva: 0x9C7B0, target_id: Some("?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::Update(struct IBindCtx *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AD0, slot: 0, byte_offset: 0, target_rva: 0x985D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AD0, slot: 1, byte_offset: 8, target_rva: 0x98FB0, target_id: Some("?CleanupFn@CDefLink@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl CDefLink::CleanupFn(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AD0, slot: 2, byte_offset: 16, target_rva: 0x9AA80, target_id: Some("?IsReallyRunning@CDefLink@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CDefLink::IsReallyRunning(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 0, byte_offset: 0, target_rva: 0x9B630, target_id: Some("?QueryInterface@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CDefLink::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 1, byte_offset: 8, target_rva: 0x98660, target_id: Some("?AddRef@CDefLink@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDefLink::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 2, byte_offset: 16, target_rva: 0x9B830, target_id: Some("?Release@CDefLink@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CDefLink::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 3, byte_offset: 24, target_rva: 0x99D50, target_id: Some("?GetData@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetData(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 4, byte_offset: 32, target_rva: 0x99EB0, target_id: Some("?GetDataHere@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetDataHere(struct tagFORMATETC *, struct tagSTGMEDIUM *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 5, byte_offset: 40, target_rva: 0x9B530, target_id: Some("?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::QueryGetData(struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 6, byte_offset: 48, target_rva: 0x99AA0, target_id: Some("?GetCanonicalFormatEtc@CDefLink@@UEAAJPEAUtagFORMATETC@@0@Z"), target_name: Some("public: virtual long __cdecl CDefLink::GetCanonicalFormatEtc(struct tagFORMATETC *, struct tagFORMATETC *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 7, byte_offset: 56, target_rva: 0x9BE80, target_id: Some("?SetData@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"), target_name: Some("public: virtual long __cdecl CDefLink::SetData(struct tagFORMATETC *, struct tagSTGMEDIUM *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 8, byte_offset: 64, target_rva: 0x996F0, target_id: Some("?EnumFormatEtc@CDefLink@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumFormatEtc(unsigned long, struct IEnumFORMATETC * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 9, byte_offset: 72, target_rva: 0x99290, target_id: Some("?DAdvise@CDefLink@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::DAdvise(struct tagFORMATETC *, unsigned long, struct IAdviseSink *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 10, byte_offset: 80, target_rva: 0x993A0, target_id: Some("?DUnadvise@CDefLink@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CDefLink::DUnadvise(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD3AE8, slot: 11, byte_offset: 88, target_rva: 0x996A0, target_id: Some("?EnumDAdvise@CDefLink@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"), target_name: Some("public: virtual long __cdecl CDefLink::EnumDAdvise(struct IEnumSTATDATA * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3B48, slot: 0, byte_offset: 0, target_rva: 0xA6190, target_id: Some("?QueryInterface@CInnerUnk@CComCat@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CComCat::CInnerUnk::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3B48, slot: 1, byte_offset: 8, target_rva: 0xA4810, target_id: Some("?AddRef@CInnerUnk@CComCat@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CComCat::CInnerUnk::AddRef(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD3B48, slot: 2, byte_offset: 16, target_rva: 0xA69E0, target_id: Some("?Release@CInnerUnk@CComCat@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CComCat::CInnerUnk::Release(void)"), ambiguous: false, this_adjustment: None },
@@ -15744,28 +15744,28 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD4260, slot: 4, byte_offset: 32, target_rva: 0xACA20, target_id: Some("?Skip@CEnumClassesOfCategories@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumClassesOfCategories::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD4260, slot: 5, byte_offset: 40, target_rva: 0xAC1B0, target_id: Some("?Reset@CEnumClassesOfCategories@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumClassesOfCategories::Reset(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD4260, slot: 6, byte_offset: 48, target_rva: 0xA8900, target_id: Some("?Clone@CEnumClassesOfCategories@@UEAAJPEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CEnumClassesOfCategories::Clone(struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 0, byte_offset: 0, target_rva: 0xAB5E0, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 1, byte_offset: 8, target_rva: 0xA83A0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 2, byte_offset: 16, target_rva: 0xABAA0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 3, byte_offset: 24, target_rva: 0xA92B0, target_id: Some("?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::GetIids(unsigned long *, struct _GUID * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 4, byte_offset: 32, target_rva: 0xA9690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 5, byte_offset: 40, target_rva: 0x84100, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 7, byte_offset: 56, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 8, byte_offset: 64, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 9, byte_offset: 72, target_rva: 0xA9390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4298, slot: 10, byte_offset: 80, target_rva: 0xA7F40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 0, byte_offset: 0, target_rva: 0xAB540, target_id: Some("?QueryInterface@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 1, byte_offset: 8, target_rva: 0xA8340, target_id: Some("?AddRef@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 2, byte_offset: 16, target_rva: 0xABA90, target_id: Some("?Release@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 3, byte_offset: 24, target_rva: 0xA9230, target_id: Some("?GetIids@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::GetIids(unsigned long *, struct _GUID * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 4, byte_offset: 32, target_rva: 0xA9720, target_id: Some("?GetRuntimeClassName@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::GetRuntimeClassName(struct HSTRING__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 5, byte_offset: 40, target_rva: 0x14F00, target_id: Some("?GetTrustLevel@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::GetTrustLevel(enum TrustLevel *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 6, byte_offset: 48, target_rva: 0xAA4F0, target_id: Some("?Lookup@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::Lookup(struct HSTRING__*, struct IInspectable * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 7, byte_offset: 56, target_rva: 0x150F0, target_id: Some("?get_Size@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::get_Size(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 8, byte_offset: 64, target_rva: 0xA9AE0, target_id: Some("?HasKey@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAE@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::HasKey(struct HSTRING__*, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 9, byte_offset: 72, target_rva: 0x150D0, target_id: Some("?Split@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@456@0@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::Split(struct Windows::Foundation::Collections::IMapView<struct HSTRING__*, struct IInspectable *> * *, struct Windows::Foundation::Collections::IMapView<struct HSTRING__*, struct IInspectable *> * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD42F0, slot: 10, byte_offset: 80, target_rva: 0xA8180, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 0, byte_offset: 0, target_rva: 0xAB540, target_id: Some("?QueryInterface@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 1, byte_offset: 8, target_rva: 0xA8340, target_id: Some("?AddRef@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 2, byte_offset: 16, target_rva: 0xABA90, target_id: Some("?Release@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 3, byte_offset: 24, target_rva: 0xA9230, target_id: Some("?GetIids@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::GetIids(unsigned long *, struct _GUID * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 4, byte_offset: 32, target_rva: 0xA9720, target_id: Some("?GetRuntimeClassName@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::GetRuntimeClassName(struct HSTRING__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 5, byte_offset: 40, target_rva: 0x14F00, target_id: Some("?GetTrustLevel@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::GetTrustLevel(enum TrustLevel *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 6, byte_offset: 48, target_rva: 0xAA4F0, target_id: Some("?Lookup@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAPEAUIInspectable@@@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::Lookup(struct HSTRING__*, struct IInspectable * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 7, byte_offset: 56, target_rva: 0x150F0, target_id: Some("?get_Size@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::get_Size(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 8, byte_offset: 64, target_rva: 0xA9AE0, target_id: Some("?HasKey@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAE@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::HasKey(struct HSTRING__*, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 9, byte_offset: 72, target_rva: 0x150D0, target_id: Some("?Split@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@456@0@Z"), target_name: Some("public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::Split(struct Windows::Foundation::Collections::IMapView<struct HSTRING__*, struct IInspectable *> * *, struct Windows::Foundation::Collections::IMapView<struct HSTRING__*, struct IInspectable *> * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4298, slot: 10, byte_offset: 80, target_rva: 0xA8180, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 0, byte_offset: 0, target_rva: 0xAB5E0, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 1, byte_offset: 8, target_rva: 0xA83A0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 2, byte_offset: 16, target_rva: 0xABAA0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 3, byte_offset: 24, target_rva: 0xA92B0, target_id: Some("?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::GetIids(unsigned long *, struct _GUID * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 4, byte_offset: 32, target_rva: 0xA9690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 5, byte_offset: 40, target_rva: 0x84100, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 6, byte_offset: 48, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 7, byte_offset: 56, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 8, byte_offset: 64, target_rva: 0x27440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 9, byte_offset: 72, target_rva: 0xA9390, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD42F0, slot: 10, byte_offset: 80, target_rva: 0xA7F40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD4348, slot: 0, byte_offset: 0, target_rva: 0x35950, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD4348, slot: 1, byte_offset: 8, target_rva: 0x35850, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD4348, slot: 2, byte_offset: 16, target_rva: 0x359B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -15789,22 +15789,22 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD43C8, slot: 4, byte_offset: 32, target_rva: 0xAE220, target_id: Some("?Skip@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumGUID, struct _GUID>::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD43C8, slot: 5, byte_offset: 40, target_rva: 0xAE050, target_id: Some("?Reset@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumGUID, struct _GUID>::Reset(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD43C8, slot: 6, byte_offset: 48, target_rva: 0xAD5F0, target_id: Some("?Clone@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJPEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumGUID, struct _GUID>::Clone(struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 0, byte_offset: 0, target_rva: 0xADF10, target_id: Some("?QueryInterface@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 1, byte_offset: 8, target_rva: 0x15110, target_id: Some("?AddRef@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 2, byte_offset: 16, target_rva: 0xADFC0, target_id: Some("?Release@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 3, byte_offset: 24, target_rva: 0xADD30, target_id: Some("?Next@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJKPEAUtagCATEGORYINFO@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Next(unsigned long, struct tagCATEGORYINFO *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 4, byte_offset: 32, target_rva: 0xAE0D0, target_id: Some("?Skip@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 5, byte_offset: 40, target_rva: 0xAE050, target_id: Some("?Reset@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Reset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4400, slot: 6, byte_offset: 48, target_rva: 0xAD480, target_id: Some("?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Clone(struct IEnumCATEGORYINFO * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 0, byte_offset: 0, target_rva: 0xADF70, target_id: Some("?QueryInterface@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 1, byte_offset: 8, target_rva: 0x14AB0, target_id: Some("?AddRef@CsCatInfo@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CsCatInfo::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 2, byte_offset: 16, target_rva: 0xAE020, target_id: Some("?Release@CsCatInfo@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CsCatInfo::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 3, byte_offset: 24, target_rva: 0xAD760, target_id: Some("?EnumCategories@CsCatInfo@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumCategories(unsigned long, struct IEnumCATEGORYINFO * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 4, byte_offset: 32, target_rva: 0xADB30, target_id: Some("?GetCategoryDesc@CsCatInfo@@UEAAJAEBU_GUID@@KPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::GetCategoryDesc(struct _GUID const &, unsigned long, unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 5, byte_offset: 40, target_rva: 0xAD8A0, target_id: Some("?EnumClassesOfCategories@CsCatInfo@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumClassesOfCategories(unsigned long, struct _GUID const * const, unsigned long, struct _GUID const * const, struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 6, byte_offset: 48, target_rva: 0xADC80, target_id: Some("?IsClassOfCategories@CsCatInfo@@UEAAJAEBU_GUID@@KQEBU2@K1@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::IsClassOfCategories(struct _GUID const &, unsigned long, struct _GUID const * const, unsigned long, struct _GUID const * const)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 7, byte_offset: 56, target_rva: 0xADA10, target_id: Some("?EnumImplCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumImplCategoriesOfClass(struct _GUID const &, struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD4438, slot: 8, byte_offset: 64, target_rva: 0xADAA0, target_id: Some("?EnumReqCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumReqCategoriesOfClass(struct _GUID const &, struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 0, byte_offset: 0, target_rva: 0xADF70, target_id: Some("?QueryInterface@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 1, byte_offset: 8, target_rva: 0x14AB0, target_id: Some("?AddRef@CsCatInfo@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CsCatInfo::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 2, byte_offset: 16, target_rva: 0xAE020, target_id: Some("?Release@CsCatInfo@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CsCatInfo::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 3, byte_offset: 24, target_rva: 0xAD760, target_id: Some("?EnumCategories@CsCatInfo@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumCategories(unsigned long, struct IEnumCATEGORYINFO * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 4, byte_offset: 32, target_rva: 0xADB30, target_id: Some("?GetCategoryDesc@CsCatInfo@@UEAAJAEBU_GUID@@KPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::GetCategoryDesc(struct _GUID const &, unsigned long, unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 5, byte_offset: 40, target_rva: 0xAD8A0, target_id: Some("?EnumClassesOfCategories@CsCatInfo@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumClassesOfCategories(unsigned long, struct _GUID const * const, unsigned long, struct _GUID const * const, struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 6, byte_offset: 48, target_rva: 0xADC80, target_id: Some("?IsClassOfCategories@CsCatInfo@@UEAAJAEBU_GUID@@KQEBU2@K1@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::IsClassOfCategories(struct _GUID const &, unsigned long, struct _GUID const * const, unsigned long, struct _GUID const * const)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 7, byte_offset: 56, target_rva: 0xADA10, target_id: Some("?EnumImplCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumImplCategoriesOfClass(struct _GUID const &, struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4400, slot: 8, byte_offset: 64, target_rva: 0xADAA0, target_id: Some("?EnumReqCategoriesOfClass@CsCatInfo@@UEAAJAEBU_GUID@@PEAPEAUIEnumGUID@@@Z"), target_name: Some("public: virtual long __cdecl CsCatInfo::EnumReqCategoriesOfClass(struct _GUID const &, struct IEnumGUID * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 0, byte_offset: 0, target_rva: 0xADF10, target_id: Some("?QueryInterface@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 1, byte_offset: 8, target_rva: 0x15110, target_id: Some("?AddRef@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 2, byte_offset: 16, target_rva: 0xADFC0, target_id: Some("?Release@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 3, byte_offset: 24, target_rva: 0xADD30, target_id: Some("?Next@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJKPEAUtagCATEGORYINFO@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Next(unsigned long, struct tagCATEGORYINFO *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 4, byte_offset: 32, target_rva: 0xAE0D0, target_id: Some("?Skip@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 5, byte_offset: 40, target_rva: 0xAE050, target_id: Some("?Reset@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Reset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD4448, slot: 6, byte_offset: 48, target_rva: 0xAD480, target_id: Some("?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"), target_name: Some("public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Clone(struct IEnumCATEGORYINFO * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD4480, slot: 0, byte_offset: 0, target_rva: 0x14BD0, target_id: Some("?QueryInterface@CStreamDummy@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CStreamDummy::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD4480, slot: 1, byte_offset: 8, target_rva: 0x14B50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD4480, slot: 2, byte_offset: 16, target_rva: 0x14B50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
@@ -15842,14 +15842,14 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xD4570, slot: 4, byte_offset: 32, target_rva: 0x15210, target_id: Some("?Skip@CEnumConnectionsImpl@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CEnumConnectionsImpl::Skip(unsigned long)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD4570, slot: 5, byte_offset: 40, target_rva: 0x14E90, target_id: Some("?Reset@CEnumConnectionsImpl@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CEnumConnectionsImpl::Reset(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD4570, slot: 6, byte_offset: 48, target_rva: 0xBC560, target_id: Some("?Clone@CEnumConnectionsImpl@@UEAAJPEAPEAUIEnumConnections@@@Z"), target_name: Some("public: virtual long __cdecl CEnumConnectionsImpl::Clone(struct IEnumConnections * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 0, byte_offset: 0, target_rva: 0xBCD80, target_id: Some("?QueryInterface@CSyncSync@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 1, byte_offset: 8, target_rva: 0x14BB0, target_id: Some("?AddRef@CSyncSync@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSyncSync::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 2, byte_offset: 16, target_rva: 0xBCDF0, target_id: Some("?Release@CSyncSync@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSyncSync::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 3, byte_offset: 24, target_rva: 0xBCD00, target_id: Some("?OnNextState@CSyncSync@@UEAAJGHPEAUISyncAdvise@@@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::OnNextState(unsigned short, int, struct ISyncAdvise *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 4, byte_offset: 32, target_rva: 0xBCD50, target_id: Some("?OnShareWait@CSyncSync@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::OnShareWait(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 5, byte_offset: 40, target_rva: 0xBCD20, target_id: Some("?OnShareFinished@CSyncSync@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CSyncSync::OnShareFinished(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45A8, slot: 6, byte_offset: 48, target_rva: 0xBCCE0, target_id: Some("?OnContinue@CSyncSync@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::OnContinue(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD45E0, slot: 0, byte_offset: 0, target_rva: 0x35CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45A8, slot: 0, byte_offset: 0, target_rva: 0x35CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 0, byte_offset: 0, target_rva: 0xBCD80, target_id: Some("?QueryInterface@CSyncSync@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 1, byte_offset: 8, target_rva: 0x14BB0, target_id: Some("?AddRef@CSyncSync@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSyncSync::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 2, byte_offset: 16, target_rva: 0xBCDF0, target_id: Some("?Release@CSyncSync@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CSyncSync::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 3, byte_offset: 24, target_rva: 0xBCD00, target_id: Some("?OnNextState@CSyncSync@@UEAAJGHPEAUISyncAdvise@@@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::OnNextState(unsigned short, int, struct ISyncAdvise *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 4, byte_offset: 32, target_rva: 0xBCD50, target_id: Some("?OnShareWait@CSyncSync@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::OnShareWait(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 5, byte_offset: 40, target_rva: 0xBCD20, target_id: Some("?OnShareFinished@CSyncSync@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CSyncSync::OnShareFinished(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD45B0, slot: 6, byte_offset: 48, target_rva: 0xBCCE0, target_id: Some("?OnContinue@CSyncSync@@UEAAJPEAH@Z"), target_name: Some("public: virtual long __cdecl CSyncSync::OnContinue(int *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD45E8, slot: 0, byte_offset: 0, target_rva: 0xC9870, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ITypeLibRegistration, class Microsoft::WRL::FtmBase>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xD45E8, slot: 1, byte_offset: 8, target_rva: 0x7D590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xD45E8, slot: 2, byte_offset: 16, target_rva: 0xC99B0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ITypeLibRegistration, class Microsoft::WRL::FtmBase>::Release(void)"), ambiguous: false, this_adjustment: None },
@@ -28263,42 +28263,6 @@ pub unsafe fn IClipboardTaskCompletion_vslot_4_abi_equivalent(this: *mut c_void,
     unsafe { function(this, p0) }
 }
 
-/// Slot 1: public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CWrapperBase_struct_IStream_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CWrapperBase_struct_IStream_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 14: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CWrapperBase_struct_IStream_vslot_14_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 1: public: virtual unsigned long __cdecl CWrapperBase<struct IUnknown>::AddRef(void)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -28371,6 +28335,42 @@ pub unsafe fn CWrapperBase_struct_IStorage_vslot_18_abi_equivalent(this: *mut c_
     unsafe { function(this, p0) }
 }
 
+/// Slot 1: public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CWrapperBase_struct_IStream_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl CWrapperBase<struct IStream>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CWrapperBase_struct_IStream_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 14: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CWrapperBase_struct_IStream_vslot_14_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
 /// Slot 1: public: virtual unsigned long __cdecl CWrapperBase<struct IEnumFORMATETC>::AddRef(void)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -28404,18 +28404,6 @@ pub unsafe fn CWrapperBase_struct_IEnumFORMATETC_vslot_2_Release(this: *mut c_vo
 pub unsafe fn CWrapperBase_struct_IEnumFORMATETC_vslot_7_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CBrokeredClipDataObject::InvokeAsClipboard(struct IRunAsClipboard *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IImpersonateClipboardOwner_vslot_3_InvokeAsClipboard(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
 }
 
@@ -28525,6 +28513,18 @@ pub unsafe fn IDataObject_vslot_8_EnumFormatEtc_3(this: *mut c_void, p0: u32, p1
     let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
+}
+
+/// Slot 3: public: virtual long __cdecl CBrokeredClipDataObject::InvokeAsClipboard(struct IRunAsClipboard *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IImpersonateClipboardOwner_vslot_3_InvokeAsClipboard(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 3: public: virtual long __cdecl ClipboardDataObjectTask::RunToTimeLimit(void)
@@ -28767,66 +28767,6 @@ pub unsafe fn Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFl
     unsafe { function(this, p0) }
 }
 
-/// Slot 3: public: virtual long __cdecl CEnumFmt::Next(unsigned long, struct tagFORMATETC *, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CEnumFmt_vslot_3_Next(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CEnumFmt::Skip(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CEnumFmt_vslot_4_Skip(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual long __cdecl CEnumFmt::Reset(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CEnumFmt_vslot_5_Reset(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 6: public: virtual long __cdecl CEnumFmt::Clone(struct IEnumFORMATETC * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CEnumFmt_vslot_6_Clone(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 7: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CEnumFmt_vslot_7_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 3: public: virtual long __cdecl CEnumFmt10::Next(unsigned long, struct tagFORMATETC *, unsigned long *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -28909,6 +28849,66 @@ pub unsafe fn CEnumFmt10_vslot_9_InitFromScratch(this: *mut c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CEnumFmt::Next(unsigned long, struct tagFORMATETC *, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CEnumFmt_vslot_3_Next(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CEnumFmt::Skip(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CEnumFmt_vslot_4_Skip(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual long __cdecl CEnumFmt::Reset(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CEnumFmt_vslot_5_Reset(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 6: public: virtual long __cdecl CEnumFmt::Clone(struct IEnumFORMATETC * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CEnumFmt_vslot_6_Clone(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 7: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CEnumFmt_vslot_7_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 0: private: virtual long __cdecl CEnumVerb::QueryInterface(struct _GUID const &, void * *)
@@ -28995,6 +28995,42 @@ pub unsafe fn CEnumVerb_vslot_6_Clone(this: *mut c_void, p0: *mut ::core::ffi::c
     unsafe { function(this, p0) }
 }
 
+/// Slot 0: public: virtual long __cdecl CDefLink::CPrivUnknown::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDefLink__CPrivUnknown_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDefLink__CPrivUnknown_vslot_1_abi_equivalent(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl CDefLink::CPrivUnknown::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CDefLink__CPrivUnknown_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
 /// Slot 0: multiple names share this proven ABI signature
 /// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
@@ -29076,6 +29112,42 @@ pub unsafe fn CDefLink__CAdvSinkImpl_vslot_6_OnSave(this: *mut c_void) -> () {
 pub unsafe fn CDefLink__CAdvSinkImpl_vslot_7_OnClose(this: *mut c_void) -> () {
     let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDefLink::GetRunningClass(struct _GUID *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IRunnableObject_vslot_3_GetRunningClass_2(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDefLink::Run(struct IBindCtx *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IRunnableObject_vslot_4_Run_2(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual int __cdecl CDefLink::IsRunning(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IRunnableObject_vslot_5_IsRunning_2(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
@@ -29161,354 +29233,6 @@ pub unsafe fn IPersistStorage_vslot_9_HandsOffStorage_3(this: *mut c_void) -> i3
     let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
-}
-
-/// Slot 0: public: virtual long __cdecl CDefLink::CPrivUnknown::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDefLink__CPrivUnknown_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDefLink__CPrivUnknown_vslot_1_abi_equivalent(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl CDefLink::CPrivUnknown::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CDefLink__CPrivUnknown_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDefLink::SetUpdateOptions(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_3_SetUpdateOptions(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDefLink::GetUpdateOptions(unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_4_GetUpdateOptions(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual long __cdecl CDefLink::SetSourceMoniker(struct IMoniker *, struct _GUID const &)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_5_SetSourceMoniker(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 6: public: virtual long __cdecl CDefLink::GetSourceMoniker(struct IMoniker * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_6_GetSourceMoniker(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 7: public: virtual long __cdecl CDefLink::SetSourceDisplayName(unsigned short const *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_7_SetSourceDisplayName(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 8: public: virtual long __cdecl CDefLink::GetSourceDisplayName(unsigned short * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_8_GetSourceDisplayName(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 9: public: virtual long __cdecl CDefLink::BindToSource(unsigned long, struct IBindCtx *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_9_BindToSource(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 10: public: virtual long __cdecl CDefLink::BindIfRunning(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_10_BindIfRunning(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 11: public: virtual long __cdecl CDefLink::GetBoundSource(struct IUnknown * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_11_GetBoundSource(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 12: public: virtual long __cdecl CDefLink::UnbindSource(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_12_UnbindSource(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 13: public: virtual long __cdecl CDefLink::Update(struct IBindCtx *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IOleLink_vslot_13_Update(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDefLink::GetRunningClass(struct _GUID *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IRunnableObject_vslot_3_GetRunningClass_2(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDefLink::Run(struct IBindCtx *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IRunnableObject_vslot_4_Run_2(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual int __cdecl CDefLink::IsRunning(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IRunnableObject_vslot_5_IsRunning_2(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 0: public: virtual long __cdecl CDefLink::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_0_QueryInterface_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl CDefLink::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_1_AddRef_4(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl CDefLink::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_2_Release_4(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CDefLink::GetData(struct tagFORMATETC *, struct tagSTGMEDIUM *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_3_GetData_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 4: public: virtual long __cdecl CDefLink::GetDataHere(struct tagFORMATETC *, struct tagSTGMEDIUM *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_4_GetDataHere_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 5: public: virtual long __cdecl CDefLink::QueryGetData(struct tagFORMATETC *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_5_QueryGetData_5(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 6: public: virtual long __cdecl CDefLink::GetCanonicalFormatEtc(struct tagFORMATETC *, struct tagFORMATETC *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_6_GetCanonicalFormatEtc_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 7: public: virtual long __cdecl CDefLink::SetData(struct tagFORMATETC *, struct tagSTGMEDIUM *, int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_7_SetData_5(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 8: public: virtual long __cdecl CDefLink::EnumFormatEtc(unsigned long, struct IEnumFORMATETC * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_8_EnumFormatEtc_4(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 9: public: virtual long __cdecl CDefLink::DAdvise(struct tagFORMATETC *, unsigned long, struct IAdviseSink *, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_9_DAdvise_3(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
-}
-
-/// Slot 10: public: virtual long __cdecl CDefLink::DUnadvise(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_10_DUnadvise_3(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 11: public: virtual long __cdecl CDefLink::EnumDAdvise(struct IEnumSTATDATA * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IDataObject_vslot_11_EnumDAdvise_3(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
 }
 
 /// Slot 3: public: virtual long __cdecl CDefLink::SetClientSite(struct IOleClientSite *)
@@ -29739,6 +29463,138 @@ pub unsafe fn IOleObject_vslot_22_GetMiscStatus_2(this: *mut c_void, p0: u32, p1
     unsafe { function(this, p0, p1) }
 }
 
+/// Slot 3: public: virtual long __cdecl CDefLink::SetUpdateOptions(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_3_SetUpdateOptions(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDefLink::GetUpdateOptions(unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_4_GetUpdateOptions(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual long __cdecl CDefLink::SetSourceMoniker(struct IMoniker *, struct _GUID const &)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_5_SetSourceMoniker(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 6: public: virtual long __cdecl CDefLink::GetSourceMoniker(struct IMoniker * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_6_GetSourceMoniker(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 7: public: virtual long __cdecl CDefLink::SetSourceDisplayName(unsigned short const *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_7_SetSourceDisplayName(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 8: public: virtual long __cdecl CDefLink::GetSourceDisplayName(unsigned short * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_8_GetSourceDisplayName(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 9: public: virtual long __cdecl CDefLink::BindToSource(unsigned long, struct IBindCtx *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_9_BindToSource(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 10: public: virtual long __cdecl CDefLink::BindIfRunning(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_10_BindIfRunning(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 11: public: virtual long __cdecl CDefLink::GetBoundSource(struct IUnknown * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_11_GetBoundSource(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 12: public: virtual long __cdecl CDefLink::UnbindSource(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_12_UnbindSource(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 13: public: virtual long __cdecl CDefLink::Update(struct IBindCtx *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IOleLink_vslot_13_Update(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
 /// Slot 0: multiple names share this proven ABI signature
 /// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
@@ -29773,6 +29629,150 @@ pub unsafe fn CRefExportCount_vslot_2_IsReallyRunning(this: *mut c_void) -> i32 
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
+}
+
+/// Slot 0: public: virtual long __cdecl CDefLink::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_0_QueryInterface_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl CDefLink::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_1_AddRef_4(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl CDefLink::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_2_Release_4(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CDefLink::GetData(struct tagFORMATETC *, struct tagSTGMEDIUM *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_3_GetData_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 4: public: virtual long __cdecl CDefLink::GetDataHere(struct tagFORMATETC *, struct tagSTGMEDIUM *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_4_GetDataHere_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 5: public: virtual long __cdecl CDefLink::QueryGetData(struct tagFORMATETC *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_5_QueryGetData_5(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 6: public: virtual long __cdecl CDefLink::GetCanonicalFormatEtc(struct tagFORMATETC *, struct tagFORMATETC *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_6_GetCanonicalFormatEtc_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 7: public: virtual long __cdecl CDefLink::SetData(struct tagFORMATETC *, struct tagSTGMEDIUM *, int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_7_SetData_5(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 8: public: virtual long __cdecl CDefLink::EnumFormatEtc(unsigned long, struct IEnumFORMATETC * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_8_EnumFormatEtc_4(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 9: public: virtual long __cdecl CDefLink::DAdvise(struct tagFORMATETC *, unsigned long, struct IAdviseSink *, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_9_DAdvise_3(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 10: public: virtual long __cdecl CDefLink::DUnadvise(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_10_DUnadvise_3(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 11: public: virtual long __cdecl CDefLink::EnumDAdvise(struct IEnumSTATDATA * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IDataObject_vslot_11_EnumDAdvise_3(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 0: public: virtual long __cdecl CComCat::CInnerUnk::QueryInterface(struct _GUID const &, void * *)
@@ -31479,90 +31479,6 @@ pub unsafe fn CEnumClassesOfCategories_vslot_6_Clone(this: *mut c_void, p0: *mut
     unsafe { function(this, p0) }
 }
 
-/// Slot 0: public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_0_QueryInterface_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_1_AddRef_4(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_2_Release_4(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::GetIids(unsigned long *, struct _GUID * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_3_GetIids_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 4: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_4_abi_equivalent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_5_abi_equivalent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 10: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_10_abi_equivalent_4(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 0: public: virtual long __cdecl Windows::Foundation::Collections::Internal::NaiveSplitView<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct IInspectable *>, struct Windows::Foundation::Collections::Internal::DefaultHashMapOptions<struct HSTRING__*, struct IInspectable *, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*> > >::ChunkView::QueryInterface(struct _GUID const &, void * *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -31690,6 +31606,90 @@ pub unsafe fn Windows__Foundation__Collections__Internal__NaiveSplitView_struct_
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
 pub unsafe fn Windows__Foundation__Collections__Internal__NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________ChunkView_vslot_10_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_0_QueryInterface_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_1_AddRef_4(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_2_Release_4(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<1>, 1, 1, 0, struct Windows::Foundation::Collections::IIterator<struct Windows::Foundation::Collections::IKeyValuePair<struct HSTRING__*, struct IInspectable *> *> >::GetIids(unsigned long *, struct _GUID * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_3_GetIids_4(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 4: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_4_abi_equivalent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_5_abi_equivalent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 10: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Foundation__Collections__IIterator_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable_vslot_10_abi_equivalent_4(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
@@ -31899,90 +31899,6 @@ pub unsafe fn CSCMergedEnum_struct_IEnumGUID__struct__GUID_vslot_6_Clone(this: *
     unsafe { function(this, p0) }
 }
 
-/// Slot 0: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::QueryInterface(struct _GUID const &, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 1: public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::AddRef(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_1_AddRef(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_2_Release(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 3: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Next(unsigned long, struct tagCATEGORYINFO *, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_3_Next(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 4: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Skip(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_4_Skip(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 5: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Reset(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_5_Reset(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 6: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Clone(struct IEnumCATEGORYINFO * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_6_Clone(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
 /// Slot 0: public: virtual long __cdecl CsCatInfo::QueryInterface(struct _GUID const &, void * *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -32089,6 +32005,90 @@ pub unsafe fn CsCatInfo_vslot_8_EnumReqCategoriesOfClass(this: *mut c_void, p0: 
     let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
+}
+
+/// Slot 0: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::QueryInterface(struct _GUID const &, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_0_QueryInterface(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 1: public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::AddRef(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_1_AddRef(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual unsigned long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_2_Release(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Next(unsigned long, struct tagCATEGORYINFO *, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_3_Next(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 4: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Skip(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_4_Skip(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 5: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Reset(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_5_Reset(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 6: public: virtual long __cdecl CSCMergedEnum<struct IEnumCATEGORYINFO, struct tagCATEGORYINFO>::Clone(struct IEnumCATEGORYINFO * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO_vslot_6_Clone(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 0: public: virtual long __cdecl CStreamDummy::QueryInterface(struct _GUID const &, void * *)
