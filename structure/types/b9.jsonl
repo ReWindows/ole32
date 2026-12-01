@@ -1,2 +1,2 @@
-{"@id":"HENHMETAFILE__","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"unused","offset":0,"type_index":116,"width":4}],"index":4472,"kind":"struct","methods":[],"name":"HENHMETAFILE__","packed":false,"size":4}
-{"@id":"IEnumSTATSTG","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"lpVtbl","offset":0,"type_index":5678,"width":8}],"index":5685,"kind":"struct","methods":[],"name":"IEnumSTATSTG","packed":false,"size":8}
+{"@id":"HENHMETAFILE__","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"unused","offset":0,"type_index":116,"width":4}],"index":4454,"kind":"struct","methods":[],"name":"HENHMETAFILE__","packed":false,"size":4}
+{"@id":"IEnumSTATSTG","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"lpVtbl","offset":0,"type_index":5689,"width":8}],"index":5693,"kind":"struct","methods":[],"name":"IEnumSTATSTG","packed":false,"size":8}
