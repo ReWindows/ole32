@@ -10,7 +10,6 @@
 {"@id":"?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z","CBindHost::MonikerBindToStorage"]}
 {"@id":"?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z","symbol_ids":["?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z","CDdeObject::OleCallBack"]}
 {"@id":"?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z","symbol_ids":["?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z","CRunningObjectTable::OnDisconnect"]}
-{"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","wil::details::ReportUsageToService"]}
 {"@id":"?get@?$static_lazy@VComTrace@@@details@wil@@QEAAPEAVComTrace@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VComTrace@@@details@wil@@QEAAPEAVComTrace@@P6AXXZ@Z","wil::details::static_lazy<ComTrace>::get"]}
 {"@id":"OleInitializeEx","symbol_ids":["OleInitializeEx"]}
 {"@id":"__Interceptor_meth448","symbol_ids":["__Interceptor_meth448"]}
