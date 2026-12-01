@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":567804,"/size":98,"@id":"<lambda_6f4782ebc19205c7a0a33c934cad6e9e>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149656,"/size":34,"@id":"??$Release@UMD_INTERFACE@@@@YAXAEAPEAUMD_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513292,"/size":119,"@id":"??$RunSyncOnMTAThread@V<lambda_0388261dc88fa16cac0d060f3760deb2>@@@@YAJV<lambda_0388261dc88fa16cac0d060f3760deb2>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592420,"/size":106,"@id":"??1Completer@?$static_lazy@VDragDropLogging@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311152,"/size":50,"@id":"?GetClassID@CAntiMoniker@@EEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207936,"/size":8,"@id":"?InnerAddRef@MarshallingChannel@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568580,"/size":98,"@id":"<lambda_6f4782ebc19205c7a0a33c934cad6e9e>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149064,"/size":34,"@id":"??$Release@UMD_INTERFACE@@@@YAXAEAPEAUMD_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513884,"/size":119,"@id":"??$RunSyncOnMTAThread@V<lambda_0388261dc88fa16cac0d060f3760deb2>@@@@YAJV<lambda_0388261dc88fa16cac0d060f3760deb2>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592916,"/size":106,"@id":"??1Completer@?$static_lazy@VDragDropLogging@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311248,"/size":50,"@id":"?GetClassID@CAntiMoniker@@EEAAJPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208032,"/size":8,"@id":"?InnerAddRef@MarshallingChannel@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307616,"/size":43,"@id":"?Inverse@CItemMoniker@@UEAAJPEAPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615168,"/size":147,"@id":"?IsMDIAccelerator@@YAHPEAUtagMSG@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734948,"/size":777,"@id":"?RenderMetafile@CPicture@@QEAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737168,"/size":246,"@id":"?SetPictExt@CPicture@@AEAAXPEAUHDC__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715184,"/size":111,"@id":"?StdTypesGetClassObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75904,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693896,"/size":220,"@id":"?UtGetClassID@@YAHPEAUIUnknown@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18372,"/size":77,"@id":"?VerifyCallerIsClipboardOwner@@YAPEAUHWND__@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346112,"/size":96,"@id":"ASYNC_STGMEDIUM_UserSize64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337552,"/size":208,"@id":"HMETAFILEPICT_UserSize64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361616,"/size":32,"@id":"HSTRING_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205136,"/size":32,"@id":"__Interceptor_meth992"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756517,"/size":16,"@id":"`CPropertySection::`scalar deleting destructor''::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615616,"/size":147,"@id":"?IsMDIAccelerator@@YAHPEAUtagMSG@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735252,"/size":777,"@id":"?RenderMetafile@CPicture@@QEAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737472,"/size":246,"@id":"?SetPictExt@CPicture@@AEAAXPEAUHDC__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715392,"/size":111,"@id":"?StdTypesGetClassObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43096,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694232,"/size":220,"@id":"?UtGetClassID@@YAHPEAUIUnknown@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18388,"/size":77,"@id":"?VerifyCallerIsClipboardOwner@@YAPEAUHWND__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346272,"/size":96,"@id":"ASYNC_STGMEDIUM_UserSize64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337808,"/size":208,"@id":"HMETAFILEPICT_UserSize64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361776,"/size":32,"@id":"HSTRING_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205232,"/size":32,"@id":"__Interceptor_meth992"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756821,"/size":16,"@id":"`CPropertySection::`scalar deleting destructor''::`1'::dtor$1"}
