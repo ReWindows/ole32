@@ -4,19 +4,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100624,"/size":58,"@id":"??_GCROTItem@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274716,"/size":117,"@id":"??_GCallFrame@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282204,"/size":115,"@id":"?CalculateSpinCount@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778396,"/size":173,"@id":"?CreateDropWrapper@@YAJPEAUIDataObject@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778412,"/size":173,"@id":"?CreateDropWrapper@@YAJPEAUIDataObject@@PEAPEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91872,"/size":6,"@id":"?GetTimeOfLastChange@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598160,"/size":140,"@id":"?Load@CMfObject@@UEAAJPEAUIStream@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767664,"/size":224,"@id":"?Next@RegistryVerbIterator@@UEAAJPEAPEAUIOleVerb@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598176,"/size":140,"@id":"?Load@CMfObject@@UEAAJPEAUIStream@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767680,"/size":224,"@id":"?Next@RegistryVerbIterator@@UEAAJPEAPEAUIOleVerb@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217360,"/size":16,"@id":"?Release@CPicture@@WBI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434640,"/size":203,"@id":"?SetData@CDataObjectImpl@CDdeObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552704,"/size":100,"@id":"?Stat@CLimitedStreamBase@@UEAAJPEAUtagSTATSTG@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552720,"/size":100,"@id":"?Stat@CLimitedStreamBase@@UEAAJPEAUtagSTATSTG@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217472,"/size":16,"@id":"?get_Height@CPicture@@W7EAAJPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170624,"/size":16,"@id":"CStdAsyncStubBuffer_Release"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757936,"/size":183,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_a38b2e3270d9532a8384ef398524bb46> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757952,"/size":183,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_a38b2e3270d9532a8384ef398524bb46> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182320,"/size":32,"@id":"__Interceptor_meth58"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":32,"@id":"__Interceptor_meth685"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202832,"/size":32,"@id":"__Interceptor_meth699"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":32,"@id":"__Interceptor_meth741"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211440,"/size":32,"@id":"__Interceptor_meth968"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738807,"/size":29,"@id":"`CSyncSync::Create'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738823,"/size":29,"@id":"`CSyncSync::Create'::`1'::dtor$0"}

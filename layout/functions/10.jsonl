@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176544,"/size":312,"@id":"?CClipClientDataWrapper_InnerClipDataQueryInterface@OleClipboardTracing@@SAXJAEBU_GUID@@PEAPEAXV?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@45@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178072,"/size":279,"@id":"?CClipDataObject_MatchFormatetcEtw@OleClipboardTracing@@SAXW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152744,"/size":23,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501724,"/size":99,"@id":"?EdpInlSetCurrentThreadPolicyEvaluation@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501740,"/size":99,"@id":"?EdpInlSetCurrentThreadPolicyEvaluation@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":51,"@id":"?GetNdrVersion@Interceptor@@EEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322496,"/size":132,"@id":"?IsEqual@CObjrefMoniker@@UEAAJPEAUIMoniker@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410640,"/size":231,"@id":"?NoteChangeTime@CRunningObjectTable@@UEAAJKPEAU_FILETIME@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214960,"/size":16,"@id":"?Release@LEGACY_INTERCEPTOR@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640752,"/size":124,"@id":"?UtCreateStorageOnHGlobal@@YAJPEAXHPEAPEAUIStorage@@PEAPEAUILockBytes@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715216,"/size":63,"@id":"?get_CurDC@CPicture@@UEAAJPEAPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640768,"/size":124,"@id":"?UtCreateStorageOnHGlobal@@YAJPEAXHPEAPEAUIStorage@@PEAPEAUILockBytes@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715232,"/size":63,"@id":"?get_CurDC@CPicture@@UEAAJPEAPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427036,"/size":101,"@id":"?wFreePokeData@@YAXPEAVDDE_CHANNEL@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170688,"/size":16,"@id":"ObjectStublessClient20"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218399,"/size":32,"@id":"VerifyStackAvailable$filt$0"}
