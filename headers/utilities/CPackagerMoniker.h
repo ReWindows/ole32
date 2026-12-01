@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 24 member(s).
+// Reconstructed from ole32.dll by Windissect. 25 member(s).
 class CPackagerMoniker {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -13,6 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindToStorage@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z
     virtual long BindToStorage(IBindCtx *, IMoniker *, _GUID const &, void * *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPackagerMoniker@@QEAA@XZ
+    CPackagerMoniker();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CommonPrefixWith@CPackagerMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z
     virtual long CommonPrefixWith(IMoniker *, IMoniker * *);
@@ -43,7 +46,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Inverse@CPackagerMoniker@@UEAAJPEAPEAUIMoniker@@@Z
     virtual long Inverse(IMoniker * *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsDirty@CPackagerMoniker@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal

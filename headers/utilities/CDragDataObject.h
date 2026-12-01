@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 15 member(s).
+// Reconstructed from ole32.dll by Windissect. 16 member(s).
 class CDragDataObject {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CDragDataObject@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CDragDataObject@@QEAA@PEAUtagInterfaceData@@HK@Z
+    CDragDataObject(tagInterfaceData *, int, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DAdvise@CDragDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z
     virtual long DAdvise(tagFORMATETC *, unsigned long, IAdviseSink *, unsigned long *);

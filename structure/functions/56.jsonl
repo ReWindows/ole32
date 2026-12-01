@@ -1,10 +1,9 @@
-{"@id":"??$InvokeIfActive@V<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_e174a29c410f404b3b2cf06c7a80a00b> >"]}
+{"@id":"??0?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@QEAA@XZ","symbol_ids":["??0?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@QEAA@XZ","Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *>::IKeyValuePair<HSTRING__ *,IInspectable *>"]}
 {"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z","symbol_ids":["??0CDdeObject@@AEAA@PEAUIUnknown@@@Z","CDdeObject::CDdeObject"]}
 {"@id":"??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ","symbol_ids":["??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ","CBaseMInterfacePointerMarshalingStream::~CBaseMInterfacePointerMarshalingStream"]}
 {"@id":"?AddRef@CDefObject@@WBA@EAAKXZ","symbol_ids":["?AddRef@CDefObject@@WBA@EAAKXZ"]}
 {"@id":"?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z","symbol_ids":["?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z","DibMakeLogPalette"]}
 {"@id":"?DiscardHPRES@CMfObject@@UEAAXXZ","symbol_ids":["?DiscardHPRES@CMfObject@@UEAAXXZ","CMfObject::DiscardHPRES"]}
-{"@id":"?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ","symbol_ids":["?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ","CDefClient::DoOle20UnAdviseAll"]}
 {"@id":"?DragOver@CDragOperation@@QEAAHXZ","symbol_ids":["?DragOver@CDragOperation@@QEAAHXZ","CDragOperation::DragOver"]}
 {"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z","symbol_ids":["?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z","DISPATCH_CLIENT_FRAME::Free"]}
 {"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z","symbol_ids":["?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z","CProperty::ReadFromStream"]}
@@ -17,5 +16,6 @@
 {"@id":"HMETAFILE_UserUnmarshal64","symbol_ids":["HMETAFILE_UserUnmarshal64"]}
 {"@id":"OleNoteObjectVisible","symbol_ids":["OleNoteObjectVisible"]}
 {"@id":"TlgRegisterAggregateProviderEx","symbol_ids":["TlgRegisterAggregateProviderEx"]}
+{"@id":"ULToOLE2Stm","symbol_ids":["ULToOLE2Stm"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
 {"@id":"`dynamic atexit destructor for 'g_RotSem''","symbol_ids":["`dynamic atexit destructor for 'g_RotSem''"]}

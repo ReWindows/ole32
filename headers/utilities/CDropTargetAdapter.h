@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 6 member(s).
+// Reconstructed from ole32.dll by Windissect. 7 member(s).
 class CDropTargetAdapter {
 public:
     // Category: Method | Source: PDB Internal
@@ -20,4 +20,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateEnterpriseDropTargetStatus@CDropTargetAdapter@@AEAAJXZ
     long UpdateEnterpriseDropTargetStatus();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDropTargetAdapter@@AEAA@XZ
+    ~CDropTargetAdapter();
 };

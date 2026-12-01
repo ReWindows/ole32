@@ -1,4 +1,4 @@
-{"@id":"??_EDragDropLogging@@UEAAPEAXI@Z","symbol_ids":["??_EDragDropLogging@@UEAAPEAXI@Z","??_EOleDragDropTracing@@UEAAPEAXI@Z","??_GDragDropLogging@@UEAAPEAXI@Z","??_GOleDragDropTracing@@UEAAPEAXI@Z","DragDropLogging::`scalar deleting destructor'","OleDragDropTracing::`scalar deleting destructor'"]}
+{"@id":"??0?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAA@U_GUID@@@Z","symbol_ids":["??0?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@QEAA@U_GUID@@@Z","CSCMergedEnum<IEnumGUID,_GUID>::CSCMergedEnum<IEnumGUID,_GUID>"]}
 {"@id":"?CClipDataObject_GetDataHereImplEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_NW4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","symbol_ids":["?CClipDataObject_GetDataHereImplEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_NW4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","OleClipboardTracing::CClipDataObject_GetDataHereImplEtw"]}
 {"@id":"?CommonPrefixWith@CFileMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","symbol_ids":["?CommonPrefixWith@CFileMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","CFileMoniker::CommonPrefixWith"]}
 {"@id":"?GetComparisonData@CLUAMoniker@@UEAAJPEAEKPEAK@Z","symbol_ids":["?GetComparisonData@CLUAMoniker@@UEAAJPEAEKPEAK@Z","CLUAMoniker::GetComparisonData"]}
@@ -19,4 +19,3 @@
 {"@id":"__Interceptor_meth65","symbol_ids":["__Interceptor_meth65"]}
 {"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
 {"@id":"`dynamic initializer for 'gOleInitLock''","symbol_ids":["`dynamic initializer for 'gOleInitLock''"]}
-{"@id":"wil::details::lambda_call<<lambda_99f6cd62eb16379982dc9ba875c44251> >::~lambda_call<<lambda_99f6cd62eb16379982dc9ba875c44251> >","symbol_ids":["wil::details::lambda_call<<lambda_99f6cd62eb16379982dc9ba875c44251> >::~lambda_call<<lambda_99f6cd62eb16379982dc9ba875c44251> >"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 3 member(s).
+// Reconstructed from ole32.dll by Windissect. 4 member(s).
 class CRgPv {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,4 +13,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPv@CRgPv@@QEAAXIPEAX@Z
     void SetPv(unsigned int, void *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CRgPv@@QEAA@XZ
+    ~CRgPv();
 };

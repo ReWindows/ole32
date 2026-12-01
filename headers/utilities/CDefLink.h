@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 86 member(s).
+// Reconstructed from ole32.dll by Windissect. 87 member(s).
 class CDefLink {
 public:
     class CAdvSinkImpl;
@@ -203,6 +203,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnableTracking@CDefLink@@AEAAJPEAUIMoniker@@K@Z
     long EnableTracking(IMoniker *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EndUpdates@CDefLink@@AEAAXXZ
+    void EndUpdates();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAbsMkFromRel@CDefLink@@AEAAJPEAPEAUIMoniker@@0@Z
     long GetAbsMkFromRel(IMoniker * *, IMoniker * *);

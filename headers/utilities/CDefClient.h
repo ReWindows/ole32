@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 39 member(s).
+// Reconstructed from ole32.dll by Windissect. 36 member(s).
 class CDefClient {
 public:
     class CAdviseSinkImpl;
@@ -12,9 +12,6 @@ public:
     // Symbol: ?AdviseData@CDefClient@@QEAAJPEAUHWND__@@GPEAXPEAH@Z
     long AdviseData(HWND__*, unsigned short, void *, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AdviseStdItems@CDefClient@@QEAAJPEAUHWND__@@GPEAXPEAH@Z
-    long AdviseStdItems(HWND__*, unsigned short, void *, int *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Create@CDefClient@@SAJPEAVCDDEServer@@PEAUIUnknown@@PEAGHHHPEAPEAUHWND__@@@Z
     static long Create(CDDEServer *, IUnknown *, unsigned short *, int, int, int, HWND__* *);
     // Category: Method | Source: PDB Internal
@@ -24,17 +21,11 @@ public:
     // Symbol: ?DeleteFromItemsList@CDefClient@@QEAAXPEAUHWND__@@@Z
     void DeleteFromItemsList(HWND__*);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DestroyInstance@CDefClient@@QEAAJXZ
-    long DestroyInstance();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?DoInitNew@CDefClient@@QEAAJXZ
     long DoInitNew();
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoOle20Advise@CDefClient@@QEAAJW4OLE_NOTIFICATION@@G@Z
     long DoOle20Advise(int, unsigned short);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ
-    long DoOle20UnAdviseAll();
     // Category: Method | Source: PDB Internal
     // Symbol: ?DocDoVerbItem@CDefClient@@QEAAJPEADGHH@Z
     long DocDoVerbItem(char *, unsigned short, int, int);

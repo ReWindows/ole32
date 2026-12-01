@@ -32,6 +32,9 @@ public:
     // Symbol: ?PumpUIMessagesWhileWaitingForThread@CDragOperation@@QEAAXPEAX@Z
     void PumpUIMessagesWhileWaitingForThread(void *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?ReleaseCapture@CDragOperation@@QEAAXXZ
+    void ReleaseCapture();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?RuntimeClassInitialize@CDragOperation@@QEAAJPEAUIDataObject@@PEAUIDropSource@@KPEAKHPEAPEAXH@Z
     long RuntimeClassInitialize(IDataObject *, IDropSource *, unsigned long, unsigned long *, int, void * *, int);
     // Category: Accessor | Source: PDB Internal
@@ -59,7 +62,4 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetWinRtExtension@CDragOperation@@AEAAJPEAPEAUIDragDropExtensionForOLE@@@Z
     long GetWinRtExtension(IDragDropExtensionForOLE * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InitScrollInt@CDragOperation@@AEAAXXZ
-    void InitScrollInt();
 };

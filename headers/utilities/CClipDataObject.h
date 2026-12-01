@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 38 member(s).
+// Reconstructed from ole32.dll by Windissect. 39 member(s).
 class CClipDataObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -54,11 +54,11 @@ public:
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
 protected:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CClipDataObject@@IEAA@XZ
-    CClipDataObject();
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N1@Z
     CClipDataObject(FORMATETCDATAARRAY *, bool, bool);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CClipDataObject@@IEAA@XZ
+    CClipDataObject();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDataHereImpl@CClipDataObject@@IEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_N@Z
     long GetDataHereImpl(tagFORMATETC *, tagSTGMEDIUM *, bool);
@@ -90,6 +90,9 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetOle2FromOle1@CClipDataObject@@AEAAJIPEAUtagSTGMEDIUM@@@Z
     long GetOle2FromOle1(unsigned int, tagSTGMEDIUM *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InternalAddRef@CClipDataObject@@AEAAKXZ
+    unsigned long InternalAddRef();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InternalRelease@CClipDataObject@@AEAAKXZ
     unsigned long InternalRelease();

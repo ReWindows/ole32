@@ -1,10 +1,10 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 5 member(s).
+// Reconstructed from ole32.dll by Windissect. 6 member(s).
 class SSimpleWalker {
 public:
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?AddRef@SSimpleWalker@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -13,10 +13,13 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?Release@SSimpleWalker@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseInterfaces@SSimpleWalker@@QEAAXXZ
     void ReleaseInterfaces();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0SSimpleWalker@@QEAA@XZ
+    SSimpleWalker();
 };

@@ -6,10 +6,8 @@
 {"@id":"?CopyRecord@OAUTIL@@AEAAJPEAX0PEAUITypeInfo@@H@Z","symbol_ids":["?CopyRecord@OAUTIL@@AEAAJPEAX0PEAUITypeInfo@@H@Z","OAUTIL::CopyRecord"]}
 {"@id":"?DeleteFromItemsList@CDefClient@@QEAAXPEAUHWND__@@@Z","symbol_ids":["?DeleteFromItemsList@CDefClient@@QEAAXPEAUHWND__@@@Z","CDefClient::DeleteFromItemsList"]}
 {"@id":"?GetClipDataObjectFromTLS@@YAXPEAPEAUIDataObject@@@Z","symbol_ids":["?GetClipDataObjectFromTLS@@YAXPEAPEAUIDataObject@@@Z","GetClipDataObjectFromTLS"]}
-{"@id":"?GetComparisonData@CBaseMoniker@@UEAAJPEAEKPEAK@Z","symbol_ids":["?GetComparisonData@CBaseMoniker@@UEAAJPEAEKPEAK@Z","CBaseMoniker::GetComparisonData"]}
 {"@id":"?GetProcessTypeFromWindow@CallerIdentity@@YAJPEAUHWND__@@PEAW4PROCESS_UICONTEXT@@@Z","symbol_ids":["?GetProcessTypeFromWindow@CallerIdentity@@YAJPEAUHWND__@@PEAW4PROCESS_UICONTEXT@@@Z","CallerIdentity::GetProcessTypeFromWindow"]}
 {"@id":"?LockExclusive@XSLOCK@@QEAAXXZ","symbol_ids":["?LockExclusive@XSLOCK@@QEAAXXZ","XSLOCK::LockExclusive"]}
-{"@id":"?OnShowWindow@COleClientSiteImpl@CDefClient@@UEAAJH@Z","symbol_ids":["?OnShowWindow@COleClientSiteImpl@CDefClient@@UEAAJH@Z","CDefClient::COleClientSiteImpl::OnShowWindow"]}
 {"@id":"?QueryInterface@CClipDataObject@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CClipDataObject@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?QueryInterface@CFont@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CFont@@UEAAJAEBU_GUID@@PEAPEAX@Z","CFont::QueryInterface"]}
 {"@id":"?ReleaseInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?ReleaseInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z","OAUTIL::ReleaseInterface"]}
@@ -20,7 +18,6 @@
 {"@id":"OleDestroyMenuDescriptor","symbol_ids":["OleDestroyMenuDescriptor"]}
 {"@id":"ReadFmtUserTypeStg","symbol_ids":["ReadFmtUserTypeStg"]}
 {"@id":"STGMEDIUM_UserSize","symbol_ids":["STGMEDIUM_UserSize"]}
-{"@id":"VARIANT_UserMarshal_XFG","symbol_ids":["VARIANT_UserMarshal_XFG"]}
 {"@id":"__Interceptor_meth161","symbol_ids":["__Interceptor_meth161"]}
 {"@id":"__Interceptor_meth319","symbol_ids":["__Interceptor_meth319"]}
 {"@id":"__Interceptor_meth599","symbol_ids":["__Interceptor_meth599"]}

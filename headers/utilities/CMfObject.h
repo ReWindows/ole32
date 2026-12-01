@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 25 member(s).
+// Reconstructed from ole32.dll by Windissect. 19 member(s).
 class CMfObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -54,26 +54,8 @@ private:
     // Symbol: ?ChangeData@CMfObject@@AEAAJPEAXH@Z
     long ChangeData(void *, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanStack@CMfObject@@AEAAXXZ
-    void CleanStack();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetHmfp@CMfObject@@AEAAPEAXXZ
-    void * GetHmfp();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?LoadHPRES@CMfObject@@AEAAPEAXXZ
     void * LoadHPRES();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?PopDc@CMfObject@@AEAAHXZ
-    int PopDc();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?PushDc@CMfObject@@AEAAHXZ
-    int PushDc();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ScalePictExt@CMfObject@@AEAAXPEAUHDC__@@HHHH@Z
-    void ScalePictExt(HDC__*, int, int, int, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ScaleRectExt@CMfObject@@AEAAXPEAUHDC__@@HHHH@Z
-    void ScaleRectExt(HDC__*, int, int, int, int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPictExt@CMfObject@@AEAAXPEAUHDC__@@HH@Z
     void SetPictExt(HDC__*, int, int);

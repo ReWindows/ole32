@@ -35,9 +35,6 @@ public:
     // Symbol: ?Copy@CallFrame@@UEAAJW4__MIDL_ICallFrame_0003@@PEAUICallFrameWalker@@PEAPEAUICallFrame@@@Z
     virtual long Copy(int, ICallFrameWalker *, ICallFrame * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CopyConformantArrayPriv@CallFrame@@QEAAXPEAEPEAPEAEPEBEH@Z
-    void CopyConformantArrayPriv(unsigned char *, unsigned char * *, unsigned char const *, int);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CopyEmbeddedPointers@CallFrame@@QEAAXPEAE0PEBEH@Z
     void CopyEmbeddedPointers(unsigned char *, unsigned char *, unsigned char const *, int);
     // Category: Method | Source: PDB Internal
@@ -47,11 +44,11 @@ public:
     // Symbol: ?CopyWorker@CallFrame@@QEAAXPEAEPEAPEAEPEBEH@Z
     void CopyWorker(unsigned char *, unsigned char * *, unsigned char const *, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Free@CallFrame@@QEAAXPEAX@Z
-    void Free(void *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Free@CallFrame@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z
     virtual long Free(ICallFrame *, ICallFrameWalker *, ICallFrameWalker *, unsigned long, ICallFrameWalker *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Free@CallFrame@@QEAAXPEAX@Z
+    void Free(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeEmbeddedPointers@CallFrame@@QEAAXPEAEPEBE@Z
     void FreeEmbeddedPointers(unsigned char *, unsigned char const *);
@@ -100,6 +97,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetWalker@CallFrame@@QEBA?AUOAUTIL@@XZ
     OAUTIL GetWalker() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitRegs@CallFrame@@QEAAXPEAXPEA_J@Z
+    void InitRegs(void *, int64_t *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Invoke@CallFrame@@UEAAJPEAXZZ
     virtual long Invoke(void *, ...);

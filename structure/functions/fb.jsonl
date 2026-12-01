@@ -1,4 +1,4 @@
-{"@id":"??$ComTraceMessageT@PEAVCFilteredRunningObjectTable@@J@@YAXPEBD0HW4TraceLevel@@PEBGPEAVCFilteredRunningObjectTable@@J@Z","symbol_ids":["??$ComTraceMessageT@PEAVCFilteredRunningObjectTable@@J@@YAXPEBD0HW4TraceLevel@@PEBGPEAVCFilteredRunningObjectTable@@J@Z","ComTraceMessageT<CFilteredRunningObjectTable *,long>"]}
+{"@id":"??$ComTraceMessageT@PEAVCFilteredRunningObjectTable@@J@@YAXPEBD0HW4TraceLevel@@PEBGPEAVCFilteredRunningObjectTable@@J@Z","symbol_ids":["??$ComTraceMessageT@PEAVCFilteredRunningObjectTable@@J@@YAXPEBD0HW4TraceLevel@@PEBGPEAVCFilteredRunningObjectTable@@J@Z","??$ComTraceMessageT@PEAVCRunningObjectTable@@J@@YAXPEBD0HW4TraceLevel@@PEBGPEAVCRunningObjectTable@@J@Z","ComTraceMessageT<CFilteredRunningObjectTable *,long>","ComTraceMessageT<CRunningObjectTable *,long>"]}
 {"@id":"??_GCPropertySection@@QEAAPEAXI@Z","symbol_ids":["??_GCPropertySection@@QEAAPEAXI@Z","CPropertySection::`scalar deleting destructor'"]}
 {"@id":"?AddRef@COleCache@@W7EAAKXZ","symbol_ids":["?AddRef@COleCache@@W7EAAKXZ"]}
 {"@id":"?CreateDragDataObject@@YAJPEAUtagInterfaceData@@HKPEAPEAUIDataObject@@@Z","symbol_ids":["?CreateDragDataObject@@YAJPEAUtagInterfaceData@@HKPEAPEAUIDataObject@@@Z","CreateDragDataObject"]}
@@ -6,7 +6,6 @@
 {"@id":"?LoadLibraryWithLogging@@YAJW4LoadOrFreeWhy@@PEBGKPEAPEAUHINSTANCE__@@@Z","symbol_ids":["?LoadLibraryWithLogging@@YAJW4LoadOrFreeWhy@@PEBGKPEAPEAUHINSTANCE__@@@Z","LoadLibraryWithLogging"]}
 {"@id":"?LoadTOC@COleCache@@AEAAJPEAUIStream@@PEAUIStorage@@@Z","symbol_ids":["?LoadTOC@COleCache@@AEAAJPEAUIStream@@PEAUIStorage@@@Z","COleCache::LoadTOC"]}
 {"@id":"?OnContinue@CSyncSync@@UEAAJPEAH@Z","symbol_ids":["?OnContinue@CSyncSync@@UEAAJPEAH@Z","CSyncSync::OnContinue"]}
-{"@id":"?Reset@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJXZ","symbol_ids":["?Reset@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJXZ","CSCMergedEnum<IEnumGUID,_GUID>::Reset"]}
 {"@id":"?RuntimeClassInitialize@CDragOperation@@QEAAJPEAUIDataObject@@PEAUIDropSource@@KPEAKHPEAPEAXH@Z","symbol_ids":["?RuntimeClassInitialize@CDragOperation@@QEAAJPEAUIDataObject@@PEAUIDropSource@@KPEAKHPEAPEAXH@Z","CDragOperation::RuntimeClassInitialize"]}
 {"@id":"?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z","symbol_ids":["?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z","CDefLink::Update"]}
 {"@id":"?get_Underline@CFont@@UEAAJPEAH@Z","symbol_ids":["?get_Underline@CFont@@UEAAJPEAH@Z","CFont::get_Underline"]}

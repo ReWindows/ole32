@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 20 member(s).
+// Reconstructed from ole32.dll by Windissect. 19 member(s).
 class CBrokeredClipDataObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -50,9 +50,6 @@ public:
     // Symbol: ?SetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
 private:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CBrokeredClipDataObject@@AEAA@PEAUIDataObject@@K_NPEAPEAX@Z
-    CBrokeredClipDataObject(IDataObject *, unsigned long, bool, void * *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CBrokeredClipDataObject@@AEAA@XZ
     ~CBrokeredClipDataObject();

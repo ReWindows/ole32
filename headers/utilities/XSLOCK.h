@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 9 member(s).
+// Reconstructed from ole32.dll by Windissect. 10 member(s).
 class XSLOCK {
 public:
     class OWNERENTRY;
@@ -31,6 +31,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LetExclusiveRun@XSLOCK@@AEAAXXZ
     void LetExclusiveRun();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LetSharedRun@XSLOCK@@AEAAXXZ
+    void LetSharedRun();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetOwnerTableHint@XSLOCK@@AEAAXV?$OPAQUE_HANDLE@$00@@PEAUOWNERENTRY@1@@Z
     void SetOwnerTableHint(WindissectOpaque, WindissectOpaque *);

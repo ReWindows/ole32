@@ -7,13 +7,13 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@CAntiMoniker@@SAPEAUIMoniker@@K@Z
     static IMoniker * Create(unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@CAntiMoniker@@SAPEAV1@XZ
-    static CAntiMoniker * Create();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetComparisonData@CAntiMoniker@@UEAAJPEAEKPEAK@Z
     virtual long GetComparisonData(unsigned char *, unsigned long, unsigned long *);
 private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CAntiMoniker@@AEAA@K@Z
+    CAntiMoniker(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CommonPrefixWith@CAntiMoniker@@EEAAJPEAUIMoniker@@PEAPEAU2@@Z
     virtual long CommonPrefixWith(IMoniker *, IMoniker * *);

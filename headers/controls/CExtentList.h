@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 5 member(s).
+// Reconstructed from ole32.dll by Windissect. 6 member(s).
 class CExtentList {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Save@CExtentList@@QEAAJPEAUIStream@@@Z
     long Save(IStream *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CExtentList@@QEAA@XZ
+    ~CExtentList();
 };

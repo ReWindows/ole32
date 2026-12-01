@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 11 member(s).
 class CFrameFilter {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@CFrameFilter@@SAJPEAUtagOLEMENU@@PEAUHMENU__@@PEAUHWND__@@2PEAUIOleInPlaceFrame@@PEAUIOleInPlaceActiveObject@@@Z
     static long Create(tagOLEMENU *, HMENU__*, HWND__*, HWND__*, IOleInPlaceFrame *, IOleInPlaceActiveObject *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DoContextSensitiveHelp@CFrameFilter@@QEAAHXZ
-    int DoContextSensitiveHelp();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetActiveObject@CFrameFilter@@UEAAJPEAPEAUIOleInPlaceActiveObject@@@Z
     virtual long GetActiveObject(IOleInPlaceActiveObject * *);
@@ -22,9 +19,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnEnterMenuMode@CFrameFilter@@QEAAXXZ
     void OnEnterMenuMode();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OnExitMenuMode@CFrameFilter@@QEAAXXZ
-    void OnExitMenuMode();
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnMessage@CFrameFilter@@QEAA_JI_K_J@Z
     int64_t OnMessage(unsigned int, uint64_t, int64_t);

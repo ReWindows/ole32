@@ -1,10 +1,8 @@
-{"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ProcessLocalStorage<wil::details_abi::ProcessLocalData>::~ProcessLocalStorage<wil::details_abi::ProcessLocalData>"]}
 {"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>"]}
-{"@id":"??1?$unique_ptr@UVerbList@@U?$function_deleter@P6AXPEAX@Z$1?PrivMemFree@@YAX0@Z@wil@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@UVerbList@@U?$function_deleter@P6AXPEAX@Z$1?PrivMemFree@@YAX0@Z@wil@@@wistd@@QEAA@XZ","wistd::unique_ptr<VerbList,wil::function_deleter<void (__cdecl*)(void *),&PrivMemFree> >::~unique_ptr<VerbList,wil::function_deleter<void (__cdecl*)(void *),&PrivMemFree> >"]}
 {"@id":"?AddRef@MarshallingChannel@@UEAAKXZ","symbol_ids":["?AddRef@MarshallingChannel@@UEAAKXZ","MarshallingChannel::AddRef"]}
 {"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z","symbol_ids":["?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z","CPicture::CallbackFuncForDraw"]}
 {"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z","symbol_ids":["?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z","CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::Clone"]}
-{"@id":"?CreateStream@CReadOnlyStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z","symbol_ids":["?CreateStream@CReadOnlyStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z","CReadOnlyStorage::CreateStream"]}
+{"@id":"?ResultFromWin32FromStatus@@YAJJ@Z","symbol_ids":["?ResultFromWin32FromStatus@@YAJJ@Z","ResultFromWin32FromStatus"]}
 {"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z","symbol_ids":["?ScanCommand@@YAGPEADGPEAPEADPEAG@Z","ScanCommand"]}
 {"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ","symbol_ids":["?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ","DISPATCH_SERVER_FRAME::StubPreCheck"]}
 {"@id":"CreateEnumFormatEtc10","symbol_ids":["CreateEnumFormatEtc10"]}

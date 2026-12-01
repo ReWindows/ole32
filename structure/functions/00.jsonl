@@ -1,5 +1,3 @@
-{"@id":"<lambda_623afaff1ea6960797c30da1c8e48c6d>::operator()","symbol_ids":["<lambda_623afaff1ea6960797c30da1c8e48c6d>::operator()","??R<lambda_623afaff1ea6960797c30da1c8e48c6d>@@QEBAJXZ"]}
-{"@id":"??0?$com_ptr_t@UIMrtResourceManager@@Uerr_returncode_policy@wil@@@wil@@QEAA@PEAUIMrtResourceManager@@@Z","symbol_ids":["??0?$com_ptr_t@UIMrtResourceManager@@Uerr_returncode_policy@wil@@@wil@@QEAA@PEAUIMrtResourceManager@@@Z","wil::com_ptr_t<IMrtResourceManager,wil::err_returncode_policy>::com_ptr_t<IMrtResourceManager,wil::err_returncode_policy>"]}
 {"@id":"??1?$_TlgActivityBase@V?$ActivityData@VDragDropLogging@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VDragDropLogging@@$00$0EAAAAAAAAAAA@$04$0CAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@$0EAAAAAAAAAAA@$04@@IEAA@XZ","symbol_ids":["??1?$_TlgActivityBase@V?$ActivityData@VDragDropLogging@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VDragDropLogging@@$00$0EAAAAAAAAAAA@$04$0CAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@$0EAAAAAAAAAAA@$04@@IEAA@XZ","_TlgActivityBase<wil::ActivityBase<DragDropLogging,1,70368744177664,5,33554432,_TlgReflectorTag_Param0IsProviderType>::ActivityData<DragDropLogging,_TlgReflectorTag_Param0IsProviderType>,70368744177664,5>::~_TlgActivityBase<wil::ActivityBase<DragDropLogging,1,70368744177664,5,33554432,_TlgReflectorTag_Param0IsProviderType>::ActivityData<DragDropLogging,_TlgReflectorTag_Param0IsProviderType>,70368744177664,5>"]}
 {"@id":"??1CGdiCustodian@@EEAA@XZ","symbol_ids":["??1CGdiCustodian@@EEAA@XZ","CGdiCustodian::~CGdiCustodian"]}
 {"@id":"?ChangeVersion@TagManager@SecureVersionTag@XWinRT@@QEAAJXZ","symbol_ids":["?ChangeVersion@TagManager@SecureVersionTag@XWinRT@@QEAAJXZ","XWinRT::SecureVersionTag::TagManager::ChangeVersion"]}
@@ -10,12 +8,10 @@
 {"@id":"?ReleaseInterfaces@SSimpleWalker@@QEAAXXZ","symbol_ids":["?ReleaseInterfaces@SSimpleWalker@@QEAAXXZ","SSimpleWalker::ReleaseInterfaces"]}
 {"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
 {"@id":"?SetAssocValue@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAX@Z","symbol_ids":["?SetAssocValue@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAX@Z","CMapKeyToValue::SetAssocValue"]}
-{"@id":"?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z","symbol_ids":["?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z","CLimitedEnum<IEnumFORMATETC,tagFORMATETC>::Skip"]}
+{"@id":"?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z","symbol_ids":["?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z","?Skip@?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@UEAAJK@Z","CLimitedEnum<IEnumFORMATETC,tagFORMATETC>::Skip","CLimitedEnum<IEnumSTATSTG,tagSTATSTG>::Skip"]}
 {"@id":"?UnmarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","symbol_ids":["?UnmarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","CallFrame::UnmarshalParam"]}
-{"@id":"?wAtomFromCLSID@@YAGAEBU_GUID@@@Z","symbol_ids":["?wAtomFromCLSID@@YAGAEBU_GUID@@@Z","wAtomFromCLSID"]}
 {"@id":"?wValidateCreateParams@@YAJKKKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@0PEAUIOleClientSite@@PEAUIStorage@@@Z","symbol_ids":["?wValidateCreateParams@@YAJKKKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@0PEAUIOleClientSite@@PEAUIStorage@@@Z","wValidateCreateParams"]}
 {"@id":"GetSizedDataOLE1Stm","symbol_ids":["GetSizedDataOLE1Stm"]}
-{"@id":"HexStringToDword","symbol_ids":["HexStringToDword"]}
 {"@id":"MonikerCommonPrefixWith","symbol_ids":["MonikerCommonPrefixWith"]}
 {"@id":"MonikerRelativePathTo","symbol_ids":["MonikerRelativePathTo"]}
 {"@id":"SrvrWndProc","symbol_ids":["SrvrWndProc"]}

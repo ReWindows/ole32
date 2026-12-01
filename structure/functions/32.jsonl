@@ -11,7 +11,7 @@
 {"@id":"?Invoke@?$AdHocCallFrame@UIOleInPlaceObjectWindowless@@V<lambda_cebf49c479c4b51a7dc8538f3542eaf8>@@@@UEAAJPEAXZZ","symbol_ids":["?Invoke@?$AdHocCallFrame@UIOleInPlaceObjectWindowless@@V<lambda_cebf49c479c4b51a7dc8538f3542eaf8>@@@@UEAAJPEAXZZ","AdHocCallFrame<IOleInPlaceObjectWindowless,<lambda_cebf49c479c4b51a7dc8538f3542eaf8> >::Invoke"]}
 {"@id":"?Invoke@DISPATCH_CLIENT_FRAME@@UEAAJPEAXZZ","symbol_ids":["?Invoke@DISPATCH_CLIENT_FRAME@@UEAAJPEAXZZ","DISPATCH_CLIENT_FRAME::Invoke"]}
 {"@id":"?IsFormatAvailable@CDdeObject@@AEAAJPEAUtagFORMATETC@@@Z","symbol_ids":["?IsFormatAvailable@CDdeObject@@AEAAJPEAUtagFORMATETC@@@Z","CDdeObject::IsFormatAvailable"]}
-{"@id":"?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z","CPackagerMoniker::Load"]}
+{"@id":"?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z","?Reset@CEnumFmt@@UEAAJXZ","CEnumFmt::Reset","CPackagerMoniker::Load"]}
 {"@id":"?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z","symbol_ids":["?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z","CDefLink::QueryGetData"]}
 {"@id":"?QueryInterface@CInnerUnk@CComCat@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CInnerUnk@CComCat@@UEAAJAEBU_GUID@@PEAPEAX@Z","CComCat::CInnerUnk::QueryInterface"]}
 {"@id":"?Release@CFont@@WCA@EAAKXZ","symbol_ids":["?Release@CFont@@WCA@EAAKXZ"]}

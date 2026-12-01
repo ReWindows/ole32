@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 6 member(s).
+// Reconstructed from ole32.dll by Windissect. 5 member(s).
 class CDragDropBroker {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CDragDropBroker@@QEAA@XZ
-    CDragDropBroker();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RegisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@PEAUIDropTarget@@H@Z
     virtual long RegisterDropTarget(HWND__*, IDropTarget *, int);

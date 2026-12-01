@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 4 member(s).
+// Reconstructed from ole32.dll by Windissect. 5 member(s).
 class CInterfaceFromWindowProp {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CInterfaceFromWindowProp@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CInterfaceFromWindowProp@@QEAA@XZ
+    CInterfaceFromWindowProp();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetInterfaceFromWindowProp@CInterfaceFromWindowProp@@UEAAJPEAUHWND__@@AEBU_GUID@@PEAPEAUIUnknown@@PEAG@Z
     virtual long GetInterfaceFromWindowProp(HWND__*, _GUID const &, IUnknown * *, unsigned short *);

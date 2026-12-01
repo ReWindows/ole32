@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 10 member(s).
+// Reconstructed from ole32.dll by Windissect. 11 member(s).
 class CsCatInfo {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CsCatInfo@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CsCatInfo@@QEAA@XZ
+    CsCatInfo();
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumCategories@CsCatInfo@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z
     virtual long EnumCategories(unsigned long, IEnumCATEGORYINFO * *);

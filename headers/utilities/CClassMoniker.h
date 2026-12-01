@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ComposeWith@CClassMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z
     virtual long ComposeWith(IMoniker *, int, IMoniker * *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?DisconnectObject@CClassMoniker@@UEAAJK@Z
     virtual long DisconnectObject(unsigned long);
     // Category: Method | Source: PDB Internal
@@ -52,7 +52,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Inverse@CClassMoniker@@UEAAJPEAPEAUIMoniker@@@Z
     virtual long Inverse(IMoniker * *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsDirty@CClassMoniker@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal

@@ -10,25 +10,25 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CBindStatusCallback@@QEAA@AEAJ@Z
     CBindStatusCallback(long &);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetBindInfo@CBindStatusCallback@@UEAAJPEAKPEAU_tagBINDINFO@@@Z
     virtual long GetBindInfo(unsigned long *, _tagBINDINFO *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetPriority@CBindStatusCallback@@UEAAJPEAJ@Z
     virtual long GetPriority(long *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?OnDataAvailable@CBindStatusCallback@@UEAAJKKPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z
     virtual long OnDataAvailable(unsigned long, unsigned long, tagFORMATETC *, tagSTGMEDIUM *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?OnLowResource@CBindStatusCallback@@UEAAJK@Z
     virtual long OnLowResource(unsigned long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?OnObjectAvailable@CBindStatusCallback@@UEAAJAEBU_GUID@@PEAUIUnknown@@@Z
     virtual long OnObjectAvailable(_GUID const &, IUnknown *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?OnProgress@CBindStatusCallback@@UEAAJKKKPEBG@Z
     virtual long OnProgress(unsigned long, unsigned long, unsigned long, unsigned short const *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?OnStartBinding@CBindStatusCallback@@UEAAJKPEAUIBinding@@@Z
     virtual long OnStartBinding(unsigned long, IBinding *);
     // Category: Method | Source: PDB Internal

@@ -4,9 +4,6 @@
 // Reconstructed from ole32.dll by Windissect. 12 member(s).
 class CFormatOnlyDataObject {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CFormatOnlyDataObject@@QEAA@PEAUIDataObject@@@Z
-    CFormatOnlyDataObject(IDataObject *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DAdvise@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z
     virtual long DAdvise(tagFORMATETC *, unsigned long, IAdviseSink *, unsigned long *);
@@ -34,4 +31,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetData@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CFormatOnlyDataObject@@UEAA@XZ
+    virtual ~CFormatOnlyDataObject();
 };

@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 14 member(s).
+// Reconstructed from ole32.dll by Windissect. 15 member(s).
 class CStreamDummy {
 public:
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?AddRef@CStreamDummy@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CStreamDummy@@QEAA@XZ
+    CStreamDummy();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CStreamDummy@@UEAAJPEAPEAUIStream@@@Z
     virtual long Clone(IStream * *);
@@ -25,7 +28,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@CStreamDummy@@UEAAJPEAXKPEAK@Z
     virtual long Read(void *, unsigned long, unsigned long *);
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?Release@CStreamDummy@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal

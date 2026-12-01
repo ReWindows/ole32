@@ -5,16 +5,13 @@
 {"@id":"?GetData@CMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetData@CMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CMfObject::GetData"]}
 {"@id":"?GetNative@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetNative@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z","GetNative"]}
 {"@id":"?GetStandardMarshallerFor@MarshallingChannel@@UEAAJAEBU_GUID@@PEAXPEAUIUnknown@@0PEAPEAX@Z","symbol_ids":["?GetStandardMarshallerFor@MarshallingChannel@@UEAAJAEBU_GUID@@PEAXPEAUIUnknown@@0PEAPEAX@Z","MarshallingChannel::GetStandardMarshallerFor"]}
-{"@id":"?GetUserType@COleObjectImpl@CDdeObject@@UEAAJKPEAPEAG@Z","symbol_ids":["?GetUserType@COleObjectImpl@CDdeObject@@UEAAJKPEAPEAG@Z","CDdeObject::COleObjectImpl::GetUserType"]}
 {"@id":"?Init@CStmBufWrite@@QEAAXPEAUIStream@@@Z","symbol_ids":["?Init@CStmBufWrite@@QEAAXPEAUIStream@@@Z","CStmBufWrite::Init"]}
 {"@id":"?RegisterClipboardFormatIfNeeded@@YAJPEAG0@Z","symbol_ids":["?RegisterClipboardFormatIfNeeded@@YAJPEAG0@Z","RegisterClipboardFormatIfNeeded"]}
-{"@id":"?Send@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUISynchronize@@PEAK@Z","symbol_ids":["?Send@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUISynchronize@@PEAK@Z","?Send@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUISynchronize@@PEAK@Z","CDdeServerCallMgr::Send","DDE_CHANNEL::Send"]}
 {"@id":"?SetCategories@CEnumClassesOfCategories@@AEAAJKQEBU_GUID@@K0@Z","symbol_ids":["?SetCategories@CEnumClassesOfCategories@@AEAAJKQEBU_GUID@@K0@Z","CEnumClassesOfCategories::SetCategories"]}
 {"@id":"?UtHGLOBALtoStorage@@YAJPEAXPEAUIStorage@@@Z","symbol_ids":["?UtHGLOBALtoStorage@@YAJPEAXPEAUIStorage@@@Z","UtHGLOBALtoStorage"]}
 {"@id":"?get_Type@CPicture@@W7EAAJPEAF@Z","symbol_ids":["?get_Type@CPicture@@W7EAAJPEAF@Z"]}
 {"@id":"DefaultTargetDevice","symbol_ids":["DefaultTargetDevice"]}
 {"@id":"ReadM1ClassStmBuf","symbol_ids":["ReadM1ClassStmBuf"]}
-{"@id":"SetWOWThunkGlobalPtr","symbol_ids":["SetWOWThunkGlobalPtr"]}
 {"@id":"SizedDataToOLE1Stm","symbol_ids":["SizedDataToOLE1Stm"]}
 {"@id":"__Interceptor_meth241","symbol_ids":["__Interceptor_meth241"]}
 {"@id":"__Interceptor_meth650","symbol_ids":["__Interceptor_meth650"]}

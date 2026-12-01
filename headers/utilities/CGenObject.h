@@ -7,6 +7,9 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CGenObject@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CGenObject@@QEAA@PEAVCCacheNode@@GK@Z
+    CGenObject(CCacheNode *, unsigned short, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DiscardHPRES@CGenObject@@UEAAXXZ
     virtual void DiscardHPRES();
@@ -50,9 +53,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ChangeData@CGenObject@@AEAAJPEAXH@Z
     long ChangeData(void *, int);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetBitmapData@CGenObject@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z
-    long GetBitmapData(tagFORMATETC *, tagSTGMEDIUM *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LoadHPRES@CGenObject@@AEAAPEAXXZ
     void * LoadHPRES();

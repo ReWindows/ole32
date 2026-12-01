@@ -1,4 +1,5 @@
-{"@id":"??$Set@UICallFrame@@@@YAXAEAPEAUICallFrame@@PEAU0@@Z","symbol_ids":["??$Set@UICallFrame@@@@YAXAEAPEAUICallFrame@@PEAU0@@Z","Set<ICallFrame>"]}
+{"@id":"<lambda_8bb4df1dd7c4f6762290e5e0f82d1267>::operator()","symbol_ids":["<lambda_8bb4df1dd7c4f6762290e5e0f82d1267>::operator()","??R<lambda_8bb4df1dd7c4f6762290e5e0f82d1267>@@QEBA@XZ"]}
+{"@id":"??$Set@UICallFrame@@@@YAXAEAPEAUICallFrame@@PEAU0@@Z","symbol_ids":["??$Set@UICallFrame@@@@YAXAEAPEAUICallFrame@@PEAU0@@Z","??$Set@UIMarshallingManager@@@@YAXAEAPEAUIMarshallingManager@@PEAU0@@Z","Set<ICallFrame>","Set<IMarshallingManager>"]}
 {"@id":"?Free@CallFrame@@QEAAXPEAX@Z","symbol_ids":["?Free@CallFrame@@QEAAXPEAX@Z","CallFrame::Free"]}
 {"@id":"?FreeParam@CallFrame@@UEAAJKKPEAUICallFrameWalker@@K@Z","symbol_ids":["?FreeParam@CallFrame@@UEAAJKKPEAUICallFrameWalker@@K@Z","CallFrame::FreeParam"]}
 {"@id":"?GetRealDataObjPtr@CDragDataObject@@AEAAPEAUIDataObject@@XZ","symbol_ids":["?GetRealDataObjPtr@CDragDataObject@@AEAAPEAUIDataObject@@XZ","CDragDataObject::GetRealDataObjPtr"]}
@@ -11,6 +12,7 @@
 {"@id":"?STGMEDIUM_UserFreeExt@@YAXPEAKPEAUtagSTGMEDIUM@@@Z","symbol_ids":["?STGMEDIUM_UserFreeExt@@YAXPEAKPEAUtagSTGMEDIUM@@@Z","STGMEDIUM_UserFreeExt"]}
 {"@id":"?UtGetHDIBFromDIBFileStm@@YAJPEAUIStream@@PEAPEAX@Z","symbol_ids":["?UtGetHDIBFromDIBFileStm@@YAJPEAUIStream@@PEAPEAX@Z","UtGetHDIBFromDIBFileStm"]}
 {"@id":"?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","wil::details::in1diag3::_Log_NtStatus"]}
+{"@id":"?add@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAXAEBVMAP_KEY_GUID@@AEBQEAUINTERFACE_HELPER_CLSID@@@Z","symbol_ids":["?add@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAXAEBVMAP_KEY_GUID@@AEBQEAUINTERFACE_HELPER_CLSID@@@Z","Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::add"]}
 {"@id":"?get@?$static_lazy@VOleClipboardTracing@@@details@wil@@QEAAPEAVOleClipboardTracing@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VOleClipboardTracing@@@details@wil@@QEAAPEAVOleClipboardTracing@@P6AXXZ@Z","wil::details::static_lazy<OleClipboardTracing>::get"]}
 {"@id":"?get_Attributes@CPicture@@W7EAAJPEAK@Z","symbol_ids":["?get_Attributes@CPicture@@W7EAAJPEAK@Z"]}
 {"@id":"__Interceptor_meth377","symbol_ids":["__Interceptor_meth377"]}

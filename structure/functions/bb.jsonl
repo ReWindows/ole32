@@ -1,5 +1,6 @@
 {"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"??$MakeAndInitialize@VClipboardDataObjectTask@@V1@AEAK@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@AEAK@Z","symbol_ids":["??$MakeAndInitialize@VClipboardDataObjectTask@@V1@AEAK@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@AEAK@Z","Microsoft::WRL::Details::MakeAndInitialize<ClipboardDataObjectTask,ClipboardDataObjectTask,unsigned long &>"]}
+{"@id":"??0CAbstractMarshalingStream@@QEAA@XZ","symbol_ids":["??0CAbstractMarshalingStream@@QEAA@XZ","CAbstractMarshalingStream::CAbstractMarshalingStream"]}
 {"@id":"??_ECBaseMoniker@@UEAAPEAXI@Z","symbol_ids":["??_ECBaseMoniker@@UEAAPEAXI@Z","??_GCBaseMoniker@@UEAAPEAXI@Z","CBaseMoniker::`scalar deleting destructor'"]}
 {"@id":"?FreeTypeInfoCache@@YAXXZ","symbol_ids":["?FreeTypeInfoCache@@YAXXZ","FreeTypeInfoCache"]}
 {"@id":"?Freeze@CCacheViewImpl@COleCache@@UEAAJKJPEAXPEAK@Z","symbol_ids":["?Freeze@CCacheViewImpl@COleCache@@UEAAJKJPEAXPEAK@Z","COleCache::CCacheViewImpl::Freeze"]}
@@ -15,7 +16,6 @@
 {"@id":"?UpdateEnterpriseDropTargetStatus@CDropTargetAdapter@@AEAAJXZ","symbol_ids":["?UpdateEnterpriseDropTargetStatus@CDropTargetAdapter@@AEAAJXZ","CDropTargetAdapter::UpdateEnterpriseDropTargetStatus"]}
 {"@id":"?UtPutUNICODEData@@YAJKPEAGPEAPEADPEAPEAGPEAK@Z","symbol_ids":["?UtPutUNICODEData@@YAJKPEAGPEAPEADPEAPEAGPEAK@Z","UtPutUNICODEData"]}
 {"@id":"?wFileBind@@YAJPEAGPEAPEAUIUnknown@@@Z","symbol_ids":["?wFileBind@@YAJPEAGPEAPEAUIUnknown@@@Z","wFileBind"]}
-{"@id":"DataObjToOLE2Stm","symbol_ids":["DataObjToOLE2Stm"]}
 {"@id":"GetSubkeyValue","symbol_ids":["GetSubkeyValue"]}
 {"@id":"OLE2StmToSizedData","symbol_ids":["OLE2StmToSizedData"]}
 {"@id":"__Interceptor_meth469","symbol_ids":["__Interceptor_meth469"]}
@@ -25,4 +25,3 @@
 {"@id":"__Interceptor_meth779","symbol_ids":["__Interceptor_meth779"]}
 {"@id":"__Interceptor_meth841","symbol_ids":["__Interceptor_meth841"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
-{"@id":"`CSyncSync::CSyncSync'::`1'::dtor$0","symbol_ids":["`CSyncSync::CSyncSync'::`1'::dtor$0"]}

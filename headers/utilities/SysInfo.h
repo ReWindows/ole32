@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 20 member(s).
+// Reconstructed from ole32.dll by Windissect. 18 member(s).
 class SysInfo {
 public:
     // Category: Method | Source: PDB Internal
@@ -35,9 +35,6 @@ public:
     // Symbol: ?GetScrBitCount@SysInfo@@QEAAJPEAH@Z
     long GetScrBitCount(int *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetScrColorCount@SysInfo@@QEAAJPEAH@Z
-    long GetScrColorCount(int *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetScrPaletteSize@SysInfo@@QEAAJPEAH@Z
     long GetScrPaletteSize(int *);
     // Category: Accessor | Source: PDB Internal
@@ -52,15 +49,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SysDestroyStream@SysInfo@@QEAAJK@Z
     long SysDestroyStream(unsigned long);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0SysInfo@@QEAA@XZ
-    SysInfo();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SysOpenStream@SysInfo@@QEAAJKKPEAPEAUIStream@@@Z
-    long SysOpenStream(unsigned long, unsigned long, IStream * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Uninit@SysInfo@@SAXPEAU1@_N@Z
     static void Uninit(SysInfo *, bool);
+    // Category: Dtor | Source: PE Export
+    // Symbol: ??1SysInfo@@QEAA@XZ
+    ~SysInfo();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DecrementStreamCount@SysInfo@@AEAAXXZ

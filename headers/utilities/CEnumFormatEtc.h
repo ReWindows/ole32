@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 11 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class CEnumFormatEtc {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CEnumFormatEtc@@UEAAJPEAPEAUIEnumFORMATETC@@@Z
     virtual long Clone(IEnumFORMATETC * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateEnumFormatEtc@CEnumFormatEtc@@SAPEAUIEnumFORMATETC@@PEAV?$CArray@VCCacheNode@@@@@Z
-    static IEnumFORMATETC * CreateEnumFormatEtc(WindissectOpaque *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Next@CEnumFormatEtc@@UEAAJKPEAUtagFORMATETC@@PEAK@Z
     virtual long Next(unsigned long, tagFORMATETC *, unsigned long *);
@@ -29,9 +26,6 @@ public:
     // Symbol: ?Skip@CEnumFormatEtc@@UEAAJK@Z
     virtual long Skip(unsigned long);
 private:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CEnumFormatEtc@@AEAA@AEAV0@@Z
-    CEnumFormatEtc(CEnumFormatEtc &);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CEnumFormatEtc@@AEAA@PEAV?$CArray@VCCacheNode@@@@@Z
     CEnumFormatEtc(WindissectOpaque *);

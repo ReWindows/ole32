@@ -10,7 +10,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Next@RegistryVerbIterator@@UEAAJPEAPEAUIOleVerb@@@Z
     virtual long Next(IOleVerb * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RuntimeClassInitialize@RegistryVerbIterator@@QEAAJPEBG@Z
-    long RuntimeClassInitialize(unsigned short const *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RegistryVerbIterator@@UEAA@XZ
+    virtual ~RegistryVerbIterator();
 };

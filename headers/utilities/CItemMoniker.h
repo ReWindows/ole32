@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 28 member(s).
+// Reconstructed from ole32.dll by Windissect. 29 member(s).
 class CItemMoniker {
 public:
     // Category: Method | Source: PDB Internal
@@ -68,6 +68,9 @@ public:
     // Symbol: ?Save@CItemMoniker@@UEAAJPEAUIStream@@H@Z
     virtual long Save(IStream *, int);
 private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CItemMoniker@@AEAA@XZ
+    CItemMoniker();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CItemMoniker@@AEAAXPEAGGPEADG0G1G@Z
     void Initialize(unsigned short *, unsigned short, char *, unsigned short, unsigned short *, unsigned short, char *, unsigned short);

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 12 member(s).
 class CSyncSync {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -31,8 +31,4 @@ public:
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CSyncSync@@UEAA@XZ
     virtual ~CSyncSync();
-private:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CSyncSync@@AEAA@PEAVCPicture@@PEAUIImageFilter@@@Z
-    CSyncSync(CPicture *, IImageFilter *);
 };

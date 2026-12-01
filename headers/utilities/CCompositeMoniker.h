@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 32 member(s).
+// Reconstructed from ole32.dll by Windissect. 33 member(s).
 class CCompositeMoniker {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllButLast@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ
     IMoniker * AllButLast();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CCompositeMoniker@@QEAA@XZ
+    CCompositeMoniker();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Count@CCompositeMoniker@@QEAAJPEAK@Z
     long Count(unsigned long *);

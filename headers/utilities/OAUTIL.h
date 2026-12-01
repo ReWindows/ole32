@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 27 member(s).
+// Reconstructed from ole32.dll by Windissect. 28 member(s).
 class OAUTIL {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddRefInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAX@Z
     long AddRefInterface(_GUID const &, void * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Copy@OAUTIL@@QEAAPEAGPEAG@Z
+    unsigned short * Copy(unsigned short *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0OAUTIL@@QEAA@PEAUICallFrameWalker@@00HH@Z
     OAUTIL(ICallFrameWalker *, ICallFrameWalker *, ICallFrameWalker *, int, int);
@@ -38,14 +41,14 @@ public:
     // Symbol: ?VariantCopy@OAUTIL@@QEAAJPEAUtagVARIANT@@0H@Z
     long VariantCopy(tagVARIANT *, tagVARIANT *, int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?Walk@OAUTIL@@QEAAJPEAUtagVARIANT@@@Z
+    long Walk(tagVARIANT *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Walk@OAUTIL@@QEAAJKPEAUtagDISPPARAMS@@@Z
     long Walk(unsigned long, tagDISPPARAMS *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Walk@OAUTIL@@QEAAJPEAUtagSAFEARRAY@@@Z
     long Walk(tagSAFEARRAY *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Walk@OAUTIL@@QEAAJPEAUtagVARIANT@@@Z
-    long Walk(tagVARIANT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?WalkInterface@OAUTIL@@QEAAJAEBU_GUID@@PEAPEAXPEAUICallFrameWalker@@@Z
     long WalkInterface(_GUID const &, void * *, ICallFrameWalker *);

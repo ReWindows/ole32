@@ -1,10 +1,10 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 16 member(s).
+// Reconstructed from ole32.dll by Windissect. 13 member(s).
 class CPageHolder {
 public:
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?AddRef@CPageHolder@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Ctor | Source: PDB Internal
@@ -19,13 +19,10 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnStatusChange@CPageHolder@@UEAAJK@Z
     virtual long OnStatusChange(unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?PageTranslateAccelerator@CPageHolder@@QEAAJPEAUtagMSG@@H@Z
-    long PageTranslateAccelerator(tagMSG *, int);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CPageHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?Release@CPageHolder@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal
@@ -42,12 +39,6 @@ protected:
     // Symbol: ?OnActivate@CPageHolder@@IEAAIPEAUtagNMHDR@@@Z
     unsigned int OnActivate(tagNMHDR *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OnDeactivate@CPageHolder@@IEAAIPEAUtagNMHDR@@@Z
-    unsigned int OnDeactivate(tagNMHDR *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?OnHelp@CPageHolder@@IEAAHPEAUtagNMHDR@@@Z
     int OnHelp(tagNMHDR *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OnSize@CPageHolder@@IEAAXXZ
-    void OnSize();
 };

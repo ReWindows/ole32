@@ -79,24 +79,24 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitFontObject@CFont@@SAJXZ
     static long InitFontObject();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?InitNew@CFont@@UEAAJXZ
     virtual long InitNew();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Invoke@CFont@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z
     virtual long Invoke(long, _GUID const &, unsigned long, unsigned short, tagDISPPARAMS *, tagVARIANT *, tagEXCEPINFO *, unsigned int *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsDirty@CFont@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsEqual@CFont@@UEAAJPEAUIFont@@@Z
     virtual long IsEqual(IFont *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Load@CFont@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z
-    virtual long Load(IPropertyBag *, IErrorLog *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Load@CFont@@UEAAJPEAUIStream@@@Z
     virtual long Load(IStream *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Load@CFont@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z
+    virtual long Load(IPropertyBag *, IErrorLog *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?NewFcr@CFont@@QEAAJPEAH@Z
     long NewFcr(int *);

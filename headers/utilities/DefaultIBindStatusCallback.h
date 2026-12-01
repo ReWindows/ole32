@@ -22,7 +22,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@DefaultIBindStatusCallback@@QEAAHPEBG@Z
     int Init(unsigned short const *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?OnCodeInstallProblem@DefaultIBindStatusCallback@@UEAAJKPEBG0K@Z
     virtual long OnCodeInstallProblem(unsigned long, unsigned short const *, unsigned short const *, unsigned long);
     // Category: Method | Source: PDB Internal

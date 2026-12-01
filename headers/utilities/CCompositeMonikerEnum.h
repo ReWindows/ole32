@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 12 member(s).
 class CCompositeMonikerEnum {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -29,9 +29,6 @@ public:
     // Symbol: ?Skip@CCompositeMonikerEnum@@UEAAJK@Z
     virtual long Skip(unsigned long);
 private:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CCompositeMonikerEnum@@AEAA@HPEAVCCompositeMoniker@@@Z
-    CCompositeMonikerEnum(int, CCompositeMoniker *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetNext@CCompositeMonikerEnum@@AEAAPEAUIMoniker@@PEAU2@@Z
     IMoniker * GetNext(IMoniker *);

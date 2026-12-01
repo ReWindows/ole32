@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 11 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class CEnumStatData {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CEnumStatData@@UEAAJPEAPEAUIEnumSTATDATA@@@Z
     virtual long Clone(IEnumSTATDATA * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateEnumStatData@CEnumStatData@@SAPEAUIEnumSTATDATA@@PEAV?$CArray@VCCacheNode@@@@@Z
-    static IEnumSTATDATA * CreateEnumStatData(WindissectOpaque *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Next@CEnumStatData@@UEAAJKPEAUtagSTATDATA@@PEAK@Z
     virtual long Next(unsigned long, tagSTATDATA *, unsigned long *);
@@ -29,9 +26,6 @@ public:
     // Symbol: ?Skip@CEnumStatData@@UEAAJK@Z
     virtual long Skip(unsigned long);
 private:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CEnumStatData@@AEAA@AEAV0@@Z
-    CEnumStatData(CEnumStatData &);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CEnumStatData@@AEAA@PEAV?$CArray@VCCacheNode@@@@@Z
     CEnumStatData(WindissectOpaque *);

@@ -5,11 +5,11 @@
 class ClipboardWatchdog {
 public:
     // Category: Method | Source: PDB Internal
+    // Symbol: ?Initialize@ClipboardWatchdog@@QEAAJXZ
+    long Initialize();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ResetTimer@ClipboardWatchdog@@QEAAXXZ
     void ResetTimer();
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1ClipboardWatchdog@@QEAA@XZ
-    ~ClipboardWatchdog();
 private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAnyProcessUnderDebugger@ClipboardWatchdog@@CA_NXZ

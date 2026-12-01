@@ -4,9 +4,6 @@
 // Reconstructed from ole32.dll by Windissect. 7 member(s).
 class CEnumFmt {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CEnumFmt@@QEAA@PEAUIOleDataFormatIterator@@K@Z
-    CEnumFmt(IOleDataFormatIterator *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CEnumFmt@@UEAAJPEAPEAUIEnumFORMATETC@@@Z
     virtual long Clone(IEnumFORMATETC * *);
@@ -19,4 +16,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Skip@CEnumFmt@@UEAAJK@Z
     virtual long Skip(unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CEnumFmt@@UEAA@XZ
+    virtual ~CEnumFmt();
 };

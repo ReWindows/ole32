@@ -1,3 +1,4 @@
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAUEDP_CONTEXT@@P6AXPEAU1@@Z$1?EdpFreeContext@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUEDP_CONTEXT@@P6AXPEAU1@@Z$1?EdpFreeContext@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","wil::details::unique_storage<wil::details::resource_policy<EDP_CONTEXT *,void (__cdecl*)(EDP_CONTEXT *),&EdpFreeContext,wistd::integral_constant<unsigned __int64,0>,EDP_CONTEXT *,EDP_CONTEXT *,0,std::nullptr_t> >::~unique_storage<wil::details::resource_policy<EDP_CONTEXT *,void (__cdecl*)(EDP_CONTEXT *),&EdpFreeContext,wistd::integral_constant<unsigned __int64,0>,EDP_CONTEXT *,EDP_CONTEXT *,0,std::nullptr_t> >"]}
 {"@id":"??1CEnumStatData@@AEAA@XZ","symbol_ids":["??1CEnumStatData@@AEAA@XZ","CEnumStatData::~CEnumStatData"]}
 {"@id":"?AddRef@CDataObjectImpl@CDdeObject@@UEAAKXZ","symbol_ids":["?AddRef@CDataObjectImpl@CDdeObject@@UEAAKXZ","?AddRef@COleItemContainerImpl@CDdeObject@@UEAAKXZ","?AddRef@COleObjectImpl@CDdeObject@@UEAAKXZ","?AddRef@CPersistStgImpl@CDdeObject@@UEAAKXZ","?AddRef@CProxyManagerImpl@CDdeObject@@UEAAKXZ","?AddRef@CRpcStubBufferImpl@CDdeObject@@UEAAKXZ","CDdeObject::CDataObjectImpl::AddRef","CDdeObject::COleItemContainerImpl::AddRef","CDdeObject::COleObjectImpl::AddRef","CDdeObject::CPersistStgImpl::AddRef","CDdeObject::CProxyManagerImpl::AddRef","CDdeObject::CRpcStubBufferImpl::AddRef"]}
 {"@id":"?AddRef@LEGACY_INTERCEPTOR@@WDI@EAAKXZ","symbol_ids":["?AddRef@LEGACY_INTERCEPTOR@@WDI@EAAKXZ"]}
@@ -7,11 +8,13 @@
 {"@id":"?Release@LEGACY_INTERCEPTOR@@WBI@EAAKXZ","symbol_ids":["?Release@LEGACY_INTERCEPTOR@@WBI@EAAKXZ"]}
 {"@id":"?UtConvertDibToBitmap@@YAPEAUHBITMAP__@@PEAX@Z","symbol_ids":["?UtConvertDibToBitmap@@YAPEAUHBITMAP__@@PEAX@Z","UtConvertDibToBitmap"]}
 {"@id":"?UtFormatToTymed@@YAKG@Z","symbol_ids":["?UtFormatToTymed@@YAKG@Z","UtFormatToTymed"]}
+{"@id":"?add@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAXAEBVMAP_KEY_GUID@@AEBQEAUNdrTypeInfo@@@Z","symbol_ids":["?add@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@QEAAXAEBVMAP_KEY_GUID@@AEBQEAUNdrTypeInfo@@@Z","Map<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::add"]}
 {"@id":"GetSessionClipboardBroker","symbol_ids":["GetSessionClipboardBroker"]}
 {"@id":"IsValidInterface","symbol_ids":["IsValidInterface"]}
 {"@id":"ReadRealClassStg","symbol_ids":["ReadRealClassStg"]}
 {"@id":"RevokeActiveObjectExt","symbol_ids":["RevokeActiveObjectExt"]}
 {"@id":"SNB_UserUnmarshal","symbol_ids":["SNB_UserUnmarshal"]}
+{"@id":"VARIANT_UserUnmarshal","symbol_ids":["VARIANT_UserUnmarshal"]}
 {"@id":"__Interceptor_meth248","symbol_ids":["__Interceptor_meth248"]}
 {"@id":"__Interceptor_meth292","symbol_ids":["__Interceptor_meth292"]}
 {"@id":"__Interceptor_meth338","symbol_ids":["__Interceptor_meth338"]}

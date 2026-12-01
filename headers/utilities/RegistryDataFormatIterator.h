@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 7 member(s).
+// Reconstructed from ole32.dll by Windissect. 8 member(s).
 class RegistryDataFormatIterator {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RuntimeClassInitialize@RegistryDataFormatIterator@@QEAAJAEBU_GUID@@@Z
     long RuntimeClassInitialize(_GUID const &);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RegistryDataFormatIterator@@UEAA@XZ
+    virtual ~RegistryDataFormatIterator();
 };

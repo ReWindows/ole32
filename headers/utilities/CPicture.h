@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 83 member(s).
+// Reconstructed from ole32.dll by Windissect. 78 member(s).
 class CPicture {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -49,7 +49,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Invoke@CPicture@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z
     virtual long Invoke(long, _GUID const &, unsigned long, unsigned short, tagDISPPARAMS *, tagVARIANT *, tagEXCEPINFO *, unsigned int *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsDirty@CPicture@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal
@@ -104,11 +104,11 @@ public:
     // Symbol: ?SavePicture@CPicture@@QEAAJPEAUIStream@@HHPEAJ@Z
     long SavePicture(IStream *, int, int, long *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SelectPicture@CPicture@@UEAAJPEAUHDC__@@PEAPEAU2@PEAI@Z
-    virtual long SelectPicture(HDC__*, HDC__* *, unsigned int *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?SelectPicture@CPicture@@UEAAJPEAUHDC__@@PEAPEAU2@PEA_K@Z
     virtual long SelectPicture(HDC__*, HDC__* *, uint64_t *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?SelectPicture@CPicture@@UEAAJPEAUHDC__@@PEAPEAU2@PEAI@Z
+    virtual long SelectPicture(HDC__*, HDC__* *, unsigned int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnmarshalInterface@CPicture@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z
     virtual long UnmarshalInterface(IStream *, _GUID const &, void * *);
@@ -158,21 +158,6 @@ public:
     // Symbol: ??1CPicture@@QEAA@XZ
     ~CPicture();
 private:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanStack@CPicture@@AEAAXXZ
-    void CleanStack();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?PopDc@CPicture@@AEAAHXZ
-    int PopDc();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?PushDc@CPicture@@AEAAHXZ
-    int PushDc();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ScalePictExt@CPicture@@AEAAXPEAUHDC__@@HHHH@Z
-    void ScalePictExt(HDC__*, int, int, int, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ScaleRectExt@CPicture@@AEAAXPEAUHDC__@@HHHH@Z
-    void ScaleRectExt(HDC__*, int, int, int, int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPictExt@CPicture@@AEAAXPEAUHDC__@@HH@Z
     void SetPictExt(HDC__*, int, int);

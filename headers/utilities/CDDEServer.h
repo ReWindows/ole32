@@ -4,15 +4,15 @@
 // Reconstructed from ole32.dll by Windissect. 10 member(s).
 class CDDEServer {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CDDEServer@@QEAA@XZ
+    CDDEServer();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@CDDEServer@@SAJPEAGAEBU_GUID@@PEAU_tagDdeClassInfo@@PEAPEAUHWND__@@GW4CNVTYP@@@Z
     static long Create(unsigned short *, _GUID const &, _tagDdeClassInfo *, HWND__* *, unsigned short, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindDocObj@CDDEServer@@QEAAPEAVCDefClient@@PEAD@Z
     CDefClient * FindDocObj(char *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?HandleInitMsg@CDDEServer@@QEAAH_J@Z
-    int HandleInitMsg(int64_t);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Lock@CDDEServer@@QEAAXHPEAUHWND__@@@Z
     void Lock(int, HWND__*);

@@ -1,16 +1,19 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 14 member(s).
 class CAbstractStream {
 protected:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CAbstractStream@@MEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CAbstractStream@@IEAA@XZ
+    CAbstractStream();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CAbstractStream@@MEAAJPEAPEAUIStream@@@Z
     virtual long Clone(IStream * *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?Commit@CAbstractStream@@MEAAJK@Z
     virtual long Commit(unsigned long);
     // Category: Method | Source: PDB Internal
@@ -28,7 +31,7 @@ protected:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CAbstractStream@@MEAAKXZ
     virtual unsigned long Release();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?Revert@CAbstractStream@@MEAAJXZ
     virtual long Revert();
     // Category: Method | Source: PDB Internal

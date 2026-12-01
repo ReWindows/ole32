@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 12 member(s).
+// Reconstructed from ole32.dll by Windissect. 11 member(s).
 class OLEAUTOMATION_FUNCTIONS {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -13,9 +13,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsVariant@OLEAUTOMATION_FUNCTIONS@@QEAAHAEBU_USER_MARSHAL_ROUTINE_QUADRUPLE@@@Z
     int IsVariant(_USER_MARSHAL_ROUTINE_QUADRUPLE const &);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0OLEAUTOMATION_FUNCTIONS@@QEAA@XZ
-    OLEAUTOMATION_FUNCTIONS();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1OLEAUTOMATION_FUNCTIONS@@QEAA@XZ
     ~OLEAUTOMATION_FUNCTIONS();

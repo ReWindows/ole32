@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 20 member(s).
+// Reconstructed from ole32.dll by Windissect. 19 member(s).
 class CObjrefMoniker {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CObjrefMoniker@@QEAA@PEAUIUnknown@@@Z
-    CObjrefMoniker(IUnknown *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CommonPrefixWith@CObjrefMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z
     virtual long CommonPrefixWith(IMoniker *, IMoniker * *);
@@ -28,7 +25,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetTimeOfLastChange@CObjrefMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z
     virtual long GetTimeOfLastChange(IBindCtx *, IMoniker *, _FILETIME *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsDirty@CObjrefMoniker@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal

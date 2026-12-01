@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 17 member(s).
+// Reconstructed from ole32.dll by Windissect. 18 member(s).
 class CEMfObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -53,6 +53,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LoadHPRES@CEMfObject@@AEAAPEAUHENHMETAFILE__@@XZ
     HENHMETAFILE__* LoadHPRES();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?M_HPRES@CEMfObject@@AEAAPEAUHENHMETAFILE__@@XZ
+    HENHMETAFILE__* M_HPRES();
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateSizes@CEMfObject@@AEAAJHPEAUHENHMETAFILE__@@K@Z
     long UpdateSizes(int, HENHMETAFILE__*, unsigned long);

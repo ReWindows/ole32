@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 26 member(s).
+// Reconstructed from ole32.dll by Windissect. 27 member(s).
 class CRunningObjectTable {
 public:
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?AddRef@CRunningObjectTable@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CRunningObjectTable@@QEAA@XZ
+    CRunningObjectTable();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CleanupApartment@CRunningObjectTable@@QEAAJK@Z
     long CleanupApartment(unsigned long);
@@ -46,7 +49,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Register@CRunningObjectTable@@UEAAJKPEAUIUnknown@@PEAUIMoniker@@PEAK@Z
     virtual long Register(unsigned long, IUnknown *, IMoniker *, unsigned long *);
-    // Category: Refcount | Source: PDB Internal
+    // Category: Refcount | Source: PE Export
     // Symbol: ?Release@CRunningObjectTable@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal

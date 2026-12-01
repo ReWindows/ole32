@@ -1,4 +1,5 @@
-{"@id":"??1?$ComPtr@UIDragDropContainerProxy@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??1?$ComPtr@UIDragDropContainerProxy@@@WRL@Microsoft@@QEAA@XZ","??1?$ComPtr@UIStream@@@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::ComPtr<IDragDropContainerProxy>::~ComPtr<IDragDropContainerProxy>","Microsoft::WRL::ComPtr<IStream>::~ComPtr<IStream>"]}
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAUHSTRING__@@P6AJPEAU1@@Z$1?WindowsDeleteString@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUHSTRING__@@P6AJPEAU1@@Z$1?WindowsDeleteString@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","wil::details::unique_storage<wil::details::resource_policy<HSTRING__ *,long (__cdecl*)(HSTRING__ *),&WindowsDeleteString,wistd::integral_constant<unsigned __int64,0>,HSTRING__ *,HSTRING__ *,0,std::nullptr_t> >::~unique_storage<wil::details::resource_policy<HSTRING__ *,long (__cdecl*)(HSTRING__ *),&WindowsDeleteString,wistd::integral_constant<unsigned __int64,0>,HSTRING__ *,HSTRING__ *,0,std::nullptr_t> >"]}
+{"@id":"??1CancellableCall@@QEAA@XZ","symbol_ids":["??1CancellableCall@@QEAA@XZ","CancellableCall::~CancellableCall"]}
 {"@id":"??1ClpboardOwnerState@@QEAA@XZ","symbol_ids":["??1ClpboardOwnerState@@QEAA@XZ","ClpboardOwnerState::~ClpboardOwnerState"]}
 {"@id":"?DiscardPresentation@CCacheNode@@QEAAJPEAUIStream@@@Z","symbol_ids":["?DiscardPresentation@CCacheNode@@QEAAJPEAUIStream@@@Z","CCacheNode::DiscardPresentation"]}
 {"@id":"?EnumFormatEtc@CDefObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","symbol_ids":["?EnumFormatEtc@CDefObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","CDefObject::EnumFormatEtc"]}
@@ -12,10 +13,8 @@
 {"@id":"?get@?$static_lazy@VOleDragDropTracing@@@details@wil@@QEAAPEAVOleDragDropTracing@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VOleDragDropTracing@@@details@wil@@QEAAPEAVOleDragDropTracing@@P6AXXZ@Z","wil::details::static_lazy<OleDragDropTracing>::get"]}
 {"@id":"?put_Underline@CFont@@UEAAJH@Z","symbol_ids":["?put_Underline@CFont@@UEAAJH@Z","CFont::put_Underline"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError"]}
-{"@id":"MTAThreadPoolWorker<<lambda_5d2c158ec0a9190eae11e19329324fcf> >","symbol_ids":["MTAThreadPoolWorker<<lambda_5d2c158ec0a9190eae11e19329324fcf> >"]}
 {"@id":"OleCreateLinkFromData","symbol_ids":["OleCreateLinkFromData"]}
 {"@id":"OleSave","symbol_ids":["OleSave"]}
-{"@id":"RunningHash","symbol_ids":["RunningHash"]}
 {"@id":"STGMEDIUM_UserUnmarshal","symbol_ids":["STGMEDIUM_UserUnmarshal"]}
 {"@id":"__Interceptor_meth880","symbol_ids":["__Interceptor_meth880"]}
 {"@id":"__scrt_is_ucrt_dll_in_use","symbol_ids":["__scrt_is_ucrt_dll_in_use"]}

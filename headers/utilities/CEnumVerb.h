@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 7 member(s).
+// Reconstructed from ole32.dll by Windissect. 8 member(s).
 class CEnumVerb {
 private:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CEnumVerb@@EEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CEnumVerb@@AEAA@PEAUVerbList@@J@Z
+    CEnumVerb(VerbList *, long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CEnumVerb@@EEAAJPEAPEAUIEnumOLEVERB@@@Z
     virtual long Clone(IEnumOLEVERB * *);

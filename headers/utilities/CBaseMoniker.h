@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 28 member(s).
+// Reconstructed from ole32.dll by Windissect. 29 member(s).
 class CBaseMoniker {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -40,7 +40,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Inverse@CBaseMoniker@@UEAAJPEAPEAUIMoniker@@@Z
     virtual long Inverse(IMoniker * *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsDirty@CBaseMoniker@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal
@@ -73,4 +73,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Save@CBaseMoniker@@UEAAJPEAUIStream@@H@Z
     virtual long Save(IStream *, int);
+protected:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CBaseMoniker@@IEAA@XZ
+    CBaseMoniker();
 };

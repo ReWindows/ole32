@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 14 member(s).
+// Reconstructed from ole32.dll by Windissect. 15 member(s).
 class CPictioFileStream {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPictioFileStream@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPictioFileStream@@QEAA@H@Z
+    CPictioFileStream(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CPictioFileStream@@UEAAJPEAPEAUIStream@@@Z
     virtual long Clone(IStream * *);

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 23 member(s).
+// Reconstructed from ole32.dll by Windissect. 22 member(s).
 class CCacheNode {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -16,15 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Draw@CCacheNode@@QEAAJPEAXPEAUHDC__@@1PEBU_RECTL@@2P6AH_K@Z3@Z
     long Draw(void *, HDC__*, HDC__*, _RECTL const *, _RECTL const *, int ( *)(uint64_t), uint64_t);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetColorSet@CCacheNode@@QEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z
-    long GetColorSet(void *, HDC__*, tagLOGPALETTE * *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetData@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z
-    long GetData(tagFORMATETC *, tagSTGMEDIUM *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z
-    long GetDataHere(tagFORMATETC *, tagSTGMEDIUM *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetExtent@CCacheNode@@QEAAJKPEAUtagSIZE@@@Z
     long GetExtent(unsigned long, tagSIZE *);
@@ -46,6 +37,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetDataWDO@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@HAEAHPEAUIDataObject@@@Z
     long SetDataWDO(tagFORMATETC *, tagSTGMEDIUM *, int, int &, IDataObject *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetStg@CCacheNode@@QEAAJPEAUIStorage@@@Z
+    long SetStg(IStorage *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SetupAdviseConnection@CCacheNode@@QEAAJPEAUIDataObject@@PEAUIAdviseSink@@@Z
     long SetupAdviseConnection(IDataObject *, IAdviseSink *);
@@ -71,4 +65,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?QueryFormatSupport@CCacheNode@@AEAAHPEAUIDataObject@@@Z
     int QueryFormatSupport(IDataObject *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetPresBitsPos@CCacheNode@@AEAAXPEAUIStream@@AEAK@Z
+    void SetPresBitsPos(IStream *, unsigned long &);
 };

@@ -1,8 +1,6 @@
 {"@id":"??$Initialize@UIDataObject@@@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@QEAAJPEAUIDataObject@@@Z","symbol_ids":["??$Initialize@UIDataObject@@@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@QEAAJPEAUIDataObject@@@Z","Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::Initialize<IDataObject>"]}
-{"@id":"??$Release@UICallInterceptor@@@@YAXAEAPEAUICallInterceptor@@@Z","symbol_ids":["??$Release@UICallInterceptor@@@@YAXAEAPEAUICallInterceptor@@@Z","Release<ICallInterceptor>"]}
 {"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1EnabledStateManager@details@wil@@QEAA@XZ","wil::details::EnabledStateManager::~EnabledStateManager"]}
 {"@id":"??_EDISPATCH_SERVER_FRAME@@EEAAPEAXI@Z","symbol_ids":["??_EDISPATCH_SERVER_FRAME@@EEAAPEAXI@Z","??_GDISPATCH_SERVER_FRAME@@EEAAPEAXI@Z","DISPATCH_SERVER_FRAME::`scalar deleting destructor'"]}
-{"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIComClassIterator@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIComClassIterator@@@Details@WRL@Microsoft@@UEAAKXZ","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComClassIterator>::AddRef"]}
 {"@id":"?Interceptor_Release@@YAKPEAUIUnknown@@@Z","symbol_ids":["?Interceptor_Release@@YAKPEAUIUnknown@@@Z","Interceptor_Release"]}
 {"@id":"?IsBrokeredTarget@CPrivDragDrop@@UEAAJPEAH@Z","symbol_ids":["?IsBrokeredTarget@CPrivDragDrop@@UEAAJPEAH@Z","CPrivDragDrop::IsBrokeredTarget"]}
 {"@id":"?IsRegistryClassOfCategories@CComCat@@SAJAEBU_GUID@@KQEBU2@K1@Z","symbol_ids":["?IsRegistryClassOfCategories@CComCat@@SAJAEBU_GUID@@KQEBU2@K1@Z","CComCat::IsRegistryClassOfCategories"]}
@@ -12,7 +10,6 @@
 {"@id":"?Reduce@CPackagerMoniker@@UEAAJPEAUIBindCtx@@KPEAPEAUIMoniker@@1@Z","symbol_ids":["?Reduce@CPackagerMoniker@@UEAAJPEAUIBindCtx@@KPEAPEAUIMoniker@@1@Z","CPackagerMoniker::Reduce"]}
 {"@id":"?Release@?$CWrapperBase@UIStream@@@@UEAAKXZ","symbol_ids":["?Release@?$CWrapperBase@UIStream@@@@UEAAKXZ","CWrapperBase<IStream>::Release"]}
 {"@id":"?Release@CEnumClassesOfCategories@@UEAAKXZ","symbol_ids":["?Release@CEnumClassesOfCategories@@UEAAKXZ","CEnumClassesOfCategories::Release"]}
-{"@id":"?Reset@CEnumFmt@@UEAAJXZ","symbol_ids":["?Reset@CEnumFmt@@UEAAJXZ","CEnumFmt::Reset"]}
 {"@id":"?SaveHeader@CPicture@@QEAAJPEAUIStream@@PEAJ@Z","symbol_ids":["?SaveHeader@CPicture@@QEAAJPEAUIStream@@PEAJ@Z","CPicture::SaveHeader"]}
 {"@id":"?StringCbPrintfA@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCbPrintfA@@YAJPEAD_KPEBDZZ","?StringCchPrintfA@@YAJPEAD_KPEBDZZ","StringCbPrintfA","StringCchPrintfA"]}
 {"@id":"?UtHDIBFileToOlePresStm@@YAJPEAXPEAUIStream@@@Z","symbol_ids":["?UtHDIBFileToOlePresStm@@YAJPEAXPEAUIStream@@@Z","UtHDIBFileToOlePresStm"]}
