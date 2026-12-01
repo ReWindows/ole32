@@ -1,15 +1,1 @@
-{"@id":"??2?$DedicatedAllocator@VCallFrame@@@@SAPEAX_K@Z","symbol_ids":["??2?$DedicatedAllocator@VCallFrame@@@@SAPEAX_K@Z","DedicatedAllocator<CallFrame>::operator new"]}
-{"@id":"?AddRef@CDefLink@@WCA@EAAKXZ","symbol_ids":["?AddRef@CDefLink@@WCA@EAAKXZ"]}
-{"@id":"?AssignDragDropEndpointProperty@@YAJPEAUHWND__@@PEAUIDropTarget@@_N@Z","symbol_ids":["?AssignDragDropEndpointProperty@@YAJPEAUHWND__@@PEAUIDropTarget@@_N@Z","AssignDragDropEndpointProperty"]}
-{"@id":"?Clone@CEnumCategoriesOfClass@@UEAAJPEAPEAUIEnumGUID@@@Z","symbol_ids":["?Clone@CEnumCategoriesOfClass@@UEAAJPEAPEAUIEnumGUID@@@Z","CEnumCategoriesOfClass::Clone"]}
-{"@id":"?GetUnmarshalClass@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z","symbol_ids":["?GetUnmarshalClass@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z","CPointerMoniker::GetUnmarshalClass"]}
-{"@id":"?InnerQueryInterface@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InnerQueryInterface@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAX@Z","MarshallingChannel::InnerQueryInterface"]}
-{"@id":"?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z","symbol_ids":["?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z","CDefLink::UpdateRelMkFromAbsMk"]}
-{"@id":"?replace@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAG$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z","symbol_ids":["?replace@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAG$0A@$$T@details@wil@@@details@wil@@IEAAX$$QEAV123@@Z","wil::details::unique_storage<wil::details::resource_policy<unsigned short * __ptr64,void (__cdecl*)(void * __ptr64),&CoTaskMemFree,wistd::integral_constant<unsigned __int64,0>,unsigned short * __ptr64,0,std::nullptr_t> >::replace"]}
-{"@id":"__Interceptor_meth173","symbol_ids":["__Interceptor_meth173"]}
-{"@id":"__Interceptor_meth491","symbol_ids":["__Interceptor_meth491"]}
-{"@id":"__Interceptor_meth517","symbol_ids":["__Interceptor_meth517"]}
-{"@id":"__Interceptor_meth655","symbol_ids":["__Interceptor_meth655"]}
-{"@id":"__Interceptor_meth744","symbol_ids":["__Interceptor_meth744"]}
-{"@id":"__Interceptor_meth996","symbol_ids":["__Interceptor_meth996"]}
+{"@id":"__imp_load_DeletePatternAndExtensionTables","symbol_ids":["__imp_load_DeletePatternAndExtensionTables"]}
