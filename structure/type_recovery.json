@@ -7,10 +7,10 @@
     "blocks": 0,
     "build_info": 221,
     "constants": 672,
-    "data_symbols": 332,
-    "inline_sites": 12691,
-    "locals": 42431,
-    "procedures": 6534,
+    "data_symbols": 333,
+    "inline_sites": 12692,
+    "locals": 42507,
+    "procedures": 6539,
     "source_lines": 0,
     "thunks": 689,
     "tls_symbols": 0
@@ -24,7 +24,7 @@
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "recovered",
   "pe_vftables": 341,
-  "records": 104883,
+  "records": 104895,
   "source": "pdb-tpi",
   "status": "recovered"
 }
