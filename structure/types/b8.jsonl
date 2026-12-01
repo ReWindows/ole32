@@ -1,0 +1,1 @@
+{"@id":"tagVersionedStream","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"guidVersion","offset":0,"type_index":4448,"type_name":"_GUID","width":16},{"access":"public","is_static":false,"name":"pStream","offset":16,"type_index":4431,"width":8}],"index":5743,"kind":"struct","methods":[],"name":"tagVersionedStream","packed":false,"size":24}
