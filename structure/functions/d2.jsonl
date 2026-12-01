@@ -1,0 +1,24 @@
+{"@id":"??$As@UIDragDropContainerProxy@@@?$ComPtr@UIDropTarget@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDragDropContainerProxy@@@WRL@Microsoft@@@Details@12@@Z","symbol_ids":["??$As@UIDragDropContainerProxy@@@?$ComPtr@UIDropTarget@@@WRL@Microsoft@@QEBAJV?$ComPtrRef@V?$ComPtr@UIDragDropContainerProxy@@@WRL@Microsoft@@@Details@12@@Z","Microsoft::WRL::ComPtr<IDropTarget>::As<IDragDropContainerProxy>"]}
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::~unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >"]}
+{"@id":"??1CEnumCategories@@QEAA@XZ","symbol_ids":["??1CEnumCategories@@QEAA@XZ","CEnumCategories::~CEnumCategories"]}
+{"@id":"?EnsureCLSIDIsRegistered@@YAXAEBU_GUID@@PEAUIStorage@@@Z","symbol_ids":["?EnsureCLSIDIsRegistered@@YAXAEBU_GUID@@PEAUIStorage@@@Z","EnsureCLSIDIsRegistered"]}
+{"@id":"?EnumClassesOfCategories@CsCatInfo@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z","symbol_ids":["?EnumClassesOfCategories@CsCatInfo@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z","CsCatInfo::EnumClassesOfCategories"]}
+{"@id":"?FreeValue@CProperty@@AEAAXXZ","symbol_ids":["?FreeValue@CProperty@@AEAAXXZ","CProperty::FreeValue"]}
+{"@id":"?GetFileName@ImagePath@@SAXIPEAG@Z","symbol_ids":["?GetFileName@ImagePath@@SAXIPEAG@Z","ImagePath::GetFileName"]}
+{"@id":"?GetScrBitCount@SysInfo@@QEAAJPEAH@Z","symbol_ids":["?GetScrBitCount@SysInfo@@QEAAJPEAH@Z","SysInfo::GetScrBitCount"]}
+{"@id":"?PageTranslateAccelerator@CPageHolder@@QEAAJPEAUtagMSG@@H@Z","symbol_ids":["?PageTranslateAccelerator@CPageHolder@@QEAAJPEAUtagMSG@@H@Z","CPageHolder::PageTranslateAccelerator"]}
+{"@id":"?Release@CAdviseSinkImpl@CDefClient@@UEAAKXZ","symbol_ids":["?Release@CAdviseSinkImpl@CDefClient@@UEAAKXZ","?Release@COleClientSiteImpl@CDefClient@@UEAAKXZ","CDefClient::CAdviseSinkImpl::Release","CDefClient::COleClientSiteImpl::Release"]}
+{"@id":"?ReleaseMarshalData@CPicture@@UEAAJPEAUIStream@@@Z","symbol_ids":["?ReleaseMarshalData@CPicture@@UEAAJPEAUIStream@@@Z","CPicture::ReleaseMarshalData"]}
+{"@id":"?ScalePictExt@CMfObject@@AEAAXPEAUHDC__@@HHHH@Z","symbol_ids":["?ScalePictExt@CMfObject@@AEAAXPEAUHDC__@@HHHH@Z","CMfObject::ScalePictExt"]}
+{"@id":"?Skip@CEnumSTATDATA@@UEAAJK@Z","symbol_ids":["?Skip@CEnumSTATDATA@@UEAAJK@Z","CEnumSTATDATA::Skip"]}
+{"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z","StringCchLengthW"]}
+{"@id":"?UtGetDibExtents@@YAXPEAUtagBITMAPINFOHEADER@@PEAJ1@Z","symbol_ids":["?UtGetDibExtents@@YAXPEAUtagBITMAPINFOHEADER@@PEAJ1@Z","UtGetDibExtents"]}
+{"@id":"?wBindIfRunning@@YAXPEAUIUnknown@@@Z","symbol_ids":["?wBindIfRunning@@YAXPEAUIUnknown@@@Z","wBindIfRunning"]}
+{"@id":"?wLoadAndInitObjectEx@@YAJPEAUIDataObject@@AEBU_GUID@@KKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@2PEAUIOleClientSite@@PEAUIStorage@@PEAPEAX@Z","symbol_ids":["?wLoadAndInitObjectEx@@YAJPEAUIDataObject@@AEBU_GUID@@KKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@2PEAUIOleClientSite@@PEAUIStorage@@PEAPEAX@Z","wLoadAndInitObjectEx"]}
+{"@id":"FindClassMoniker","symbol_ids":["FindClassMoniker"]}
+{"@id":"Interceptor_CallIndirect","symbol_ids":["Interceptor_CallIndirect"]}
+{"@id":"ObjectStublessClient3","symbol_ids":["ObjectStublessClient3"]}
+{"@id":"__Interceptor_meth915","symbol_ids":["__Interceptor_meth915"]}
+{"@id":"__Interceptor_meth920","symbol_ids":["__Interceptor_meth920"]}
+{"@id":"__imp_load_FmtIdToPropStgName","symbol_ids":["__imp_load_FmtIdToPropStgName"]}
+{"@id":"__scrt_dllmain_uninitialize_critical","symbol_ids":["__scrt_dllmain_uninitialize_critical"]}
