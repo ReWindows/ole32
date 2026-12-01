@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89288,"/size":109,"@id":"??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278880,"/size":655,"@id":"?CommonPrefixWith@CCompositeMoniker@@EEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440240,"/size":230,"@id":"?InitNew@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547280,"/size":28,"@id":"?IsDataPackageLocked@CClipboardBroker@@UEAAJAEBU_GUID@@KPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321312,"/size":5,"@id":"?Release@CLUAMoniker@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440256,"/size":230,"@id":"?InitNew@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547312,"/size":28,"@id":"?IsDataPackageLocked@CClipboardBroker@@UEAAJAEBU_GUID@@KPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321328,"/size":5,"@id":"?Release@CLUAMoniker@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207248,"/size":16,"@id":"?Release@CLUAMoniker@@WCI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624864,"/size":276,"@id":"?SetColorScheme@CDefObject@@UEAAJPEAUtagLOGPALETTE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624896,"/size":276,"@id":"?SetColorScheme@CDefObject@@UEAAJPEAUtagLOGPALETTE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103248,"/size":192,"@id":"?Unadvise@CDefObject@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167168,"/size":16,"@id":"NdrOleFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129832,"/size":108,"@id":"ReadMonikerStm"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198000,"/size":32,"@id":"__Interceptor_meth774"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198704,"/size":32,"@id":"__Interceptor_meth796"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171440,"/size":32,"@id":"__imp_load_StgOpenStorage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730254,"/size":12,"@id":"`CreatePicture'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730158,"/size":12,"@id":"`CreatePicture'::`1'::dtor$0"}
