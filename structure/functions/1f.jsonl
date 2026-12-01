@@ -1,17 +1,2 @@
-{"@id":"??0?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@QEAA@XZ","symbol_ids":["??0?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@QEAA@XZ","CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>"]}
-{"@id":"??0ClipboardDataObjectTask@@QEAA@XZ","symbol_ids":["??0ClipboardDataObjectTask@@QEAA@XZ","ClipboardDataObjectTask::ClipboardDataObjectTask"]}
-{"@id":"??_GMD_INTERFACE_CACHE@@QEAAPEAXI@Z","symbol_ids":["??_GMD_INTERFACE_CACHE@@QEAAPEAXI@Z","MD_INTERFACE_CACHE::`scalar deleting destructor'"]}
-{"@id":"?AddRef@CClassMoniker@@UEAAKXZ","symbol_ids":["?AddRef@CClassMoniker@@UEAAKXZ","CClassMoniker::AddRef"]}
-{"@id":"?AddToCache@?$CALLFRAME_CACHE_ENTRY@UINTERFACE_HELPER_CLSID@@@@QEAAJPEAV?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@@Z","symbol_ids":["?AddToCache@?$CALLFRAME_CACHE_ENTRY@UINTERFACE_HELPER_CLSID@@@@QEAAJPEAV?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@@Z","CALLFRAME_CACHE_ENTRY<INTERFACE_HELPER_CLSID>::AddToCache"]}
-{"@id":"?CreateProxy@ComPsClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","symbol_ids":["?CreateProxy@ComPsClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","ComPsClassFactory::CreateProxy"]}
-{"@id":"?EnumCategories@CComCat@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z","symbol_ids":["?EnumCategories@CComCat@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z","CComCat::EnumCategories"]}
-{"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","wil::details::GetContextAndNotifyFailure"]}
-{"@id":"?Next@CEnumCategories@@UEAAJKPEAUtagCATEGORYINFO@@PEAK@Z","symbol_ids":["?Next@CEnumCategories@@UEAAJKPEAUtagCATEGORYINFO@@PEAK@Z","CEnumCategories::Next"]}
-{"@id":"?Next@OleClassInfoDataFormatIterator@@UEAAJKPEAG@Z","symbol_ids":["?Next@OleClassInfoDataFormatIterator@@UEAAJKPEAG@Z","OleClassInfoDataFormatIterator::Next"]}
-{"@id":"?ReadNameDictFromStream@CPropertySection@@QEAAHPEAUIStream@@@Z","symbol_ids":["?ReadNameDictFromStream@CPropertySection@@QEAAHPEAUIStream@@@Z","CPropertySection::ReadNameDictFromStream"]}
-{"@id":"?UtCompareFormatEtc@@YAHPEAUtagFORMATETC@@0@Z","symbol_ids":["?UtCompareFormatEtc@@YAHPEAUtagFORMATETC@@0@Z","UtCompareFormatEtc"]}
-{"@id":"BindMoniker","symbol_ids":["BindMoniker"]}
-{"@id":"CStdStubBuffer2_Disconnect","symbol_ids":["CStdStubBuffer2_Disconnect"]}
-{"@id":"__Interceptor_meth514","symbol_ids":["__Interceptor_meth514"]}
-{"@id":"__Interceptor_meth617","symbol_ids":["__Interceptor_meth617"]}
-{"@id":"__Interceptor_meth805","symbol_ids":["__Interceptor_meth805"]}
+{"@id":"BindMoniker","symbol_ids":["BindMoniker","BindMoniker_Forwarder"]}
+{"@id":"CLSIDFromProgIDEx","symbol_ids":["CLSIDFromProgIDEx","CLSIDFromProgIDEx_Forwarder"]}
