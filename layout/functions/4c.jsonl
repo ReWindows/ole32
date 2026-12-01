@@ -1,18 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":724180,"/size":36,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144972,"/size":123,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88240,"/size":13,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37776,"/size":224,"@id":"?GetMarshalSizeMax@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70128,"/size":8,"@id":"?InnerAddRef@Interceptor@@EEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513616,"/size":73,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64416,"/size":260,"@id":"?Release@CBindCtx@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15000,"/size":30,"@id":"?RoundDiv@@YAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694208,"/size":68,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36044,"/size":156,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178336,"/size":32,"@id":"__Interceptor_meth341"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192736,"/size":32,"@id":"__Interceptor_meth791"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194912,"/size":32,"@id":"__Interceptor_meth859"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196352,"/size":32,"@id":"__Interceptor_meth904"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197152,"/size":32,"@id":"__Interceptor_meth929"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156192,"/size":212,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":5,"@id":"`dynamic atexit destructor for 'g_processToken''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5632,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":160,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29315,"/size":12,"@id":"__imp_load_DoDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29267,"/size":12,"@id":"__imp_load_OleQueryCreateFromData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27488,"/size":384,"@id":"__report_gsfailure"}

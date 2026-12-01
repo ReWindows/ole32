@@ -1,18 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":485020,"/size":52,"@id":"??1CStatData@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686624,"/size":25,"@id":"?GetClassID@CFont@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725576,"/size":109,"@id":"?GetID@CPropertySection@@QEAAHPEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355144,"/size":31,"@id":"?HSTRING_Helper_UpdateSizeRemaining@@YAXAEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56432,"/size":81,"@id":"?Last@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201584,"/size":16,"@id":"?QueryInterface@LEGACY_INTERCEPTOR@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":16,"@id":"?Release@CClipClientDataWrapper@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364548,"/size":150,"@id":"?SafeArrayClear@OAUTIL@@QEAAJPEAUtagSAFEARRAY@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513808,"/size":818,"@id":"?SetClipboard@CClipboardBroker@@UEAAJPEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459452,"/size":791,"@id":"?wCreateFromDataEx@@YAJPEAUIDataObject@@AEBU_GUID@@KKKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@2PEAUIOleClientSite@@PEAUIStorage@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361920,"/size":8,"@id":"CoGetInterceptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38848,"/size":132,"@id":"CreateDataAdviseHolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149040,"/size":144,"@id":"DialogProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368960,"/size":80,"@id":"LPSAFEARRAY_UserUnmarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111632,"/size":84,"@id":"OpenOrCreateStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655428,"/size":142,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > >::IterateOnChunks<<lambda_43004fa26729d16de68f4e5a6cb4d896>,<lambda_5f1687e9913a9655210b953efd3a2672> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180864,"/size":32,"@id":"__Interceptor_meth420"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190528,"/size":32,"@id":"__Interceptor_meth722"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":224,"@id":"CreateDataAdviseHolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29219,"/size":12,"@id":"__imp_load_OleCreateEmbeddingHelper"}

@@ -1,16 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149884,"/size":141,"@id":"??_EDefaultIBindStatusCallback@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88880,"/size":10,"@id":"?ComposeWith@CBaseMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94008,"/size":141,"@id":"?GetInterfaceFromWindowProp@@YAJPEAUHWND__@@AEBU_GUID@@HPEAPEAUIUnknown@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375472,"/size":48,"@id":"?InnerRelease@LEGACY_FRAME@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768944,"/size":119,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIOleVerb@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673216,"/size":104,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62896,"/size":72,"@id":"?Release@CSessionMoniker@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772560,"/size":342,"@id":"?TypeLibRegistrationReader_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713008,"/size":300,"@id":"?get_Mask@CPicture@@QEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582656,"/size":32,"@id":"OleCreateDefaultHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":32,"@id":"OleReleaseEnumVerbCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100512,"/size":68,"@id":"SkipMonikerStm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188352,"/size":32,"@id":"__Interceptor_meth654"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161311,"/size":12,"@id":"__imp_load_StgPropVariantChangeType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740721,"/size":29,"@id":"`CBindHost::Create'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205760,"/size":12,"@id":"`dynamic atexit destructor for 'CDragDropBroker::s_registrationLock''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28192,"/size":80,"@id":"IsCreateFileMonikerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7424,"/size":208,"@id":"OleReleaseEnumVerbCache"}
