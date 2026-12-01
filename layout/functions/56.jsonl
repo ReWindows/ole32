@@ -1,20 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":411508,"/size":402,"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413508,"/size":402,"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85260,"/size":45,"@id":"??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":16,"@id":"?AddRef@CDefObject@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599208,"/size":122,"@id":"?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":16,"@id":"?AddRef@CDefObject@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600888,"/size":122,"@id":"?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121680,"/size":35,"@id":"?DiscardHPRES@CMfObject@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461832,"/size":98,"@id":"?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554556,"/size":109,"@id":"?DragOver@CDragOperation@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378016,"/size":1034,"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725436,"/size":797,"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210416,"/size":16,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIDragDropBroker@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463832,"/size":98,"@id":"?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556044,"/size":109,"@id":"?DragOver@CDragOperation@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380032,"/size":1034,"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726908,"/size":797,"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212800,"/size":16,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIDragDropBroker@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64960,"/size":538,"@id":"?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749320,"/size":254,"@id":"?RtlpSmartLBlobWritingContextResizePolicy@@YAJ_K00PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453172,"/size":121,"@id":"?ScanItemOptions@@YAJPEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750888,"/size":254,"@id":"?RtlpSmartLBlobWritingContextResizePolicy@@YAJ_K00PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455172,"/size":121,"@id":"?ScanItemOptions@@YAJPEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83812,"/size":111,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427920,"/size":83,"@id":"?wTerminateIsComing@@YAHPEAVDDE_CHANNEL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338928,"/size":448,"@id":"HMETAFILE_UserUnmarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478752,"/size":16,"@id":"OleNoteObjectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750200,"/size":232,"@id":"RtlInitializeSmartLBlobWritingContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208160,"/size":32,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213616,"/size":12,"@id":"`dynamic atexit destructor for 'g_RotSem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429888,"/size":83,"@id":"?wTerminateIsComing@@YAHPEAVDDE_CHANNEL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340992,"/size":448,"@id":"HMETAFILE_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480800,"/size":16,"@id":"OleNoteObjectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751768,"/size":232,"@id":"RtlInitializeSmartLBlobWritingContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210544,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216000,"/size":12,"@id":"`dynamic atexit destructor for 'g_RotSem''"}
