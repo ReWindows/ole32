@@ -1,0 +1,1 @@
+{"@id":"OfflineFolderStatus","bases":[],"enum_values":[{"name":"OFS_INACTIVE","value":-1},{"name":"OFS_ONLINE","value":0},{"name":"OFS_OFFLINE","value":1},{"name":"OFS_SERVERBACK","value":2},{"name":"OFS_DIRTYCACHE","value":3}],"fields":[],"index":16557,"kind":"enum","methods":[],"name":"OfflineFolderStatus","packed":false,"size":0,"underlying_type":116}
