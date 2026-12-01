@@ -3,7 +3,7 @@
 What `ole32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-155 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+142 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -185,16 +185,3 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `3507785411-9E2B2BD8217698AD70511D3D7DD86EC1-1` | Windows 10.0.22621.2215 | 3 |
 | `2124087222-9594D00FC48F569D205A293ADD83802B-1` | Windows 10.0.22621.2361 | 3 |
 | `139680391-1954734C7516142C6BE6EF3EDE2B5EDD-1` | Windows 10.0.22621.2428 | 3 |
-| `3937165246-D72B929672CB579621326E755C549788-1` | Windows 10.0.22621.2506 | 3 |
-| `3394379730-E7C122EBC7CC9572808ECAB694F52922-1` | Windows 10.0.22621.3235 | 3 |
-| `3786049925-C1D9ECD9AF03F247D96DCE81301930CF-1` | Windows 10.0.22621.3374 | 3 |
-| `1466139051-8B4548A84A3A43957FD6DBBE469E2E6A-1` | Windows 10.0.22621.3527 | 3 |
-| `2573288039-C71ACD5F76EC8D1AF4C13C61DE59422F-1` | Windows 10.0.22621.3672 | 3 |
-| `1303243877-D5D3CD50E810EEDDBCFF1694787E5D92-1` | Windows 10.0.22621.3810 | 3 |
-| `3141285469-40140B73A4F3CE3EE1BE6C0BDEA0AA2A-1` | Windows 10.0.22621.3958 | 3 |
-| `3599928329-405CB2D465EE5538062959B0059384FB-1` | Windows 10.0.22621.4751 | 3 |
-| `811441884-AC6B49BB21A322F1E86D0A8F3D2D0F17-1` | Windows 10.0.22621.4830 | 3 |
-| `2215773547-44A28092005C705875E802C5B6D13DFA-1` | Windows 10.0.22621.5126 | 3 |
-| `258007010-CAFEDA6567EE4F2B0DDA25D99CCE0A9C-1` | Windows 10.0.22621.5262 | 3 |
-| `1064711612-D7BF67E35D8B21A4EA90C7896BD5A0D1-1` | Windows 10.0.22621.5413 | 3 |
-| `2807900993-81030F5AF5EBA71961E75967470CCF1F-1` | Windows 10.0.22621.5415 | 3 |

@@ -10,9 +10,9 @@
 {"@id":"?Provider@DragDropLogging@@SAQEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@DragDropLogging@@SAQEBU_tlgProvider_t@@XZ","DragDropLogging::Provider"]}
 {"@id":"?QueryInterface@CDataObjectImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDataObjectImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@COleItemContainerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@COleObjectImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CPersistStgImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CRpcStubBufferImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDdeObject::CDataObjectImpl::QueryInterface","CDdeObject::COleItemContainerImpl::QueryInterface","CDdeObject::COleObjectImpl::QueryInterface","CDdeObject::CPersistStgImpl::QueryInterface","CDdeObject::CProxyManagerImpl::QueryInterface","CDdeObject::CRpcStubBufferImpl::QueryInterface"]}
 {"@id":"?Release@CClipDataObject@@W7EAAKXZ","symbol_ids":["?Release@CClipDataObject@@W7EAAKXZ"]}
-{"@id":"?Request@RateLimiter@@QEAA?AW4RequestResult@1@XZ","symbol_ids":["?Request@RateLimiter@@QEAA?AW4RequestResult@1@XZ","RateLimiter::Request"]}
 {"@id":"?SetHostNames@CDefLink@@UEAAJPEBG0@Z","symbol_ids":["?SetHostNames@CDefLink@@UEAAJPEBG0@Z","CDefLink::SetHostNames"]}
 {"@id":"?SetHostNames@CDefObject@@UEAAJPEBG0@Z","symbol_ids":["?SetHostNames@CDefObject@@UEAAJPEBG0@Z","CDefObject::SetHostNames"]}
+{"@id":"?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z","symbol_ids":["?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z","wil_StagingConfig_LogStagedFeatureUsage"]}
 {"@id":"CreateRemoteHandler","symbol_ids":["CreateRemoteHandler"]}
 {"@id":"__Interceptor_meth119","symbol_ids":["__Interceptor_meth119"]}
 {"@id":"__Interceptor_meth149","symbol_ids":["__Interceptor_meth149"]}
@@ -21,4 +21,3 @@
 {"@id":"__imp_load_EdpGetSourceIsEnlightenedForClipboard","symbol_ids":["__imp_load_EdpGetSourceIsEnlightenedForClipboard"]}
 {"@id":"__imp_load_SafeArrayDestroy","symbol_ids":["__imp_load_SafeArrayDestroy"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

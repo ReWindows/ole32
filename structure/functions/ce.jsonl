@@ -15,7 +15,6 @@
 {"@id":"?Shutdown@?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@QEAAXXZ","symbol_ids":["?Shutdown@?$CALLFRAME_CACHE@UINTERFACE_HELPER_CLSID@@@@QEAAXXZ","CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::Shutdown"]}
 {"@id":"?UnmarshalInterface@CPointerMoniker@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UnmarshalInterface@CPointerMoniker@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z","CPointerMoniker::UnmarshalInterface"]}
 {"@id":"?get_Italic@CFont@@UEAAJPEAH@Z","symbol_ids":["?get_Italic@CFont@@UEAAJPEAH@Z","CFont::get_Italic"]}
-{"@id":"?now@steady_clock@chrono@std@@SA?AV?$time_point@Usteady_clock@chrono@std@@V?$duration@_JU?$ratio@$00$0DLJKMKAA@@std@@@23@@23@XZ","symbol_ids":["?now@steady_clock@chrono@std@@SA?AV?$time_point@Usteady_clock@chrono@std@@V?$duration@_JU?$ratio@$00$0DLJKMKAA@@std@@@23@@23@XZ","std::chrono::steady_clock::now"]}
 {"@id":"?wPostMessageToServer@@YAHPEAVDDE_CHANNEL@@G_JH@Z","symbol_ids":["?wPostMessageToServer@@YAHPEAVDDE_CHANNEL@@G_JH@Z","wPostMessageToServer"]}
 {"@id":"CoGetInterceptorFromTypeInfo","symbol_ids":["CoGetInterceptorFromTypeInfo"]}
 {"@id":"DataToOLE1Stm","symbol_ids":["DataToOLE1Stm"]}

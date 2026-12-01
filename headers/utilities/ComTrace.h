@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 6 member(s).
+// Reconstructed from ole32.dll by Windissect. 5 member(s).
 class ComTrace {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -10,7 +10,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LogTokenSecurityAttribute@ComTrace@@QEAAXPEAXPEAU_TOKEN_SECURITY_ATTRIBUTE_V1@@@Z
     void LogTokenSecurityAttribute(void *, _TOKEN_SECURITY_ATTRIBUTE_V1*);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TracesRateLimited_@ComTrace@@QEAAXXZ
-    void TracesRateLimited_();
 };
