@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95804,"/size":103,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312604,"/size":416,"@id":"?wCLSIDFromOle1Class@@YAJPEBGPEAU_GUID@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343040,"/size":64,"@id":"IStream_RemoteSeek_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522976,"/size":48,"@id":"OleGetPackageClipboardOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522912,"/size":48,"@id":"OleGetPackageClipboardOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88512,"/size":208,"@id":"OleLoad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176720,"/size":32,"@id":"__Interceptor_meth179"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178288,"/size":32,"@id":"__Interceptor_meth228"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192816,"/size":32,"@id":"__Interceptor_meth682"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":32,"@id":"__Interceptor_meth788"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208548,"/size":33,"@id":"`SysInfo::GetColorBitmap'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724686,"/size":39,"@id":"`_PictCallbackBindHost'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724670,"/size":39,"@id":"`_PictCallbackBindHost'::`1'::fin$0"}

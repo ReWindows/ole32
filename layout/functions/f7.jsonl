@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":494832,"/size":21,"@id":"<lambda_dc756092126b13cc5d1647f6f84e76ce>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729316,"/size":133,"@id":"?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729300,"/size":133,"@id":"?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120660,"/size":154,"@id":"?GetDisplayNameLength@CFileMoniker@@QEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700140,"/size":312,"@id":"?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48176,"/size":180,"@id":"?GetObjectW@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482656,"/size":296,"@id":"CreateDataCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":80,"@id":"IFillLockBytes_FillAppend_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258912,"/size":16,"@id":"StgOpenStorageOnILockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513160,"/size":52,"@id":"_TlgCreateSz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513096,"/size":52,"@id":"_TlgCreateSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182480,"/size":32,"@id":"__Interceptor_meth359"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183984,"/size":32,"@id":"__Interceptor_meth406"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":32,"@id":"__Interceptor_meth825"}

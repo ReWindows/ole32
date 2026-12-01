@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108488,"/size":388,"@id":"?FindObjectFormat@COleCache@@AEAAXPEAUIStorage@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559352,"/size":315,"@id":"?GetDataObjectEnterpriseId@CDragOperation@@AEAAJPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582128,"/size":81,"@id":"?GetRunningClass@CDefObject@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205088,"/size":19,"@id":"?Initialize@CHashTable@@UEAAXPEAUSHashChain@@PEAVCRWLock@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205104,"/size":19,"@id":"?Initialize@CHashTable@@UEAAXPEAUSHashChain@@PEAVCRWLock@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150128,"/size":35,"@id":"?IsEqualPfn@OLEAUTOMATION_FUNCTIONS@@AEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":16,"@id":"?QueryInterface@CAntiMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":16,"@id":"?QueryInterface@CClassMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206304,"/size":16,"@id":"?QueryInterface@CDdeServerCallMgr@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548448,"/size":118,"@id":"?QueryInterface@CLimitedStreamBase@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":16,"@id":"?QueryInterface@CDdeServerCallMgr@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548384,"/size":118,"@id":"?QueryInterface@CLimitedStreamBase@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207200,"/size":16,"@id":"?Release@CDefObject@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108884,"/size":258,"@id":"?UpdateCacheNodeForNative@COleCache@@AEAAPEAVCCacheNode@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311140,"/size":339,"@id":"ParseEntry"}

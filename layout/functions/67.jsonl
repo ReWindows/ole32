@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490420,"/size":42,"@id":"?GetItem@?$CArray@VCStatData@@@@QEAAPEAVCStatData@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612992,"/size":262,"@id":"?GetSourceDisplayName@CDefLink@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263440,"/size":123,"@id":"?IsEqual@CClassMoniker@@UEAAJPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724048,"/size":285,"@id":"?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724032,"/size":285,"@id":"?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412184,"/size":559,"@id":"?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402688,"/size":15,"@id":"?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13888,"/size":60,"@id":"IViewObject_RemoteContinue"}
