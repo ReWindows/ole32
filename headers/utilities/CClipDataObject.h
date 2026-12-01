@@ -51,11 +51,11 @@ public:
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
 protected:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N@Z
-    CClipDataObject(FORMATETCDATAARRAY *, bool);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CClipDataObject@@IEAA@XZ
     CClipDataObject();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N@Z
+    CClipDataObject(FORMATETCDATAARRAY *, bool);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDataHereImpl@CClipDataObject@@IEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_N@Z
     long GetDataHereImpl(tagFORMATETC *, tagSTGMEDIUM *, bool);
