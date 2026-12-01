@@ -1,23 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":495652,"/size":21,"@id":"<lambda_dc756092126b13cc5d1647f6f84e76ce>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731668,"/size":133,"@id":"?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122948,"/size":154,"@id":"?GetDisplayNameLength@CFileMoniker@@QEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702444,"/size":312,"@id":"?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48624,"/size":101,"@id":"?GetObjectW@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18752,"/size":90,"@id":"?GetSizeMax@CItemMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74444,"/size":176,"@id":"?Init@SysInfo@@SAJPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598648,"/size":128,"@id":"?LogMacPictMsg@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379376,"/size":72,"@id":"?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147600,"/size":35,"@id":"?SetAsBaseFor@DISPATCH_INTERCEPTOR@@UEAAJPEAUMD_INTERFACE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716116,"/size":178,"@id":"?WriteNameDictToStream@CPropertySection@@QEAAHPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":206,"@id":"?serverThreadStart@ClipboardBrokerFactory@@CAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8192,"/size":32,"@id":"AsyncIAdviseSink_Finish_OnDataChange_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166704,"/size":16,"@id":"CoInitializeWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483392,"/size":296,"@id":"CreateDataCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11984,"/size":80,"@id":"IFillLockBytes_FillAppend_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258320,"/size":16,"@id":"StgOpenStorageOnILockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515176,"/size":52,"@id":"_TlgCreateSz"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182480,"/size":32,"@id":"__Interceptor_meth359"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183984,"/size":32,"@id":"__Interceptor_meth406"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":32,"@id":"__Interceptor_meth825"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721591,"/size":16,"@id":"`CSyncSync::~CSyncSync'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":38,"@id":"`dynamic initializer for 'ClipboardBrokerFactory::s_initCS''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":96,"@id":"IsCheckInitDdePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":112,"@id":"StgOpenStorageOnILockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13440,"/size":32,"@id":"__imp_load_OleStartDragOperationInternal"}
