@@ -4,6 +4,7 @@
 {"@id":"?AddEntry@CProcessExtensionTbl@@AEAAJAEBU_GUID@@PEBGK@Z","symbol_ids":["?AddEntry@CProcessExtensionTbl@@AEAAJAEBU_GUID@@PEBGK@Z","CProcessExtensionTbl::AddEntry"]}
 {"@id":"?Commit@CPictioFileStream@@UEAAJK@Z","symbol_ids":["?Commit@CPictioFileStream@@UEAAJK@Z","CPictioFileStream::Commit"]}
 {"@id":"?EnumFormatEtc@CClipClientDataWrapper@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","symbol_ids":["?EnumFormatEtc@CClipClientDataWrapper@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","CClipClientDataWrapper::EnumFormatEtc"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1175432504@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1175432504@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_1175432504>::GetCachedFeatureEnabledState"]}
 {"@id":"?GetOwnerTableHint@XSLOCK@@AEAAKV?$OPAQUE_HANDLE@$00@@@Z","symbol_ids":["?GetOwnerTableHint@XSLOCK@@AEAAKV?$OPAQUE_HANDLE@$00@@@Z","XSLOCK::GetOwnerTableHint"]}
 {"@id":"?IsEqual@CItemMoniker@@UEAAJPEAUIMoniker@@@Z","symbol_ids":["?IsEqual@CItemMoniker@@UEAAJPEAUIMoniker@@@Z","CItemMoniker::IsEqual"]}
 {"@id":"?Save@CAntiMoniker@@EEAAJPEAUIStream@@H@Z","symbol_ids":["?Save@CAntiMoniker@@EEAAJPEAUIStream@@H@Z","CAntiMoniker::Save"]}
