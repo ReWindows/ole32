@@ -10,7 +10,7 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Clone@CAbstractStream@@MEAAJPEAPEAUIStream@@@Z
     virtual long Clone(IStream * *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Commit@CAbstractStream@@MEAAJK@Z
     virtual long Commit(unsigned long);
     // Category: Method | Source: PDB Internal
@@ -28,7 +28,7 @@ protected:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CAbstractStream@@MEAAKXZ
     virtual unsigned long Release();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Revert@CAbstractStream@@MEAAJXZ
     virtual long Revert();
     // Category: Method | Source: PDB Internal

@@ -11,7 +11,7 @@ public:
     // Symbol: ?SafeRelease@CRefExportCount@@QEAAKXZ
     unsigned long SafeRelease();
 private:
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CleanupFn@CRefExportCount@@EEAAXXZ
     virtual void CleanupFn();
 };

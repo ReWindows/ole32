@@ -1,6 +1,8 @@
+{"@id":"??$ReportFailure_Win32@$01@details@wil@@YAJPEAXIPEBD110K@Z","symbol_ids":["??$ReportFailure_Win32@$01@details@wil@@YAJPEAXIPEBD110K@Z","wil::details::ReportFailure_Win32<2>"]}
 {"@id":"??1Interceptor@@EEAA@XZ","symbol_ids":["??1Interceptor@@EEAA@XZ","Interceptor::~Interceptor"]}
 {"@id":"??_EDefaultIBindStatusCallback@@WBA@EAAPEAXI@Z","symbol_ids":["??_EDefaultIBindStatusCallback@@WBA@EAAPEAXI@Z"]}
 {"@id":"??_ERegistryDataFormatIterator@@UEAAPEAXI@Z","symbol_ids":["??_ERegistryDataFormatIterator@@UEAAPEAXI@Z","??_GRegistryDataFormatIterator@@UEAAPEAXI@Z","RegistryDataFormatIterator::`scalar deleting destructor'"]}
+{"@id":"??_ETypeLibRegistrationReader@@UEAAPEAXI@Z","symbol_ids":["??_ETypeLibRegistrationReader@@UEAAPEAXI@Z","??_GTypeLibRegistrationReader@@UEAAPEAXI@Z","TypeLibRegistrationReader::`scalar deleting destructor'"]}
 {"@id":"??_GCROTItem@@QEAAPEAXI@Z","symbol_ids":["??_GCROTItem@@QEAAPEAXI@Z","CROTItem::`scalar deleting destructor'"]}
 {"@id":"??_GCallFrame@@QEAAPEAXI@Z","symbol_ids":["??_GCallFrame@@QEAAPEAXI@Z","CallFrame::`scalar deleting destructor'"]}
 {"@id":"?CalculateSpinCount@@YAKXZ","symbol_ids":["?CalculateSpinCount@@YAKXZ","CalculateSpinCount"]}
@@ -19,4 +21,5 @@
 {"@id":"__Interceptor_meth741","symbol_ids":["__Interceptor_meth741"]}
 {"@id":"__Interceptor_meth968","symbol_ids":["__Interceptor_meth968"]}
 {"@id":"__imp_load_CoGetApartmentType","symbol_ids":["__imp_load_CoGetApartmentType"]}
+{"@id":"__imp_load_NdrTypeSize","symbol_ids":["__imp_load_NdrTypeSize"]}
 {"@id":"`CSyncSync::Create'::`1'::dtor$0","symbol_ids":["`CSyncSync::Create'::`1'::dtor$0"]}

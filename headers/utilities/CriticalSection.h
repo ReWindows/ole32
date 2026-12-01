@@ -3,10 +3,10 @@
 
 // Reconstructed from ole32.dll by Windissect. 1 member(s).
 namespace Microsoft::WRL::Wrappers {
-class HString {
+class CriticalSection {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Set@HString@Wrappers@WRL@Microsoft@@QEAAJAEBQEAUHSTRING__@@@Z
-    long Set(HSTRING__* const &);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CriticalSection@Wrappers@WRL@Microsoft@@QEAA@XZ
+    CriticalSection();
 };
 } // namespace Microsoft::WRL::Wrappers

@@ -1,7 +1,7 @@
 {"@id":"#ordinal822","symbol_ids":["#ordinal822","OleCreateDragOperationInternal"]}
 {"@id":"??$LogTokenInfo@AEAPEAX@ComTrace@@SAXAEAPEAX@Z","symbol_ids":["??$LogTokenInfo@AEAPEAX@ComTrace@@SAXAEAPEAX@Z","ComTrace::LogTokenInfo<void * &>"]}
-{"@id":"??$MakeAndInitialize@VOleClassInfoVerbIterator@@UIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Z","symbol_ids":["??$MakeAndInitialize@VOleClassInfoVerbIterator@@UIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Z","Microsoft::WRL::Details::MakeAndInitialize<OleClassInfoVerbIterator,IOleVerbIterator,IOleClassInfo * &>"]}
 {"@id":"??0CEnumFmt@@QEAA@PEAUIOleDataFormatIterator@@K@Z","symbol_ids":["??0CEnumFmt@@QEAA@PEAUIOleDataFormatIterator@@K@Z","CEnumFmt::CEnumFmt"]}
+{"@id":"??1?$AdHocInterceptor@UIOleWindow@@@@UEAA@XZ","symbol_ids":["??1?$AdHocInterceptor@UIOleWindow@@@@UEAA@XZ","AdHocInterceptor<IOleWindow>::~AdHocInterceptor<IOleWindow>"]}
 {"@id":"?Acquire@Git@Details@Internal@Windows@@QEAAJXZ","symbol_ids":["?Acquire@Git@Details@Internal@Windows@@QEAAJXZ","Windows::Internal::Details::Git::Acquire"]}
 {"@id":"?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z","symbol_ids":["?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z","FlushTextViaGetData"]}
 {"@id":"?GetHelpDir@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z","symbol_ids":["?GetHelpDir@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z","RegistryTypeLibRegistration::GetHelpDir"]}
@@ -10,6 +10,7 @@
 {"@id":"?QueryInterface@CSessionMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CSessionMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","CSessionMoniker::QueryInterface"]}
 {"@id":"?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z","symbol_ids":["?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z","MD_METHOD::SetParamMetaData"]}
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
+{"@id":"?TryForAppModelVirtualization@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z","symbol_ids":["?TryForAppModelVirtualization@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z","Interceptor::TryForAppModelVirtualization"]}
 {"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z","symbol_ids":["?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z","VgaPalIx"]}
 {"@id":"__Interceptor_meth106","symbol_ids":["__Interceptor_meth106"]}
 {"@id":"__Interceptor_meth166","symbol_ids":["__Interceptor_meth166"]}
@@ -17,5 +18,3 @@
 {"@id":"__Interceptor_meth641","symbol_ids":["__Interceptor_meth641"]}
 {"@id":"`dynamic atexit destructor for 'g_sys''","symbol_ids":["`dynamic atexit destructor for 'g_sys''"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
-{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"]}
-{"@id":"wil_details_StagingConfig_Load","symbol_ids":["wil_details_StagingConfig_Load"]}

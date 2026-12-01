@@ -1,7 +1,9 @@
 {"@id":"??$InvokeIfActive@V<lambda_7d1fe11c787a4af78d8dd42692fd1f09>@@@ClipboardDataObjectTask@@QEAAJV<lambda_7d1fe11c787a4af78d8dd42692fd1f09>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_7d1fe11c787a4af78d8dd42692fd1f09>@@@ClipboardDataObjectTask@@QEAAJV<lambda_7d1fe11c787a4af78d8dd42692fd1f09>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_7d1fe11c787a4af78d8dd42692fd1f09> >"]}
+{"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","wil::details::ReportFailure_Base<1,0>"]}
 {"@id":"??4CFormatEtc@@QEAAAEBV0@AEBV0@@Z","symbol_ids":["??4CFormatEtc@@QEAAAEBV0@AEBV0@@Z","CFormatEtc::operator="]}
 {"@id":"?Commit@CLimitedWritableStream@@UEAAJK@Z","symbol_ids":["?Commit@CLimitedWritableStream@@UEAAJK@Z","CLimitedWritableStream::Commit"]}
 {"@id":"?CopyRecordField@OAUTIL@@AEAAJPEAE0PEAUtagTYPEDESC@@PEAUITypeInfo@@H@Z","symbol_ids":["?CopyRecordField@OAUTIL@@AEAAJPEAE0PEAUtagTYPEDESC@@PEAUITypeInfo@@H@Z","OAUTIL::CopyRecordField"]}
+{"@id":"?GetExtent@COleObjectImpl@CDdeObject@@UEAAJKPEAUtagSIZE@@@Z","symbol_ids":["?GetExtent@COleObjectImpl@CDdeObject@@UEAAJKPEAUtagSIZE@@@Z","CDdeObject::COleObjectImpl::GetExtent"]}
 {"@id":"?GetTypeInfoCount@LEGACY_INTERCEPTOR@@UEAAJPEAI@Z","symbol_ids":["?GetTypeInfoCount@LEGACY_INTERCEPTOR@@UEAAJPEAI@Z","LEGACY_INTERCEPTOR::GetTypeInfoCount"]}
 {"@id":"?HasHDROPClipboardFormat@@YA_NPEAUIDataObject@@@Z","symbol_ids":["?HasHDROPClipboardFormat@@YA_NPEAUIDataObject@@@Z","HasHDROPClipboardFormat"]}
 {"@id":"?IGetObject@CRunningObjectTable@@QEAAJPEAU_MnkEqBuf@@PEAPEAUIUnknown@@K_N@Z","symbol_ids":["?IGetObject@CRunningObjectTable@@QEAAJPEAU_MnkEqBuf@@PEAPEAUIUnknown@@K_N@Z","CRunningObjectTable::IGetObject"]}
@@ -23,3 +25,5 @@
 {"@id":"__Interceptor_meth868","symbol_ids":["__Interceptor_meth868"]}
 {"@id":"__Interceptor_meth900","symbol_ids":["__Interceptor_meth900"]}
 {"@id":"__Interceptor_meth96","symbol_ids":["__Interceptor_meth96"]}
+{"@id":"__imp_load_HWND_UserSize","symbol_ids":["__imp_load_HWND_UserSize"]}
+{"@id":"__imp_load_NdrConvert2","symbol_ids":["__imp_load_NdrConvert2"]}

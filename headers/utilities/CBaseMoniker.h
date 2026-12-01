@@ -40,7 +40,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Inverse@CBaseMoniker@@UEAAJPEAPEAUIMoniker@@@Z
     virtual long Inverse(IMoniker * *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDirty@CBaseMoniker@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal

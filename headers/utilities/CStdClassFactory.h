@@ -10,7 +10,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateInstance@CStdClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z
     virtual long CreateInstance(IUnknown *, _GUID const &, void * *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LockServer@CStdClassFactory@@UEAAJH@Z
     virtual long LockServer(int);
     // Category: Refcount | Source: PDB Internal

@@ -1,8 +1,12 @@
-{"@id":"<lambda_19600923239bd138db611a3bcd35a184>::operator()","symbol_ids":["<lambda_19600923239bd138db611a3bcd35a184>::operator()","<lambda_623afaff1ea6960797c30da1c8e48c6d>::operator()","??R<lambda_19600923239bd138db611a3bcd35a184>@@QEBAJXZ","??R<lambda_623afaff1ea6960797c30da1c8e48c6d>@@QEBAJXZ"]}
+{"@id":"<lambda_19600923239bd138db611a3bcd35a184>::operator()","symbol_ids":["<lambda_19600923239bd138db611a3bcd35a184>::operator()","??R<lambda_19600923239bd138db611a3bcd35a184>@@QEBAJXZ"]}
 {"@id":"<lambda_901244bbe6ff11f30bcc324ded8f1e54>::operator()","symbol_ids":["<lambda_901244bbe6ff11f30bcc324ded8f1e54>::operator()","??R<lambda_901244bbe6ff11f30bcc324ded8f1e54>@@QEBAJXZ"]}
+{"@id":"??0CriticalSection@Wrappers@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??0CriticalSection@Wrappers@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::Wrappers::CriticalSection::CriticalSection"]}
+{"@id":"??0mutex@std@@QEAA@XZ","symbol_ids":["??0mutex@std@@QEAA@XZ","std::mutex::mutex"]}
+{"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateData@details_abi@wil@@QEAA@XZ","wil::details_abi::FeatureStateData::~FeatureStateData"]}
 {"@id":"?GetBuffer@CDdeServerCallMgr@@W7EAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@@Z","symbol_ids":["?GetBuffer@CDdeServerCallMgr@@W7EAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@@Z"]}
 {"@id":"?GetPropPtr@CEndPointAtom@@QEAAPEBGXZ","symbol_ids":["?GetPropPtr@CEndPointAtom@@QEAAPEBGXZ","CEndPointAtom::GetPropPtr"]}
 {"@id":"?GetUserType@CDefObject@@UEAAJKPEAPEAG@Z","symbol_ids":["?GetUserType@CDefObject@@UEAAJKPEAPEAG@Z","CDefObject::GetUserType"]}
+{"@id":"?InnerQueryInterface@?$CAggregatable@V?$AdHocInterceptor@UIPersist@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIPersist@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InnerQueryInterface@?$CAggregatable@V?$AdHocInterceptor@UIPersist@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIPersist@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAJAEBU_GUID@@PEAPEAX@Z","CAggregatable<AdHocInterceptor<IPersist>,InterfaceList<AdHocInterceptorForwarders<IPersist,IPersist>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::InnerQueryInterface"]}
 {"@id":"?IsPending@CPicture@@QEAAJXZ","symbol_ids":["?IsPending@CPicture@@QEAAJXZ","CPicture::IsPending"]}
 {"@id":"?LaunchApp@CDdeObject@@AEAAHXZ","symbol_ids":["?LaunchApp@CDdeObject@@AEAAHXZ","CDdeObject::LaunchApp"]}
 {"@id":"?Release@CBindStatusCallback@@UEAAKXZ","symbol_ids":["?Release@CBindStatusCallback@@UEAAKXZ","CBindStatusCallback::Release"]}
@@ -12,7 +16,7 @@
 {"@id":"?SetMetaData@MD_INTERFACE@@QEAAJPEAUTYPEINFOVTBL@@PEBUtagCInterfaceStubHeader@@PEBD@Z","symbol_ids":["?SetMetaData@MD_INTERFACE@@QEAAJPEAUTYPEINFOVTBL@@PEBUtagCInterfaceStubHeader@@PEBD@Z","MD_INTERFACE::SetMetaData"]}
 {"@id":"?TlgAggregateInternalRegisteredProviderEtwCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z","symbol_ids":["?TlgAggregateInternalRegisteredProviderEtwCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z","TlgAggregateInternalRegisteredProviderEtwCallback"]}
 {"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::FtmBase::UnmarshalInterface"]}
-{"@id":"FreePropVariantArray","symbol_ids":["FreePropVariantArray"]}
+{"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
 {"@id":"HMETAFILE_UserMarshal64","symbol_ids":["HMETAFILE_UserMarshal64"]}
 {"@id":"__Interceptor_meth117","symbol_ids":["__Interceptor_meth117"]}
 {"@id":"__Interceptor_meth151","symbol_ids":["__Interceptor_meth151"]}

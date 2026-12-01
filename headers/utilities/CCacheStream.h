@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 9 member(s).
 class CCacheStream {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CCacheStream@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -22,7 +22,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CCacheStream@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CCacheStream@@UEAAKXZ
     virtual unsigned long Release();
 };

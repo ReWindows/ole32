@@ -3,8 +3,6 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ReportOpenClassesRootFailure@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ReportOpenClassesRootFailure@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_ReportOpenClassesRootFailure>::GetCachedFeatureEnabledState"]}
 {"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ","symbol_ids":["?InitHashTable@CMapKeyToValue@@AEAAHXZ","CMapKeyToValue::InitHashTable"]}
 {"@id":"?InitTypeInfoCache@@YAHXZ","symbol_ids":["?InitTypeInfoCache@@YAHXZ","InitTypeInfoCache"]}
-{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
-{"@id":"?ReportFailure_GetLastErrorMsg@details@wil@@YAKPEAXIPEBD110W4FailureType@2@1PEAD@Z","symbol_ids":["?ReportFailure_GetLastErrorMsg@details@wil@@YAKPEAXIPEBD110W4FailureType@2@1PEAD@Z","wil::details::ReportFailure_GetLastErrorMsg"]}
 {"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","symbol_ids":["?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","wClassesMatch"]}
 {"@id":"CoInitialize","symbol_ids":["CoInitialize"]}
 {"@id":"GetClassFileEx","symbol_ids":["GetClassFileEx"]}

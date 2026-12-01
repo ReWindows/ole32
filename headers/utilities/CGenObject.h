@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 17 member(s).
+// Reconstructed from ole32.dll by Windissect. 18 member(s).
 class CGenObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -43,6 +43,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetDataWDO@CGenObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@HPEAUIDataObject@@@Z
     virtual long SetDataWDO(tagFORMATETC *, tagSTGMEDIUM *, int, IDataObject *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CGenObject@@QEAA@XZ
+    ~CGenObject();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ChangeData@CGenObject@@AEAAJPEAXH@Z

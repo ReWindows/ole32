@@ -1,5 +1,6 @@
 {"@id":"??0CFont@@QEAA@XZ","symbol_ids":["??0CFont@@QEAA@XZ","CFont::CFont"]}
 {"@id":"??0CPageHolder@@QEAA@AEBU_GUID@@KPEAVCOlePropertySheet@@@Z","symbol_ids":["??0CPageHolder@@QEAA@AEBU_GUID@@KPEAVCOlePropertySheet@@@Z","CPageHolder::CPageHolder"]}
+{"@id":"??0GuidString@@QEAA@AEBU_GUID@@@Z","symbol_ids":["??0GuidString@@QEAA@AEBU_GUID@@@Z","GuidString::GuidString"]}
 {"@id":"?AddRef@CCacheUnkImpl@COleCache@@UEAAKXZ","symbol_ids":["?AddRef@CCacheUnkImpl@COleCache@@UEAAKXZ","COleCache::CCacheUnkImpl::AddRef"]}
 {"@id":"?AddRef@CPicture@@WBA@EAAKXZ","symbol_ids":["?AddRef@CPicture@@WBA@EAAKXZ"]}
 {"@id":"?AddRef@CPicture@@WCA@EAAKXZ","symbol_ids":["?AddRef@CPicture@@WCA@EAAKXZ"]}
@@ -11,7 +12,6 @@
 {"@id":"?GetComparisonData@CCompositeMoniker@@EEAAJPEAEKPEAK@Z","symbol_ids":["?GetComparisonData@CCompositeMoniker@@EEAAJPEAEKPEAK@Z","CCompositeMoniker::GetComparisonData"]}
 {"@id":"?GetWinRtExtension@CDragOperation@@AEAAJPEAPEAUIDragDropExtensionForOLE@@@Z","symbol_ids":["?GetWinRtExtension@CDragOperation@@AEAAJPEAPEAUIDragDropExtensionForOLE@@@Z","CDragOperation::GetWinRtExtension"]}
 {"@id":"?HPALETTE_UserFreeExt@@YAXPEAKPEAPEAUHPALETTE__@@@Z","symbol_ids":["?HPALETTE_UserFreeExt@@YAXPEAKPEAPEAUHPALETTE__@@@Z","HPALETTE_UserFreeExt"]}
-{"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ","?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ","?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIEnumUnknown@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ","?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ","?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistrationReader@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IClipboardTaskCompletion,Microsoft::WRL::FtmBase>::InternalAddRef","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IDragDropBroker,Microsoft::WRL::FtmBase>::InternalAddRef","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumUnknown,Microsoft::WRL::FtmBase>::InternalAddRef","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistration,Microsoft::WRL::FtmBase>::InternalAddRef","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistrationReader,Microsoft::WRL::FtmBase>::InternalAddRef"]}
 {"@id":"?IsTaskName@@YAHPEBG@Z","symbol_ids":["?IsTaskName@@YAHPEBG@Z","IsTaskName"]}
 {"@id":"?SetMoniker@CDefObject@@UEAAJKPEAUIMoniker@@@Z","symbol_ids":["?SetMoniker@CDefObject@@UEAAJKPEAUIMoniker@@@Z","CDefObject::SetMoniker"]}
 {"@id":"?ValidateSrvrClass@@YAHPEAG0@Z","symbol_ids":["?ValidateSrvrClass@@YAHPEAG0@Z","ValidateSrvrClass"]}
@@ -30,4 +30,3 @@
 {"@id":"__Interceptor_meth87","symbol_ids":["__Interceptor_meth87"]}
 {"@id":"__imp_load_CoSetProxyBlanket","symbol_ids":["__imp_load_CoSetProxyBlanket"]}
 {"@id":"__imp_load_PropStgNameToFmtId","symbol_ids":["__imp_load_PropStgNameToFmtId"]}
-{"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 14 member(s).
 class COAHolder {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -34,4 +34,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unadvise@COAHolder@@UEAAJK@Z
     virtual long Unadvise(unsigned long);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1COAHolder@@EEAA@XZ
+    virtual ~COAHolder();
 };

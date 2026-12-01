@@ -1,3 +1,4 @@
+{"@id":"??1CEnumStatData@@AEAA@XZ","symbol_ids":["??1CEnumStatData@@AEAA@XZ","CEnumStatData::~CEnumStatData"]}
 {"@id":"?AddRef@CDataObjectImpl@CDdeObject@@UEAAKXZ","symbol_ids":["?AddRef@CDataObjectImpl@CDdeObject@@UEAAKXZ","?AddRef@COleItemContainerImpl@CDdeObject@@UEAAKXZ","?AddRef@COleObjectImpl@CDdeObject@@UEAAKXZ","?AddRef@CPersistStgImpl@CDdeObject@@UEAAKXZ","?AddRef@CProxyManagerImpl@CDdeObject@@UEAAKXZ","?AddRef@CRpcStubBufferImpl@CDdeObject@@UEAAKXZ","CDdeObject::CDataObjectImpl::AddRef","CDdeObject::COleItemContainerImpl::AddRef","CDdeObject::COleObjectImpl::AddRef","CDdeObject::CPersistStgImpl::AddRef","CDdeObject::CProxyManagerImpl::AddRef","CDdeObject::CRpcStubBufferImpl::AddRef"]}
 {"@id":"?AddRef@LEGACY_INTERCEPTOR@@WDI@EAAKXZ","symbol_ids":["?AddRef@LEGACY_INTERCEPTOR@@WDI@EAAKXZ"]}
 {"@id":"?AddRefHfont@CFont@@UEAAJPEAUHFONT__@@@Z","symbol_ids":["?AddRefHfont@CFont@@UEAAJPEAUHFONT__@@@Z","CFont::AddRefHfont"]}
@@ -11,7 +12,6 @@
 {"@id":"ReadRealClassStg","symbol_ids":["ReadRealClassStg"]}
 {"@id":"RevokeActiveObjectExt","symbol_ids":["RevokeActiveObjectExt"]}
 {"@id":"SNB_UserUnmarshal","symbol_ids":["SNB_UserUnmarshal"]}
-{"@id":"VARIANT_UserUnmarshal","symbol_ids":["VARIANT_UserUnmarshal"]}
 {"@id":"__Interceptor_meth248","symbol_ids":["__Interceptor_meth248"]}
 {"@id":"__Interceptor_meth292","symbol_ids":["__Interceptor_meth292"]}
 {"@id":"__Interceptor_meth338","symbol_ids":["__Interceptor_meth338"]}

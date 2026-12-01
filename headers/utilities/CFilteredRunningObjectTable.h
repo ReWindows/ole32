@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 10 member(s).
 class CFilteredRunningObjectTable {
 private:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CFilteredRunningObjectTable@@EEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -28,7 +28,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Register@CFilteredRunningObjectTable@@EEAAJKPEAUIUnknown@@PEAUIMoniker@@PEAK@Z
     virtual long Register(unsigned long, IUnknown *, IMoniker *, unsigned long *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CFilteredRunningObjectTable@@EEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal

@@ -1,10 +1,11 @@
 {"@id":"??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N1@Z","symbol_ids":["??0CClipDataObject@@IEAA@PEAUFORMATETCDATAARRAY@@_N1@Z","CClipDataObject::CClipDataObject"]}
 {"@id":"??0CRPCTimeout@@QEAA@K@Z","symbol_ids":["??0CRPCTimeout@@QEAA@K@Z","CRPCTimeout::CRPCTimeout"]}
+{"@id":"??1?$com_ptr_t@UITypeInfo@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$com_ptr_t@UITypeInfo@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ","wil::com_ptr_t<ITypeInfo,wil::err_returncode_policy>::~com_ptr_t<ITypeInfo,wil::err_returncode_policy>"]}
 {"@id":"??1CFontEventsCP@@QEAA@XZ","symbol_ids":["??1CFontEventsCP@@QEAA@XZ","CFontEventsCP::~CFontEventsCP"]}
 {"@id":"?AddSection@CPropertySet@@QEAAJPEAVCPropertySection@@@Z","symbol_ids":["?AddSection@CPropertySet@@QEAAJPEAVCPropertySection@@@Z","CPropertySet::AddSection"]}
 {"@id":"?Create@CBrokeredClipDataObject@@SAJPEAUIDataObject@@K_NPEAPEAXPEAPEAU2@@Z","symbol_ids":["?Create@CBrokeredClipDataObject@@SAJPEAUIDataObject@@K_NPEAPEAXPEAPEAU2@@Z","CBrokeredClipDataObject::Create"]}
 {"@id":"?GetUpdateOptions@CDefLink@@UEAAJPEAK@Z","symbol_ids":["?GetUpdateOptions@CDefLink@@UEAAJPEAK@Z","CDefLink::GetUpdateOptions"]}
-{"@id":"?IsValidPtrOut@@YAHPEAX_K@Z","symbol_ids":["?IsValidPtrOut@@YAHPEAX_K@Z","?IsValidReadPtrIn@@YAHPEBX_K@Z","IsValidPtrOut","IsValidReadPtrIn"]}
+{"@id":"?IsValidPtrOut@@YAHPEAX_K@Z","symbol_ids":["?IsValidPtrOut@@YAHPEAX_K@Z","IsValidPtrOut"]}
 {"@id":"?RemoveClipboardDataObject@@YAJPEAUHWND__@@K@Z","symbol_ids":["?RemoveClipboardDataObject@@YAJPEAUHWND__@@K@Z","RemoveClipboardDataObject"]}
 {"@id":"?TryTypeLib@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z","symbol_ids":["?TryTypeLib@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z","Interceptor::TryTypeLib"]}
 {"@id":"?get_Handle@CPicture@@UEAAJPEAI@Z","symbol_ids":["?get_Handle@CPicture@@UEAAJPEAI@Z","CPicture::get_Handle"]}
@@ -15,4 +16,5 @@
 {"@id":"__Interceptor_meth916","symbol_ids":["__Interceptor_meth916"]}
 {"@id":"__Interceptor_meth973","symbol_ids":["__Interceptor_meth973"]}
 {"@id":"__imp_load_CoGetClassObject","symbol_ids":["__imp_load_CoGetClassObject"]}
+{"@id":"__imp_load_NdrGetSimpleTypeBufferSize","symbol_ids":["__imp_load_NdrGetSimpleTypeBufferSize"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

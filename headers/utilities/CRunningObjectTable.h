@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 26 member(s).
 class CRunningObjectTable {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CRunningObjectTable@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -46,7 +46,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Register@CRunningObjectTable@@UEAAJKPEAUIUnknown@@PEAUIMoniker@@PEAK@Z
     virtual long Register(unsigned long, IUnknown *, IMoniker *, unsigned long *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CRunningObjectTable@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal
@@ -68,6 +68,9 @@ public:
     // Symbol: ??1CRunningObjectTable@@QEAA@XZ
     ~CRunningObjectTable();
 private:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetRotItem@CRunningObjectTable@@AEAAPEAVCROTItem@@H@Z
+    CROTItem * GetRotItem(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RevokeHelper@CRunningObjectTable@@AEAAJKH@Z
     long RevokeHelper(unsigned long, int);

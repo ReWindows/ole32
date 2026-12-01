@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 34 member(s).
 class DDE_CHANNEL {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@DDE_CHANNEL@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -13,10 +13,10 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ContextInvoke@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcStubBuffer@@PEAUtagIPIDEntry@@PEAK@Z
     virtual long ContextInvoke(tagRPCOLEMESSAGE *, IRpcStubBuffer *, tagIPIDEntry *, unsigned long *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?FreeBuffer@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@@Z
     virtual long FreeBuffer(tagRPCOLEMESSAGE *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBuffer@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@@Z
     virtual long GetBuffer(tagRPCOLEMESSAGE *, _GUID const &);
     // Category: Accessor | Source: PDB Internal
@@ -31,13 +31,13 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDestCtxEx@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAKPEAPEAX@Z
     virtual long GetDestCtxEx(tagRPCOLEMESSAGE *, unsigned long *, void * *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetProtocolVersion@DDE_CHANNEL@@UEAAJPEAK@Z
     virtual long GetProtocolVersion(unsigned long *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetState@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z
     virtual long GetState(tagRPCOLEMESSAGE *, unsigned long *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsConnected@DDE_CHANNEL@@UEAAJXZ
     virtual long IsConnected();
     // Category: Refcount | Source: PDB Internal
@@ -55,7 +55,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RegisterAsync@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIAsyncManager@@@Z
     virtual long RegisterAsync(tagRPCOLEMESSAGE *, IAsyncManager *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@DDE_CHANNEL@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal
@@ -70,7 +70,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Send2@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z
     virtual long Send2(tagRPCOLEMESSAGE *, unsigned long *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?SendReceive@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z
     virtual long SendReceive(tagRPCOLEMESSAGE *, unsigned long *);
     // Category: Method | Source: PDB Internal

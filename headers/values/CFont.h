@@ -79,13 +79,13 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitFontObject@CFont@@SAJXZ
     static long InitFontObject();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitNew@CFont@@UEAAJXZ
     virtual long InitNew();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Invoke@CFont@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z
     virtual long Invoke(long, _GUID const &, unsigned long, unsigned short, tagDISPPARAMS *, tagVARIANT *, tagEXCEPINFO *, unsigned int *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDirty@CFont@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal

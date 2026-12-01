@@ -1,10 +1,10 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 15 member(s).
+// Reconstructed from ole32.dll by Windissect. 16 member(s).
 class CPageHolder {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPageHolder@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Ctor | Source: PDB Internal
@@ -25,12 +25,15 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CPageHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CPageHolder@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal
     // Symbol: ?TranslateAcceleratorW@CPageHolder@@UEAAJPEAUtagMSG@@@Z
     virtual long TranslateAcceleratorW(tagMSG *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CPageHolder@@QEAA@XZ
+    ~CPageHolder();
 protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z

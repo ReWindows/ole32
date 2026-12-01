@@ -35,4 +35,7 @@ private:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CEnumFormatEtc@@AEAA@PEAV?$CArray@VCCacheNode@@@@@Z
     CEnumFormatEtc(WindissectOpaque *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CEnumFormatEtc@@AEAA@XZ
+    ~CEnumFormatEtc();
 };

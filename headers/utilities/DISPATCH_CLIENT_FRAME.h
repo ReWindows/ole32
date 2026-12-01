@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 14 member(s).
 class DISPATCH_CLIENT_FRAME {
 public:
     // Category: Method | Source: PDB Internal
@@ -37,4 +37,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unmarshal@DISPATCH_CLIENT_FRAME@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z
     virtual long Unmarshal(void *, unsigned long, unsigned long, __MIDL_ICallFrame_0004*, unsigned long *);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1DISPATCH_CLIENT_FRAME@@EEAA@XZ
+    virtual ~DISPATCH_CLIENT_FRAME();
 };

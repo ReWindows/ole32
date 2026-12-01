@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 6 member(s).
+// Reconstructed from ole32.dll by Windissect. 7 member(s).
 class CProcessExtensionTbl {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetClsid@CProcessExtensionTbl@@QEAAJPEBGPEAU_GUID@@@Z
     long GetClsid(unsigned short const *, _GUID *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CProcessExtensionTbl@@UEAA@XZ
+    virtual ~CProcessExtensionTbl();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddEntry@CProcessExtensionTbl@@AEAAJAEBU_GUID@@PEBGK@Z

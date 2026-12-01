@@ -7,7 +7,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CMarshalImplPStream@@UEAAKXZ
     virtual unsigned long AddRef();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?DisconnectObject@CMarshalImplPStream@@UEAAJK@Z
     virtual long DisconnectObject(unsigned long);
     // Category: Accessor | Source: PDB Internal
@@ -25,7 +25,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CMarshalImplPStream@@UEAAKXZ
     virtual unsigned long Release();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseMarshalData@CMarshalImplPStream@@UEAAJPEAUIStream@@@Z
     virtual long ReleaseMarshalData(IStream *);
     // Category: Method | Source: PDB Internal

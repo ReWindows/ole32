@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 12 member(s).
+// Reconstructed from ole32.dll by Windissect. 13 member(s).
 class TypeLibRegistrationEnumerator {
 public:
     // Category: Method | Source: PDB Internal
@@ -17,14 +17,17 @@ public:
     // Symbol: ?RuntimeClassInitialize@TypeLibRegistrationEnumerator@@QEAAJAEBV1@@Z
     long RuntimeClassInitialize(TypeLibRegistrationEnumerator const &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RuntimeClassInitialize@TypeLibRegistrationEnumerator@@QEAAJXZ
-    long RuntimeClassInitialize();
+    // Symbol: ?RuntimeClassInitialize@TypeLibRegistrationEnumerator@@QEAAJ_N@Z
+    long RuntimeClassInitialize(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Skip@TypeLibRegistrationEnumerator@@UEAAJK@Z
     virtual long Skip(unsigned long);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0TypeLibRegistrationEnumerator@@QEAA@XZ
     TypeLibRegistrationEnumerator();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1TypeLibRegistrationEnumerator@@UEAA@XZ
+    virtual ~TypeLibRegistrationEnumerator();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?NextTypeLibFromRegistry@TypeLibRegistrationEnumerator@@AEAAJPEAPEAUITypeLibRegistration@@@Z

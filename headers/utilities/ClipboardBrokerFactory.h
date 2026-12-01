@@ -1,12 +1,8 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 3 member(s).
+// Reconstructed from ole32.dll by Windissect. 2 member(s).
 class ClipboardBrokerFactory {
-public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Shutdown@ClipboardBrokerFactory@@SAXXZ
-    static void Shutdown();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@ClipboardBrokerFactory@@CAJXZ

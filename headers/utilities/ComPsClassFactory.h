@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateStub@ComPsClassFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z
     virtual long CreateStub(_GUID const &, IUnknown *, IRpcStubBuffer * *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?LockServer@ComPsClassFactory@@UEAAJH@Z
     virtual long LockServer(int);
     // Category: Refcount | Source: PDB Internal

@@ -2,6 +2,168 @@
 #![allow(non_camel_case_types)]
 
 #[repr(C)]
+pub struct AdHocCallFrame_struct_IElementBehavior__class__lambda_b26c1a7a98add69a0d17b823be354735 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IElementBehavior__class__lambda_c9f70ef396276824209f5bb13f61de84 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IElementBehavior__class__lambda_d914c7f54183b33a257332a7d99c0d41 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObjectWindowless__class__lambda_cebf49c479c4b51a7dc8538f3542eaf8 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObjectWindowless__class__lambda_de8aae3bf856bab3be50d4e660b6e6f6 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_0d32688c0356eaf1376562cb0fa29181 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_4ca0b07237b8f95da55952ce2c79cfa1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_5f36165614e701fb976ba4b91ba80c82 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_6c7999a0825145bb8114241691193a37 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_8cabb7dbc03479911dce050d042462ba { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_9f5ff7c0875bbd6db2722caf2496ccad { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_e225fcb61db02045a776fc8c7ed2b6cf { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleInPlaceObject__class__lambda_f9b153e28317f47b008789014cb39e3f { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleWindow__class__lambda_3486a7fc69495c9349b1266d1aff572d { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleWindow__class__lambda_524187a61b7f412a8ba870cd827a85c9 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleWindow__class__lambda_600bd29f17b036b93b7550065426cbdf { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleWindow__class__lambda_7f8f27448f522cea32614cee7579f563 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleWindow__class__lambda_92c1c2c09ef3e1efce6163781ee57e61 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IOleWindow__class__lambda_a07c95792dcef3326839cb72fdfd78fd { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IPersistPropertyBag__class__lambda_202f74d2f2aaa89b3b4034f4f0d0d4a4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IPersistPropertyBag__class__lambda_4f665fe9629adf1b6321c2bb89cc94f4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IPersistPropertyBag__class__lambda_f62c6972a04c90594c2afef0651ebd10 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IPersist__class__lambda_121ff239fc219aa2df927c67d0376548 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_IPersist__class__lambda_77a2b2d0129bbc926517a2760e67553c { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol2__class__lambda_b7865aac57bfa228768998e2f76a980a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_202ebde2c4736aa82d78f43a76d480cf { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_ab7661f9106dbe63888238c0c4789392 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_b0bb8e7a2c8a87ed1d1ad81cb190fffe { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_b4919db20cec154853a959297be03d11 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_c0fa3d92ef3684ffb99dddd895e07e56 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_c3d9c36ff6c5e276434071298f6b4b2c { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_df48ef4dbe2e03a3af657bac67c3638a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocCallFrame_struct_ISearchProtocol__class__lambda_eb81b7dcb3076a64e0db4008f1f3b137 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IElementBehavior__struct_IElementBehavior { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IOleInPlaceObjectWindowless__struct_IOleInPlaceObjectWindowless { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IOleInPlaceObject__struct_IOleInPlaceObject { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IOleInPlaceObject__struct_IOleInPlaceObjectWindowless { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IOleWindow__struct_IOleInPlaceObject { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IOleWindow__struct_IOleInPlaceObjectWindowless { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IOleWindow__struct_IOleWindow { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IPersistPropertyBag__struct_IPersistPropertyBag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IPersist__struct_IPersist { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_IPersist__struct_IPersistPropertyBag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_ISearchProtocol2__struct_ISearchProtocol2 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_ISearchProtocol__struct_ISearchProtocol { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptorForwarders_struct_ISearchProtocol__struct_ISearchProtocol2 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_IElementBehavior { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_IOleInPlaceObject { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_IOleInPlaceObjectWindowless { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_IOleWindow { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_IPersist { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_IPersistPropertyBag { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_ISearchProtocol { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct AdHocInterceptor_struct_ISearchProtocol2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct AdditionHelper_long__long__6 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -29,10 +191,55 @@ pub struct CAbstractMarshalingStream { _opaque: [u8; 0] }
 pub struct CAbstractStream { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CAntiMoniker { _opaque: [u8; 0] }
+pub struct CAggregatable_class_AdHocInterceptor_struct_IElementBehavior___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IElementBehavior__struct_IElementBehavior___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CArrayFValue { _opaque: [u8; 0] }
+pub struct CAggregatable_class_AdHocInterceptor_struct_IElementBehavior___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IElementBehavior__struct_IElementBehavior___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IOleInPlaceObjectWindowless___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleInPlaceObjectWindowless__struct_IOleInPlaceObjectWindowless___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IOleInPlaceObjectWindowless___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleInPlaceObjectWindowless__struct_IOleInPlaceObjectWindowless___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IOleInPlaceObject___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleInPlaceObject__struct_IOleInPlaceObject___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IOleInPlaceObject___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleInPlaceObject__struct_IOleInPlaceObject___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IOleWindow___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleWindow__struct_IOleWindow___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IOleWindow___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleWindow__struct_IOleWindow___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IPersistPropertyBag___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IPersistPropertyBag__struct_IPersistPropertyBag___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IPersistPropertyBag___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IPersistPropertyBag__struct_IPersistPropertyBag___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IPersist___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IPersist__struct_IPersist___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_IPersist___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IPersist__struct_IPersist___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_ISearchProtocol2___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_ISearchProtocol2__struct_ISearchProtocol2___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_ISearchProtocol2___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_ISearchProtocol2__struct_ISearchProtocol2___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_ISearchProtocol___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_ISearchProtocol__struct_ISearchProtocol___struct_Microsoft_WRL_ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil__class_Microsoft_WRL_Details_Nil_____struct_InterfaceList_____CInner { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAggregatable_class_AdHocInterceptor_struct_ISearchProtocol___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_ISearchProtocol__struct_ISearchProtocol___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAntiMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CArray_class_CCacheNode { _opaque: [u8; 0] }
@@ -314,9 +521,6 @@ pub struct CHlprDialog { _opaque: [u8; 0] }
 pub struct CInterfaceFromWindowProp { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CInternalPageAllocator { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CItemMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -398,9 +602,6 @@ pub struct CPaccelEnum { _opaque: [u8; 0] }
 pub struct CPackagerMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CPageAllocator { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CPageHolder { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -468,9 +669,6 @@ pub struct CRgPv { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CRotMonikerEnum { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CRtlSmartUcsEncoderTraitsBase_class_CRtlSmartUcsEncoderTraits_struct__LUNICODE_STRING { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CRunningObjectTable { _opaque: [u8; 0] }
@@ -629,7 +827,13 @@ pub struct EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_
 pub struct GenericInstantiator_struct_DISPATCH_INTERCEPTOR { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct GuidString { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct INTERFACE_HELPER_CLSID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ImagePath { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Interceptor { _opaque: [u8; 0] }
@@ -687,9 +891,6 @@ pub struct Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_clas
 
 #[repr(C)]
 pub struct MarshallingChannel { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_CEnumCategoriesOfCatalogClass { _opaque: [u8; 0] }
@@ -764,9 +965,6 @@ pub struct Microsoft_WRL_ComPtr_struct_IClipboardProtectionServices { _opaque: [
 pub struct Microsoft_WRL_ComPtr_struct_IComCatalogSCM { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IComClassCategoryInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IComClassInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -780,6 +978,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IDataObjectEx { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IDragDropBroker { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IDragDropContainerProxy { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IDragDropExtensionForOLE { _opaque: [u8; 0] }
@@ -816,12 +1017,6 @@ pub struct Microsoft_WRL_ComPtr_struct_IOleDataFormatIterator { _opaque: [u8; 0]
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IOleDragDropBrokerHost { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IOleVerb { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IOleVerbIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IPackagedComClassCatalogInternal { _opaque: [u8; 0] }
@@ -890,6 +1085,9 @@ pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__Runtime
 pub struct Microsoft_WRL_Details_MakeAllocator_class_TypeLibRegistrationReader { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_RuntimeClassBaseT_1 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -954,9 +1152,6 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_IWeakReference { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
@@ -1028,10 +1223,7 @@ pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__I
 pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__IMap_struct_HSTRING_____struct_IInspectable_____struct_Windows__Foundation__Collections__IIterable_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Wrappers_Details_SyncLockExclusive { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Wrappers_HString { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_Wrappers_CriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Wrappers_HStringReference { _opaque: [u8; 0] }
@@ -1050,6 +1242,9 @@ pub struct OleClassInfoVerb { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct OleClassInfoVerbIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct OleClipboardAggregateTelemetry { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct OleClipboardLock { _opaque: [u8; 0] }
@@ -1101,6 +1296,33 @@ pub struct SafeInt_long__class_SafeIntInternal__SafeIntExceptionHandler_class_Sa
 
 #[repr(C)]
 pub struct SafeInt_unsigned_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_IElementBehavior___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IElementBehavior__struct_IElementBehavior___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_IOleInPlaceObjectWindowless___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleInPlaceObjectWindowless__struct_IOleInPlaceObjectWindowless___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_IOleInPlaceObject___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleInPlaceObject__struct_IOleInPlaceObject___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_IOleWindow___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IOleWindow__struct_IOleWindow___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_IPersistPropertyBag___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IPersistPropertyBag__struct_IPersistPropertyBag___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_IPersist___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_IPersist__struct_IPersist___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_ISearchProtocol2___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_ISearchProtocol2__struct_ISearchProtocol2___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct SimpleQIHelper_class_CAggregatable_class_AdHocInterceptor_struct_ISearchProtocol___struct_InterfaceList_class_AdHocInterceptorForwarders_struct_ISearchProtocol__struct_ISearchProtocol___struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil_____struct_InterfaceList______struct_InterfaceList_struct_Microsoft__WRL__ChainInterfaces_struct_ICallInterceptor__struct_ICallIndirect__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct StringTraits_struct_HSTRING { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SysInfo { _opaque: [u8; 0] }
@@ -1208,13 +1430,10 @@ pub struct XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Wind
 pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_0a18120dc7dcec8cb07768015f9b0617 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_0af4e0d39f1baf150bffc82cb6b60ba7 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_14b25aaf0db7771cb0bb6bcb1052a1a0 { _opaque: [u8; 0] }
@@ -1238,6 +1457,9 @@ pub struct lambda_1d7dcc53cb7b04382455cc4b0de5f8d7 { _opaque: [u8; 0] }
 pub struct lambda_239dc36ff89ef9343f5be4bc17d5a8ef { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_25586e4336a02dab9d55754bdc111728 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_25839262837d068401bf8c3397db2d8a { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1254,6 +1476,15 @@ pub struct lambda_40922ab18465b876057f1185cc36db8e { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_447c46b66cbb21333d1664f5793f81f3 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_4927a812c17eeead1d983da7cbe73d5d { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5035b992506f4af81a770c5842624510 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_50ee3ecffe8efbd463e6350e39328809 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_56826768d7de29d088611d7a51e75d86 { _opaque: [u8; 0] }
@@ -1289,9 +1520,6 @@ pub struct lambda_901244bbe6ff11f30bcc324ded8f1e54 { _opaque: [u8; 0] }
 pub struct lambda_90c58536661702964630d6bd2c4c001f { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_91edef8d42eb1b1bc134e5f0ff5fabb1 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_9248f5e097f132b19a75522d4d896069 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1325,10 +1553,10 @@ pub struct lambda_c44edb339ff6223e663ad4cffd1e49bf { _opaque: [u8; 0] }
 pub struct lambda_c61124bf9311369ccd740ead4f8d81ee { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_c872922831fd730eeb00b9f94a70a074 { _opaque: [u8; 0] }
+pub struct lambda_d171dd235d7ccf127f18467165bcf888 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_d171dd235d7ccf127f18467165bcf888 { _opaque: [u8; 0] }
+pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_d88a98539f99aa8d705874cde434eb96 { _opaque: [u8; 0] }
@@ -1356,4 +1584,10 @@ pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_vector_class_CROTItem____class_utl__allocator_class_CROTItem { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_vector_uint64_t__class_utl__allocator_uint64_t { _opaque: [u8; 0] }
 

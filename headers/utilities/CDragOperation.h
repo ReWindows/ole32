@@ -32,8 +32,8 @@ public:
     // Symbol: ?PumpUIMessagesWhileWaitingForThread@CDragOperation@@QEAAXPEAX@Z
     void PumpUIMessagesWhileWaitingForThread(void *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RuntimeClassInitialize@CDragOperation@@QEAAJPEAUIDataObject@@PEAUIDropSource@@KPEAKHPEAPEAX@Z
-    long RuntimeClassInitialize(IDataObject *, IDropSource *, unsigned long, unsigned long *, int, void * *);
+    // Symbol: ?RuntimeClassInitialize@CDragOperation@@QEAAJPEAUIDataObject@@PEAUIDropSource@@KPEAKHPEAPEAXH@Z
+    long RuntimeClassInitialize(IDataObject *, IDropSource *, unsigned long, unsigned long *, int, void * *, int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetDataObject@CDragOperation@@UEAAJPEAUIDataObject@@@Z
     virtual long SetDataObject(IDataObject *);

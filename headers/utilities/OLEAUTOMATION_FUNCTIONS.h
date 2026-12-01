@@ -24,8 +24,8 @@ private:
     // Symbol: ?GetProc@OLEAUTOMATION_FUNCTIONS@@AEAAJJPEBDPEAPEAX@Z
     long GetProc(long, char const *, void * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsEqualPfn@OLEAUTOMATION_FUNCTIONS@@AEAAHPEAX0@Z
-    int IsEqualPfn(void *, void *);
+    // Symbol: ?IsEqualPfn@OLEAUTOMATION_FUNCTIONS@@AEAAHPEAX0H@Z
+    int IsEqualPfn(void *, void *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Load@OLEAUTOMATION_FUNCTIONS@@AEAAXXZ
     void Load();

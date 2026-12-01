@@ -10,9 +10,6 @@ public:
     // Symbol: ?AddRef@CBindCtx@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@CBindCtx@@SAPEAUIBindCtx@@_N@Z
-    static IBindCtx * Create(bool);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?EnumObjectParam@CBindCtx@@UEAAJPEAPEAUIEnumString@@@Z
     virtual long EnumObjectParam(IEnumString * *);
     // Category: Accessor | Source: PDB Internal
@@ -48,4 +45,8 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetBindOptions@CBindCtx@@UEAAJPEAUtagBIND_OPTS@@@Z
     virtual long SetBindOptions(tagBIND_OPTS *);
+private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CBindCtx@@AEAA@_N@Z
+    CBindCtx(bool);
 };

@@ -3,16 +3,16 @@
     "GDI32.dll",
     "KERNEL32.dll",
     "KERNELBASE.dll",
-    "RPCRT4.dll",
     "USER32.dll",
     "combase.dll",
+    "msvcp_win.dll",
     "ntdll.dll"
   ],
   "file": "ole32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "2BE985D82324CE91A8F7B8ABDBE51BC3",
+  "pdb_guid": "FC5E57B29784316F10EE67D8895FF834",
   "pdb_name": "ole32.pdb",
-  "sha256": "62aafac04d51f696eed16797bea01f34f1be18b03c0c7f08661867108bf36332",
-  "timestamp": "1035017285"
+  "sha256": "b64d4e9a75026837c67358abb04b7da100d200a5c3ca577d9029eb3492579274",
+  "timestamp": "2382052685"
 }

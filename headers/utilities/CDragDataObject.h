@@ -40,6 +40,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetData@CDragDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDragDataObject@@QEAA@XZ
+    ~CDragDataObject();
 private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFormatEtcDataArray@CDragDataObject@@AEAAJXZ

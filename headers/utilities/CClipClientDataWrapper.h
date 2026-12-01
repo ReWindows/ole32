@@ -46,4 +46,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z
     virtual long SetData(tagFORMATETC *, tagSTGMEDIUM *, int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CClipClientDataWrapper@@QEAA@XZ
+    ~CClipClientDataWrapper();
 };

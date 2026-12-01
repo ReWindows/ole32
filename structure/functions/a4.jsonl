@@ -2,6 +2,7 @@
 {"@id":"?AreNoClients@@YAHPEAX@Z","symbol_ids":["?AreNoClients@@YAHPEAX@Z","AreNoClients"]}
 {"@id":"?DeclareVisibility@CDdeObject@@AEAAJHH@Z","symbol_ids":["?DeclareVisibility@CDdeObject@@AEAAJHH@Z","CDdeObject::DeclareVisibility"]}
 {"@id":"?FindFormatIndex@@YAHPEAPEAG@Z","symbol_ids":["?FindFormatIndex@@YAHPEAPEAG@Z","FindFormatIndex"]}
+{"@id":"?InnerQueryInterface@?$CAggregatable@V?$AdHocInterceptor@UISearchProtocol@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UISearchProtocol@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InnerQueryInterface@?$CAggregatable@V?$AdHocInterceptor@UISearchProtocol@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UISearchProtocol@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAJAEBU_GUID@@PEAPEAX@Z","CAggregatable<AdHocInterceptor<ISearchProtocol>,InterfaceList<AdHocInterceptorForwarders<ISearchProtocol,ISearchProtocol>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::InnerQueryInterface"]}
 {"@id":"?IsDropAllowed@CDragOperation@@QEAA_NXZ","symbol_ids":["?IsDropAllowed@CDragOperation@@QEAA_NXZ","CDragOperation::IsDropAllowed"]}
 {"@id":"?OnWalkInterface@InterfaceWalkerFree@@UEAAJAEBU_GUID@@PEAPEAXHH@Z","symbol_ids":["?OnWalkInterface@InterfaceWalkerFree@@UEAAJAEBU_GUID@@PEAPEAXHH@Z","InterfaceWalkerFree::OnWalkInterface"]}
 {"@id":"?QueryInterface@CAdviseSinkImpl@CDefClient@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CAdviseSinkImpl@CDefClient@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@COleClientSiteImpl@CDefClient@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDefClient::CAdviseSinkImpl::QueryInterface","CDefClient::COleClientSiteImpl::QueryInterface"]}
@@ -11,7 +12,6 @@
 {"@id":"?UtHEMFToEMFStm@@YAJPEAUHENHMETAFILE__@@KPEAUIStream@@W4tagEMFWRITETYPE@@@Z","symbol_ids":["?UtHEMFToEMFStm@@YAJPEAUHENHMETAFILE__@@KPEAUIStream@@W4tagEMFWRITETYPE@@@Z","UtHEMFToEMFStm"]}
 {"@id":"?Write@CLimitedWritableStream@@UEAAJPEBXKPEAK@Z","symbol_ids":["?Write@CLimitedWritableStream@@UEAAJPEBXKPEAK@Z","CLimitedWritableStream::Write"]}
 {"@id":"?_OlePropSheetProc@@YAHPEAUHWND__@@I_J@Z","symbol_ids":["?_OlePropSheetProc@@YAHPEAUHWND__@@I_J@Z","_OlePropSheetProc"]}
-{"@id":"?wRegOpenProgIDKey@@YAJPEBGPEAPEAUHKEY__@@@Z","symbol_ids":["?wRegOpenProgIDKey@@YAJPEBGPEAPEAUHKEY__@@@Z","wRegOpenProgIDKey"]}
 {"@id":"FlushLookUpTableBucket","symbol_ids":["FlushLookUpTableBucket"]}
 {"@id":"HMETAFILEPICT_UserFree64","symbol_ids":["HMETAFILEPICT_UserFree64"]}
 {"@id":"WPP_SF_ssdDsS","symbol_ids":["WPP_SF_ssdDsS"]}

@@ -6,12 +6,12 @@
 {"@id":"?Compare@CExtHashTable@@UEAAHPEBXPEAUSHashChain@@K@Z","symbol_ids":["?Compare@CExtHashTable@@UEAAHPEBXPEAUSHashChain@@K@Z","CExtHashTable::Compare"]}
 {"@id":"?ComposeWith@CClassMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z","symbol_ids":["?ComposeWith@CClassMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z","CClassMoniker::ComposeWith"]}
 {"@id":"?GetData@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetData@CDefLink@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CDefLink::GetData"]}
+{"@id":"?GetDropTargetForHostDragOperation@@YAJPEAPEAUIDropTarget@@@Z","symbol_ids":["?GetDropTargetForHostDragOperation@@YAJPEAPEAUIDropTarget@@@Z","GetDropTargetForHostDragOperation"]}
 {"@id":"?GetNames@LEGACY_FRAME@@UEAAJPEAPEAG0@Z","symbol_ids":["?GetNames@LEGACY_FRAME@@UEAAJPEAPEAG0@Z","LEGACY_FRAME::GetNames"]}
 {"@id":"?IsSharableEmbeddedPointers@@YA?AUHAS_INTERFACES@@PEBE@Z","symbol_ids":["?IsSharableEmbeddedPointers@@YA?AUHAS_INTERFACES@@PEBE@Z","IsSharableEmbeddedPointers"]}
 {"@id":"?Next@CEnumCategoriesOfClass@@UEAAJKPEAU_GUID@@PEAK@Z","symbol_ids":["?Next@CEnumCategoriesOfClass@@UEAAJKPEAU_GUID@@PEAK@Z","CEnumCategoriesOfClass::Next"]}
 {"@id":"?OnRename@CAdviseSinkImpl@COleCache@@UEAAXPEAUIMoniker@@@Z","symbol_ids":["?OnRename@CAdviseSinkImpl@COleCache@@UEAAXPEAUIMoniker@@@Z","COleCache::CAdviseSinkImpl::OnRename"]}
 {"@id":"?Release@CSessionMoniker@@WCI@EAAKXZ","symbol_ids":["?Release@CSessionMoniker@@WCI@EAAKXZ"]}
-{"@id":"?RtlpDecodeCharsUntilNotMatchPredicate@@YAJPEBE0P6A?AU_RTL_UCSCHAR_DECODER_RETURN_VALUE@@00@ZP6AEKPEAX@Z2PEAPEBEPEAK@Z","symbol_ids":["?RtlpDecodeCharsUntilNotMatchPredicate@@YAJPEBE0P6A?AU_RTL_UCSCHAR_DECODER_RETURN_VALUE@@00@ZP6AEKPEAX@Z2PEAPEBEPEAK@Z","RtlpDecodeCharsUntilNotMatchPredicate"]}
 {"@id":"?Set@CPropertySection@@QEAAHKPEAXK@Z","symbol_ids":["?Set@CPropertySection@@QEAAHKPEAXK@Z","CPropertySection::Set"]}
 {"@id":"?SetSourceMoniker@CDefLink@@UEAAJPEAUIMoniker@@AEBU_GUID@@@Z","symbol_ids":["?SetSourceMoniker@CDefLink@@UEAAJPEAUIMoniker@@AEBU_GUID@@@Z","CDefLink::SetSourceMoniker"]}
 {"@id":"?_PictLoadURLSync@@YAJKPEAGPEAUIBindHost@@KAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_PictLoadURLSync@@YAJKPEAGPEAUIBindHost@@KAEBU_GUID@@PEAPEAX@Z","_PictLoadURLSync"]}
@@ -23,4 +23,3 @@
 {"@id":"__Interceptor_meth714","symbol_ids":["__Interceptor_meth714"]}
 {"@id":"__Interceptor_meth731","symbol_ids":["__Interceptor_meth731"]}
 {"@id":"__Interceptor_meth873","symbol_ids":["__Interceptor_meth873"]}
-{"@id":"`SysInfo::DecrementStreamCount'::`1'::dtor$0","symbol_ids":["`SysInfo::DecrementStreamCount'::`1'::dtor$0"]}

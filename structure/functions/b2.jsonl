@@ -1,5 +1,8 @@
+{"@id":"<lambda_f16c171f4a25340757779972fb9deba3>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_f16c171f4a25340757779972fb9deba3>::<lambda_invoker_cdecl>"]}
 {"@id":"??$Make@VCClipboardBroker@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBroker@@@12@XZ","symbol_ids":["??$Make@VCClipboardBroker@@$$V@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCClipboardBroker@@@12@XZ","Microsoft::WRL::Details::Make<CClipboardBroker>"]}
+{"@id":"??0?$AdHocInterceptor@UIOleInPlaceObject@@@@AEAA@PEAUIUnknown@@@Z","symbol_ids":["??0?$AdHocInterceptor@UIOleInPlaceObject@@@@AEAA@PEAUIUnknown@@@Z","AdHocInterceptor<IOleInPlaceObject>::AdHocInterceptor<IOleInPlaceObject>"]}
 {"@id":"?AddRef@CFont@@WCA@EAAKXZ","symbol_ids":["?AddRef@CFont@@WCA@EAAKXZ"]}
+{"@id":"?CClipDataObject_CacheDataPointerEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","symbol_ids":["?CClipDataObject_CacheDataPointerEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","OleClipboardTracing::CClipDataObject_CacheDataPointerEtw"]}
 {"@id":"?GetClsidFromFileTypeAssocation@CProcessExtensionTbl@@AEAAJPEBGPEAU_GUID@@@Z","symbol_ids":["?GetClsidFromFileTypeAssocation@CProcessExtensionTbl@@AEAAJPEBGPEAU_GUID@@@Z","CProcessExtensionTbl::GetClsidFromFileTypeAssocation"]}
 {"@id":"?GetDisplayName@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","symbol_ids":["?GetDisplayName@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","CSessionMoniker::GetDisplayName"]}
 {"@id":"?Hash@CFileMoniker@@UEAAJPEAK@Z","symbol_ids":["?Hash@CFileMoniker@@UEAAJPEAK@Z","CFileMoniker::Hash"]}
@@ -9,6 +12,7 @@
 {"@id":"?SetDataObject@CDragOperation@@UEAAJPEAUIDataObject@@@Z","symbol_ids":["?SetDataObject@CDragOperation@@UEAAJPEAUIDataObject@@@Z","CDragOperation::SetDataObject"]}
 {"@id":"?put_KeepOriginalFormat@CPicture@@W7EAAJH@Z","symbol_ids":["?put_KeepOriginalFormat@CPicture@@W7EAAJH@Z"]}
 {"@id":"FlushEventEntryList","symbol_ids":["FlushEventEntryList"]}
+{"@id":"OleIconToCursorExt$catch$2","symbol_ids":["OleIconToCursorExt$catch$2"]}
 {"@id":"__Interceptor_meth303","symbol_ids":["__Interceptor_meth303"]}
 {"@id":"__Interceptor_meth450","symbol_ids":["__Interceptor_meth450"]}
 {"@id":"__Interceptor_meth856","symbol_ids":["__Interceptor_meth856"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 11 member(s).
+// Reconstructed from ole32.dll by Windissect. 12 member(s).
 class RegistryTypeLibRegistration {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -31,4 +31,7 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0RegistryTypeLibRegistration@@QEAA@U_GUID@@PEBGKPEAVReferencedRegistryKey@@$$QEAVRegistryKey@@@Z
     RegistryTypeLibRegistration(_GUID, unsigned short const *, unsigned long, ReferencedRegistryKey *, RegistryKey &&);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RegistryTypeLibRegistration@@UEAA@XZ
+    virtual ~RegistryTypeLibRegistration();
 };

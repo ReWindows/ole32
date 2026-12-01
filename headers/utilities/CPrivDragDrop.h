@@ -28,4 +28,8 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetDropSourceEnterpriseId@CPrivDragDrop@@UEAAJPEBG@Z
     virtual long SetDropSourceEnterpriseId(unsigned short const *);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CPrivDragDrop@@AEAA@XZ
+    ~CPrivDragDrop();
 };

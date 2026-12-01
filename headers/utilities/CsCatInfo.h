@@ -31,4 +31,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CsCatInfo@@UEAAKXZ
     virtual unsigned long Release();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CsCatInfo@@QEAA@XZ
+    ~CsCatInfo();
 };

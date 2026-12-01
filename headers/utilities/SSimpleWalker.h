@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 5 member(s).
 class SSimpleWalker {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@SSimpleWalker@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -13,7 +13,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@SSimpleWalker@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal

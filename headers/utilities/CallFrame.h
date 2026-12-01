@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 55 member(s).
+// Reconstructed from ole32.dll by Windissect. 56 member(s).
 class CallFrame {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -157,4 +157,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?WalkWorker@CallFrame@@QEAAXPEAEPEBE@Z
     void WalkWorker(unsigned char *, unsigned char const *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CallFrame@@QEAA@XZ
+    ~CallFrame();
 };

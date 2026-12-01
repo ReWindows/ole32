@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 43 member(s).
+// Reconstructed from ole32.dll by Windissect. 45 member(s).
 class Interceptor {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z
     static long ForTypeInfo(_GUID const &, IUnknown *, ITypeInfo *, _GUID const &, void * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryForAppModelVirtualization@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z
+    static long TryForAppModelVirtualization(_GUID const &, IUnknown *, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryInterfaceHelper@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAXPEAH@Z
     static long TryInterfaceHelper(_GUID const &, IUnknown *, _GUID const &, void * *, int *);
@@ -51,9 +54,6 @@ private:
     // Symbol: ?GetStackSize@Interceptor@@EEAAJKPEAK@Z
     virtual long GetStackSize(unsigned long, unsigned long *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InitUsingTypeInfo@Interceptor@@AEAAJAEBU_GUID@@PEAUITypeInfo@@@Z
-    long InitUsingTypeInfo(_GUID const &, ITypeInfo *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?InnerAddRef@Interceptor@@EEAAKXZ
     virtual unsigned long InnerAddRef();
     // Category: Method | Source: PDB Internal
@@ -86,6 +86,12 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetMetaData@Interceptor@@AEAAJPEAUTYPEINFOVTBL@@@Z
     long SetMetaData(TYPEINFOVTBL *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryCreateFromTypeInfo@Interceptor@@CAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAXPEAJ@Z
+    static long TryCreateFromTypeInfo(_GUID const &, IUnknown *, ITypeInfo *, _GUID const &, void * *, long *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryInitUsingTypeInfo@Interceptor@@AEAAJAEBU_GUID@@PEAUITypeInfo@@PEA_NPEAJ@Z
+    long TryInitUsingTypeInfo(_GUID const &, ITypeInfo *, bool *, long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unmarshal@Interceptor@@EEAAJKPEAXKHKPEAU__MIDL_ICallFrame_0004@@PEAKPEAPEAUICallFrame@@@Z
     virtual long Unmarshal(unsigned long, void *, unsigned long, int, unsigned long, __MIDL_ICallFrame_0004*, unsigned long *, ICallFrame * *);

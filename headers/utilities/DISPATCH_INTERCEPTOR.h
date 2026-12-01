@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 8 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class DISPATCH_INTERCEPTOR {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -22,4 +22,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unmarshal@DISPATCH_INTERCEPTOR@@UEAAJKPEAXKHKPEAU__MIDL_ICallFrame_0004@@PEAKPEAPEAUICallFrame@@@Z
     virtual long Unmarshal(unsigned long, void *, unsigned long, int, unsigned long, __MIDL_ICallFrame_0004*, unsigned long *, ICallFrame * *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1DISPATCH_INTERCEPTOR@@UEAA@XZ
+    virtual ~DISPATCH_INTERCEPTOR();
 };

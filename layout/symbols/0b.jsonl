@@ -1,39 +1,51 @@
-{"/rva":554620,"/size":116,"/vaddr":6443005564,"@id":"??R<lambda_fcb92e6a7323f565a84aeece59385ee4>@@QEBAJXZ"}
-{"/rva":859504,"/size":0,"/vaddr":6443310448,"@id":"??_7CObjrefMonikerFactory@@6BIParseDisplayName@@@"}
-{"/rva":908008,"/size":0,"/vaddr":6443358952,"@id":"??_C@_0L@IHMPKEKD@DoDragDrop@"}
-{"/rva":84816,"/size":0,"/vaddr":6442535760,"@id":"?AddRef@CClassObj@@UEAAKXZ"}
-{"/rva":225088,"/size":16,"/vaddr":6442676032,"@id":"?AddRef@CDefLink@@WCA@EAAKXZ"}
-{"/rva":52536,"/size":0,"/vaddr":6442503480,"@id":"?AssignDragDropEndpointProperty@@YAJPEAUHWND__@@PEAUIDropTarget@@_N@Z"}
-{"/rva":705824,"/size":0,"/vaddr":6443156768,"@id":"?Clone@CEnumCategoriesOfClass@@UEAAJPEAPEAUIEnumGUID@@@Z"}
-{"/rva":25660,"/size":0,"/vaddr":6442476604,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/rva":336208,"/size":0,"/vaddr":6442787152,"@id":"?GetUnmarshalClass@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
-{"/rva":357584,"/size":0,"/vaddr":6442808528,"@id":"?InnerQueryInterface@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":222832,"/size":16,"/vaddr":6442673776,"@id":"?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":657708,"/size":0,"/vaddr":6443108652,"@id":"?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z"}
-{"/rva":915444,"/size":0,"/vaddr":6443366388,"@id":"?_tlgEvent@?3??CClipClientDataWrapper_InnerClipDataQueryInterface@OleClipboardTracing@@SAXJAEBU_GUID@@PEAPEAXV?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z@4U<unnamed-type-_tlgEvent>@?3??12@SAXJ0123@Z@B"}
-{"/rva":1054328,"/size":0,"/vaddr":6443505272,"@id":"?s_pServerBroker@ClipboardBrokerFactory@@0PEAVCBrokerInstanceHolder@@EA"}
-{"/procedure_size":153,"/rva":29888,"/size":153,"/vaddr":6442480832,"@id":"CBindCtx::QueryInterface"}
-{"/procedure_size":239,"/rva":292832,"/size":239,"/vaddr":6442743776,"@id":"CClassMoniker::ParseDisplayName"}
-{"/procedure_size":14,"/rva":474688,"/size":14,"/vaddr":6442925632,"@id":"CDefClient::CAdviseSinkImpl::OnDataChange"}
-{"/procedure_size":325,"/rva":118320,"/size":325,"/vaddr":6442569264,"@id":"CDefObject::Load"}
-{"/procedure_size":26,"/rva":789328,"/size":26,"/vaddr":6443240272,"@id":"CRgPv::SetPv"}
-{"/procedure_size":41,"/rva":110016,"/size":41,"/vaddr":6442560960,"@id":"CStmBufWrite::Release"}
-{"/rva":1006180,"/size":0,"/vaddr":6443457124,"@id":"CoGetCallerTID"}
-{"/procedure_size":53,"/rva":703648,"/size":53,"/vaddr":6443154592,"@id":"Microsoft::WRL::RuntimeClass<Windows::Foundation::Collections::IMap<HSTRING__ *,IInspectable *>,Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::`scalar deleting destructor'"}
-{"/rva":1017722,"/size":0,"/vaddr":6443468666,"@id":"NdrProxyForwardingFunction13"}
-{"/procedure_size":74,"/rva":704352,"/size":74,"/vaddr":6443155296,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::SplitIterator::`scalar deleting destructor'"}
-{"/procedure_size":132,"/rva":724576,"/size":132,"/vaddr":6443175520,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::SplitIterator::get_HasCurrent"}
-{"/procedure_size":42,"/rva":709736,"/size":42,"/vaddr":6443160680,"@id":"XWinRT::XHashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::KeyTraits,XWinRT::CElementTraits<IInspectable *> >::GetStartPosition"}
-{"/rva":195136,"/size":32,"/vaddr":6442646080,"@id":"__Interceptor_meth173"}
-{"/rva":205312,"/size":32,"/vaddr":6442656256,"@id":"__Interceptor_meth491"}
-{"/rva":206144,"/size":32,"/vaddr":6442657088,"@id":"__Interceptor_meth517"}
-{"/rva":210560,"/size":32,"/vaddr":6442661504,"@id":"__Interceptor_meth655"}
-{"/rva":213408,"/size":32,"/vaddr":6442664352,"@id":"__Interceptor_meth744"}
-{"/rva":221472,"/size":32,"/vaddr":6442672416,"@id":"__Interceptor_meth996"}
-{"/rva":907040,"/size":0,"/vaddr":6443357984,"@id":"__WIL_WNF_WIL_USER_FEATURE_STORE"}
-{"/rva":1122680,"/size":0,"/vaddr":6443573624,"@id":"__imp_CoCreateInstance"}
-{"/rva":881584,"/size":0,"/vaddr":6443332528,"@id":"__imp_EventActivityIdControl"}
-{"/rva":879712,"/size":0,"/vaddr":6443330656,"@id":"__imp__llseek"}
-{"/rva":161660,"/size":12,"/vaddr":6442612604,"@id":"memset"}
-{"/procedure_size":103,"/rva":587784,"/size":103,"/vaddr":6443038728,"@id":"wil::details::ThreadFailureCallbackHolder::StopWatching"}
-{"/rva":995680,"/size":0,"/vaddr":6443446624,"@id":"api-ms-win-core-com-l2-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":332756,"/size":0,"/vaddr":6442783700,"@id":"??0?$AdHocInterceptor@UISearchProtocol2@@@@AEAA@PEAUIUnknown@@@Z"}
+{"/rva":333548,"/size":0,"/vaddr":6442784492,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/rva":575800,"/size":140,"/vaddr":6443026744,"@id":"??R<lambda_fcb92e6a7323f565a84aeece59385ee4>@@QEBAJXZ"}
+{"/rva":918696,"/size":0,"/vaddr":6443369640,"@id":"??_7CObjrefMonikerFactory@@6BIParseDisplayName@@@"}
+{"/rva":993504,"/size":0,"/vaddr":6443444448,"@id":"??_C@_0L@IHMPKEKD@DoDragDrop@"}
+{"/rva":103104,"/size":0,"/vaddr":6442554048,"@id":"?AddRef@CClassObj@@UEAAKXZ"}
+{"/rva":170080,"/size":32,"/vaddr":6442621024,"@id":"?AddRef@CDefLink@@WCA@EAAKXZ"}
+{"/rva":52232,"/size":0,"/vaddr":6442503176,"@id":"?AssignDragDropEndpointProperty@@YAJPEAUHWND__@@PEAUIDropTarget@@_N@Z"}
+{"/rva":758464,"/size":0,"/vaddr":6443209408,"@id":"?Clone@CEnumCategoriesOfClass@@UEAAJPEAPEAUIEnumGUID@@@Z"}
+{"/rva":7436,"/size":0,"/vaddr":6442458380,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/rva":336112,"/size":0,"/vaddr":6442787056,"@id":"?Free@?$AdHocCallFrame@UIOleWindow@@V<lambda_3486a7fc69495c9349b1266d1aff572d>@@@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
+{"/rva":337152,"/size":0,"/vaddr":6442788096,"@id":"?GetParam@?$AdHocCallFrame@UISearchProtocol@@V<lambda_b4919db20cec154853a959297be03d11>@@@@UEAAJKPEAUtagVARIANT@@@Z"}
+{"/rva":290608,"/size":0,"/vaddr":6442741552,"@id":"?GetUnmarshalClass@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
+{"/rva":312000,"/size":0,"/vaddr":6442762944,"@id":"?InnerQueryInterface@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":165472,"/size":32,"/vaddr":6442616416,"@id":"?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":345152,"/size":0,"/vaddr":6442796096,"@id":"?SetStackLocation@?$AdHocCallFrame@UIPersist@@V<lambda_121ff239fc219aa2df927c67d0376548>@@@@UEAAXPEAX@Z"}
+{"/rva":706048,"/size":0,"/vaddr":6443156992,"@id":"?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z"}
+{"/rva":973837,"/size":0,"/vaddr":6443424781,"@id":"?_tlgEvent@?3??CClipClientDataWrapper_InnerClipDataQueryInterface@OleClipboardTracing@@SAXJAEBU_GUID@@PEAPEAXV?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z@4U<unnamed-type-_tlgEvent>@?3??12@SAXJ0123@Z@B"}
+{"/rva":1103464,"/size":0,"/vaddr":6443554408,"@id":"?s_pServerBroker@ClipboardBrokerFactory@@0PEAVCBrokerInstanceHolder@@EA"}
+{"/rva":548024,"/size":0,"/vaddr":6442998968,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/procedure_size":283,"/rva":336848,"/size":283,"/vaddr":6442787792,"@id":"AdHocCallFrame<IOleWindow,<lambda_a07c95792dcef3326839cb72fdfd78fd> >::GetNames"}
+{"/procedure_size":48,"/rva":336176,"/size":48,"/vaddr":6442787120,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_eb81b7dcb3076a64e0db4008f1f3b137> >::FreeParam"}
+{"/procedure_size":7,"/rva":103408,"/size":7,"/vaddr":6442554352,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_eb81b7dcb3076a64e0db4008f1f3b137> >::Release"}
+{"/procedure_size":14,"/rva":102928,"/size":14,"/vaddr":6442553872,"@id":"CAggregatable<AdHocInterceptor<IOleInPlaceObject>,InterfaceList<AdHocInterceptorForwarders<IOleInPlaceObject,IOleInPlaceObject>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::CInner::AddRef"}
+{"/procedure_size":28,"/rva":334624,"/size":28,"/vaddr":6442785568,"@id":"CAggregatable<AdHocInterceptor<ISearchProtocol>,InterfaceList<AdHocInterceptorForwarders<ISearchProtocol,ISearchProtocol>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::AddRef"}
+{"/procedure_size":163,"/rva":88608,"/size":163,"/vaddr":6442539552,"@id":"CBindCtx::QueryInterface"}
+{"/procedure_size":283,"/rva":250432,"/size":283,"/vaddr":6442701376,"@id":"CClassMoniker::ParseDisplayName"}
+{"/procedure_size":14,"/rva":445152,"/size":14,"/vaddr":6442896096,"@id":"CDefClient::CAdviseSinkImpl::OnDataChange"}
+{"/procedure_size":510,"/rva":637888,"/size":510,"/vaddr":6443088832,"@id":"CDefObject::Load"}
+{"/procedure_size":26,"/rva":843940,"/size":26,"/vaddr":6443294884,"@id":"CRgPv::SetPv"}
+{"/procedure_size":51,"/rva":725544,"/size":51,"/vaddr":6443176488,"@id":"CStmBufWrite::Release"}
+{"/rva":1058698,"/size":0,"/vaddr":6443509642,"@id":"CoGetCallerTID"}
+{"/procedure_size":53,"/rva":756384,"/size":53,"/vaddr":6443207328,"@id":"Microsoft::WRL::RuntimeClass<Windows::Foundation::Collections::IMap<HSTRING__ *,IInspectable *>,Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::`scalar deleting destructor'"}
+{"/rva":1070432,"/size":0,"/vaddr":6443521376,"@id":"NdrProxyForwardingFunction13"}
+{"/procedure_size":53,"/rva":756848,"/size":53,"/vaddr":6443207792,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::SplitIterator::`scalar deleting destructor'"}
+{"/procedure_size":132,"/rva":776432,"/size":132,"/vaddr":6443227376,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::SplitIterator::get_HasCurrent"}
+{"/procedure_size":42,"/rva":762584,"/size":42,"/vaddr":6443213528,"@id":"XWinRT::XHashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::KeyTraits,XWinRT::CElementTraits<IInspectable *> >::GetStartPosition"}
+{"/rva":137552,"/size":32,"/vaddr":6442588496,"@id":"__Interceptor_meth173"}
+{"/rva":147728,"/size":32,"/vaddr":6442598672,"@id":"__Interceptor_meth491"}
+{"/rva":148560,"/size":32,"/vaddr":6442599504,"@id":"__Interceptor_meth517"}
+{"/rva":152976,"/size":32,"/vaddr":6442603920,"@id":"__Interceptor_meth655"}
+{"/rva":155824,"/size":32,"/vaddr":6442606768,"@id":"__Interceptor_meth744"}
+{"/rva":163888,"/size":32,"/vaddr":6442614832,"@id":"__Interceptor_meth996"}
+{"/rva":1172352,"/size":0,"/vaddr":6443623296,"@id":"__imp_CoCreateInstance"}
+{"/rva":938920,"/size":0,"/vaddr":6443389864,"@id":"__imp_EventActivityIdControl"}
+{"/rva":937248,"/size":0,"/vaddr":6443388192,"@id":"__imp__llseek"}
+{"/rva":1101408,"/size":0,"/vaddr":6443552352,"@id":"g_wake_all_condition_variable"}
+{"/rva":121396,"/size":12,"/vaddr":6442572340,"@id":"memset"}
+{"/procedure_size":103,"/rva":613248,"/size":103,"/vaddr":6443064192,"@id":"wil::details::ThreadFailureCallbackHolder::StopWatching"}
+{"/procedure_size":35,"/rva":530420,"/size":35,"/vaddr":6442981364,"@id":"wil::details::unique_storage<wil::details::handle_null_resource_policy<int (__cdecl*)(void *),&CloseHandle> >::~unique_storage<wil::details::handle_null_resource_policy<int (__cdecl*)(void *),&CloseHandle> >"}
+{"/rva":1048184,"/size":0,"/vaddr":6443499128,"@id":"api-ms-win-core-com-l2-1-1_NULL_THUNK_DATA_DLB"}

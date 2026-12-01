@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 10 member(s).
+// Reconstructed from ole32.dll by Windissect. 11 member(s).
 class CEnumCategories {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -31,4 +31,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Skip@CEnumCategories@@UEAAJK@Z
     virtual long Skip(unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CEnumCategories@@QEAA@XZ
+    ~CEnumCategories();
 };

@@ -1,3 +1,4 @@
+{"@id":"??$InvokeIfActive@V<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@ClipboardDataObjectTask@@QEAAJV<lambda_e174a29c410f404b3b2cf06c7a80a00b>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_e174a29c410f404b3b2cf06c7a80a00b> >"]}
 {"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z","symbol_ids":["??0CDdeObject@@AEAA@PEAUIUnknown@@@Z","CDdeObject::CDdeObject"]}
 {"@id":"??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ","symbol_ids":["??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ","CBaseMInterfacePointerMarshalingStream::~CBaseMInterfacePointerMarshalingStream"]}
 {"@id":"?AddRef@CDefObject@@WBA@EAAKXZ","symbol_ids":["?AddRef@CDefObject@@WBA@EAAKXZ"]}
@@ -8,7 +9,6 @@
 {"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z","symbol_ids":["?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z","DISPATCH_CLIENT_FRAME::Free"]}
 {"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z","symbol_ids":["?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z","CProperty::ReadFromStream"]}
 {"@id":"?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z","symbol_ids":["?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z","CBindCtx::RevokeObjectParam"]}
-{"@id":"?RtlpSmartLBlobWritingContextResizePolicy@@YAJ_K00PEA_K@Z","symbol_ids":["?RtlpSmartLBlobWritingContextResizePolicy@@YAJ_K00PEA_K@Z","RtlpSmartLBlobWritingContextResizePolicy"]}
 {"@id":"?ScanItemOptions@@YAJPEAGPEAH@Z","symbol_ids":["?ScanItemOptions@@YAJPEAGPEAH@Z","ScanItemOptions"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z","StringCchCatW"]}
 {"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","wil::details_abi::UsageIndexProperty::Write"]}
@@ -16,7 +16,6 @@
 {"@id":"CreateEventW","symbol_ids":["CreateEventW"]}
 {"@id":"HMETAFILE_UserUnmarshal64","symbol_ids":["HMETAFILE_UserUnmarshal64"]}
 {"@id":"OleNoteObjectVisible","symbol_ids":["OleNoteObjectVisible"]}
-{"@id":"RtlInitializeSmartLBlobWritingContext","symbol_ids":["RtlInitializeSmartLBlobWritingContext"]}
 {"@id":"TlgRegisterAggregateProviderEx","symbol_ids":["TlgRegisterAggregateProviderEx"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
 {"@id":"`dynamic atexit destructor for 'g_RotSem''","symbol_ids":["`dynamic atexit destructor for 'g_RotSem''"]}

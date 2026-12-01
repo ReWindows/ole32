@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 8 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class OleClassInfoDataFormatIterator {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,4 +22,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RuntimeClassInitialize@OleClassInfoDataFormatIterator@@QEAAJPEAUIOleClassInfo@@@Z
     long RuntimeClassInitialize(IOleClassInfo *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1OleClassInfoDataFormatIterator@@UEAA@XZ
+    virtual ~OleClassInfoDataFormatIterator();
 };

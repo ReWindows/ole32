@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 37 member(s).
+// Reconstructed from ole32.dll by Windissect. 38 member(s).
 class CClassMoniker {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ComposeWith@CClassMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z
     virtual long ComposeWith(IMoniker *, int, IMoniker * *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?DisconnectObject@CClassMoniker@@UEAAJK@Z
     virtual long DisconnectObject(unsigned long);
     // Category: Method | Source: PDB Internal
@@ -52,7 +52,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Inverse@CClassMoniker@@UEAAJPEAPEAUIMoniker@@@Z
     virtual long Inverse(IMoniker * *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDirty@CClassMoniker@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal
@@ -97,4 +97,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnmarshalInterface@CClassMoniker@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z
     virtual long UnmarshalInterface(IStream *, _GUID const &, void * *);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CClassMoniker@@AEAA@XZ
+    ~CClassMoniker();
 };

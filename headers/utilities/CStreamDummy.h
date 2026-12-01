@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 14 member(s).
 class CStreamDummy {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CStreamDummy@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Method | Source: PDB Internal
@@ -25,7 +25,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@CStreamDummy@@UEAAJPEAXKPEAK@Z
     virtual long Read(void *, unsigned long, unsigned long *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CStreamDummy@@UEAAKXZ
     virtual unsigned long Release();
     // Category: Method | Source: PDB Internal

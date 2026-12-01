@@ -49,7 +49,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Invoke@CPicture@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z
     virtual long Invoke(long, _GUID const &, unsigned long, unsigned short, tagDISPPARAMS *, tagVARIANT *, tagEXCEPINFO *, unsigned int *);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsDirty@CPicture@@UEAAJXZ
     virtual long IsDirty();
     // Category: Accessor | Source: PDB Internal

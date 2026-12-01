@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 9 member(s).
+// Reconstructed from ole32.dll by Windissect. 10 member(s).
 class CEnumFmt10 {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -25,4 +25,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Skip@CEnumFmt10@@UEAAJK@Z
     virtual long Skip(unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CEnumFmt10@@UEAA@XZ
+    virtual ~CEnumFmt10();
 };

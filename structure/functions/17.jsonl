@@ -1,3 +1,4 @@
+{"@id":"??1CROTItem@@QEAA@XZ","symbol_ids":["??1CROTItem@@QEAA@XZ","CROTItem::~CROTItem"]}
 {"@id":"?Flush@CStmBufWrite@@QEAAJXZ","symbol_ids":["?Flush@CStmBufWrite@@QEAAJXZ","CStmBufWrite::Flush"]}
 {"@id":"?GetDefaultValueOfSubKey@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z","symbol_ids":["?GetDefaultValueOfSubKey@@YAJPEAUHKEY__@@PEBGPEAPEAG@Z","GetDefaultValueOfSubKey"]}
 {"@id":"?GetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z","symbol_ids":["?GetExtent@CDefLink@@UEAAJKPEAUtagSIZE@@@Z","CDefLink::GetExtent"]}
@@ -11,10 +12,8 @@
 {"@id":"?SetExtent@CDefObject@@UEAAJKPEAUtagSIZE@@@Z","symbol_ids":["?SetExtent@CDefObject@@UEAAJKPEAUtagSIZE@@@Z","CDefObject::SetExtent"]}
 {"@id":"FindSessionMoniker","symbol_ids":["FindSessionMoniker"]}
 {"@id":"GenericObjectToOLESTREAM","symbol_ids":["GenericObjectToOLESTREAM"]}
-{"@id":"GetImageTuple","symbol_ids":["GetImageTuple"]}
 {"@id":"OleCreateFromData","symbol_ids":["OleCreateFromData"]}
 {"@id":"ReadStringStreamA","symbol_ids":["ReadStringStreamA"]}
-{"@id":"VerifyIs10Class","symbol_ids":["VerifyIs10Class"]}
 {"@id":"__Interceptor_meth274","symbol_ids":["__Interceptor_meth274"]}
 {"@id":"__Interceptor_meth370","symbol_ids":["__Interceptor_meth370"]}
 {"@id":"__Interceptor_meth477","symbol_ids":["__Interceptor_meth477"]}

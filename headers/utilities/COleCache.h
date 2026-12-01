@@ -43,11 +43,11 @@ public:
     // Symbol: ?IsDirty@COleCache@@UEAAJXZ
     virtual long IsDirty();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Load@COleCache@@UEAAJPEAUIStorage@@@Z
-    virtual long Load(IStorage *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Load@COleCache@@QEAAJPEAUIStorage@@H@Z
     long Load(IStorage *, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Load@COleCache@@UEAAJPEAUIStorage@@@Z
+    virtual long Load(IStorage *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OnCrash@COleCache@@QEAAJXZ
     long OnCrash();
@@ -92,11 +92,11 @@ private:
     // Symbol: ?LoadTOC@COleCache@@AEAAJPEAUIStream@@PEAUIStorage@@@Z
     long LoadTOC(IStream *, IStorage *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Locate@COleCache@@AEAAPEAVCCacheNode@@PEAUtagFORMATETC@@PEAK@Z
-    CCacheNode * Locate(tagFORMATETC *, unsigned long *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Locate@COleCache@@AEAAPEAVCCacheNode@@KJPEAUtagDVTARGETDEVICE@@@Z
     CCacheNode * Locate(unsigned long, long, tagDVTARGETDEVICE *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Locate@COleCache@@AEAAPEAVCCacheNode@@PEAUtagFORMATETC@@PEAK@Z
+    CCacheNode * Locate(tagFORMATETC *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SaveTOC@COleCache@@AEAAJPEAUIStorage@@H@Z
     long SaveTOC(IStorage *, int);

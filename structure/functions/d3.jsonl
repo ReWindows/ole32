@@ -1,3 +1,4 @@
+{"@id":"??$ActivateInstance@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@Foundation@Windows@@YAJPEAUHSTRING__@@PEAPEAUIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@1@@Z","symbol_ids":["??$ActivateInstance@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@Foundation@Windows@@YAJPEAUHSTRING__@@PEAPEAUIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@1@@Z","Windows::Foundation::ActivateInstance<Windows::ApplicationModel::Internal::DataTransfer::IClipboardBrokerProvider>"]}
 {"@id":"??0CEnumCategories@@QEAA@XZ","symbol_ids":["??0CEnumCategories@@QEAA@XZ","CEnumCategories::CEnumCategories"]}
 {"@id":"??0DISPATCH_SERVER_FRAME@@QEAA@PEAUIUnknown@@KPEAXPEAULEGACY_INTERCEPTOR@@@Z","symbol_ids":["??0DISPATCH_SERVER_FRAME@@QEAA@PEAUIUnknown@@KPEAXPEAULEGACY_INTERCEPTOR@@@Z","DISPATCH_SERVER_FRAME::DISPATCH_SERVER_FRAME"]}
 {"@id":"??_ECHlprDialog@@UEAAPEAXI@Z","symbol_ids":["??_ECHlprDialog@@UEAAPEAXI@Z","??_GCHlprDialog@@UEAAPEAXI@Z","CHlprDialog::`scalar deleting destructor'"]}
@@ -10,8 +11,9 @@
 {"@id":"?OnData@CDdeObject@@QEAAJPEAVDDE_CHANNEL@@PEAXG@Z","symbol_ids":["?OnData@CDdeObject@@QEAAJPEAVDDE_CHANNEL@@PEAXG@Z","CDdeObject::OnData"]}
 {"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IClipboardBroker>::Release"]}
 {"@id":"?Release@CEnumVerb@@EEAAKXZ","symbol_ids":["?Release@CEnumVerb@@EEAAKXZ","CEnumVerb::Release"]}
+{"@id":"?ReleaseMarshalData@CallFrame@@UEAAJPEAXKKKPEAU__MIDL_ICallFrame_0004@@@Z","symbol_ids":["?ReleaseMarshalData@CallFrame@@UEAAJPEAXKKKPEAU__MIDL_ICallFrame_0004@@@Z","CallFrame::ReleaseMarshalData"]}
 {"@id":"?SetIID@DISPATCH_INTERCEPTOR@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetIID@DISPATCH_INTERCEPTOR@@UEAAJAEBU_GUID@@@Z","DISPATCH_INTERCEPTOR::SetIID"]}
-{"@id":"?Stat@CLimitedWritableStorage@@UEAAJPEAUtagSTATSTG@@K@Z","symbol_ids":["?Stat@CLimitedWritableStorage@@UEAAJPEAUtagSTATSTG@@K@Z","?Stat@CReadOnlyStorage@@UEAAJPEAUtagSTATSTG@@K@Z","CLimitedWritableStorage::Stat","CReadOnlyStorage::Stat"]}
+{"@id":"?Stat@CLimitedWritableStorage@@UEAAJPEAUtagSTATSTG@@K@Z","symbol_ids":["?Stat@CLimitedWritableStorage@@UEAAJPEAUtagSTATSTG@@K@Z","CLimitedWritableStorage::Stat"]}
 {"@id":"InternalVerifyStackAvailable","symbol_ids":["InternalVerifyStackAvailable"]}
 {"@id":"OleQueryCreateFromData","symbol_ids":["OleQueryCreateFromData"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}

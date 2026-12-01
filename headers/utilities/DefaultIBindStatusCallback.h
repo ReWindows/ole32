@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 22 member(s).
+// Reconstructed from ole32.dll by Windissect. 23 member(s).
 class DefaultIBindStatusCallback {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -22,7 +22,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@DefaultIBindStatusCallback@@QEAAHPEBG@Z
     int Init(unsigned short const *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?OnCodeInstallProblem@DefaultIBindStatusCallback@@UEAAJKPEBG0K@Z
     virtual long OnCodeInstallProblem(unsigned long, unsigned short const *, unsigned short const *, unsigned long);
     // Category: Method | Source: PDB Internal
@@ -49,6 +49,9 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@DefaultIBindStatusCallback@@UEAAKXZ
     virtual unsigned long Release();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1DefaultIBindStatusCallback@@UEAA@XZ
+    virtual ~DefaultIBindStatusCallback();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DialogProc@DefaultIBindStatusCallback@@EEAA_JPEAUHWND__@@I_K_J@Z

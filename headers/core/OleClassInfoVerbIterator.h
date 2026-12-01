@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 5 member(s).
+// Reconstructed from ole32.dll by Windissect. 6 member(s).
 class OleClassInfoVerbIterator {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -11,6 +11,9 @@ public:
     // Symbol: ?Next@OleClassInfoVerbIterator@@UEAAJPEAPEAUIOleVerb@@@Z
     virtual long Next(IOleVerb * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RuntimeClassInitialize@OleClassInfoVerbIterator@@QEAAJPEAUIOleClassInfo@@@Z
-    long RuntimeClassInitialize(IOleClassInfo *);
+    // Symbol: ?RuntimeClassInitialize@OleClassInfoVerbIterator@@QEAAJPEAUIMrtResourceManager@@PEAUIResourceContext@@PEAUIOleClassInfo@@@Z
+    long RuntimeClassInitialize(IMrtResourceManager *, IResourceContext *, IOleClassInfo *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1OleClassInfoVerbIterator@@UEAA@XZ
+    virtual ~OleClassInfoVerbIterator();
 };

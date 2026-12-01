@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 8 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class CEnumFormatEtcDataArray {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -28,4 +28,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Skip@CEnumFormatEtcDataArray@@UEAAJK@Z
     virtual long Skip(unsigned long);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CEnumFormatEtcDataArray@@AEAA@XZ
+    ~CEnumFormatEtcDataArray();
 };

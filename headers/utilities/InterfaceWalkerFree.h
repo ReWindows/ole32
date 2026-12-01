@@ -4,7 +4,7 @@
 // Reconstructed from ole32.dll by Windissect. 5 member(s).
 class InterfaceWalkerFree {
 public:
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@InterfaceWalkerFree@@UEAAKXZ
     virtual unsigned long AddRef();
     // Category: Ctor | Source: PDB Internal
@@ -16,7 +16,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@InterfaceWalkerFree@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
-    // Category: Refcount | Source: PE Export
+    // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@InterfaceWalkerFree@@UEAAKXZ
     virtual unsigned long Release();
 };

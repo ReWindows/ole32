@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 6 member(s).
+// Reconstructed from ole32.dll by Windissect. 7 member(s).
 class CDataAdviseCache {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unadvise@CDataAdviseCache@@QEAAJPEAUIDataObject@@K@Z
     long Unadvise(IDataObject *, unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDataAdviseCache@@QEAA@XZ
+    ~CDataAdviseCache();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ClientToDelegate@CDataAdviseCache@@AEAAJKPEAK@Z

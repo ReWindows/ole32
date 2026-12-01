@@ -96,11 +96,11 @@ private:
     // Symbol: ?GetShellLink@CFileMoniker@@AEAAJXZ
     long GetShellLink();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@CFileMoniker@@AEAAHGPEBGG@Z
-    int Initialize(unsigned short, unsigned short const *, unsigned short);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CFileMoniker@@AEAAHGPEADGPEAGGG@Z
     int Initialize(unsigned short, char *, unsigned short, unsigned short *, unsigned short, unsigned short);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Initialize@CFileMoniker@@AEAAHGPEBGG@Z
+    int Initialize(unsigned short, unsigned short const *, unsigned short);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsOle1Class@CFileMoniker@@AEAAHPEAU_GUID@@@Z
     int IsOle1Class(_GUID *);

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 27 member(s).
+// Reconstructed from ole32.dll by Windissect. 28 member(s).
 class CComCat {
 public:
     class CInnerUnk;
@@ -62,8 +62,8 @@ public:
     virtual long UnRegisterClassReqCategories(_GUID const &, unsigned long, _GUID * const);
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EnumCategoriesOfClass@CComCat@@CAJAEBU_GUID@@PEBGHPEAUIComCatalogSCM@@PEAPEAUIEnumGUID@@@Z
-    static long EnumCategoriesOfClass(_GUID const &, unsigned short const *, int, IComCatalogSCM *, IEnumGUID * *);
+    // Symbol: ?EnumCategoriesOfClass@CComCat@@CAJAEBU_GUID@@PEBG_NPEAUIComCatalogSCM@@PEAPEAUIEnumGUID@@2@Z
+    static long EnumCategoriesOfClass(_GUID const &, unsigned short const *, bool, IComCatalogSCM *, IEnumGUID * *, bool);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCsCatInfo@CComCat@@AEAAJXZ
     long GetCsCatInfo();
@@ -76,4 +76,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnRegisterClassXXXCategories@CComCat@@AEAAJAEBU_GUID@@KQEAU2@PEBG@Z
     long UnRegisterClassXXXCategories(_GUID const &, unsigned long, _GUID * const, unsigned short const *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CComCat@@AEAA@XZ
+    ~CComCat();
 };

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 8 member(s).
+// Reconstructed from ole32.dll by Windissect. 9 member(s).
 class ComClassIterator {
 public:
     // Category: Method | Source: PDB Internal
@@ -17,9 +17,12 @@ public:
     // Symbol: ?Reset@ComClassIterator@@UEAAJXZ
     virtual long Reset();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RuntimeClassInitialize@ComClassIterator@@QEAAJ_N@Z
+    long RuntimeClassInitialize(bool);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?RuntimeClassInitialize@ComClassIterator@@QEAAJAEBV1@@Z
     long RuntimeClassInitialize(ComClassIterator const &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ
-    long RuntimeClassInitialize();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1ComClassIterator@@UEAA@XZ
+    virtual ~ComClassIterator();
 };
