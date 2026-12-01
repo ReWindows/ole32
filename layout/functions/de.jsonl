@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":589632,"/size":108,"@id":"??$InvokeIfActive@V<lambda_67bd47486a8986df7d6cb4f09c809e77>@@@ClipboardDataObjectTask@@QEAAJV<lambda_67bd47486a8986df7d6cb4f09c809e77>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98756,"/size":71,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113712,"/size":150,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261300,"/size":72,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407376,"/size":78,"@id":"?QueryInterface@CFilteredRunningObjectTable@@EEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189808,"/size":15,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609968,"/size":96,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546288,"/size":168,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793828,"/size":71,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816400,"/size":78,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531008,"/size":121,"@id":"MTAThreadPoolWorker<<lambda_2c8f2a792b4da02e47c1023e6a4a2993> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167328,"/size":32,"@id":"__Interceptor_meth578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173312,"/size":32,"@id":"__Interceptor_meth765"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175040,"/size":32,"@id":"__Interceptor_meth819"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177088,"/size":32,"@id":"__Interceptor_meth883"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180096,"/size":32,"@id":"__Interceptor_meth977"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5760,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608668,"/size":108,"@id":"??$InvokeIfActive@V<lambda_67bd47486a8986df7d6cb4f09c809e77>@@@ClipboardDataObjectTask@@QEAAJV<lambda_67bd47486a8986df7d6cb4f09c809e77>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99012,"/size":71,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150204,"/size":223,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113968,"/size":150,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280164,"/size":72,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426336,"/size":78,"@id":"?QueryInterface@CFilteredRunningObjectTable@@EEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208608,"/size":15,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628992,"/size":96,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565312,"/size":168,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813092,"/size":71,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835664,"/size":78,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549968,"/size":121,"@id":"MTAThreadPoolWorker<<lambda_2c8f2a792b4da02e47c1023e6a4a2993> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186128,"/size":32,"@id":"__Interceptor_meth578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192112,"/size":32,"@id":"__Interceptor_meth765"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193840,"/size":32,"@id":"__Interceptor_meth819"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195888,"/size":32,"@id":"__Interceptor_meth883"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198896,"/size":32,"@id":"__Interceptor_meth977"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6016,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}
