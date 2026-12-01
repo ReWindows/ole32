@@ -1,3 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5488,"/size":48,"@id":"CoInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12800,"/size":16,"@id":"FindExt#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7824,"/size":48,"@id":"OleRundownClipboardBroker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261856,"/size":32,"@id":"?BindToStorage@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431600,"/size":497,"@id":"?DoVerb@COleObjectImpl@CDdeObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256308,"/size":67,"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69024,"/size":296,"@id":"?InitTypeInfoCache@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508980,"/size":667,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641612,"/size":106,"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38528,"/size":32,"@id":"CoInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28276,"/size":268,"@id":"GetClassFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640892,"/size":47,"@id":"ULToOLE1Stream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204000,"/size":32,"@id":"__Interceptor_meth1019"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176000,"/size":32,"@id":"__Interceptor_meth144"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181312,"/size":32,"@id":"__Interceptor_meth310"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188096,"/size":32,"@id":"__Interceptor_meth522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189760,"/size":32,"@id":"__Interceptor_meth574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191744,"/size":32,"@id":"__Interceptor_meth636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":12,"@id":"`dynamic initializer for 'gTblLck''"}
