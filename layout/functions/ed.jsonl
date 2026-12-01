@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":582472,"/size":48,"@id":"<lambda_1d7dcc53cb7b04382455cc4b0de5f8d7>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583832,"/size":91,"@id":"<lambda_85adfdbc59dc2fecc6c73766ac5726d0>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547604,"/size":141,"@id":"<lambda_a4e555621f6ed4efaaeeaa7992cb2190>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874900,"/size":295,"@id":"??$MakeAndInitialize@VRegistryVerb@@UIOleVerb@@AEAY0BAA@GPEAUHKEY__@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@AEAY0BAA@G$$QEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672140,"/size":23,"@id":"??1?$unique_ptr@$$BY0A@UtagOLEVERB@@U?$default_delete@$$BY0A@UtagOLEVERB@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582552,"/size":48,"@id":"<lambda_1d7dcc53cb7b04382455cc4b0de5f8d7>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583912,"/size":91,"@id":"<lambda_85adfdbc59dc2fecc6c73766ac5726d0>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547684,"/size":141,"@id":"<lambda_a4e555621f6ed4efaaeeaa7992cb2190>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874980,"/size":295,"@id":"??$MakeAndInitialize@VRegistryVerb@@UIOleVerb@@AEAY0BAA@GPEAUHKEY__@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@AEAY0BAA@G$$QEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672220,"/size":23,"@id":"??1?$unique_ptr@$$BY0A@UtagOLEVERB@@U?$default_delete@$$BY0A@UtagOLEVERB@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200314,"/size":67,"@id":"??_ECOAHolder@@EEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179536,"/size":32,"@id":"?AddRef@CFont@@WCI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174640,"/size":32,"@id":"?AddRef@Interceptor@@GCI@EAAKXZ"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422800,"/size":123,"@id":"?Connect@CProxyManagerImpl@CDdeObject@@UEAAJU_GUID@@AEBU3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192208,"/size":162,"@id":"?GetSizeMax@CFileMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101264,"/size":7,"@id":"?IsRunning@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535504,"/size":54,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535584,"/size":54,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253904,"/size":32,"@id":"CoGetSystemWow64DirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32676,"/size":337,"@id":"InsertEventEntryInLookUpTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117748,"/size":268,"@id":"TlgUnregisterAggregateProvider"}
