@@ -1,2 +1,21 @@
-{"@id":"CreateItemMoniker","symbol_ids":["CreateItemMoniker","CreateItemMoniker_Forwarder"]}
-{"@id":"__imp_load_CoCheckElevationEnabled","symbol_ids":["__imp_load_CoCheckElevationEnabled"]}
+{"@id":"?BindToObject@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?BindToObject@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","CLUAMoniker::BindToObject"]}
+{"@id":"?GetClassID@CFont@@W7EAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CFont@@W7EAAJPEAU_GUID@@@Z"]}
+{"@id":"?GetClientSite@CDefObject@@UEAAJPEAPEAUIOleClientSite@@@Z","symbol_ids":["?GetClientSite@CDefObject@@UEAAJPEAPEAUIOleClientSite@@@Z","CDefObject::GetClientSite"]}
+{"@id":"?Load@CPicture@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Load@CPicture@@UEAAJPEAUIStream@@@Z","CPicture::Load"]}
+{"@id":"?Make@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@SAJAEBU?$DefaultHash@PEAUHSTRING__@@@2345@AEBU?$DefaultEqualityPredicate@PEAUHSTRING__@@@2345@PEAPEAV12345@@Z","symbol_ids":["?Make@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@SAJAEBU?$DefaultHash@PEAUHSTRING__@@@2345@AEBU?$DefaultEqualityPredicate@PEAUHSTRING__@@@2345@PEAPEAV12345@@Z","Windows::Foundation::Collections::Internal::HashMap<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > >::Make"]}
+{"@id":"?Ole10_ParseMoniker@@YAJPEAUIMoniker@@PEAPEAG1@Z","symbol_ids":["?Ole10_ParseMoniker@@YAJPEAUIMoniker@@PEAPEAG1@Z","Ole10_ParseMoniker"]}
+{"@id":"?OnDataChange@CAdviseSinkImpl@COleCache@@UEAAXPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?OnDataChange@CAdviseSinkImpl@COleCache@@UEAAXPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","COleCache::CAdviseSinkImpl::OnDataChange"]}
+{"@id":"?QueryInterface@CFont@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CFont@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@Tag@SecureVersionTag@XWinRT@@QEAAJXZ","symbol_ids":["?Release@Tag@SecureVersionTag@XWinRT@@QEAAJXZ","XWinRT::SecureVersionTag::Tag::Release"]}
+{"@id":"?UtReadOlePresStmHeader@@YAJPEAUIStream@@PEAUtagFORMATETC@@PEAKPEAH@Z","symbol_ids":["?UtReadOlePresStmHeader@@YAJPEAUIStream@@PEAUtagFORMATETC@@PEAKPEAH@Z","UtReadOlePresStmHeader"]}
+{"@id":"?get_KeepOriginalFormat@CPicture@@UEAAJPEAH@Z","symbol_ids":["?get_KeepOriginalFormat@CPicture@@UEAAJPEAH@Z","CPicture::get_KeepOriginalFormat"]}
+{"@id":"?wDupAtom@@YAGG@Z","symbol_ids":["?wDupAtom@@YAGG@Z","wDupAtom"]}
+{"@id":"CreateClassMoniker","symbol_ids":["CreateClassMoniker"]}
+{"@id":"CreateItemMoniker","symbol_ids":["CreateItemMoniker"]}
+{"@id":"DecodeBase64","symbol_ids":["DecodeBase64"]}
+{"@id":"IViewObject_RemoteDraw_Thunk","symbol_ids":["IViewObject_RemoteDraw_Thunk"]}
+{"@id":"IsStdIdentity","symbol_ids":["IsStdIdentity"]}
+{"@id":"__Interceptor_meth1023","symbol_ids":["__Interceptor_meth1023"]}
+{"@id":"__Interceptor_meth394","symbol_ids":["__Interceptor_meth394"]}
+{"@id":"__Interceptor_meth622","symbol_ids":["__Interceptor_meth622"]}
+{"@id":"__Interceptor_meth665","symbol_ids":["__Interceptor_meth665"]}

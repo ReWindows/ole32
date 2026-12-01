@@ -1,2 +1,20 @@
-{"@id":"CreateBindCtx","symbol_ids":["CreateBindCtx","CreateBindCtx_Forwarder"]}
-{"@id":"__imp_load_RevokeDragDrop","symbol_ids":["__imp_load_RevokeDragDrop"]}
+{"@id":"??$Make@VCFormatOnlyDataObject@@PEAUIDataObject@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCFormatOnlyDataObject@@@12@$$QEAPEAUIDataObject@@@Z","symbol_ids":["??$Make@VCFormatOnlyDataObject@@PEAUIDataObject@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCFormatOnlyDataObject@@@12@$$QEAPEAUIDataObject@@@Z","Microsoft::WRL::Details::Make<CFormatOnlyDataObject,IDataObject * __ptr64>"]}
+{"@id":"??$Release@UDISPATCH_SERVER_FRAME@@@@YAXAEAPEAUDISPATCH_SERVER_FRAME@@@Z","symbol_ids":["??$Release@UDISPATCH_SERVER_FRAME@@@@YAXAEAPEAUDISPATCH_SERVER_FRAME@@@Z","Release<DISPATCH_SERVER_FRAME>"]}
+{"@id":"??0CPicture@@QEAA@K@Z","symbol_ids":["??0CPicture@@QEAA@K@Z","CPicture::CPicture"]}
+{"@id":"??_ECPointerMoniker@@UEAAPEAXI@Z","symbol_ids":["??_ECPointerMoniker@@UEAAPEAXI@Z","??_GCPointerMoniker@@UEAAPEAXI@Z","CPointerMoniker::`scalar deleting destructor'"]}
+{"@id":"?Create@CPicture@@SAPEAV1@H@Z","symbol_ids":["?Create@CPicture@@SAPEAV1@H@Z","CPicture::Create"]}
+{"@id":"?GetDataHere@CMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetDataHere@CMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CMfObject::GetDataHere"]}
+{"@id":"?InternalRelease@CClipDataObject@@AEAAKXZ","symbol_ids":["?InternalRelease@CClipDataObject@@AEAAKXZ","CClipDataObject::InternalRelease"]}
+{"@id":"?Invoke@DISPATCH_CLIENT_FRAME@@UEAAJPEAXZZ","symbol_ids":["?Invoke@DISPATCH_CLIENT_FRAME@@UEAAJPEAXZZ","DISPATCH_CLIENT_FRAME::Invoke"]}
+{"@id":"?IsFormatAvailable@CDdeObject@@AEAAJPEAUtagFORMATETC@@@Z","symbol_ids":["?IsFormatAvailable@CDdeObject@@AEAAJPEAUtagFORMATETC@@@Z","CDdeObject::IsFormatAvailable"]}
+{"@id":"?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Load@CPackagerMoniker@@UEAAJPEAUIStream@@@Z","?Reset@CEnumFmt@@UEAAJXZ","CEnumFmt::Reset","CPackagerMoniker::Load"]}
+{"@id":"?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z","symbol_ids":["?QueryGetData@CDefLink@@UEAAJPEAUtagFORMATETC@@@Z","CDefLink::QueryGetData"]}
+{"@id":"?QueryInterface@CInnerUnk@CComCat@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CInnerUnk@CComCat@@UEAAJAEBU_GUID@@PEAPEAX@Z","CComCat::CInnerUnk::QueryInterface"]}
+{"@id":"?Release@CFont@@WCA@EAAKXZ","symbol_ids":["?Release@CFont@@WCA@EAAKXZ"]}
+{"@id":"CreateBindCtx","symbol_ids":["CreateBindCtx"]}
+{"@id":"OleIconToCursorExt","symbol_ids":["OleIconToCursorExt"]}
+{"@id":"OleInitializeWOW","symbol_ids":["OleInitializeWOW"]}
+{"@id":"__Interceptor_meth259","symbol_ids":["__Interceptor_meth259"]}
+{"@id":"__Interceptor_meth795","symbol_ids":["__Interceptor_meth795"]}
+{"@id":"__Interceptor_meth858","symbol_ids":["__Interceptor_meth858"]}
+{"@id":"`dynamic initializer for 'g_oa''","symbol_ids":["`dynamic initializer for 'g_oa''"]}
