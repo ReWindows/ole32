@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717132,"/size":47,"@id":"??$?HJ@?$SafeInt@JV?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@@QEBA?AV0@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778600,"/size":157,"@id":"??$Make@VRegistryTypeLibRegistration@@AEAU_GUID@@AEAY0BAA@GAEAKPEAVReferencedRegistryKey@@VRegistryKey@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VRegistryTypeLibRegistration@@@12@AEAU_GUID@@AEAY0BAA@GAEAK$$QEAPEAVReferencedRegistryKey@@$$QEAVRegistryKey@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":16,"@id":"?AddRef@CFont@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465840,"/size":690,"@id":"?Convert10TargetDevice@@YAJPEAXPEAPEAUtagDVTARGETDEVICE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569320,"/size":497,"@id":"?Drop@CDropTargetAdapter@@QEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452908,"/size":88,"@id":"?FindDocObj@CDDEServer@@QEAAPEAVCDefClient@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291216,"/size":12,"@id":"?IsDirty@CFileMoniker@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576304,"/size":98,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragOperationInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561712,"/size":62,"@id":"?QueryInterface@CUnkownOnlyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19100,"/size":112,"@id":"?Request@COleStaticMutexSem@@QEAAXPEBDK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264820,"/size":135,"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547692,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_132fffcc1041877382229f4f0c44ccb7> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717084,"/size":47,"@id":"??$?HJ@?$SafeInt@JV?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@@QEBA?AV0@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778428,"/size":157,"@id":"??$Make@VRegistryTypeLibRegistration@@AEAU_GUID@@AEAY0BAA@GAEAKPEAVReferencedRegistryKey@@VRegistryKey@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VRegistryTypeLibRegistration@@@12@AEAU_GUID@@AEAY0BAA@GAEAK$$QEAPEAVReferencedRegistryKey@@$$QEAVRegistryKey@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195040,"/size":16,"@id":"?AddRef@CFont@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465664,"/size":690,"@id":"?Convert10TargetDevice@@YAJPEAXPEAPEAUtagDVTARGETDEVICE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569016,"/size":497,"@id":"?Drop@CDropTargetAdapter@@QEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452732,"/size":88,"@id":"?FindDocObj@CDDEServer@@QEAAPEAVCDefClient@@PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290992,"/size":12,"@id":"?IsDirty@CFileMoniker@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576000,"/size":98,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragOperationInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561440,"/size":62,"@id":"?QueryInterface@CUnkownOnlyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19372,"/size":112,"@id":"?Request@COleStaticMutexSem@@QEAAXPEBDK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264612,"/size":135,"@id":"?wil_details_HasTestState@@YAHIW4wil_details_FeatureTestStateKind@@PEAUwil_details_FeatureTestState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544372,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_132fffcc1041877382229f4f0c44ccb7> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804639,"/size":23,"@id":"IAdviseSink_OnViewChange_Proxy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165472,"/size":32,"@id":"__Interceptor_meth217"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165744,"/size":32,"@id":"__Interceptor_meth217"}
