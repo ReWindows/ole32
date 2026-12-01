@@ -1,18 +1,1 @@
-{"@id":"??0RoVariant@@AEAA@PEAUIInspectable@@_N1@Z","symbol_ids":["??0RoVariant@@AEAA@PEAUIInspectable@@_N1@Z","RoVariant::RoVariant"]}
-{"@id":"??1?$CArray@VCFormatEtc@@@@AEAA@XZ","symbol_ids":["??1?$CArray@VCFormatEtc@@@@AEAA@XZ","CArray<CFormatEtc>::~CArray<CFormatEtc>"]}
-{"@id":"?Enum@CCompositeMoniker@@EEAAJHPEAPEAUIEnumMoniker@@@Z","symbol_ids":["?Enum@CCompositeMoniker@@EEAAJHPEAPEAUIEnumMoniker@@@Z","CCompositeMoniker::Enum"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipBrokerRejectAppContainer@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipBrokerRejectAppContainer@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipBrokerRejectAppContainer>::GetCachedFeatureEnabledState"]}
-{"@id":"?GetDataHereImpl@CClipDataObject@@IEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_N@Z","symbol_ids":["?GetDataHereImpl@CClipDataObject@@IEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_N@Z","CClipDataObject::GetDataHereImpl"]}
-{"@id":"?Hash@CPackagerMoniker@@UEAAJPEAK@Z","symbol_ids":["?Hash@CPackagerMoniker@@UEAAJPEAK@Z","CPackagerMoniker::Hash"]}
-{"@id":"?InnerQueryInterface@?$CAggregatable@V?$AdHocInterceptor@UIOleInPlaceObjectWindowless@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIOleInPlaceObjectWindowless@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InnerQueryInterface@?$CAggregatable@V?$AdHocInterceptor@UIOleInPlaceObjectWindowless@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIOleInPlaceObjectWindowless@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@MEAAJAEBU_GUID@@PEAPEAX@Z","CAggregatable<AdHocInterceptor<IOleInPlaceObjectWindowless>,InterfaceList<AdHocInterceptorForwarders<IOleInPlaceObjectWindowless,IOleInPlaceObjectWindowless>,Microsoft::WRL::ChainInterfaces<ICallInterceptor,ICallIndirect,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil> >,InterfaceList<> >::InnerQueryInterface"]}
-{"@id":"?LogTokenSecurityAttribute@ComTrace@@QEAAXPEAXPEAU_TOKEN_SECURITY_ATTRIBUTE_V1@@@Z","symbol_ids":["?LogTokenSecurityAttribute@ComTrace@@QEAAXPEAXPEAU_TOKEN_SECURITY_ATTRIBUTE_V1@@@Z","ComTrace::LogTokenSecurityAttribute"]}
-{"@id":"?RegisterUnregisterInterface@@YAJHUHREG@@AEBU_GUID@@PEBDPEBGHH@Z","symbol_ids":["?RegisterUnregisterInterface@@YAJHUHREG@@AEBU_GUID@@PEBDPEBGHH@Z","RegisterUnregisterInterface"]}
-{"@id":"?SendOnRename@COAHolder@@UEAAJPEAUIMoniker@@@Z","symbol_ids":["?SendOnRename@COAHolder@@UEAAJPEAUIMoniker@@@Z","COAHolder::SendOnRename"]}
-{"@id":"?StartActivity@DragDropSession_Initialize@DragDropTelemetry@@QEAAXPEBG0@Z","symbol_ids":["?StartActivity@DragDropSession_Initialize@DragDropTelemetry@@QEAAXPEBG0@Z","DragDropTelemetry::DragDropSession_Initialize::StartActivity"]}
-{"@id":"?UShortAdd@@YAJGGPEAG@Z","symbol_ids":["?UShortAdd@@YAJGGPEAG@Z","UShortAdd"]}
-{"@id":"__Interceptor_meth270","symbol_ids":["__Interceptor_meth270"]}
-{"@id":"__Interceptor_meth686","symbol_ids":["__Interceptor_meth686"]}
-{"@id":"__Interceptor_meth732","symbol_ids":["__Interceptor_meth732"]}
-{"@id":"__Interceptor_meth911","symbol_ids":["__Interceptor_meth911"]}
-{"@id":"__Interceptor_meth913","symbol_ids":["__Interceptor_meth913"]}
-{"@id":"__imp_load_NdrOutInit","symbol_ids":["__imp_load_NdrOutInit"]}
+{"@id":"__imp_load_CreateItemMoniker","symbol_ids":["__imp_load_CreateItemMoniker"]}
