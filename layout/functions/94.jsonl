@@ -1,20 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543716,"/size":38,"@id":"<lambda_267220fd42726153b67423650341b327>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207600,"/size":16,"@id":"?AddRef@CClipClientDataWrapper@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207408,"/size":13,"@id":"?AddRef@CUnknownImpl@CDefClient@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520864,"/size":236,"@id":"?CClipboardBroker_GetClipboardEtw@OleClipboardTracing@@SAXJPEAPEAUIDataObject@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522384,"/size":166,"@id":"?FlushClipboard@CClipboardBroker@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607636,"/size":92,"@id":"?GetBitmapData@CGenObject@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298400,"/size":50,"@id":"?GetClassID@CPointerMoniker@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110924,"/size":285,"@id":"?GetExtent@COleCache@@QEAAJKPEAUtagSIZE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619024,"/size":291,"@id":"?GetUserType@CDefLink@@UEAAJKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100848,"/size":158,"@id":"?IsDirty@CDefObject@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108864,"/size":108,"@id":"?IsDirty@COleCache@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370944,"/size":268,"@id":"?Marshal@DISPATCH_SERVER_FRAME@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAXKPEAK33@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33248,"/size":47,"@id":"?Release@CComCat@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626272,"/size":243,"@id":"?SetUpdateOptions@CDefLink@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12560,"/size":80,"@id":"IMoniker_BindToObject_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178368,"/size":32,"@id":"__Interceptor_meth198"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189888,"/size":32,"@id":"__Interceptor_meth558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169824,"/size":32,"@id":"__imp_load_StgIsStorageFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731667,"/size":107,"@id":"`_PictLoadURLSync'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":38,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":16,"@id":"CreateFileMoniker#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13232,"/size":16,"@id":"OleRundownClipboardBroker#1"}
