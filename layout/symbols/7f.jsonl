@@ -3,15 +3,15 @@
 {"/rva":440660,"/size":0,"/vaddr":6442891604,"@id":"?CreateInstance@CDDEServer@@AEAAJAEBU_GUID@@PEAGPEADPEAUIUnknown@@PEAPEAVCDefClient@@PEAUHWND__@@@Z"}
 {"/rva":447416,"/size":0,"/vaddr":6442898360,"@id":"?DocDispatchIncomingCall@@YAJPEAUtagDOCDISPATCHDATA@@@Z"}
 {"/rva":275240,"/size":0,"/vaddr":6442726184,"@id":"?GetAssocKeyPtr@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAPEAXPEAI@Z"}
-{"/rva":517924,"/size":0,"/vaddr":6442968868,"@id":"?Initialize@ClipboardBrokerFactory@@CAJXZ"}
+{"/rva":517908,"/size":0,"/vaddr":6442968852,"@id":"?Initialize@ClipboardBrokerFactory@@CAJXZ"}
 {"/rva":441376,"/size":0,"/vaddr":6442892320,"@id":"?Invoke@CRpcStubBufferImpl@CDdeObject@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/rva":317720,"/size":0,"/vaddr":6442768664,"@id":"?IsAntiMoniker@@YAPEAVCAntiMoniker@@PEAUIMoniker@@@Z"}
 {"/rva":487296,"/size":0,"/vaddr":6442938240,"@id":"?OnViewChange@CAdviseSinkImpl@COleCache@@UEAAXKJ@Z"}
 {"/rva":430320,"/size":0,"/vaddr":6442881264,"@id":"?QueryInterface@CProxyManagerImpl@CDdeObject@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":295952,"/size":0,"/vaddr":6442746896,"@id":"?RelativePathTo@CCompositeMoniker@@EEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
 {"/rva":30604,"/size":0,"/vaddr":6442481548,"@id":"?Release@COleStaticMutexSem@@QEAAXXZ"}
-{"/rva":679312,"/size":0,"/vaddr":6443130256,"@id":"?Reset@CEnumClassesOfCategories@@UEAAJXZ"}
-{"/rva":586320,"/size":0,"/vaddr":6443037264,"@id":"?SetData@CDefObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
+{"/rva":679296,"/size":0,"/vaddr":6443130240,"@id":"?Reset@CEnumClassesOfCategories@@UEAAJXZ"}
+{"/rva":586304,"/size":0,"/vaddr":6443037248,"@id":"?SetData@CDefObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
 {"/rva":388704,"/size":0,"/vaddr":6442839648,"@id":"?Unmarshal@DISPATCH_SERVER_FRAME@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z"}
 {"/rva":179984,"/size":0,"/vaddr":6442630928,"@id":"?WMfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z"}
 {"/rva":333892,"/size":0,"/vaddr":6442784836,"@id":"?wCLSIDFromString@@YAJPEBGPEAU_GUID@@@Z"}
@@ -28,11 +28,11 @@
 {"/rva":1003912,"/size":0,"/vaddr":6443454856,"@id":"IFillLockBytes_FormatStringOffsetTable"}
 {"/rva":840464,"/size":0,"/vaddr":6443291408,"@id":"IOleCache_SyntaxInfo"}
 {"/rva":826624,"/size":0,"/vaddr":6443277568,"@id":"IThumbnailExtractor_Ndr64ProcTable"}
-{"/procedure_size":73,"/rva":771328,"/size":73,"/vaddr":6443222272,"@id":"Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IOleVerbIterator,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release"}
-{"/procedure_size":84,"/rva":762816,"/size":84,"/vaddr":6443213760,"@id":"OleClassInfoVerb::`scalar deleting destructor'"}
-{"/procedure_size":82,"/rva":763184,"/size":82,"/vaddr":6443214128,"@id":"RegistryVerbIterator::`scalar deleting destructor'"}
-{"/procedure_size":101,"/rva":687356,"/size":101,"/vaddr":6443138300,"@id":"SysInfo::GetRainbowPalette"}
-{"/procedure_size":111,"/rva":762472,"/size":111,"/vaddr":6443213416,"@id":"TypeLibRegistrationReader::TypeLibRegistrationReader"}
+{"/procedure_size":73,"/rva":771312,"/size":73,"/vaddr":6443222256,"@id":"Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<IOleVerbIterator,Microsoft::WRL::Details::Nil>,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release"}
+{"/procedure_size":84,"/rva":762800,"/size":84,"/vaddr":6443213744,"@id":"OleClassInfoVerb::`scalar deleting destructor'"}
+{"/procedure_size":82,"/rva":763168,"/size":82,"/vaddr":6443214112,"@id":"RegistryVerbIterator::`scalar deleting destructor'"}
+{"/procedure_size":101,"/rva":687340,"/size":101,"/vaddr":6443138284,"@id":"SysInfo::GetRainbowPalette"}
+{"/procedure_size":111,"/rva":762456,"/size":111,"/vaddr":6443213400,"@id":"TypeLibRegistrationReader::TypeLibRegistrationReader"}
 {"/procedure_size":189,"/rva":146416,"/size":189,"/vaddr":6442597360,"@id":"UtGetDibExtents"}
 {"/rva":1125903,"/size":0,"/vaddr":6443576847,"@id":"WdtpInterfacePointer_UserMarshal64#1"}
 {"/rva":965400,"/size":0,"/vaddr":6443416344,"@id":"_GUID_00020400_0000_0000_c000_000000000046"}
