@@ -1,0 +1,19 @@
+{"@id":"?AddRef@CDefLink@@W7EAAKXZ","symbol_ids":["?AddRef@CDefLink@@W7EAAKXZ"]}
+{"@id":"?BindToObject@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?BindToObject@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","CSessionMoniker::BindToObject"]}
+{"@id":"?CreateVtblFromTypeInfo@@YAJPEAUITypeInfo@@0AEBU_GUID@@1HGPEAUtagMethodInfo@@PEAPEAUTYPEINFOVTBL@@@Z","symbol_ids":["?CreateVtblFromTypeInfo@@YAJPEAUITypeInfo@@0AEBU_GUID@@1HGPEAUtagMethodInfo@@PEAPEAUTYPEINFOVTBL@@@Z","CreateVtblFromTypeInfo"]}
+{"@id":"?EnumElements@CLimitedWritableStorage@@UEAAJKPEAXKPEAPEAUIEnumSTATSTG@@@Z","symbol_ids":["?EnumElements@CLimitedWritableStorage@@UEAAJKPEAXKPEAPEAUIEnumSTATSTG@@@Z","?EnumElements@CReadOnlyStorage@@UEAAJKPEAXKPEAPEAUIEnumSTATSTG@@@Z","CLimitedWritableStorage::EnumElements","CReadOnlyStorage::EnumElements"]}
+{"@id":"?FindConnectionPoint@CPicture@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z","symbol_ids":["?FindConnectionPoint@CPicture@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z","CPicture::FindConnectionPoint"]}
+{"@id":"?GetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CClipClientDataWrapper::GetData"]}
+{"@id":"?InternalRelease@?$ComPtr@V?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@V?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ","Microsoft::WRL::ComPtr<Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > > >::InternalRelease"]}
+{"@id":"?ReadULONG@CarefulBufferReader@@QEAAKXZ","symbol_ids":["?ReadULONG@CarefulBufferReader@@QEAAKXZ","CarefulBufferReader::ReadULONG"]}
+{"@id":"?SendInitMsgToChildren@@YAHPEAUHWND__@@I_K_J@Z","symbol_ids":["?SendInitMsgToChildren@@YAHPEAUHWND__@@I_K_J@Z","SendInitMsgToChildren"]}
+{"@id":"OleRegGetDword#1","symbol_ids":["OleRegGetDword"]}
+{"@id":"OleSetClipboard","symbol_ids":["OleSetClipboard"]}
+{"@id":"__Interceptor_meth183","symbol_ids":["__Interceptor_meth183"]}
+{"@id":"__Interceptor_meth271","symbol_ids":["__Interceptor_meth271"]}
+{"@id":"__Interceptor_meth374","symbol_ids":["__Interceptor_meth374"]}
+{"@id":"__Interceptor_meth635","symbol_ids":["__Interceptor_meth635"]}
+{"@id":"__Interceptor_meth735","symbol_ids":["__Interceptor_meth735"]}
+{"@id":"__Interceptor_meth909","symbol_ids":["__Interceptor_meth909"]}
+{"@id":"__imp_load_SafeArrayAllocData","symbol_ids":["__imp_load_SafeArrayAllocData"]}
+{"@id":"`AppRegistration::Register'::`1'::filt$0","symbol_ids":["`AppRegistration::Register'::`1'::filt$0"]}
