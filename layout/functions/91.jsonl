@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428432,"/size":49,"@id":"?GetMoniker@COleObjectImpl@CDdeObject@@UEAAJKKPEAPEAUIMoniker@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423168,"/size":17,"@id":"?IsConnected@CProxyManagerImpl@CDdeObject@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504728,"/size":331,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277440,"/size":94,"@id":"?OnStartBinding@DefaultIBindStatusCallback@@UEAAJKPEAUIBinding@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277456,"/size":94,"@id":"?OnStartBinding@DefaultIBindStatusCallback@@UEAAJKPEAUIBinding@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207712,"/size":16,"@id":"?QueryInterface@CFont@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204960,"/size":16,"@id":"?Release@CSessionMoniker@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205920,"/size":16,"@id":"?Release@ComPsClassFactory@@W7EAAKXZ"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314260,"/size":96,"@id":"CLSIDFromOle1Class"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":188,"@id":"CheckInitDde"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330480,"/size":128,"@id":"FLAG_STGMEDIUM_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738100,"/size":528,"@id":"RtlWriteDecodedUcsDataIntoSmartLBlobUcsWritingContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738084,"/size":528,"@id":"RtlWriteDecodedUcsDataIntoSmartLBlobUcsWritingContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176048,"/size":32,"@id":"__Interceptor_meth158"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171504,"/size":32,"@id":"__Interceptor_meth16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179056,"/size":32,"@id":"__Interceptor_meth252"}

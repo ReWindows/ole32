@@ -1,27 +1,27 @@
-{"/rva":623472,"/size":0,"/vaddr":6443074416,"@id":"??0CGenericObject@@QEAA@XZ"}
-{"/rva":894512,"/size":0,"/vaddr":6443345456,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIDragDropBroker@@VFtmBase@23@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@23@$00$00@Details@12@@"}
+{"/rva":623456,"/size":0,"/vaddr":6443074400,"@id":"??0CGenericObject@@QEAA@XZ"}
+{"/rva":894560,"/size":0,"/vaddr":6443345504,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIDragDropBroker@@VFtmBase@23@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@23@$00$00@Details@12@@"}
 {"/rva":763552,"/size":0,"/vaddr":6443214496,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
-{"/rva":1001672,"/size":0,"/vaddr":6443452616,"@id":"??_C@_1CM@GOIAGEHF@?$AAG?$AAe?$AAt?$AAT?$AAo?$AAk?$AAe?$AAn?$AAE?$AAl?$AAe?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
+{"/rva":1001704,"/size":0,"/vaddr":6443452648,"@id":"??_C@_1CM@GOIAGEHF@?$AAG?$AAe?$AAt?$AAT?$AAo?$AAk?$AAe?$AAn?$AAE?$AAl?$AAe?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
 {"/rva":1002128,"/size":0,"/vaddr":6443453072,"@id":"??_C@_1GA@KCFCGELM@?$AAL?$AAo?$AAa?$AAd?$AAe?$AAd?$AA?5?$AAl?$AAi?$AAb?$AAr?$AAa?$AAr?$AAy?$AA?5?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CI?$AA?$CF?$AA?$CB?$AAL?$AAO?$AAA?$AAD?$AAF?$AAR?$AAE?$AAE?$AAW?$AAH@"}
-{"/rva":540400,"/size":0,"/vaddr":6442991344,"@id":"??_GCLimitedWritableStream@@UEAAPEAXI@Z"}
+{"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"??_GCLimitedWritableStream@@UEAAPEAXI@Z"}
 {"/rva":497472,"/size":0,"/vaddr":6442948416,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":367888,"/size":0,"/vaddr":6442818832,"@id":"?Invoke@DISPATCH_SERVER_FRAME@@UEAAJPEAXZZ"}
 {"/rva":57056,"/size":0,"/vaddr":6442508000,"@id":"?IsSystemMoniker@CSessionMoniker@@UEAAJPEAK@Z"}
-{"/rva":263984,"/size":0,"/vaddr":6442714928,"@id":"?MarshalInterface@CClassMoniker@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":264000,"/size":0,"/vaddr":6442714944,"@id":"?MarshalInterface@CClassMoniker@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
 {"/rva":205040,"/size":0,"/vaddr":6442655984,"@id":"?ParseDisplayName@CBaseMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
-{"/rva":684960,"/size":0,"/vaddr":6443135904,"@id":"?PictureChanged@CPicture@@UEAAJXZ"}
+{"/rva":684944,"/size":0,"/vaddr":6443135888,"@id":"?PictureChanged@CPicture@@UEAAJXZ"}
 {"/rva":207392,"/size":16,"/vaddr":6442658336,"@id":"?QueryInterface@CDefLink@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":76972,"/size":0,"/vaddr":6442527916,"@id":"?UtDupPtr@@YAPEAXPEAXK@Z"}
-{"/rva":981642,"/size":0,"/vaddr":6443432586,"@id":"?_TlgEvent@?8??NotifyFailure@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@3@@Z@4U<unnamed-type-_TlgEvent>@?8??123@UEAA_N0@Z@B"}
+{"/rva":981938,"/size":0,"/vaddr":6443432882,"@id":"?_TlgEvent@?8??NotifyFailure@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@3@@Z@4U<unnamed-type-_TlgEvent>@?8??123@UEAA_N0@Z@B"}
 {"/rva":91192,"/size":0,"/vaddr":6442542136,"@id":"?wCreateObject@@YAJU_GUID@@HAEBU1@PEAUIOleClientSite@@PEAUIStorage@@GPEAPEAX@Z"}
 {"/rva":8224,"/size":32,"/vaddr":6442459168,"@id":"AsyncIAdviseSink_Finish_OnSave_Proxy"}
-{"/procedure_size":116,"/rva":723812,"/size":116,"/vaddr":6443174756,"@id":"CBindHost::Create"}
-{"/procedure_size":154,"/rva":746824,"/size":154,"/vaddr":6443197768,"@id":"CDataAdviseCache::Unadvise"}
-{"/procedure_size":246,"/rva":303152,"/size":246,"/vaddr":6442754096,"@id":"CLUAMoniker::BindToObject"}
-{"/procedure_size":5,"/rva":305776,"/size":5,"/vaddr":6442756720,"@id":"CLUAMoniker::Release"}
-{"/procedure_size":113,"/rva":548032,"/size":113,"/vaddr":6442998976,"@id":"CLimitedEnum<IEnumSTATSTG,tagSTATSTG>::QueryInterface"}
-{"/procedure_size":111,"/rva":533132,"/size":111,"/vaddr":6442984076,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_280bdafc43c9a85cd2fa842c25154d64> >"}
-{"/procedure_size":165,"/rva":664384,"/size":165,"/vaddr":6443115328,"@id":"CsCatInfo::IsClassOfCategories"}
+{"/procedure_size":116,"/rva":723796,"/size":116,"/vaddr":6443174740,"@id":"CBindHost::Create"}
+{"/procedure_size":154,"/rva":746808,"/size":154,"/vaddr":6443197752,"@id":"CDataAdviseCache::Unadvise"}
+{"/procedure_size":246,"/rva":303136,"/size":246,"/vaddr":6442754080,"@id":"CLUAMoniker::BindToObject"}
+{"/procedure_size":5,"/rva":305744,"/size":5,"/vaddr":6442756688,"@id":"CLUAMoniker::Release"}
+{"/procedure_size":113,"/rva":547968,"/size":113,"/vaddr":6442998912,"@id":"CLimitedEnum<IEnumSTATSTG,tagSTATSTG>::QueryInterface"}
+{"/procedure_size":111,"/rva":533324,"/size":111,"/vaddr":6442984268,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_280bdafc43c9a85cd2fa842c25154d64> >"}
+{"/procedure_size":165,"/rva":664368,"/size":165,"/vaddr":6443115312,"@id":"CsCatInfo::IsClassOfCategories"}
 {"/procedure_size":32,"/rva":366768,"/size":32,"/vaddr":6442817712,"@id":"DISPATCH_FRAME::GetParam"}
 {"/procedure_size":123,"/rva":150304,"/size":123,"/vaddr":6442601248,"@id":"DISPATCH_INTERCEPTOR::SetIID"}
 {"/procedure_size":139,"/rva":150448,"/size":139,"/vaddr":6442601392,"@id":"DISPATCH_INTERCEPTOR::`scalar deleting destructor'"}
@@ -52,4 +52,4 @@
 {"/rva":859760,"/size":0,"/vaddr":6443310704,"@id":"__midl_frag396"}
 {"/rva":974845,"/size":0,"/vaddr":6443425789,"@id":"__midl_frag455#1"}
 {"/rva":777520,"/size":0,"/vaddr":6443228464,"@id":"__midl_frag99"}
-{"/procedure_size":878,"/rva":563136,"/size":878,"/vaddr":6443014080,"@id":"wil::ActivityBase<DragDropLogging,1,35184372088832,5,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure"}
+{"/procedure_size":878,"/rva":563120,"/size":878,"/vaddr":6443014064,"@id":"wil::ActivityBase<DragDropLogging,1,35184372088832,5,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure"}
