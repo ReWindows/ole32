@@ -833,6 +833,9 @@ pub struct DragDropTelemetryHelper { _opaque: [u8; 0] }
 pub struct DragDropTelemetry_DragDropSession { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DragDropTelemetry_DragDropSession_Initialize { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1349,6 +1352,9 @@ pub struct OleDragDropTracing { _opaque: [u8; 0] }
 pub struct ProcessToken { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct RateLimiter { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ReferencedRegistryKey { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1658,6 +1664,9 @@ pub struct lambda_e174a29c410f404b3b2cf06c7a80a00b { _opaque: [u8; 0] }
 pub struct lambda_f3ee3880bbfa881d18ec7e87344dd5a6 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_f803babd1fd1b4d325116994aa827d32 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_f8a79a44bba2ee3470b25df359f31864 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1668,9 +1677,6 @@ pub struct lambda_fcb92e6a7323f565a84aeece59385ee4 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_ffa983ffbf68526ea3a3e363083aba95 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }
