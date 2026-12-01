@@ -169,7 +169,7 @@ pub unsafe fn CPageHolder_TranslateAcceleratorW(this: *mut CPageHolder, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z
 pub unsafe fn CInternalPageAllocator_AllocEntry(this: *mut CInternalPageAllocator, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xbcf60);
+    let address = crate::resolve(0xbcf40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -177,7 +177,7 @@ pub unsafe fn CInternalPageAllocator_AllocEntry(this: *mut CInternalPageAllocato
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocEntry@CPageAllocator@@QEAAPEAUtagPageEntry@@H@Z
 pub unsafe fn CPageAllocator_AllocEntry(this: *mut CPageAllocator, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xbcfec);
+    let address = crate::resolve(0xbcfcc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -185,7 +185,7 @@ pub unsafe fn CPageAllocator_AllocEntry(this: *mut CPageAllocator, p0: i32) -> *
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CInternalPageAllocator@@QEAAXXZ
 pub unsafe fn CInternalPageAllocator_Cleanup(this: *mut CInternalPageAllocator) -> () {
-    let address = crate::resolve(0xbd0cc);
+    let address = crate::resolve(0xbd0ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator) -> () = ::core::mem::transmute(address);
     f(this)
@@ -193,7 +193,7 @@ pub unsafe fn CInternalPageAllocator_Cleanup(this: *mut CInternalPageAllocator) 
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CPageAllocator@@QEAAXXZ
 pub unsafe fn CPageAllocator_Cleanup(this: *mut CPageAllocator) -> () {
-    let address = crate::resolve(0xbd184);
+    let address = crate::resolve(0xbd164);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator) -> () = ::core::mem::transmute(address);
     f(this)
@@ -201,7 +201,7 @@ pub unsafe fn CPageAllocator_Cleanup(this: *mut CPageAllocator) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetEntryIndex@CInternalPageAllocator@@QEAAJPEAUtagPageEntry@@@Z
 pub unsafe fn CInternalPageAllocator_GetEntryIndex(this: *mut CInternalPageAllocator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbd234);
+    let address = crate::resolve(0xbd214);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -209,7 +209,7 @@ pub unsafe fn CInternalPageAllocator_GetEntryIndex(this: *mut CInternalPageAlloc
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetEntryPtr@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@J@Z
 pub unsafe fn CInternalPageAllocator_GetEntryPtr(this: *mut CInternalPageAllocator, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xbd2e0);
+    let address = crate::resolve(0xbd2c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -217,7 +217,7 @@ pub unsafe fn CInternalPageAllocator_GetEntryPtr(this: *mut CInternalPageAllocat
 
 /// Method | PDB Internal | ABI __cdecl | ?Grow@CInternalPageAllocator@@AEAAPEAUtagPageEntry@@XZ
 pub unsafe fn CInternalPageAllocator_Grow(this: *mut CInternalPageAllocator) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xbd34c);
+    let address = crate::resolve(0xbd32c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CInternalPageAllocator) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -225,7 +225,7 @@ pub unsafe fn CInternalPageAllocator_Grow(this: *mut CInternalPageAllocator) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?InitializeHeap@CPageAllocator@@AEAAHPEAVCOleStaticMutexSem@@@Z
 pub unsafe fn CPageAllocator_InitializeHeap(this: *mut CPageAllocator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbd4f8);
+    let address = crate::resolve(0xbd4d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -233,7 +233,7 @@ pub unsafe fn CPageAllocator_InitializeHeap(this: *mut CPageAllocator, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseEntry@CPageAllocator@@QEAAXPEAUtagPageEntry@@@Z
 pub unsafe fn CPageAllocator_ReleaseEntry(this: *mut CPageAllocator, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbd558);
+    let address = crate::resolve(0xbd538);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CPageAllocator, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)

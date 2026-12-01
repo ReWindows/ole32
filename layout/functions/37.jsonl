@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500884,"/size":134,"@id":"??1?$CArray@VCStatData@@@@AEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412736,"/size":624,"@id":"?BindToObject@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551288,"/size":83,"@id":"?CheckCallerIntegrityLevelIsAtLeast@@YAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767840,"/size":201,"@id":"?CreateDibSection@CBmpLoader@@AEAAJPEAUHDC__@@PEAPEAUHBITMAP__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767812,"/size":201,"@id":"?CreateDibSection@CBmpLoader@@AEAAJPEAUHDC__@@PEAPEAUHBITMAP__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578016,"/size":864,"@id":"?GetEmbedSourceFromOle1@CClipDataObject@@AEAAJPEAUtagSTGMEDIUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194048,"/size":19,"@id":"?Initialize@CHashTable@@UEAAXPEAUSHashChain@@PEAVCOleStaticMutexSem@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609036,"/size":346,"@id":"?OnSysCommand@CFrameFilter@@QEAA_J_K_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616320,"/size":153,"@id":"?QueryInterface@CAdvSinkImpl@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787616,"/size":123,"@id":"?Read@CBaseMarshalingStreamOnBuffer@@UEAAJPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787584,"/size":123,"@id":"?Read@CBaseMarshalingStreamOnBuffer@@UEAAJPEAXKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521100,"/size":1711,"@id":"?SetClipboardFormats@@YAJPEAUHWND__@@PEAUIDataObject@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339888,"/size":112,"@id":"IBindCtx_RemoteGetBindOptions_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154336,"/size":16,"@id":"ObjectStublessClient4"}

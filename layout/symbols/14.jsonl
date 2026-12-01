@@ -17,7 +17,7 @@
 {"/rva":566480,"/size":0,"/vaddr":6443017424,"@id":"?SetStateBits@CReadOnlyStorage@@UEAAJKK@Z"}
 {"/rva":339168,"/size":80,"/vaddr":6442790112,"@id":"AsyncIAdviseSink_Finish_RemoteOnClose_Thunk"}
 {"/rva":154912,"/size":16,"/vaddr":6442605856,"@id":"BSTR_UserMarshal64"}
-{"/procedure_size":19,"/rva":787936,"/size":19,"/vaddr":6443238880,"@id":"CBaseMarshalingStreamOnBuffer::SetSize"}
+{"/procedure_size":19,"/rva":787904,"/size":19,"/vaddr":6443238848,"@id":"CBaseMarshalingStreamOnBuffer::SetSize"}
 {"/procedure_size":274,"/rva":567008,"/size":274,"/vaddr":6443017952,"@id":"CBrokeredClipDataObject::EnumFormatEtc"}
 {"/procedure_size":69,"/rva":76064,"/size":69,"/vaddr":6442527008,"@id":"CClipDataObject::`scalar deleting destructor'"}
 {"/procedure_size":91,"/rva":45620,"/size":91,"/vaddr":6442496564,"@id":"CCompositeMoniker::AllButLast"}
@@ -35,15 +35,15 @@
 {"/rva":1106567,"/size":0,"/vaddr":6443557511,"@id":"HACCEL_UserUnmarshal#1"}
 {"/rva":1040368,"/size":0,"/vaddr":6443491312,"@id":"IID_ISpecifyPropertyPages"}
 {"/rva":12656,"/size":96,"/vaddr":6442463600,"@id":"ILockBytes_WriteAt_Proxy"}
-{"/rva":850216,"/size":0,"/vaddr":6443301160,"@id":"IOleDragDropBrokerHost_Ndr64ProcTable"}
-{"/rva":916160,"/size":0,"/vaddr":6443367104,"@id":"IRundown_FormatStringOffsetTable"}
+{"/rva":850248,"/size":0,"/vaddr":6443301192,"@id":"IOleDragDropBrokerHost_Ndr64ProcTable"}
+{"/rva":916192,"/size":0,"/vaddr":6443367136,"@id":"IRundown_FormatStringOffsetTable"}
 {"/rva":13440,"/size":96,"/vaddr":6442464384,"@id":"IStorage_OpenStream_Proxy"}
-{"/rva":910360,"/size":0,"/vaddr":6443361304,"@id":"IUrlMon_Ndr64ProcTable"}
+{"/rva":910392,"/size":0,"/vaddr":6443361336,"@id":"IUrlMon_Ndr64ProcTable"}
 {"/procedure_size":200,"/rva":73608,"/size":200,"/vaddr":6442524552,"@id":"Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::newAssoc"}
 {"/procedure_size":113,"/rva":35816,"/size":113,"/vaddr":6442486760,"@id":"UtReleaseStatData"}
 {"/rva":1119868,"/size":0,"/vaddr":6443570812,"@id":"WdtpInterfacePointer_UserSize64#1"}
 {"/procedure_size":786,"/rva":313088,"/size":786,"/vaddr":6442764032,"@id":"WriteToRegDb"}
-{"/rva":867616,"/size":0,"/vaddr":6443318560,"@id":"_IPersistProxyVtbl"}
+{"/rva":867648,"/size":0,"/vaddr":6443318592,"@id":"_IPersistProxyVtbl"}
 {"/procedure_size":290,"/rva":735088,"/size":290,"/vaddr":6443186032,"@id":"_PictLoadUnknownMetaFile"}
 {"/rva":160496,"/size":32,"/vaddr":6442611440,"@id":"__Interceptor_meth19"}
 {"/rva":160912,"/size":32,"/vaddr":6442611856,"@id":"__Interceptor_meth32"}
@@ -55,14 +55,14 @@
 {"/rva":795672,"/size":0,"/vaddr":6443246616,"@id":"__imp_NdrCStdStubBuffer2_Release"}
 {"/rva":797368,"/size":0,"/vaddr":6443248312,"@id":"__imp_NdrProxyForwardingFunction4"}
 {"/rva":795424,"/size":0,"/vaddr":6443246368,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":902696,"/size":0,"/vaddr":6443353640,"@id":"__midl_frag1456"}
-{"/rva":842312,"/size":0,"/vaddr":6443293256,"@id":"__midl_frag17"}
-{"/rva":852944,"/size":0,"/vaddr":6443303888,"@id":"__midl_frag175"}
-{"/rva":964960,"/size":0,"/vaddr":6443415904,"@id":"__midl_frag2#2"}
-{"/rva":980392,"/size":0,"/vaddr":6443431336,"@id":"__midl_frag322#1"}
-{"/rva":896916,"/size":0,"/vaddr":6443347860,"@id":"__midl_frag354"}
-{"/rva":979128,"/size":0,"/vaddr":6443430072,"@id":"__midl_frag383#1"}
-{"/rva":985568,"/size":0,"/vaddr":6443436512,"@id":"__midl_frag571"}
-{"/rva":987392,"/size":0,"/vaddr":6443438336,"@id":"__midl_frag75#1"}
-{"/rva":986464,"/size":0,"/vaddr":6443437408,"@id":"__midl_frag99#1"}
+{"/rva":902728,"/size":0,"/vaddr":6443353672,"@id":"__midl_frag1456"}
+{"/rva":842344,"/size":0,"/vaddr":6443293288,"@id":"__midl_frag17"}
+{"/rva":852976,"/size":0,"/vaddr":6443303920,"@id":"__midl_frag175"}
+{"/rva":964992,"/size":0,"/vaddr":6443415936,"@id":"__midl_frag2#2"}
+{"/rva":980424,"/size":0,"/vaddr":6443431368,"@id":"__midl_frag322#1"}
+{"/rva":896948,"/size":0,"/vaddr":6443347892,"@id":"__midl_frag354"}
+{"/rva":979160,"/size":0,"/vaddr":6443430104,"@id":"__midl_frag383#1"}
+{"/rva":985600,"/size":0,"/vaddr":6443436544,"@id":"__midl_frag571"}
+{"/rva":987424,"/size":0,"/vaddr":6443438368,"@id":"__midl_frag75#1"}
+{"/rva":986496,"/size":0,"/vaddr":6443437440,"@id":"__midl_frag99#1"}
 {"/rva":796000,"/size":0,"/vaddr":6443246944,"@id":"RPCRT4_NULL_THUNK_DATA"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":458584,"/size":593,"@id":"?GetData@CDefClient@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552000,"/size":269,"@id":"?GetThreadIntegrityLevel@@YAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303456,"/size":25,"@id":"?Hash@CSessionMoniker@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775416,"/size":90,"@id":"?InitializeHeap@CPageAllocator@@AEAAHPEAVCOleStaticMutexSem@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775384,"/size":90,"@id":"?InitializeHeap@CPageAllocator@@AEAAHPEAVCOleStaticMutexSem@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650032,"/size":86,"@id":"?IsDirty@CDefLink@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81792,"/size":228,"@id":"?IsUserHiveOK@@YAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102652,"/size":226,"@id":"?OleLoadWithoutBinding@@YAJPEAUIStorage@@HAEBU_GUID@@PEAUIOleClientSite@@PEAPEAX@Z"}
