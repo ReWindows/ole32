@@ -14,6 +14,7 @@
 {"@id":"?find@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","symbol_ids":["?find@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","?find@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEBAHAEBVMAP_KEY_GUID@@PEAPEAPEAVAssoc@1@@Z","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find","Map<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"]}
 {"@id":"?get_Handle@CPicture@@UEAAJPEA_K@Z","symbol_ids":["?get_Handle@CPicture@@UEAAJPEA_K@Z","CPicture::get_Handle"]}
 {"@id":"FindExt","symbol_ids":["FindExt"]}
+{"@id":"IsAppExcludedFromOLELinkConversionRegistrySetting","symbol_ids":["IsAppExcludedFromOLELinkConversionRegistrySetting"]}
 {"@id":"StgCreatePropStg","symbol_ids":["StgCreatePropStg","StgCreatePropStgStub"]}
 {"@id":"StgCreateStorageEx","symbol_ids":["StgCreateStorageEx","StgCreateStorageExStub"]}
 {"@id":"__Interceptor_meth1006","symbol_ids":["__Interceptor_meth1006"]}
