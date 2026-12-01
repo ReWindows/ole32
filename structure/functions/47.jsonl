@@ -1,2 +1,23 @@
-{"@id":"OleTranslateAccelerator","symbol_ids":["OleTranslateAccelerator","OleTranslateAccelerator_Forwarder"]}
-{"@id":"__imp_load_CreateClassMoniker","symbol_ids":["__imp_load_CreateClassMoniker"]}
+{"@id":"??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEAVRegistryDataFormatIterator@@@Z","symbol_ids":["??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEAVRegistryDataFormatIterator@@@Z","Microsoft::WRL::Details::MakeAndInitialize<RegistryDataFormatIterator,IOleDataFormatIterator,RegistryDataFormatIterator &>"]}
+{"@id":"??$MakeAndInitialize@VTypeLibRegistrationEnumerator@@UIEnumUnknown@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIEnumUnknown@@AEAVTypeLibRegistrationEnumerator@@@Z","symbol_ids":["??$MakeAndInitialize@VTypeLibRegistrationEnumerator@@UIEnumUnknown@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIEnumUnknown@@AEAVTypeLibRegistrationEnumerator@@@Z","Microsoft::WRL::Details::MakeAndInitialize<TypeLibRegistrationEnumerator,IEnumUnknown,TypeLibRegistrationEnumerator &>"]}
+{"@id":"??1CPres@@QEAA@XZ","symbol_ids":["??1CPres@@QEAA@XZ","CPres::~CPres"]}
+{"@id":"?EnumAndAdvise@CDataAdviseCache@@QEAAJPEAUIDataObject@@H@Z","symbol_ids":["?EnumAndAdvise@CDataAdviseCache@@QEAAJPEAUIDataObject@@H@Z","CDataAdviseCache::EnumAndAdvise"]}
+{"@id":"?FIconFileFromClass@@YAHAEBU_GUID@@PEAGIPEAI_N@Z","symbol_ids":["?FIconFileFromClass@@YAHAEBU_GUID@@PEAGIPEAI_N@Z","FIconFileFromClass"]}
+{"@id":"?FreeSrvrMem@CDDEServer@@AEAAJXZ","symbol_ids":["?FreeSrvrMem@CDDEServer@@AEAAJXZ","CDDEServer::FreeSrvrMem"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_UxConfTest>::GetCachedFeatureEnabledState"]}
+{"@id":"?GetCallFrame@CallFrame@@UEAAPEAV1@XZ","symbol_ids":["?GetCallFrame@CallFrame@@UEAAPEAV1@XZ","CallFrame::GetCallFrame"]}
+{"@id":"?GetClassID@CLUAMoniker@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CLUAMoniker@@UEAAJPEAU_GUID@@@Z","CLUAMoniker::GetClassID"]}
+{"@id":"?GetColorSet@CGenObject@@UEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z","symbol_ids":["?GetColorSet@CGenObject@@UEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z","CGenObject::GetColorSet"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_TestConfVar>::GetCurrentFeatureEnabledState"]}
+{"@id":"?GetLocaleID@CPageHolder@@UEAAJPEAK@Z","symbol_ids":["?GetLocaleID@CPageHolder@@UEAAJPEAK@Z","CPageHolder::GetLocaleID"]}
+{"@id":"?GetWindow@?$AdHocInterceptorForwarders@UIOleWindow@@UIOleInPlaceObject@@@@UEAAJPEAPEAUHWND__@@@Z","symbol_ids":["?GetWindow@?$AdHocInterceptorForwarders@UIOleWindow@@UIOleInPlaceObject@@@@UEAAJPEAPEAUHWND__@@@Z","AdHocInterceptorForwarders<IOleWindow,IOleInPlaceObject>::GetWindow"]}
+{"@id":"?QueryInterface@CPrivDragDrop@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPrivDragDrop@@UEAAJAEBU_GUID@@PEAPEAX@Z","CPrivDragDrop::QueryInterface"]}
+{"@id":"?Unmarshal@CallFrame@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z","symbol_ids":["?Unmarshal@CallFrame@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z","CallFrame::Unmarshal"]}
+{"@id":"?UtOlePresStmToContentsStm@@YAJPEAUIStorage@@PEAGPEAUIStream@@PEAI@Z","symbol_ids":["?UtOlePresStmToContentsStm@@YAJPEAUIStorage@@PEAGPEAUIStream@@PEAI@Z","UtOlePresStmToContentsStm"]}
+{"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
+{"@id":"OleTranslateAccelerator","symbol_ids":["OleTranslateAccelerator"]}
+{"@id":"_Init_thread_wait_v2","symbol_ids":["_Init_thread_wait_v2"]}
+{"@id":"_PictLoadLibraries","symbol_ids":["_PictLoadLibraries"]}
+{"@id":"__Interceptor_meth201","symbol_ids":["__Interceptor_meth201"]}
+{"@id":"`CSyncSync::Create'::`1'::dtor$1","symbol_ids":["`CSyncSync::Create'::`1'::dtor$1"]}
+{"@id":"`ClassRegistration::Register'::`1'::filt$1","symbol_ids":["`ClassRegistration::Register'::`1'::filt$1"]}
