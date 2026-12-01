@@ -1,0 +1,53 @@
+{"/procedure_size":107,"/rva":550480,"/size":107,"/vaddr":6443001424,"@id":"<lambda_ddb770c40deef46c071613e3324e0222>::operator()"}
+{"/rva":716268,"/size":0,"/vaddr":6443167212,"@id":"??$AdditionThrow@V?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@?$AdditionHelper@JJ$05@@SAXAEBJ0AEAJ@Z"}
+{"/rva":780628,"/size":0,"/vaddr":6443231572,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleDataFormatIterator@@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":497576,"/size":0,"/vaddr":6442948520,"@id":"??0CEnumStatData@@AEAA@PEAV?$CArray@VCCacheNode@@@@@Z"}
+{"/rva":959792,"/size":0,"/vaddr":6443410736,"@id":"??_7CUnknownImpl@CDefClient@@6B@"}
+{"/rva":992832,"/size":0,"/vaddr":6443443776,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02?$AA@"}
+{"/rva":997232,"/size":0,"/vaddr":6443448176,"@id":"??_C@_1DO@IGEOCNOP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAm?$AAe?$AAt?$AAa?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":698816,"/size":0,"/vaddr":6443149760,"@id":"?EnumCategories@CsCatInfo@@UEAAJKPEAPEAUIEnumCATEGORYINFO@@@Z"}
+{"/rva":307584,"/size":0,"/vaddr":6442758528,"@id":"?GetMarshalSizeMax@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/rva":762096,"/size":0,"/vaddr":6443213040,"@id":"?HPALETTE_UserMarshalExt@@YAPEAEPEAKPEAEPEAPEAUHPALETTE__@@@Z"}
+{"/rva":433904,"/size":0,"/vaddr":6442884848,"@id":"?Load@CPersistStgImpl@CDdeObject@@UEAAJPEAUIStorage@@@Z"}
+{"/rva":630768,"/size":0,"/vaddr":6443081712,"@id":"?QueryInterface@CPrivUnknown@CDefLink@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":661564,"/size":0,"/vaddr":6443112508,"@id":"?UtGetSizeAndExtentsFromPlaceableMFStm@@YAJPEAUIStream@@PEAKPEAJ2@Z"}
+{"/rva":1191624,"/size":0,"/vaddr":6443642568,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":475328,"/size":0,"/vaddr":6442926272,"@id":"?wGetMonikerAndClassFromFile@@YAJPEBGHPEAPEAUIMoniker@@PEAHPEAU_GUID@@PEAPEAUIDataObject@@@Z"}
+{"/rva":18556,"/size":0,"/vaddr":6442469500,"@id":"?wUUIDFromString@@YAHPEBGPEAU_GUID@@@Z"}
+{"/procedure_size":472,"/rva":425660,"/size":472,"/vaddr":6442876604,"@id":"CDdeObject::PostSysCommand"}
+{"/procedure_size":247,"/rva":627312,"/size":247,"/vaddr":6443078256,"@id":"CDefLink::InitNew"}
+{"/procedure_size":128,"/rva":584912,"/size":128,"/vaddr":6443035856,"@id":"CFrameFilter::~CFrameFilter"}
+{"/procedure_size":339,"/rva":740492,"/size":339,"/vaddr":6443191436,"@id":"CPageHolderTemplate::SetSize"}
+{"/procedure_size":121,"/rva":731936,"/size":121,"/vaddr":6443182880,"@id":"CPicture::get_Attributes"}
+{"/procedure_size":144,"/rva":316864,"/size":144,"/vaddr":6442767808,"@id":"CProcessPatternTbl::`scalar deleting destructor'"}
+{"/procedure_size":21,"/rva":289584,"/size":21,"/vaddr":6442740528,"@id":"CTrackingFileMoniker::EnableTracking"}
+{"/procedure_size":156,"/rva":548076,"/size":156,"/vaddr":6442999020,"@id":"ClipboardDataObjectTask::ClipboardDataObjectTask"}
+{"/rva":1141708,"/size":0,"/vaddr":6443592652,"@id":"CoAllowUnmarshalerCLSID"}
+{"/procedure_size":274,"/rva":379056,"/size":274,"/vaddr":6442830000,"@id":"DISPATCH_CLIENT_FRAME::Marshal"}
+{"/rva":588144,"/size":224,"/vaddr":6443039088,"@id":"FrameWndFilterProc"}
+{"/procedure_size":23,"/rva":803605,"/size":23,"/vaddr":6443254549,"@id":"IAdviseSink_OnClose_Proxy$filt$0"}
+{"/rva":1032520,"/size":0,"/vaddr":6443483464,"@id":"IID_IRundown"}
+{"/rva":907632,"/size":0,"/vaddr":6443358576,"@id":"ILockBytes_StubThunkTable"}
+{"/procedure_size":38,"/rva":145324,"/size":38,"/vaddr":6442596268,"@id":"Microsoft::WRL::ComPtr<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ * __ptr64,IInspectable * __ptr64> >::InternalRelease"}
+{"/rva":1157459,"/size":0,"/vaddr":6443608403,"@id":"ObjectStublessClient10#1"}
+{"/rva":1158677,"/size":0,"/vaddr":6443609621,"@id":"ObjectStublessClient24"}
+{"/rva":771540,"/size":324,"/vaddr":6443222484,"@id":"RtlReallocateLBlob"}
+{"/procedure_size":47,"/rva":716220,"/size":47,"/vaddr":6443167164,"@id":"SafeInt<unsigned long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator+<unsigned long>"}
+{"/procedure_size":73,"/rva":678576,"/size":73,"/vaddr":6443129520,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > >::SplitIterator::`scalar deleting destructor'"}
+{"/rva":999920,"/size":0,"/vaddr":6443450864,"@id":"_GUID_1bfebe90_fa8f_4d2d_9718_6a6e5fcb98db"}
+{"/rva":841440,"/size":0,"/vaddr":6443292384,"@id":"_IWinRTClassActivatorStubVtbl"}
+{"/rva":166544,"/size":32,"/vaddr":6442617488,"@id":"__Interceptor_meth307"}
+{"/rva":186736,"/size":32,"/vaddr":6442637680,"@id":"__Interceptor_meth938"}
+{"/rva":968560,"/size":0,"/vaddr":6443419504,"@id":"__imp_EnumEnhMetaFile"}
+{"/rva":969464,"/size":0,"/vaddr":6443420408,"@id":"__imp_NdrpGetProcFormatString"}
+{"/rva":871384,"/size":0,"/vaddr":6443322328,"@id":"__midl_frag1112"}
+{"/rva":867536,"/size":0,"/vaddr":6443318480,"@id":"__midl_frag1413"}
+{"/rva":863680,"/size":0,"/vaddr":6443314624,"@id":"__midl_frag1424"}
+{"/rva":1045320,"/size":0,"/vaddr":6443496264,"@id":"__midl_frag1629"}
+{"/rva":889712,"/size":0,"/vaddr":6443340656,"@id":"__midl_frag1660"}
+{"/rva":950768,"/size":0,"/vaddr":6443401712,"@id":"__midl_frag172"}
+{"/rva":1046476,"/size":0,"/vaddr":6443497420,"@id":"__midl_frag289#1"}
+{"/rva":1045900,"/size":0,"/vaddr":6443496844,"@id":"__midl_frag73#2"}
+{"/rva":839896,"/size":0,"/vaddr":6443290840,"@id":"__midl_frag80"}
+{"/rva":151086,"/size":0,"/vaddr":6442602030,"@id":"_o_malloc"}
+{"/procedure_size":39,"/rva":504444,"/size":39,"/vaddr":6442955388,"@id":"wil::unique_hglobal_locked::unique_hglobal_locked"}
