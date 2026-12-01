@@ -1,6 +1,6 @@
 {"/rva":23584,"/size":288,"/vaddr":6442474528,"@id":"CoGetInterceptorForOle32_Forwarder"}
-{"/rva":90940,"/size":0,"/vaddr":6442541884,"@id":"HGLOBAL_UserMarshal64"}
-{"/rva":92659,"/size":0,"/vaddr":6442543603,"@id":"HMONITOR_UserSize"}
+{"/rva":91068,"/size":0,"/vaddr":6442542012,"@id":"HGLOBAL_UserMarshal64"}
+{"/rva":92787,"/size":0,"/vaddr":6442543731,"@id":"HMONITOR_UserSize"}
 {"/rva":6148,"/size":0,"/vaddr":6442457092,"@id":"IsOleFlushClipboardPresent"}
 {"/rva":36592,"/size":0,"/vaddr":6442487536,"@id":"OleIsCurrentClipboard"}
 {"/rva":17968,"/size":0,"/vaddr":6442468912,"@id":"STGMEDIUM_UserFree64"}
@@ -8,4 +8,4 @@
 {"/rva":115368,"/size":0,"/vaddr":6442566312,"@id":"__imp_CreateFileMoniker"}
 {"/rva":115048,"/size":0,"/vaddr":6442565992,"@id":"__imp_OleGetAutoConvert"}
 {"/rva":115272,"/size":0,"/vaddr":6442566216,"@id":"__imp_OleRegGetUserType"}
-{"/rva":62586,"/size":0,"/vaddr":6442513530,"@id":"_tlgEvent#9"}
+{"/rva":62714,"/size":0,"/vaddr":6442513658,"@id":"_tlgEvent#9"}
