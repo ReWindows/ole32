@@ -1,26 +1,27 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":516236,"/size":139,"@id":"<lambda_27a1cab33e266522ee12881589f1a48d>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528908,"/size":112,"@id":"??1?$CWrapperBase@UIStream@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519404,"/size":139,"@id":"<lambda_27a1cab33e266522ee12881589f1a48d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154988,"/size":34,"@id":"??$?YK@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532076,"/size":112,"@id":"??1?$CWrapperBase@UIStream@@@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124688,"/size":43,"@id":"??_EComTrace@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190480,"/size":16,"@id":"?AddRef@Interceptor@@GBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415796,"/size":43,"@id":"?CanCallBack@CDdeObject@@AEAAHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611904,"/size":267,"@id":"?CleanupFn@CDefLink@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285328,"/size":155,"@id":"?CreateInstance@CObjrefMonikerFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191328,"/size":16,"@id":"?AddRef@Interceptor@@GBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418964,"/size":43,"@id":"?CanCallBack@CDdeObject@@AEAAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615072,"/size":267,"@id":"?CleanupFn@CDefLink@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286176,"/size":155,"@id":"?CreateInstance@CObjrefMonikerFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74800,"/size":7,"@id":"?DebugServerQueryInterface@CDdeServerCallMgr@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264656,"/size":496,"@id":"?GetDisplayName@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802480,"/size":128,"@id":"?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421904,"/size":90,"@id":"?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192768,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809224,"/size":353,"@id":"?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711184,"/size":64,"@id":"?put_Strikethrough@CFont@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418060,"/size":331,"@id":"?wIsOldServer@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448384,"/size":61,"@id":"?wSetTymed@@YAJPEAUtagFORMATETC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256272,"/size":80,"@id":"CreateAntiMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251360,"/size":16,"@id":"CreateILockBytesOnHGlobal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251168,"/size":40,"@id":"MIDL_user_allocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516108,"/size":119,"@id":"RunSyncOnMTAThread<<lambda_27a1cab33e266522ee12881589f1a48d> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338424,"/size":108,"@id":"WdtpInterfacePointer_UserSize64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163456,"/size":32,"@id":"__Interceptor_meth213"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172768,"/size":32,"@id":"__Interceptor_meth504"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265504,"/size":496,"@id":"?GetDisplayName@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805648,"/size":128,"@id":"?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425072,"/size":90,"@id":"?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193616,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812392,"/size":353,"@id":"?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714352,"/size":64,"@id":"?put_Strikethrough@CFont@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421228,"/size":331,"@id":"?wIsOldServer@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451552,"/size":61,"@id":"?wSetTymed@@YAJPEAUtagFORMATETC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257120,"/size":80,"@id":"CreateAntiMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252208,"/size":16,"@id":"CreateILockBytesOnHGlobal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252016,"/size":40,"@id":"MIDL_user_allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519276,"/size":119,"@id":"RunSyncOnMTAThread<<lambda_27a1cab33e266522ee12881589f1a48d> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341288,"/size":188,"@id":"WdtpInterfacePointer_UserSize64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164304,"/size":32,"@id":"__Interceptor_meth213"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173616,"/size":32,"@id":"__Interceptor_meth504"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154280,"/size":18,"@id":"__imp_load_EdpRequestAccessForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194122,"/size":32,"@id":"`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194160,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194970,"/size":32,"@id":"`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195008,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
