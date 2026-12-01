@@ -6,7 +6,7 @@
     "annotations": 0,
     "blocks": 1,
     "build_info": 17,
-    "constants": 1,
+    "constants": 151,
     "data_symbols": 15,
     "inline_sites": 12,
     "locals": 604,
@@ -24,7 +24,7 @@
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "none-found",
   "pe_vftables": 0,
-  "records": 3285,
+  "records": 3287,
   "source": "pdb-tpi",
   "status": "recovered"
 }
