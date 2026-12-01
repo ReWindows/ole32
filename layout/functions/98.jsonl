@@ -1,22 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":581856,"/size":468,"@id":"#ordinal823"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794384,"/size":44,"@id":"??_ECUnknown@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287600,"/size":15,"@id":"?CItemMonikerCF_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323624,"/size":87,"@id":"?Create@CAntiMoniker@@SAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534608,"/size":233,"@id":"?GetOle2FromOle1@CClipDataObject@@AEAAJIPEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823408,"/size":647,"@id":"?Next@OleClassInfoVerbIterator@@UEAAJPEAPEAUIOleVerb@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224496,"/size":16,"@id":"?QueryInterface@CBrokeredClipDataObject@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224816,"/size":16,"@id":"?QueryInterface@CDefLink@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498480,"/size":153,"@id":"?QueryInterface@CEnumFormatEtc@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222976,"/size":16,"@id":"?Release@CLUAMoniker@@WDA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326480,"/size":15,"@id":"?ReleaseMarshalData@CPointerMoniker@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722224,"/size":226,"@id":"?Split@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@345@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48884,"/size":180,"@id":"?UnAssignEndpointProperty@@YAJPEAUHWND__@@HPEAK1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681536,"/size":204,"@id":"?UtGetHGLOBALFromStm@@YAJPEAUIStream@@KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351024,"/size":50,"@id":"?reset@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422532,"/size":234,"@id":"?wPreparePokeBlock@@YAPEAXPEAXGGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281984,"/size":32,"@id":"GetHGlobalFromILockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227216,"/size":5,"@id":"Windows::Internal::Details::`dynamic atexit destructor for '_git''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119084,"/size":100,"@id":"WriteMonikerStm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194992,"/size":32,"@id":"__Interceptor_meth178"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214480,"/size":32,"@id":"__Interceptor_meth787"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158420,"/size":80,"@id":"__scrt_initialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":272,"@id":"#ordinal823"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10000,"/size":304,"@id":"GetHGlobalFromILockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34245,"/size":139,"@id":"__imp_load_CreateFileMoniker"}
