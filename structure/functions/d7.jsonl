@@ -1,0 +1,24 @@
+{"@id":"??$Initialize@UIDataObject@@@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@QEAAJAEBV?$ComPtr@UIDataObject@@@WRL@Microsoft@@@Z","symbol_ids":["??$Initialize@UIDataObject@@@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@QEAAJAEBV?$ComPtr@UIDataObject@@@WRL@Microsoft@@@Z","Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::Initialize<IDataObject>"]}
+{"@id":"??$InvokeIfActive@V<lambda_ae90adb58a9244623740e71f39f8fd41>@@@ClipboardDataObjectTask@@QEAAJV<lambda_ae90adb58a9244623740e71f39f8fd41>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_ae90adb58a9244623740e71f39f8fd41>@@@ClipboardDataObjectTask@@QEAAJV<lambda_ae90adb58a9244623740e71f39f8fd41>@@@Z","??$InvokeIfActive@V<lambda_c7551a300623b625fdef4accf47a61d6>@@@ClipboardDataObjectTask@@QEAAJV<lambda_c7551a300623b625fdef4accf47a61d6>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_ae90adb58a9244623740e71f39f8fd41> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_c7551a300623b625fdef4accf47a61d6> >"]}
+{"@id":"??$Release@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@@Z","symbol_ids":["??$Release@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@@Z","??$Release@UICallInterceptor@@@@YAXAEAPEAUICallInterceptor@@@Z","??$Release@UITypeInfo@@@@YAXAEAPEAUITypeInfo@@@Z","??$Release@UIUnknown@@@@YAXAEAPEAUIUnknown@@@Z","Release<ICallFrameEvents>","Release<ICallInterceptor>","Release<ITypeInfo>","Release<IUnknown>"]}
+{"@id":"??0CObjrefMoniker@@QEAA@PEAUIUnknown@@@Z","symbol_ids":["??0CObjrefMoniker@@QEAA@PEAUIUnknown@@@Z","CObjrefMoniker::CObjrefMoniker"]}
+{"@id":"?IGetObjectByPath@CRunningObjectTable@@QEAAJPEAGPEAPEAUIUnknown@@K@Z","symbol_ids":["?IGetObjectByPath@CRunningObjectTable@@QEAAJPEAGPEAPEAUIUnknown@@K@Z","CRunningObjectTable::IGetObjectByPath"]}
+{"@id":"?IsFormatAvailable@CDefClient@@AEAAHG@Z","symbol_ids":["?IsFormatAvailable@CDefClient@@AEAAHG@Z","CDefClient::IsFormatAvailable"]}
+{"@id":"?IsInitialized@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@UEBA_NXZ","symbol_ids":["?IsInitialized@?$GitPtrImpl@VGitPtr@Internal@Windows@@@Internal@Windows@@UEBA_NXZ","Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::IsInitialized"]}
+{"@id":"?Next@CEnumSTATDATA@@UEAAJKPEAUtagSTATDATA@@PEAK@Z","symbol_ids":["?Next@CEnumSTATDATA@@UEAAJKPEAUtagSTATDATA@@PEAK@Z","CEnumSTATDATA::Next"]}
+{"@id":"?QueryInterface@LEGACY_INTERCEPTOR@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@LEGACY_INTERCEPTOR@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?RelativePathTo@CClassMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","symbol_ids":["?RelativePathTo@CClassMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","CClassMoniker::RelativePathTo"]}
+{"@id":"?Release@CDefLink@@WBI@EAAKXZ","symbol_ids":["?Release@CDefLink@@WBI@EAAKXZ"]}
+{"@id":"?Release@CPicture@@UEAAKXZ","symbol_ids":["?Release@CPicture@@UEAAKXZ","CPicture::Release"]}
+{"@id":"?ReleaseBoundObjects@CBindCtx@@UEAAJXZ","symbol_ids":["?ReleaseBoundObjects@CBindCtx@@UEAAJXZ","CBindCtx::ReleaseBoundObjects"]}
+{"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z","wil::details::ReleaseMutex"]}
+{"@id":"?SetClipboard@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJPEAUIDataObject@@@Z","symbol_ids":["?SetClipboard@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJPEAUIDataObject@@@Z","CClipboardBroker::CClipboardBrokerExternalReference::SetClipboard"]}
+{"@id":"?SetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","symbol_ids":["?SetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","CClipClientDataWrapper::SetData"]}
+{"@id":"?Signal@CBindStatusCallback@@UEAAJXZ","symbol_ids":["?Signal@CBindStatusCallback@@UEAAJXZ","CBindStatusCallback::Signal"]}
+{"@id":"?wAtomLenA@@YAHG@Z","symbol_ids":["?wAtomLenA@@YAHG@Z","wAtomLenA"]}
+{"@id":"?zInternalStop@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ","symbol_ids":["?zInternalStop@?$ActivityBase@VDragDropLogging@@$00$0CAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ","wil::ActivityBase<DragDropLogging,1,35184372088832,5,_TlgReflectorTag_Param0IsProviderType>::zInternalStop"]}
+{"@id":"__Interceptor_meth216","symbol_ids":["__Interceptor_meth216"]}
+{"@id":"__Interceptor_meth309","symbol_ids":["__Interceptor_meth309"]}
+{"@id":"__Interceptor_meth44","symbol_ids":["__Interceptor_meth44"]}
+{"@id":"__Interceptor_meth501","symbol_ids":["__Interceptor_meth501"]}
+{"@id":"`GetGuidString'::`1'::fin$0","symbol_ids":["`GetGuidString'::`1'::fin$0"]}
