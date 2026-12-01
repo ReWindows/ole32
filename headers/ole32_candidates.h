@@ -188,6 +188,7 @@
 #include "utilities/CAbstractMarshalingStream.h"
 #include "utilities/CData.h"
 #include "utilities/CExtHashTable.h"
+#include "utilities/CFormat.h"
 #include "utilities/CFormatEtc.h"
 #include "utilities/CLock2.h"
 #include "utilities/CMutexSem2.h"

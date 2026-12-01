@@ -497,6 +497,9 @@ pub struct CFont { _opaque: [u8; 0] }
 pub struct CFontEventsCP { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CFormat { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CFormatEtc { _opaque: [u8; 0] }
 
 #[repr(C)]
