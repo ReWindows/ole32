@@ -10,12 +10,11 @@ pub struct VTableInfo { pub name: &'static str, pub rva: u32, pub first_slot: us
 pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32, pub target_rva: u32, pub target_id: Option<&'static str>, pub target_name: Option<&'static str>, pub ambiguous: bool, pub this_adjustment: Option<i32> }
 
 pub static VTABLES: &[VTableInfo] = &[
-    VTableInfo { name: "", rva: 0x0, first_slot: 0, slot_count: 2, confidence: "unknown" },
+    VTableInfo { name: "const type_info::`vftable'", rva: 0xDDDB0, first_slot: 0, slot_count: 1, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x0, slot: 0, byte_offset: 24, target_rva: 0x0, target_id: None, target_name: None, ambiguous: true, this_adjustment: Some(0) },
-    VTableSlot { table_rva: 0x0, slot: 1, byte_offset: 32, target_rva: 0x0, target_id: None, target_name: None, ambiguous: true, this_adjustment: Some(0) },
+    VTableSlot { table_rva: 0xDDDB0, slot: 0, byte_offset: 0, target_rva: 0x46780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
