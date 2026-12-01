@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":616492,"/size":104,"@id":"??$Make@VCEnumFmt@@PEAUIOleDataFormatIterator@@AEAK@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCEnumFmt@@@12@$$QEAPEAUIOleDataFormatIterator@@AEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802568,"/size":42,"@id":"??0OleClassInfoDataFormatIterator@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618876,"/size":104,"@id":"??$Make@VCEnumFmt@@PEAUIOleDataFormatIterator@@AEAK@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCEnumFmt@@@12@$$QEAPEAUIOleDataFormatIterator@@AEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805000,"/size":42,"@id":"??0OleClassInfoDataFormatIterator@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68912,"/size":43,"@id":"??_EOleClipboardTracing@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370356,"/size":63,"@id":"?AllocBuffer@CallFrame@@QEAAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599200,"/size":62,"@id":"?DUnadvise@CDragDataObject@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267152,"/size":52,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372740,"/size":63,"@id":"?AllocBuffer@CallFrame@@QEAAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601584,"/size":62,"@id":"?DUnadvise@CDragDataObject@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267648,"/size":52,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67520,"/size":65,"@id":"?GetMarshalingContextAttribute@CReadInterfaceDataWithSourceAttributesMarshalingStream@@UEAAJW4CO_MARSHALING_CONTEXT_ATTRIBUTES@@PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388580,"/size":133,"@id":"?GetMemoryFrameFor@LEGACY_INTERCEPTOR@@QEAAJPEAPEAUICallFrame@@PEAULEGACY_FRAME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540548,"/size":117,"@id":"?GetOLEApartmentBrokerReference@@YAJPEAPEAUIClipboardBroker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589028,"/size":131,"@id":"?IsEnabled@DragDropTelemetry@@SA_NE_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649184,"/size":9,"@id":"?Release@CPrivUnknown@CDefLink@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459120,"/size":125,"@id":"?SendMsgToChildren@@YAHPEAUHWND__@@I_K_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485108,"/size":231,"@id":"?SendOnLinkSrcChange@COAHolder@@QEAAJPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593264,"/size":597,"@id":"?StopActivity@DragDropSession@DragDropTelemetry@@MEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560380,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_cff01190c3fe54a6f691042553a56550> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823312,"/size":16,"@id":"IClassFactory_LockServer_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183520,"/size":32,"@id":"__Interceptor_meth408"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196928,"/size":32,"@id":"__Interceptor_meth827"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390964,"/size":133,"@id":"?GetMemoryFrameFor@LEGACY_INTERCEPTOR@@QEAAJPEAPEAUICallFrame@@PEAULEGACY_FRAME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542932,"/size":117,"@id":"?GetOLEApartmentBrokerReference@@YAJPEAPEAUIClipboardBroker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591412,"/size":131,"@id":"?IsEnabled@DragDropTelemetry@@SA_NE_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651568,"/size":9,"@id":"?Release@CPrivUnknown@CDefLink@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461504,"/size":125,"@id":"?SendMsgToChildren@@YAHPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487492,"/size":231,"@id":"?SendOnLinkSrcChange@COAHolder@@QEAAJPEAUIMoniker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595648,"/size":597,"@id":"?StopActivity@DragDropSession@DragDropTelemetry@@MEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562764,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_cff01190c3fe54a6f691042553a56550> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827408,"/size":16,"@id":"IClassFactory_LockServer_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184016,"/size":32,"@id":"__Interceptor_meth408"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197424,"/size":32,"@id":"__Interceptor_meth827"}
