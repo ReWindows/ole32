@@ -1,5 +1,7 @@
 {"@id":"<lambda_27a1cab33e266522ee12881589f1a48d>::operator()","symbol_ids":["<lambda_27a1cab33e266522ee12881589f1a48d>::operator()"]}
 {"@id":"??1?$CWrapperBase@UIStream@@@@UEAA@XZ","symbol_ids":["??1?$CWrapperBase@UIStream@@@@UEAA@XZ","CWrapperBase<IStream>::~CWrapperBase<IStream>"]}
+{"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ","wil::unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (__cdecl*)(void *),&CloseHandle> > >::~unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (__cdecl*)(void *),&CloseHandle> > >"]}
+{"@id":"??1?$unique_ptr@$$BY0A@V?$ComPtr@UIUnknown@@@WRL@Microsoft@@U?$default_delete@$$BY0A@V?$ComPtr@UIUnknown@@@WRL@Microsoft@@@wistd@@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@$$BY0A@V?$ComPtr@UIUnknown@@@WRL@Microsoft@@U?$default_delete@$$BY0A@V?$ComPtr@UIUnknown@@@WRL@Microsoft@@@wistd@@@wistd@@QEAA@XZ","wistd::unique_ptr<Microsoft::WRL::ComPtr<IUnknown> [0],wistd::default_delete<Microsoft::WRL::ComPtr<IUnknown> [0]> >::~unique_ptr<Microsoft::WRL::ComPtr<IUnknown> [0],wistd::default_delete<Microsoft::WRL::ComPtr<IUnknown> [0]> >"]}
 {"@id":"??1CDataAdviseCache@@QEAA@XZ","symbol_ids":["??1CDataAdviseCache@@QEAA@XZ","CDataAdviseCache::~CDataAdviseCache"]}
 {"@id":"??_EComTrace@@UEAAPEAXI@Z","symbol_ids":["??_EComTrace@@UEAAPEAXI@Z","??_GComTrace@@UEAAPEAXI@Z","ComTrace::`scalar deleting destructor'"]}
 {"@id":"?AddRef@Interceptor@@GBI@EAAKXZ","symbol_ids":["?AddRef@Interceptor@@GBI@EAAKXZ"]}
@@ -28,5 +30,4 @@
 {"@id":"__imp_load_EdpRequestAccessForContext","symbol_ids":["__imp_load_EdpRequestAccessForContext"]}
 {"@id":"__imp_load_NdrpVarVtOfTypeDesc","symbol_ids":["__imp_load_NdrpVarVtOfTypeDesc"]}
 {"@id":"__imp_load_RpcAsyncCancelCall","symbol_ids":["__imp_load_RpcAsyncCancelCall"]}
-{"@id":"`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt'::`1'::filt$0","symbol_ids":["`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt'::`1'::filt$0"]}
 {"@id":"`dllmain_crt_process_attach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_attach'::`1'::fin$0"]}

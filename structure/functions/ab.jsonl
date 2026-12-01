@@ -1,3 +1,4 @@
+{"@id":"??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z","symbol_ids":["??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z","wil::ResultException::ResultException"]}
 {"@id":"??1MD_INTERFACE@@AEAA@XZ","symbol_ids":["??1MD_INTERFACE@@AEAA@XZ","MD_INTERFACE::~MD_INTERFACE"]}
 {"@id":"?AddRef@CClipClientDataWrapper@@UEAAKXZ","symbol_ids":["?AddRef@CClipClientDataWrapper@@UEAAKXZ","CClipClientDataWrapper::AddRef"]}
 {"@id":"?AddRef@CPointerMoniker@@W7EAAKXZ","symbol_ids":["?AddRef@CPointerMoniker@@W7EAAKXZ"]}
@@ -12,7 +13,6 @@
 {"@id":"?Release@CPicture@@W7EAAKXZ","symbol_ids":["?Release@CPicture@@W7EAAKXZ"]}
 {"@id":"?SetSize@?$CArray@PEAVCPropertySection@@AEAPEAV1@@@QEAAJHH@Z","symbol_ids":["?SetSize@?$CArray@PEAVCPropertySection@@AEAPEAV1@@@QEAAJHH@Z","CArray<CPropertySection *,CPropertySection * &>::SetSize"]}
 {"@id":"?wTransferHandle@@YAJPEAPEAX0G@Z","symbol_ids":["?wTransferHandle@@YAJPEAPEAX0G@Z","wTransferHandle"]}
-{"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","symbol_ids":["?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","wil_details_MapReportingKind"]}
 {"@id":"CreatePointerMoniker","symbol_ids":["CreatePointerMoniker"]}
 {"@id":"GetPresentationObject","symbol_ids":["GetPresentationObject"]}
 {"@id":"LocalFree","symbol_ids":["LocalFree"]}

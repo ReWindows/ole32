@@ -17,8 +17,8 @@ public:
     // Symbol: ?AllocBuffer@CallFrame@@QEAAPEAX_K@Z
     void * AllocBuffer(uint64_t);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocStack@CallFrame@@QEAAJ_KH@Z
-    long AllocStack(uint64_t, int);
+    // Symbol: ?AllocStack@CallFrame@@QEAAJ_K@Z
+    long AllocStack(uint64_t);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CallFrame@@QEAA@XZ
     CallFrame();
@@ -26,11 +26,11 @@ public:
     // Symbol: ?CbParam@CallFrame@@QEBAKKAEBUPARAM_DESCRIPTION@@@Z
     unsigned long CbParam(unsigned long, PARAM_DESCRIPTION const &) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ComputeConformance@CallFrame@@QEAA_KPEAEPEBEH@Z
-    uint64_t ComputeConformance(unsigned char *, unsigned char const *, int);
+    // Symbol: ?ComputeConformance@CallFrame@@QEAA_KPEAEPEBE@Z
+    uint64_t ComputeConformance(unsigned char *, unsigned char const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ComputeVariance@CallFrame@@QEAAXPEAEPEBEPEAK2H@Z
-    void ComputeVariance(unsigned char *, unsigned char const *, unsigned long *, unsigned long *, int);
+    // Symbol: ?ComputeVariance@CallFrame@@QEAAXPEAEPEBEPEAK2@Z
+    void ComputeVariance(unsigned char *, unsigned char const *, unsigned long *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Copy@CallFrame@@UEAAJW4__MIDL_ICallFrame_0003@@PEAUICallFrameWalker@@PEAPEAUICallFrame@@@Z
     virtual long Copy(int, ICallFrameWalker *, ICallFrame * *);
@@ -107,11 +107,11 @@ public:
     // Symbol: ?Marshal@CallFrame@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAXKPEAK33@Z
     virtual long Marshal(__MIDL_ICallFrame_0004*, int, void *, unsigned long, unsigned long *, unsigned long *, unsigned long *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?MarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@KAEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z
-    void MarshalParam(_MIDL_STUB_MESSAGE &, unsigned long, PARAM_DESCRIPTION const &, PARAM_ATTRIBUTES, unsigned char *);
+    // Symbol: ?MarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z
+    void MarshalParam(_MIDL_STUB_MESSAGE &, PARAM_DESCRIPTION const &, PARAM_ATTRIBUTES, unsigned char *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?MemoryIncrement@CallFrame@@QEAAPEAEPEAEPEBEH@Z
-    unsigned char * MemoryIncrement(unsigned char *, unsigned char const *, int);
+    // Symbol: ?MemoryIncrement@CallFrame@@QEAAPEAEPEAEPEBE@Z
+    unsigned char * MemoryIncrement(unsigned char *, unsigned char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OutCopy@CallFrame@@QEAAXPEAE0PEBE@Z
     void OutCopy(unsigned char *, unsigned char *, unsigned char const *);
@@ -119,8 +119,8 @@ public:
     // Symbol: ?OutInit@CallFrame@@QEAAXPEAV1@PEAPEAE1PEBE@Z
     void OutInit(CallFrame *, unsigned char * *, unsigned char * *, unsigned char const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OutZero@CallFrame@@QEAAXPEAEPEBEH@Z
-    void OutZero(unsigned char *, unsigned char const *, int);
+    // Symbol: ?OutZero@CallFrame@@QEAAXPEAEPEBE@Z
+    void OutZero(unsigned char *, unsigned char const *);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CallFrame@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);

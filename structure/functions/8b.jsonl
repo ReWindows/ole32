@@ -13,6 +13,7 @@
 {"@id":"?Register@AppRegistration@@QEAAJXZ","symbol_ids":["?Register@AppRegistration@@QEAAJXZ","AppRegistration::Register"]}
 {"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"]}
 {"@id":"?SendExecuteAck@CDefClient@@QEAAXJ@Z","symbol_ids":["?SendExecuteAck@CDefClient@@QEAAXJ@Z","CDefClient::SendExecuteAck"]}
+{"@id":"?reset@?$EnumMap@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAXXZ","symbol_ids":["?reset@?$EnumMap@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAXXZ","EnumMap<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::reset"]}
 {"@id":"DestroyAggregateSession","symbol_ids":["DestroyAggregateSession"]}
 {"@id":"FindFileMoniker","symbol_ids":["FindFileMoniker"]}
 {"@id":"__Interceptor_meth230","symbol_ids":["__Interceptor_meth230"]}
@@ -22,4 +23,5 @@
 {"@id":"__Interceptor_meth413","symbol_ids":["__Interceptor_meth413"]}
 {"@id":"__Interceptor_meth453","symbol_ids":["__Interceptor_meth453"]}
 {"@id":"__Interceptor_meth770","symbol_ids":["__Interceptor_meth770"]}
+{"@id":"__std_exception_destroy","symbol_ids":["__std_exception_destroy","_o___std_exception_destroy"]}
 {"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}

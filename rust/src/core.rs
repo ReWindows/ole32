@@ -7,25 +7,25 @@ use crate::handles::*;
 unsafe extern "C" {
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?InternalRelease@?$ComPtr@UIOleClassInfo@@@WRL@Microsoft@@IEAAKXZ
-pub unsafe fn Microsoft_WRL_ComPtr_struct_IOleClassInfo_InternalRelease(this: *mut Microsoft_WRL_ComPtr_struct_IOleClassInfo) -> u32 {
-    let address = crate::resolve(0x6b24);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_struct_IOleClassInfo) -> u32 = ::core::mem::transmute(address);
-    f(this)
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?InternalRelease@?$ComPtr@UIComClassInfo@@@WRL@Microsoft@@IEAAKXZ
 pub unsafe fn Microsoft_WRL_ComPtr_struct_IComClassInfo_InternalRelease(this: *mut Microsoft_WRL_ComPtr_struct_IComClassInfo) -> u32 {
-    let address = crate::resolve(0x6b5c);
+    let address = crate::resolve(0x42d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_struct_IComClassInfo) -> u32 = ::core::mem::transmute(address);
     f(this)
 }
 
+/// Method | PDB Internal | ABI __cdecl | ?InternalRelease@?$ComPtr@UIOleClassInfo@@@WRL@Microsoft@@IEAAKXZ
+pub unsafe fn Microsoft_WRL_ComPtr_struct_IOleClassInfo_InternalRelease(this: *mut Microsoft_WRL_ComPtr_struct_IOleClassInfo) -> u32 {
+    let address = crate::resolve(0x5e10);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_struct_IOleClassInfo) -> u32 = ::core::mem::transmute(address);
+    f(this)
+}
+
 /// Accessor | PDB Internal | ABI __cdecl | ?GetTrustLevel@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_GetTrustLevel(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x19e80);
+    let address = crate::resolve(0x196d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -33,7 +33,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetAttributes@OleClassInfoVerb@@UEAAJPEAK@Z
 pub unsafe fn OleClassInfoVerb_GetAttributes(this: *mut OleClassInfoVerb, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x1a230);
+    let address = crate::resolve(0x19a80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -41,7 +41,7 @@ pub unsafe fn OleClassInfoVerb_GetAttributes(this: *mut OleClassInfoVerb, p0: *m
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCount@OleClassInfoVerbIterator@@UEAAJPEAK@Z
 pub unsafe fn OleClassInfoVerbIterator_GetCount(this: *mut OleClassInfoVerbIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x1a270);
+    let address = crate::resolve(0x19ac0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerbIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -49,7 +49,7 @@ pub unsafe fn OleClassInfoVerbIterator_GetCount(this: *mut OleClassInfoVerbItera
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFlags@OleClassInfoVerb@@UEAAJPEAK@Z
 pub unsafe fn OleClassInfoVerb_GetFlags(this: *mut OleClassInfoVerb, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x1a290);
+    let address = crate::resolve(0x19ae0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -57,7 +57,7 @@ pub unsafe fn OleClassInfoVerb_GetFlags(this: *mut OleClassInfoVerb, p0: *mut ::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetId@OleClassInfoVerb@@UEAAJPEAJ@Z
 pub unsafe fn OleClassInfoVerb_GetId(this: *mut OleClassInfoVerb, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x1a2f0);
+    let address = crate::resolve(0x19b40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -65,15 +65,47 @@ pub unsafe fn OleClassInfoVerb_GetId(this: *mut OleClassInfoVerb, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?Reset@OleClassInfoDataFormatIterator@@UEAAJXZ
 pub unsafe fn OleClassInfoDataFormatIterator_Reset(this: *mut OleClassInfoDataFormatIterator) -> i32 {
-    let address = crate::resolve(0x1a350);
+    let address = crate::resolve(0x19ba0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator) -> i32 = ::core::mem::transmute(address);
     f(this)
 }
 
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$MakeAllocator@VOleClassInfoDataFormatIterator@@@Details@WRL@Microsoft@@QEAA@XZ
+pub unsafe fn Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoDataFormatIterator_MakeAllocator_class_OleClassInfoDataFormatIterator(this: *mut Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoDataFormatIterator) -> () {
+    let address = crate::resolve(0x4e348);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoDataFormatIterator) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$MakeAllocator@VOleClassInfoVerb@@@Details@WRL@Microsoft@@QEAA@XZ
+pub unsafe fn Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerb_MakeAllocator_class_OleClassInfoVerb(this: *mut Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerb) -> () {
+    let address = crate::resolve(0x4e348);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerb) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$MakeAllocator@VOleClassInfoVerbIterator@@@Details@WRL@Microsoft@@QEAA@XZ
+pub unsafe fn Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerbIterator_MakeAllocator_class_OleClassInfoVerbIterator(this: *mut Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerbIterator) -> () {
+    let address = crate::resolve(0x4e348);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerbIterator) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$ComPtr@VOleClassInfoVerb@@@WRL@Microsoft@@QEAA@XZ
+pub unsafe fn Microsoft_WRL_ComPtr_class_OleClassInfoVerb_ComPtr_class_OleClassInfoVerb(this: *mut Microsoft_WRL_ComPtr_class_OleClassInfoVerb) -> () {
+    let address = crate::resolve(0xa2f98);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_class_OleClassInfoVerb) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAA@PEAXIMMMI@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable(p0: *mut ::core::ffi::c_void, p1: u32, p2: f32, p3: f32, p4: f32, p5: u32) -> () {
-    let address = crate::resolve(0xb84cc);
+    let address = crate::resolve(0xb9b10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, f32, f32, f32, u32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -81,7 +113,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Operator | PDB Internal | ABI __cdecl | ??4?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAAEAV01@$$QEAV01@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_operator(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb8cc8);
+    let address = crate::resolve(0xba36c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -89,7 +121,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_vector_deleting_destructor(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb9000);
+    let address = crate::resolve(0xba6a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -97,7 +129,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_scalar_deleting_destructor(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb9000);
+    let address = crate::resolve(0xba6a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -105,7 +137,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Refcount | PDB Internal | ABI __cdecl | ?AddRef@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAKXZ
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_AddRef(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator) -> u32 {
-    let address = crate::resolve(0xb9270);
+    let address = crate::resolve(0xba910);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -113,7 +145,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateNode@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEAAJAEBQEAUHSTRING__@@IIPEAPEAVCNode@12@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_CreateNode(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb9a68);
+    let address = crate::resolve(0xbb13c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -121,7 +153,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?FreeNode@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEAAJPEAVCNode@12@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_FreeNode(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba0c0);
+    let address = crate::resolve(0xbb790);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -129,7 +161,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?FreePlexes@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEAAXXZ
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_FreePlexes(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> () {
-    let address = crate::resolve(0xba12c);
+    let address = crate::resolve(0xbb7f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> () = ::core::mem::transmute(address);
     f(this)
@@ -137,7 +169,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetIids@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_GetIids(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba280);
+    let address = crate::resolve(0xbb950);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -145,7 +177,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetNode@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEBAJAEBQEAUHSTRING__@@AEAI1AEAPEAVCNode@12@PEAPEAV412@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_GetNode(this: *const XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba578);
+    let address = crate::resolve(0xbbc48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -153,7 +185,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetRuntimeClassName@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_GetRuntimeClassName(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba6f0);
+    let address = crate::resolve(0xbbdc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -161,7 +193,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetStartPosition@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEBAPEAUTXPOSITION@2@XZ
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_GetStartPosition(this: *const XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xba748);
+    let address = crate::resolve(0xbbe18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -169,7 +201,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?InitHashTable@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJI_NPEA_N@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_InitHashTable(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: u32, p1: bool, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbac6c);
+    let address = crate::resolve(0xbc31c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, u32, bool, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -177,7 +209,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?Lookup@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJAEBQEAUHSTRING__@@PEAPEAVCPair@12@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_Lookup(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbb4e8);
+    let address = crate::resolve(0xbcb88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -185,7 +217,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?MoveNext@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAE@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_MoveNext(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbb760);
+    let address = crate::resolve(0xbcdf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -193,7 +225,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Method | PDB Internal | ABI __cdecl | ?NewNode@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEAAJAEBQEAUHSTRING__@@IIPEAPEAVCNode@12@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_NewNode(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbb99c);
+    let address = crate::resolve(0xbd02c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -201,7 +233,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_QueryInterface(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbc2e0);
+    let address = crate::resolve(0xbd970);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -209,7 +241,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Method | PDB Internal | ABI __cdecl | ?Rehash@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJI@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_Rehash(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: u32) -> i32 {
-    let address = crate::resolve(0xbc57c);
+    let address = crate::resolve(0xbdc0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -217,7 +249,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAKXZ
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_Release(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator) -> u32 {
-    let address = crate::resolve(0xbc9d0);
+    let address = crate::resolve(0xbe050);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -225,7 +257,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Method | PDB Internal | ABI __cdecl | ?RemoveAll@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJXZ
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_RemoveAll(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> i32 {
-    let address = crate::resolve(0xbcb88);
+    let address = crate::resolve(0xbe204);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -233,7 +265,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?RemoveAtPos@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJPEAUTXPOSITION@2@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_RemoveAtPos(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbcc44);
+    let address = crate::resolve(0xbe2b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -241,7 +273,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetAt@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJAEBQEAUHSTRING__@@AEBQEAUIInspectable@@PEAPEAUTXPOSITION@2@@Z
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_SetAt(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbd2b4);
+    let address = crate::resolve(0xbe948);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -249,7 +281,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateRehashThresholds@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@AEAAXXZ
 pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable_UpdateRehashThresholds(this: *mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> () {
-    let address = crate::resolve(0xbd930);
+    let address = crate::resolve(0xbefa0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable) -> () = ::core::mem::transmute(address);
     f(this)
@@ -257,7 +289,7 @@ pub unsafe fn XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_W
 
 /// Method | PDB Internal | ABI __cdecl | ?get_Current@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@456@@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_get_Current(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbdaf0);
+    let address = crate::resolve(0xbf170);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -265,7 +297,7 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Method | PDB Internal | ABI __cdecl | ?get_HasCurrent@ChunkElementIterator@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAE@Z
 pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator_get_HasCurrent(this: *mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbdd20);
+    let address = crate::resolve(0xbf3a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultEqualityPredicate_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING______struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_IInspectable_____struct_Windows_Foundation_Collections_Internal_DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows_Foundation_Collections_Internal_DefaultLifetimeTraits_struct_HSTRING_________ChunkElementIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -273,15 +305,31 @@ pub unsafe fn Windows_Foundation_Collections_Internal_NaiveSplitView_struct_HSTR
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0OleClassInfoDataFormatIterator@@QEAA@XZ
 pub unsafe fn OleClassInfoDataFormatIterator_OleClassInfoDataFormatIterator() -> () {
-    let address = crate::resolve(0xd5c2c);
+    let address = crate::resolve(0xd61b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
 }
 
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$ComPtr@VOleClassInfoDataFormatIterator@@@WRL@Microsoft@@QEAA@XZ
+pub unsafe fn Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator_ComPtr_class_OleClassInfoDataFormatIterator(this: *mut Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator) -> () {
+    let address = crate::resolve(0xd64d0);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
+/// Dtor | PDB Internal | ABI __cdecl | ??1?$ComPtr@VOleClassInfoVerbIterator@@@WRL@Microsoft@@QEAA@XZ
+pub unsafe fn Microsoft_WRL_ComPtr_class_OleClassInfoVerbIterator_ComPtr_class_OleClassInfoVerbIterator(this: *mut Microsoft_WRL_ComPtr_class_OleClassInfoVerbIterator) -> () {
+    let address = crate::resolve(0xd64f4);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_class_OleClassInfoVerbIterator) -> () = ::core::mem::transmute(address);
+    f(this)
+}
+
 /// Dtor | PDB Internal | ABI __cdecl | ??1OleClassInfoDataFormatIterator@@UEAA@XZ
 pub unsafe fn OleClassInfoDataFormatIterator_OleClassInfoDataFormatIterator_2(this: *mut OleClassInfoDataFormatIterator) -> () {
-    let address = crate::resolve(0xd5ee4);
+    let address = crate::resolve(0xd65b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator) -> () = ::core::mem::transmute(address);
     f(this)
@@ -289,7 +337,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_OleClassInfoDataFormatIterator_2(th
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1OleClassInfoVerb@@UEAA@XZ
 pub unsafe fn OleClassInfoVerb_OleClassInfoVerb(this: *mut OleClassInfoVerb) -> () {
-    let address = crate::resolve(0xd5f18);
+    let address = crate::resolve(0xd65e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb) -> () = ::core::mem::transmute(address);
     f(this)
@@ -297,7 +345,7 @@ pub unsafe fn OleClassInfoVerb_OleClassInfoVerb(this: *mut OleClassInfoVerb) -> 
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1OleClassInfoVerbIterator@@UEAA@XZ
 pub unsafe fn OleClassInfoVerbIterator_OleClassInfoVerbIterator(this: *mut OleClassInfoVerbIterator) -> () {
-    let address = crate::resolve(0xd5f5c);
+    let address = crate::resolve(0xd6628);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerbIterator) -> () = ::core::mem::transmute(address);
     f(this)
@@ -305,7 +353,7 @@ pub unsafe fn OleClassInfoVerbIterator_OleClassInfoVerbIterator(this: *mut OleCl
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EOleClassInfoDataFormatIterator@@UEAAPEAXI@Z
 pub unsafe fn OleClassInfoDataFormatIterator_vector_deleting_destructor(this: *mut OleClassInfoDataFormatIterator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd6220);
+    let address = crate::resolve(0xd68e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -313,7 +361,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_vector_deleting_destructor(this: *m
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GOleClassInfoDataFormatIterator@@UEAAPEAXI@Z
 pub unsafe fn OleClassInfoDataFormatIterator_scalar_deleting_destructor(this: *mut OleClassInfoDataFormatIterator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd6220);
+    let address = crate::resolve(0xd68e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -321,7 +369,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_scalar_deleting_destructor(this: *m
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EOleClassInfoVerb@@UEAAPEAXI@Z
 pub unsafe fn OleClassInfoVerb_vector_deleting_destructor(this: *mut OleClassInfoVerb, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd6260);
+    let address = crate::resolve(0xd6920);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -329,7 +377,7 @@ pub unsafe fn OleClassInfoVerb_vector_deleting_destructor(this: *mut OleClassInf
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GOleClassInfoVerb@@UEAAPEAXI@Z
 pub unsafe fn OleClassInfoVerb_scalar_deleting_destructor(this: *mut OleClassInfoVerb, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd6260);
+    let address = crate::resolve(0xd6920);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -337,7 +385,7 @@ pub unsafe fn OleClassInfoVerb_scalar_deleting_destructor(this: *mut OleClassInf
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_EOleClassInfoVerbIterator@@UEAAPEAXI@Z
 pub unsafe fn OleClassInfoVerbIterator_vector_deleting_destructor(this: *mut OleClassInfoVerbIterator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd62a0);
+    let address = crate::resolve(0xd6960);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerbIterator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -345,7 +393,7 @@ pub unsafe fn OleClassInfoVerbIterator_vector_deleting_destructor(this: *mut Ole
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GOleClassInfoVerbIterator@@UEAAPEAXI@Z
 pub unsafe fn OleClassInfoVerbIterator_scalar_deleting_destructor(this: *mut OleClassInfoVerbIterator, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd62a0);
+    let address = crate::resolve(0xd6960);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerbIterator, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -353,7 +401,7 @@ pub unsafe fn OleClassInfoVerbIterator_scalar_deleting_destructor(this: *mut Ole
 
 /// Method | PDB Internal | ABI __cdecl | ?Attach@?$ComPtr@VOleClassInfoDataFormatIterator@@@WRL@Microsoft@@QEAAXPEAVOleClassInfoDataFormatIterator@@@Z
 pub unsafe fn Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator_Attach(this: *mut Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd6548);
+    let address = crate::resolve(0xd6c04);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -361,7 +409,7 @@ pub unsafe fn Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator_Attach(t
 
 /// Method | PDB Internal | ABI __cdecl | ?Clone@OleClassInfoDataFormatIterator@@UEAAJPEAPEAUIOleDataFormatIterator@@@Z
 pub unsafe fn OleClassInfoDataFormatIterator_Clone(this: *mut OleClassInfoDataFormatIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6610);
+    let address = crate::resolve(0xd6cc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -369,7 +417,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_Clone(this: *mut OleClassInfoDataFo
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z
 pub unsafe fn OleClassInfoVerb_GetDisplayName(this: *mut OleClassInfoVerb, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd68f0);
+    let address = crate::resolve(0xd6fa0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -377,7 +425,7 @@ pub unsafe fn OleClassInfoVerb_GetDisplayName(this: *mut OleClassInfoVerb, p0: u
 
 /// Method | PDB Internal | ABI __cdecl | ?Next@OleClassInfoDataFormatIterator@@UEAAJKPEAG@Z
 pub unsafe fn OleClassInfoDataFormatIterator_Next(this: *mut OleClassInfoDataFormatIterator, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6d50);
+    let address = crate::resolve(0xd7420);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -385,7 +433,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_Next(this: *mut OleClassInfoDataFor
 
 /// Method | PDB Internal | ABI __cdecl | ?Next@OleClassInfoVerbIterator@@UEAAJPEAPEAUIOleVerb@@@Z
 pub unsafe fn OleClassInfoVerbIterator_Next(this: *mut OleClassInfoVerbIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6e20);
+    let address = crate::resolve(0xd74f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerbIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -393,7 +441,7 @@ pub unsafe fn OleClassInfoVerbIterator_Next(this: *mut OleClassInfoVerbIterator,
 
 /// Method | PDB Internal | ABI __cdecl | ?RuntimeClassInitialize@OleClassInfoDataFormatIterator@@QEAAJAEBV1@@Z
 pub unsafe fn OleClassInfoDataFormatIterator_RuntimeClassInitialize(this: *mut OleClassInfoDataFormatIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd84e8);
+    let address = crate::resolve(0xd8c24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -401,7 +449,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_RuntimeClassInitialize(this: *mut O
 
 /// Method | PDB Internal | ABI __cdecl | ?RuntimeClassInitialize@OleClassInfoDataFormatIterator@@QEAAJPEAUIOleClassInfo@@@Z
 pub unsafe fn OleClassInfoDataFormatIterator_RuntimeClassInitialize_2(this: *mut OleClassInfoDataFormatIterator, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd8580);
+    let address = crate::resolve(0xd8cbc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoDataFormatIterator, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -409,7 +457,7 @@ pub unsafe fn OleClassInfoDataFormatIterator_RuntimeClassInitialize_2(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?RuntimeClassInitialize@OleClassInfoVerb@@QEAAJPEAUIMrtResourceManager@@PEAUIResourceContext@@PEAUHSTRING__@@2@Z
 pub unsafe fn OleClassInfoVerb_RuntimeClassInitialize(this: *mut OleClassInfoVerb, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd8608);
+    let address = crate::resolve(0xd8d44);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerb, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -417,7 +465,7 @@ pub unsafe fn OleClassInfoVerb_RuntimeClassInitialize(this: *mut OleClassInfoVer
 
 /// Method | PDB Internal | ABI __cdecl | ?RuntimeClassInitialize@OleClassInfoVerbIterator@@QEAAJPEAUIMrtResourceManager@@PEAUIResourceContext@@PEAUIOleClassInfo@@@Z
 pub unsafe fn OleClassInfoVerbIterator_RuntimeClassInitialize(this: *mut OleClassInfoVerbIterator, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd86f4);
+    let address = crate::resolve(0xd8e30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut OleClassInfoVerbIterator, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)

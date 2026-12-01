@@ -13,13 +13,11 @@
 {"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIOleDataFormatIterator@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIOleDataFormatIterator@@@Details@WRL@Microsoft@@UEAAKXZ","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IOleDataFormatIterator>::Release"]}
 {"@id":"?Release@CAdviseSinkImpl@COleCache@@UEAAKXZ","symbol_ids":["?Release@CAdviseSinkImpl@COleCache@@UEAAKXZ","COleCache::CAdviseSinkImpl::Release"]}
 {"@id":"?SetClientSite@CDefLink@@UEAAJPEAUIOleClientSite@@@Z","symbol_ids":["?SetClientSite@CDefLink@@UEAAJPEAUIOleClientSite@@@Z","CDefLink::SetClientSite"]}
-{"@id":"?Shutdown@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ","symbol_ids":["?Shutdown@?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@QEAAXXZ","CALLFRAME_CACHE<TYPEINFOVTBL>::Shutdown"]}
 {"@id":"?TranslateAcceleratorW@CPageHolder@@UEAAJPEAUtagMSG@@@Z","symbol_ids":["?TranslateAcceleratorW@CPageHolder@@UEAAJPEAUtagMSG@@@Z","CPageHolder::TranslateAcceleratorW"]}
 {"@id":"?TypeLibRegistrationReader_CreateInstanceInternal@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX_N@Z","symbol_ids":["?TypeLibRegistrationReader_CreateInstanceInternal@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX_N@Z","TypeLibRegistrationReader_CreateInstanceInternal"]}
 {"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification"]}
 {"@id":"?_PictFreeLibraries@@YAJXZ","symbol_ids":["?_PictFreeLibraries@@YAJXZ","_PictFreeLibraries"]}
 {"@id":"BSTR_UserMarshal_XFG","symbol_ids":["BSTR_UserMarshal_XFG"]}
-{"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
 {"@id":"OleCreatePropertyFrameIndirectExt","symbol_ids":["OleCreatePropertyFrameIndirectExt"]}
 {"@id":"OleRegEnumFormatEtc","symbol_ids":["OleRegEnumFormatEtc"]}
 {"@id":"StgCreatePropSetStg","symbol_ids":["StgCreatePropSetStg","StgCreatePropSetStgStub"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 43 member(s).
+// Reconstructed from ole32.dll by Windissect. 42 member(s).
 class CDdeServerCallMgr {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -13,9 +13,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Connect@CDdeServerCallMgr@@UEAAJPEAUIUnknown@@@Z
     virtual long Connect(IUnknown *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ContextInvoke@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcStubBuffer@@PEAUtagIPIDEntry@@PEAK@Z
-    virtual long ContextInvoke(tagRPCOLEMESSAGE *, IRpcStubBuffer *, tagIPIDEntry *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CountRefs@CDdeServerCallMgr@@UEAAKXZ
     virtual unsigned long CountRefs();

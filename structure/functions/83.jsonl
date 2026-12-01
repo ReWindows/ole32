@@ -1,5 +1,5 @@
 {"@id":"??$ComTraceMessageT@PEBGPEAG@@YAXPEBD0HW4TraceLevel@@PEBG2PEAG@Z","symbol_ids":["??$ComTraceMessageT@PEBGPEAG@@YAXPEBD0HW4TraceLevel@@PEBG2PEAG@Z","ComTraceMessageT<unsigned short const *,unsigned short *>"]}
-{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z","??_V@YAXPEAX@Z","MIDL_user_free","operator delete","operator delete[]"]}
+{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z","??_V@YAXPEAX@Z","operator delete","operator delete[]"]}
 {"@id":"?AddRef@CCacheStream@@UEAAKXZ","symbol_ids":["?AddRef@CCacheStream@@UEAAKXZ","?AddRef@CDdeServerCallMgr@@UEAAKXZ","?AddRef@CFilteredRunningObjectTable@@EEAAKXZ","?AddRef@CMonikerFactory@@UEAAKXZ","?AddRef@CPageHolder@@UEAAKXZ","?AddRef@CRunningObjectTable@@UEAAKXZ","?AddRef@CStreamDummy@@UEAAKXZ","?AddRef@DDE_CHANNEL@@UEAAKXZ","?AddRef@InterfaceWalkerFree@@UEAAKXZ","?AddRef@SSimpleWalker@@UEAAKXZ","CCacheStream::AddRef","CDdeServerCallMgr::AddRef","CFilteredRunningObjectTable::AddRef","CMonikerFactory::AddRef","CPageHolder::AddRef","CRunningObjectTable::AddRef","CStreamDummy::AddRef","DDE_CHANNEL::AddRef","InterfaceWalkerFree::AddRef","SSimpleWalker::AddRef"]}
 {"@id":"?AddRef@CDefObject@@UEAAKXZ","symbol_ids":["?AddRef@CDefObject@@UEAAKXZ","CDefObject::AddRef"]}
 {"@id":"?AddRef@CUnknownImpl@CDdeObject@@UEAAKXZ","symbol_ids":["?AddRef@CUnknownImpl@CDdeObject@@UEAAKXZ","CDdeObject::CUnknownImpl::AddRef"]}
@@ -23,6 +23,5 @@
 {"@id":"__Interceptor_meth8","symbol_ids":["__Interceptor_meth8"]}
 {"@id":"__Interceptor_meth908","symbol_ids":["__Interceptor_meth908"]}
 {"@id":"__Interceptor_meth953","symbol_ids":["__Interceptor_meth953"]}
-{"@id":"__imp_load_CStdStubBuffer_AddRef","symbol_ids":["__imp_load_CStdStubBuffer_AddRef"]}
 {"@id":"__imp_load_RegOpenKeyW","symbol_ids":["__imp_load_RegOpenKeyW"]}
 {"@id":"swprintf_s","symbol_ids":["swprintf_s"]}

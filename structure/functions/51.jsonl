@@ -1,4 +1,3 @@
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","wil::details::unique_storage<wil::details::resource_policy<_RTL_CRITICAL_SECTION *,void (__cdecl*)(_RTL_CRITICAL_SECTION *),&LeaveCriticalSection,wistd::integral_constant<unsigned __int64,1>,_RTL_CRITICAL_SECTION *,_RTL_CRITICAL_SECTION *,0,std::nullptr_t> >::~unique_storage<wil::details::resource_policy<_RTL_CRITICAL_SECTION *,void (__cdecl*)(_RTL_CRITICAL_SECTION *),&LeaveCriticalSection,wistd::integral_constant<unsigned __int64,1>,_RTL_CRITICAL_SECTION *,_RTL_CRITICAL_SECTION *,0,std::nullptr_t> >"]}
 {"@id":"?Copy@DISPATCH_CLIENT_FRAME@@UEAAJW4__MIDL_ICallFrame_0003@@PEAUICallFrameWalker@@PEAPEAUICallFrame@@@Z","symbol_ids":["?Copy@DISPATCH_CLIENT_FRAME@@UEAAJW4__MIDL_ICallFrame_0003@@PEAUICallFrameWalker@@PEAPEAUICallFrame@@@Z","DISPATCH_CLIENT_FRAME::Copy"]}
 {"@id":"?GetCanonicalFormatEtc@CFont@@UEAAJPEAUtagFORMATETC@@0@Z","symbol_ids":["?GetCanonicalFormatEtc@CFont@@UEAAJPEAUtagFORMATETC@@0@Z","CFont::GetCanonicalFormatEtc"]}
 {"@id":"?GetDisplayName@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","symbol_ids":["?GetDisplayName@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","CLUAMoniker::GetDisplayName"]}
@@ -7,6 +6,7 @@
 {"@id":"?Lookup@CHashTable@@IEAAPEAUSHashChain@@KPEBX@Z","symbol_ids":["?Lookup@CHashTable@@IEAAPEAUSHashChain@@KPEBX@Z","CHashTable::Lookup"]}
 {"@id":"?QueryInterface@CCacheViewImpl@COleCache@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CCacheViewImpl@COleCache@@UEAAJAEBU_GUID@@PEAPEAX@Z","COleCache::CCacheViewImpl::QueryInterface"]}
 {"@id":"?SendOnDataChange@CDAHolder@@UEAAJPEAUIDataObject@@KK@Z","symbol_ids":["?SendOnDataChange@CDAHolder@@UEAAJPEAUIDataObject@@KK@Z","CDAHolder::SendOnDataChange"]}
+{"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::FeatureStateManager>::construct"]}
 {"@id":"CoLoadLibrary","symbol_ids":["CoLoadLibrary"]}
 {"@id":"OleRun","symbol_ids":["OleRun"]}
 {"@id":"__Interceptor_meth187","symbol_ids":["__Interceptor_meth187"]}
@@ -14,6 +14,5 @@
 {"@id":"__Interceptor_meth676","symbol_ids":["__Interceptor_meth676"]}
 {"@id":"__Interceptor_meth766","symbol_ids":["__Interceptor_meth766"]}
 {"@id":"__Interceptor_meth90","symbol_ids":["__Interceptor_meth90"]}
-{"@id":"__imp_load_CStdStubBuffer_Disconnect","symbol_ids":["__imp_load_CStdStubBuffer_Disconnect"]}
 {"@id":"__imp_load_VariantCopy","symbol_ids":["__imp_load_VariantCopy"]}
 {"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}

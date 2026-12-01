@@ -7,6 +7,7 @@
 {"@id":"?GetCallContext@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?GetCallContext@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@PEAPEAX@Z","?GetCallContext@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@PEAPEAX@Z","CDdeServerCallMgr::GetCallContext","DDE_CHANNEL::GetCallContext"]}
 {"@id":"?NewFcr@CFont@@QEAAJPEAH@Z","symbol_ids":["?NewFcr@CFont@@QEAAJPEAH@Z","CFont::NewFcr"]}
 {"@id":"?OleAlloc@@YAPEAXK@Z","symbol_ids":["?OleAlloc@@YAPEAXK@Z","OleAlloc"]}
+{"@id":"?TryGetNdrTypeInfo@@YAJPEAUITypeInfo@@AEBU_GUID@@PEAPEAUNdrTypeInfo@@PEAPEAU1@PEAJ@Z","symbol_ids":["?TryGetNdrTypeInfo@@YAJPEAUITypeInfo@@AEBU_GUID@@PEAPEAUNdrTypeInfo@@PEAPEAU1@PEAJ@Z","TryGetNdrTypeInfo"]}
 {"@id":"?wVerifyFormatEtc@@YAJPEAUtagFORMATETC@@@Z","symbol_ids":["?wVerifyFormatEtc@@YAJPEAUtagFORMATETC@@@Z","wVerifyFormatEtc"]}
 {"@id":"CreateGenericComposite","symbol_ids":["CreateGenericComposite"]}
 {"@id":"CreateNewEventEntry","symbol_ids":["CreateNewEventEntry"]}

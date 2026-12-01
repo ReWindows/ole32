@@ -14,8 +14,8 @@ public:
     // Symbol: ?SetDerivesFromIDispatch@MD_INTERFACE@@QEAAJH@Z
     long SetDerivesFromIDispatch(int);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetMetaData@MD_INTERFACE@@QEAAJPEAUTYPEINFOVTBL@@PEBUtagCInterfaceStubHeader@@PEBD@Z
-    long SetMetaData(TYPEINFOVTBL *, tagCInterfaceStubHeader const *, char const *);
+    // Symbol: ?SetMetaData@MD_INTERFACE@@QEAAJPEAUNdrTypeInfo@@PEBUtagCInterfaceStubHeader@@PEBD@Z
+    long SetMetaData(NdrTypeInfo *, tagCInterfaceStubHeader const *, char const *);
 private:
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1MD_INTERFACE@@AEAA@XZ

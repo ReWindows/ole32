@@ -5,6 +5,7 @@
 {"@id":"?GetRotItem@CRunningObjectTable@@AEAAPEAVCROTItem@@H@Z","symbol_ids":["?GetRotItem@CRunningObjectTable@@AEAAPEAVCROTItem@@H@Z","CRunningObjectTable::GetRotItem"]}
 {"@id":"?Initialize@CItemMoniker@@AEAAHPEBG0@Z","symbol_ids":["?Initialize@CItemMoniker@@AEAAHPEBG0@Z","CItemMoniker::Initialize"]}
 {"@id":"?IsSystemMoniker@CBaseMoniker@@UEAAJPEAK@Z","symbol_ids":["?IsSystemMoniker@CBaseMoniker@@UEAAJPEAK@Z","?IsSystemMoniker@CPackagerMoniker@@UEAAJPEAK@Z","CBaseMoniker::IsSystemMoniker","CPackagerMoniker::IsSystemMoniker"]}
+{"@id":"?MemoryIncrement@CallFrame@@QEAAPEAEPEAEPEBE@Z","symbol_ids":["?MemoryIncrement@CallFrame@@QEAAPEAEPEAEPEBE@Z","CallFrame::MemoryIncrement"]}
 {"@id":"?Next@CEnumFmt@@UEAAJKPEAUtagFORMATETC@@PEAK@Z","symbol_ids":["?Next@CEnumFmt@@UEAAJKPEAUtagFORMATETC@@PEAK@Z","CEnumFmt::Next"]}
 {"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDataObject@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDataObject@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IDataObject>::QueryInterface"]}
 {"@id":"?SetHostNames@COleObjectImpl@CDdeObject@@UEAAJPEBG0@Z","symbol_ids":["?SetHostNames@COleObjectImpl@CDdeObject@@UEAAJPEBG0@Z","CDdeObject::COleObjectImpl::SetHostNames"]}

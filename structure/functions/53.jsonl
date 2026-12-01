@@ -6,6 +6,7 @@
 {"@id":"?GetExtent@CDefObject@@UEAAJKPEAUtagSIZE@@@Z","symbol_ids":["?GetExtent@CDefObject@@UEAAJKPEAUtagSIZE@@@Z","CDefObject::GetExtent"]}
 {"@id":"?Hash@CPointerMoniker@@UEAAJPEAK@Z","symbol_ids":["?Hash@CPointerMoniker@@UEAAJPEAK@Z","CPointerMoniker::Hash"]}
 {"@id":"?IsBlank@CGenObject@@UEAAHXZ","symbol_ids":["?IsBlank@CGenObject@@UEAAHXZ","CGenObject::IsBlank"]}
+{"@id":"?LockExclusive@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@QEAAHXZ","symbol_ids":["?LockExclusive@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@QEAAHXZ","?LockExclusive@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@@@QEAAHXZ","?LockExclusive@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@@@QEAAHXZ","MAP<XSLOCK,MAP_KEY_GUID,INTERFACE_HELPER_CLSID *>::LockExclusive","MAP<XSLOCK,MAP_KEY_GUID,MD_INTERFACE *>::LockExclusive","MAP<XSLOCK,MAP_KEY_GUID,NdrTypeInfo *>::LockExclusive"]}
 {"@id":"?OnObjectAvailable@CBindStatusCallback@@UEAAJAEBU_GUID@@PEAUIUnknown@@@Z","symbol_ids":["?OnObjectAvailable@CBindStatusCallback@@UEAAJAEBU_GUID@@PEAUIUnknown@@@Z","CBindStatusCallback::OnObjectAvailable"]}
 {"@id":"?ParseDisplayName@CPointerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z","symbol_ids":["?ParseDisplayName@CPointerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z","CPointerMoniker::ParseDisplayName"]}
 {"@id":"?Release@CUrlMonWrapper@@UEAAKXZ","symbol_ids":["?Release@CUrlMonWrapper@@UEAAKXZ","CUrlMonWrapper::Release"]}

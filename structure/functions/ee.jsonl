@@ -19,6 +19,7 @@
 {"@id":"?QueryInterface@LEGACY_INTERCEPTOR@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@LEGACY_INTERCEPTOR@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RegisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@PEAUIDropTarget@@H@Z","symbol_ids":["?RegisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@PEAUIDropTarget@@H@Z","CDragDropBroker::RegisterDropTarget"]}
 {"@id":"?UtCompareTargetDevice@@YAHPEAUtagDVTARGETDEVICE@@0@Z","symbol_ids":["?UtCompareTargetDevice@@YAHPEAUtagDVTARGETDEVICE@@0@Z","UtCompareTargetDevice"]}
+{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUNdrTypeInfo@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,NdrTypeInfo *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
 {"@id":"OleIsRunning","symbol_ids":["OleIsRunning"]}
 {"@id":"WriteFmtUserTypeStg","symbol_ids":["WriteFmtUserTypeStg"]}
 {"@id":"__Interceptor_meth573","symbol_ids":["__Interceptor_meth573"]}

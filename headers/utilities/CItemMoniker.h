@@ -69,11 +69,11 @@ public:
     virtual long Save(IStream *, int);
 private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@CItemMoniker@@AEAAHPEBG0@Z
-    int Initialize(unsigned short const *, unsigned short const *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Initialize@CItemMoniker@@AEAAXPEAGGPEADG0G1G@Z
     void Initialize(unsigned short *, unsigned short, char *, unsigned short, unsigned short *, unsigned short, char *, unsigned short);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Initialize@CItemMoniker@@AEAAHPEBG0@Z
+    int Initialize(unsigned short const *, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnInit@CItemMoniker@@AEAAXXZ
     void UnInit();

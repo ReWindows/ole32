@@ -1,4 +1,4 @@
-{"@id":"<lambda_9f3a313a80b1998716fcb00bc3974d23>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_9f3a313a80b1998716fcb00bc3974d23>::<lambda_invoker_cdecl>","?<lambda_invoker_cdecl>@<lambda_9f3a313a80b1998716fcb00bc3974d23>@@CAXXZ"]}
+{"@id":"<lambda_9f3a313a80b1998716fcb00bc3974d23>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_9f3a313a80b1998716fcb00bc3974d23>::<lambda_invoker_cdecl>","?<lambda_invoker_cdecl>@<lambda_9f3a313a80b1998716fcb00bc3974d23>@@CA@XZ"]}
 {"@id":"??$MakeAndInitialize@VClipboardDataObjectTask@@V1@K@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@$$QEAK@Z","symbol_ids":["??$MakeAndInitialize@VClipboardDataObjectTask@@V1@K@Details@WRL@Microsoft@@YAJPEAPEAVClipboardDataObjectTask@@$$QEAK@Z","Microsoft::WRL::Details::MakeAndInitialize<ClipboardDataObjectTask,ClipboardDataObjectTask,unsigned long>"]}
 {"@id":"?Advise@COleObjectImpl@CDdeObject@@UEAAJPEAUIAdviseSink@@PEAK@Z","symbol_ids":["?Advise@COleObjectImpl@CDdeObject@@UEAAJPEAUIAdviseSink@@PEAK@Z","CDdeObject::COleObjectImpl::Advise"]}
 {"@id":"?CClipDataObject_GetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@W4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","symbol_ids":["?CClipDataObject_GetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@W4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z","OleClipboardTracing::CClipDataObject_GetDataEtw"]}
@@ -12,7 +12,6 @@
 {"@id":"?Release@CRotMonikerEnum@@UEAAKXZ","symbol_ids":["?Release@CRotMonikerEnum@@UEAAKXZ","CRotMonikerEnum::Release"]}
 {"@id":"?Release@ComPsClassFactory@@UEAAKXZ","symbol_ids":["?Release@ComPsClassFactory@@UEAAKXZ","ComPsClassFactory::Release"]}
 {"@id":"?WalkEmbeddedRepeatPointers@CallFrame@@QEAAPEBEPEAEPEBE@Z","symbol_ids":["?WalkEmbeddedRepeatPointers@CallFrame@@QEAAPEBEPEAEPEBE@Z","CallFrame::WalkEmbeddedRepeatPointers"]}
-{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","wil_details_RecordCachedUsage"]}
 {"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject","DllGetClassObjectWOW"]}
 {"@id":"__Interceptor_meth419","symbol_ids":["__Interceptor_meth419"]}
 {"@id":"__Interceptor_meth587","symbol_ids":["__Interceptor_meth587"]}

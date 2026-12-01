@@ -6,12 +6,14 @@
 {"@id":"?CallInitCommonControls@@YAHXZ","symbol_ids":["?CallInitCommonControls@@YAHXZ","CallInitCommonControls"]}
 {"@id":"?CompareAssocKey@CMapKeyToValue@@AEBAHPEAUCAssoc@1@PEAXI@Z","symbol_ids":["?CompareAssocKey@CMapKeyToValue@@AEBAHPEAUCAssoc@1@PEAXI@Z","CMapKeyToValue::CompareAssocKey"]}
 {"@id":"?CreateBitmapAndPalette@CBmpLoader@@AEAAJPEAVCPicture@@@Z","symbol_ids":["?CreateBitmapAndPalette@CBmpLoader@@AEAAJPEAVCPicture@@@Z","CBmpLoader::CreateBitmapAndPalette"]}
+{"@id":"?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UNdrTypeInfo@@@@QEAAXXZ","symbol_ids":["?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UNdrTypeInfo@@@@QEAAXXZ","CALLFRAME_CACHE_ENTRY<NdrTypeInfo>::DeleteSelf"]}
 {"@id":"?EdpInlSetProcessTlsIndex@@YAJPEAK@Z","symbol_ids":["?EdpInlSetProcessTlsIndex@@YAJPEAK@Z","EdpInlSetProcessTlsIndex"]}
 {"@id":"?EnsureCallerIsWindowOwner@CDragDropBroker@@AEAAJPEAUHWND__@@@Z","symbol_ids":["?EnsureCallerIsWindowOwner@CDragDropBroker@@AEAAJPEAUHWND__@@@Z","CDragDropBroker::EnsureCallerIsWindowOwner"]}
 {"@id":"?Failure_@ComTrace@@QEAAXAEBUFailureInfo@wil@@@Z","symbol_ids":["?Failure_@ComTrace@@QEAAXAEBUFailureInfo@wil@@@Z","ComTrace::Failure_"]}
 {"@id":"?FreeBuffer@CDdeServerCallMgr@@W7EAAJPEAUtagRPCOLEMESSAGE@@@Z","symbol_ids":["?FreeBuffer@CDdeServerCallMgr@@W7EAAJPEAUtagRPCOLEMESSAGE@@@Z"]}
 {"@id":"?GetClassObject@CLUAMoniker@@UEAAJAEBU_GUID@@KK0PEAPEAX@Z","symbol_ids":["?GetClassObject@CLUAMoniker@@UEAAJAEBU_GUID@@KK0PEAPEAX@Z","CLUAMoniker::GetClassObject"]}
 {"@id":"?OnCall@LEGACY_INTERCEPTOR@@UEAAJPEAUICallFrame@@@Z","symbol_ids":["?OnCall@LEGACY_INTERCEPTOR@@UEAAJPEAUICallFrame@@@Z","LEGACY_INTERCEPTOR::OnCall"]}
+{"@id":"?Rethrow@details@wil@@YAXXZ","symbol_ids":["?Rethrow@details@wil@@YAXXZ","wil::details::Rethrow"]}
 {"@id":"?SetData@CDragDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","symbol_ids":["?SetData@CDragDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","CDragDataObject::SetData"]}
 {"@id":"?wHandleCopy@@YAJPEAX0@Z","symbol_ids":["?wHandleCopy@@YAJPEAX0@Z","wHandleCopy"]}
 {"@id":"OLE2StmToUL","symbol_ids":["OLE2StmToUL"]}

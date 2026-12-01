@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168032,"/size":32,"@id":"?AddRef@CClassMoniker@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431436,"/size":251,"@id":"?CLSIDFromAtomWithTreatAs@@YAJPEAGPEAU_GUID@@PEAW4CNVTYP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286736,"/size":172,"@id":"?CommonPrefixWith@CItemMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852976,"/size":12,"@id":"?HPALETTE_UserSizeExt@@YAKPEAKKPEAPEAUHPALETTE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520464,"/size":181,"@id":"?HandleFromHandle@@YAJPEAUIDataObject@@PEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23548,"/size":275,"@id":"?OleRegGetMiscStatusInternal@@YAJAEBU_GUID@@KPEAK_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52820,"/size":23,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450244,"/size":48,"@id":"?SafeReleaseAndNULL@@YAXPEAPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321656,"/size":178,"@id":"?TestRegistryValue@@YAJUHREG@@PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79696,"/size":96,"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842832,"/size":60,"@id":"_PictUISyncInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156016,"/size":32,"@id":"__Interceptor_meth661"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164848,"/size":32,"@id":"__Interceptor_meth937"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119376,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176784,"/size":12,"@id":"`dynamic atexit destructor for 'g_patTbl''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173104,"/size":32,"@id":"?AddRef@CClassMoniker@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447120,"/size":251,"@id":"?CLSIDFromAtomWithTreatAs@@YAJPEAGPEAU_GUID@@PEAW4CNVTYP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301840,"/size":172,"@id":"?CommonPrefixWith@CItemMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858688,"/size":12,"@id":"?HPALETTE_UserSizeExt@@YAKPEAKKPEAPEAUHPALETTE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535264,"/size":181,"@id":"?HandleFromHandle@@YAJPEAUIDataObject@@PEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15212,"/size":275,"@id":"?OleRegGetMiscStatusInternal@@YAJAEBU_GUID@@KPEAK_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60736,"/size":23,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200416,"/size":48,"@id":"?SafeReleaseAndNULL@@YAXPEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337408,"/size":178,"@id":"?TestRegistryValue@@YAJUHREG@@PEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80208,"/size":96,"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848552,"/size":60,"@id":"_PictUISyncInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161088,"/size":32,"@id":"__Interceptor_meth661"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169920,"/size":32,"@id":"__Interceptor_meth937"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121616,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181856,"/size":12,"@id":"`dynamic atexit destructor for 'g_patTbl''"}

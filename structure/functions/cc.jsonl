@@ -5,6 +5,7 @@
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","wil::details_abi::ThreadLocalData::Clear"]}
 {"@id":"?InternalDllGetClassObject@@YAJAEBU_GUID@@0PEAPEAX@Z","symbol_ids":["?InternalDllGetClassObject@@YAJAEBU_GUID@@0PEAPEAX@Z","InternalDllGetClassObject"]}
 {"@id":"?Invoke@?$AdHocCallFrame@UISearchProtocol@@V<lambda_ab7661f9106dbe63888238c0c4789392>@@@@UEAAJPEAXZZ","symbol_ids":["?Invoke@?$AdHocCallFrame@UISearchProtocol@@V<lambda_ab7661f9106dbe63888238c0c4789392>@@@@UEAAJPEAXZZ","?Invoke@?$AdHocCallFrame@UISearchProtocol@@V<lambda_c0fa3d92ef3684ffb99dddd895e07e56>@@@@UEAAJPEAXZZ","AdHocCallFrame<ISearchProtocol,<lambda_ab7661f9106dbe63888238c0c4789392> >::Invoke","AdHocCallFrame<ISearchProtocol,<lambda_c0fa3d92ef3684ffb99dddd895e07e56> >::Invoke"]}
+{"@id":"?MarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","symbol_ids":["?MarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","CallFrame::MarshalParam"]}
 {"@id":"?Next@CEnumClassesOfCategories@@UEAAJKPEAU_GUID@@PEAK@Z","symbol_ids":["?Next@CEnumClassesOfCategories@@UEAAJKPEAU_GUID@@PEAK@Z","CEnumClassesOfCategories::Next"]}
 {"@id":"?QueryInterface@CLUAMoniker@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CLUAMoniker@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@CDefLink@@WCA@EAAKXZ","symbol_ids":["?Release@CDefLink@@WCA@EAAKXZ"]}
@@ -15,7 +16,6 @@
 {"@id":"?UpdateClsid@@YAXPEAU_GUID@@@Z","symbol_ids":["?UpdateClsid@@YAXPEAU_GUID@@@Z","UpdateClsid"]}
 {"@id":"?UtReleaseStatData@@YAXPEAUtagSTATDATA@@@Z","symbol_ids":["?UtReleaseStatData@@YAXPEAUtagSTATDATA@@@Z","UtReleaseStatData"]}
 {"@id":"?wSaveObjectWithoutCommit@@YAJPEAUIUnknown@@PEAUIStorage@@H@Z","symbol_ids":["?wSaveObjectWithoutCommit@@YAJPEAUIUnknown@@PEAUIStorage@@H@Z","wSaveObjectWithoutCommit"]}
-{"@id":"CStdStubBuffer_Connect","symbol_ids":["CStdStubBuffer_Connect"]}
 {"@id":"GetGenericPresentation","symbol_ids":["GetGenericPresentation"]}
 {"@id":"OleCreateStaticFromData","symbol_ids":["OleCreateStaticFromData"]}
 {"@id":"__Interceptor_meth138","symbol_ids":["__Interceptor_meth138"]}

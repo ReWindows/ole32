@@ -3,6 +3,7 @@
 {"@id":"??0CClipDataObject@@IEAA@XZ","symbol_ids":["??0CClipDataObject@@IEAA@XZ","CClipDataObject::CClipDataObject"]}
 {"@id":"??_ELEGACY_INTERCEPTOR@@UEAAPEAXI@Z","symbol_ids":["??_ELEGACY_INTERCEPTOR@@UEAAPEAXI@Z","??_GLEGACY_INTERCEPTOR@@UEAAPEAXI@Z","LEGACY_INTERCEPTOR::`scalar deleting destructor'"]}
 {"@id":"?AddRef@MarshallingChannel@@W7EAAKXZ","symbol_ids":["?AddRef@MarshallingChannel@@W7EAAKXZ"]}
+{"@id":"?ComputeVariance@CallFrame@@QEAAXPEAEPEBEPEAK2@Z","symbol_ids":["?ComputeVariance@CallFrame@@QEAAXPEAEPEBEPEAK2@Z","CallFrame::ComputeVariance"]}
 {"@id":"?EnumSubKey@RegistryKey@@QEBAJKPEAGPEAKPEAU_FILETIME@@@Z","symbol_ids":["?EnumSubKey@RegistryKey@@QEBAJKPEAGPEAKPEAU_FILETIME@@@Z","RegistryKey::EnumSubKey"]}
 {"@id":"?GetClipboardBroker@@YAJPEAPEAUIClipboardBroker@@@Z","symbol_ids":["?GetClipboardBroker@@YAJPEAPEAUIClipboardBroker@@@Z","GetClipboardBroker"]}
 {"@id":"?GetExtent@CMfObject@@UEAAJKPEAUtagSIZE@@@Z","symbol_ids":["?GetExtent@CMfObject@@UEAAJKPEAUtagSIZE@@@Z","CMfObject::GetExtent"]}
@@ -13,7 +14,6 @@
 {"@id":"?Read@CPictioFileStream@@UEAAJPEAXKPEAK@Z","symbol_ids":["?Read@CPictioFileStream@@UEAAJPEAXKPEAK@Z","CPictioFileStream::Read"]}
 {"@id":"?Save@CPackagerMoniker@@UEAAJPEAUIStream@@H@Z","symbol_ids":["?Save@CPackagerMoniker@@UEAAJPEAUIStream@@H@Z","CPackagerMoniker::Save"]}
 {"@id":"?SetElementTimes@CReadOnlyStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z","symbol_ids":["?SetElementTimes@CReadOnlyStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z","CReadOnlyStorage::SetElementTimes"]}
-{"@id":"?SetMetaData@Interceptor@@AEAAJPEAUTYPEINFOVTBL@@@Z","symbol_ids":["?SetMetaData@Interceptor@@AEAAJPEAUTYPEINFOVTBL@@@Z","Interceptor::SetMetaData"]}
 {"@id":"?UtDupPtr@@YAPEAXPEAX_K@Z","symbol_ids":["?UtDupPtr@@YAPEAXPEAX_K@Z","UtDupPtr"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","wil::details::WilFailFast"]}
 {"@id":"?wCreateStgAroundNative@@YAJPEAXGGW4CNVTYP@@GPEAPEAUIStorage@@PEAPEAUILockBytes@@@Z","symbol_ids":["?wCreateStgAroundNative@@YAJPEAXGGW4CNVTYP@@GPEAPEAUIStorage@@PEAPEAUILockBytes@@@Z","wCreateStgAroundNative"]}
@@ -28,5 +28,4 @@
 {"@id":"__Interceptor_meth854","symbol_ids":["__Interceptor_meth854"]}
 {"@id":"__Interceptor_meth897","symbol_ids":["__Interceptor_meth897"]}
 {"@id":"__Interceptor_meth972","symbol_ids":["__Interceptor_meth972"]}
-{"@id":"__imp_load_ObjectStublessClient7","symbol_ids":["__imp_load_ObjectStublessClient7"]}
 {"@id":"`CallFrame::WalkFrame'::`1'::filt$0","symbol_ids":["`CallFrame::WalkFrame'::`1'::filt$0"]}

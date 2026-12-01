@@ -176,13 +176,13 @@ pub struct AppRegistration { _opaque: [u8; 0] }
 pub struct CALLFRAME_CACHE_ENTRY_struct_INTERFACE_HELPER_CLSID { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CALLFRAME_CACHE_ENTRY_struct_TYPEINFOVTBL { _opaque: [u8; 0] }
+pub struct CALLFRAME_CACHE_ENTRY_struct_NdrTypeInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CALLFRAME_CACHE_struct_INTERFACE_HELPER_CLSID { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CALLFRAME_CACHE_struct_TYPEINFOVTBL { _opaque: [u8; 0] }
+pub struct CALLFRAME_CACHE_struct_NdrTypeInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CAbstractMarshalingStream { _opaque: [u8; 0] }
@@ -261,6 +261,9 @@ pub struct CArray_class_CStatData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CArray_struct__GUID__struct__GUID { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CAutoHandle_void { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CBaseMInterfacePointerMarshalingStream { _opaque: [u8; 0] }
@@ -542,6 +545,9 @@ pub struct CLimitedWritableStorage { _opaque: [u8; 0] }
 pub struct CLimitedWritableStream { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CLock2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CMapKeyToValue { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -665,6 +671,9 @@ pub struct CReadOnlyStream { _opaque: [u8; 0] }
 pub struct CRefExportCount { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CRefStabilize { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CRgPv { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -687,6 +696,9 @@ pub struct CScmPatternTbl { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CSessionMoniker { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CStabilize { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CStatData { _opaque: [u8; 0] }
@@ -770,6 +782,9 @@ pub struct ClipboardWatchdog { _opaque: [u8; 0] }
 pub struct ClpboardOwnerState { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CoInitializeIfNecessaryRAII { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ComClassIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -821,13 +836,16 @@ pub struct DragDropTelemetry_DragDropSession { _opaque: [u8; 0] }
 pub struct EnumMap_class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct EnumMap_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
+pub struct EnumMap_class_MAP_KEY_GUID__struct_NdrTypeInfo____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct GenericInstantiator_struct_DISPATCH_INTERCEPTOR { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct GuidString { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct IInternalChannelBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct INTERFACE_HELPER_CLSID { _opaque: [u8; 0] }
@@ -857,10 +875,10 @@ pub struct MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_INTERFACE_HELPER_CLSID__
 pub struct MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_MD_INTERFACE { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_TYPEINFOVTBL { _opaque: [u8; 0] }
+pub struct MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_NdrTypeInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_TYPEINFOVTBL____iterator { _opaque: [u8; 0] }
+pub struct MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_NdrTypeInfo____iterator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct MD_INTERFACE { _opaque: [u8; 0] }
@@ -884,16 +902,25 @@ pub struct Map_class_MAP_KEY_GUID__struct_MD_INTERFACE____struct_MAP_HASHER_clas
 pub struct Map_class_MAP_KEY_GUID__struct_MD_INTERFACE____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow__Assoc { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
+pub struct Map_class_MAP_KEY_GUID__struct_NdrTypeInfo____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow__Assoc { _opaque: [u8; 0] }
+pub struct Map_class_MAP_KEY_GUID__struct_NdrTypeInfo____struct_MAP_HASHER_class_MAP_KEY_GUID___struct_AllocateThrow__Assoc { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct MarshallingChannel { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_CDragOperation { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_CEnumCategoriesOfCatalogClass { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_CEnumClassesOfCategories { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_CEnumFmt { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_CEnumFmt10 { _opaque: [u8; 0] }
@@ -914,10 +941,22 @@ pub struct Microsoft_WRL_ComPtr_class_ComClassIterator { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_class_OleClassInfoDataFormatIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_OleClassInfoVerb { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_OleClassInfoVerbIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_ReferencedRegistryKey { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_RegistryDataFormatIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_RegistryVerb { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class_RegistryVerbIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_TypeLibRegistrationEnumerator { _opaque: [u8; 0] }
@@ -965,6 +1004,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IClipboardProtectionServices { _opaque: [
 pub struct Microsoft_WRL_ComPtr_struct_IComCatalogSCM { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IComClassCategoryInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IComClassInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -993,6 +1035,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IEnumFORMATETC { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IEnumSTATSTG { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IGlobalInterfaceTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IImpersonateClipboardOwner { _opaque: [u8; 0] }
@@ -1080,6 +1125,42 @@ pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__Runtime
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___1__struct_IWeakReferenceSource__struct_Windows__Foundation__Collections__IIterable_struct_Windows__Foundation__Collections__IKeyValuePair_struct_HSTRING_____struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_CDragOperation { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_CEnumCategoriesOfCatalogClass { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_CProcessPatternTbl { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_ClipboardDataObjectTask { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_ComClassIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoDataFormatIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerb { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_OleClassInfoVerbIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_RegistryDataFormatIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_RegistryVerb { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_RegistryVerbIterator { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class_TypeLibRegistrationEnumerator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_MakeAllocator_class_TypeLibRegistrationReader { _opaque: [u8; 0] }
@@ -1226,7 +1307,16 @@ pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__I
 pub struct Microsoft_WRL_Wrappers_CriticalSection { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Wrappers_Details_SyncLockCriticalSection { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Wrappers_Details_SyncLockExclusive { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Wrappers_HStringReference { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NdrTypeInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct OAUTIL { _opaque: [u8; 0] }
@@ -1328,9 +1418,6 @@ pub struct StringTraits_struct_HSTRING { _opaque: [u8; 0] }
 pub struct SysInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct TYPEINFOVTBL { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct TypeLibRegistrationEnumerator { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1430,9 +1517,6 @@ pub struct XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Wind
 pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_0a18120dc7dcec8cb07768015f9b0617 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1455,9 +1539,6 @@ pub struct lambda_1d7dcc53cb7b04382455cc4b0de5f8d7 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_239dc36ff89ef9343f5be4bc17d5a8ef { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_25586e4336a02dab9d55754bdc111728 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_25839262837d068401bf8c3397db2d8a { _opaque: [u8; 0] }
@@ -1532,9 +1613,6 @@ pub struct lambda_9f3a313a80b1998716fcb00bc3974d23 { _opaque: [u8; 0] }
 pub struct lambda_a4e555621f6ed4efaaeeaa7992cb2190 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_b2e3b810243455f1068e53fb5cb0f92b { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1580,7 +1658,7 @@ pub struct lambda_f9b686faf07558546d2e0b9f147c5283 { _opaque: [u8; 0] }
 pub struct lambda_fcb92e6a7323f565a84aeece59385ee4 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+pub struct lambda_ffa983ffbf68526ea3a3e363083aba95 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

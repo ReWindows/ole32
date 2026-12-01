@@ -7,8 +7,8 @@ public:
     class OWNERENTRY;
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?LockExclusive@XSLOCK@@QEAAHH@Z
-    int LockExclusive(int);
+    // Symbol: ?LockExclusive@XSLOCK@@QEAAXXZ
+    void LockExclusive();
     // Category: Method | Source: PDB Internal
     // Symbol: ?LockShared@XSLOCK@@QEAAHH@Z
     int LockShared(int);

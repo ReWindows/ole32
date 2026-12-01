@@ -1,4 +1,5 @@
 {"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IOleVerb>::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IOleVerb>"]}
+{"@id":"??1CStabilize@@QEAA@XZ","symbol_ids":["??1CStabilize@@QEAA@XZ","CStabilize::~CStabilize"]}
 {"@id":"??_ECCacheStream@@UEAAPEAXI@Z","symbol_ids":["??_ECCacheStream@@UEAAPEAXI@Z","??_GCCacheStream@@UEAAPEAXI@Z","CCacheStream::`scalar deleting destructor'"]}
 {"@id":"?CommonPrefixWith@CPackagerMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","symbol_ids":["?CommonPrefixWith@CPackagerMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","CPackagerMoniker::CommonPrefixWith"]}
 {"@id":"?Create@CClipDataObject@@SAJPEAUFORMATETCDATAARRAY@@W4CreateClipDataObjectOptions@@PEAPEAUIDataObject@@@Z","symbol_ids":["?Create@CClipDataObject@@SAJPEAUFORMATETCDATAARRAY@@W4CreateClipDataObjectOptions@@PEAPEAUIDataObject@@@Z","CClipDataObject::Create"]}
@@ -12,7 +13,6 @@
 {"@id":"?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?MonikerBindToStorage@CBindHost@@UEAAJPEAUIMoniker@@PEAUIBindCtx@@PEAUIBindStatusCallback@@AEBU_GUID@@PEAPEAX@Z","CBindHost::MonikerBindToStorage"]}
 {"@id":"?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z","symbol_ids":["?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z","CDdeObject::OleCallBack"]}
 {"@id":"?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z","symbol_ids":["?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z","CRunningObjectTable::OnDisconnect"]}
-{"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","wil::details::ReportUsageToService"]}
 {"@id":"?get@?$static_lazy@VComTrace@@@details@wil@@QEAAPEAVComTrace@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VComTrace@@@details@wil@@QEAAPEAVComTrace@@P6AXXZ@Z","wil::details::static_lazy<ComTrace>::get"]}
 {"@id":"OleInitializeEx","symbol_ids":["OleInitializeEx"]}
 {"@id":"__Interceptor_meth448","symbol_ids":["__Interceptor_meth448"]}

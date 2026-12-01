@@ -6,7 +6,6 @@
 {"@id":"?GetOleDelegate@CDefLink@@QEAAPEAUIOleObject@@XZ","symbol_ids":["?GetOleDelegate@CDefLink@@QEAAPEAUIOleObject@@XZ","CDefLink::GetOleDelegate"]}
 {"@id":"?INIT_DISABLED_FEATURES@DISABLED_FEATURES@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z","symbol_ids":["?INIT_DISABLED_FEATURES@DISABLED_FEATURES@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z","DISABLED_FEATURES::INIT_DISABLED_FEATURES"]}
 {"@id":"?Init@?$AdHocInterceptorForwarders@UISearchProtocol@@U1@@@UEAAJPEAU_TIMEOUT_INFO@@PEAUIProtocolHandlerSite@@PEAU_PROXY_INFO@@@Z","symbol_ids":["?Init@?$AdHocInterceptorForwarders@UISearchProtocol@@U1@@@UEAAJPEAU_TIMEOUT_INFO@@PEAUIProtocolHandlerSite@@PEAU_PROXY_INFO@@@Z","AdHocInterceptorForwarders<ISearchProtocol,ISearchProtocol>::Init"]}
-{"@id":"?MarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@KAEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","symbol_ids":["?MarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@KAEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","CallFrame::MarshalParam"]}
 {"@id":"?OnDataAvailable@CDdeObject@@QEAAJPEAVDDE_CHANNEL@@PEAXG@Z","symbol_ids":["?OnDataAvailable@CDdeObject@@QEAAJPEAVDDE_CHANNEL@@PEAXG@Z","CDdeObject::OnDataAvailable"]}
 {"@id":"?OnSave@CAdvSinkImpl@CDefLink@@UEAAXXZ","symbol_ids":["?OnSave@CAdvSinkImpl@CDefLink@@UEAAXXZ","CDefLink::CAdvSinkImpl::OnSave"]}
 {"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistration,Microsoft::WRL::FtmBase>::QueryInterface"]}
@@ -24,3 +23,4 @@
 {"@id":"__Interceptor_meth790","symbol_ids":["__Interceptor_meth790"]}
 {"@id":"__Interceptor_meth793","symbol_ids":["__Interceptor_meth793"]}
 {"@id":"__Interceptor_meth896","symbol_ids":["__Interceptor_meth896"]}
+{"@id":"`MAP<XSLOCK,MAP_KEY_GUID,NdrTypeInfo *>::SetAt'::`1'::filt$0","symbol_ids":["`MAP<XSLOCK,MAP_KEY_GUID,NdrTypeInfo *>::SetAt'::`1'::filt$0"]}

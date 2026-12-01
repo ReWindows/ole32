@@ -11,7 +11,6 @@
 {"@id":"?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z","symbol_ids":["?Update@CDefLink@@UEAAJPEAUIBindCtx@@@Z","CDefLink::Update"]}
 {"@id":"?get_Underline@CFont@@UEAAJPEAH@Z","symbol_ids":["?get_Underline@CFont@@UEAAJPEAH@Z","CFont::get_Underline"]}
 {"@id":"?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z","wil::details::unique_storage<wil::details::resource_policy<unsigned short *,void (__cdecl*)(void *),&CoTaskMemFree,wistd::integral_constant<unsigned __int64,0>,unsigned short *,unsigned short *,0,std::nullptr_t> >::reset"]}
-{"@id":"CallFrameInternal_CStdStubBuffer_Release","symbol_ids":["CallFrameInternal_CStdStubBuffer_Release"]}
 {"@id":"IUnknown_AddRef_Proxy","symbol_ids":["IUnknown_AddRef_Proxy"]}
 {"@id":"ReadFormat","symbol_ids":["ReadFormat"]}
 {"@id":"__Interceptor_meth313","symbol_ids":["__Interceptor_meth313"]}

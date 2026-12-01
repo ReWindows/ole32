@@ -1,6 +1,7 @@
 {"@id":"??$InvokeIfActive@V<lambda_447c46b66cbb21333d1664f5793f81f3>@@@ClipboardDataObjectTask@@QEAAJV<lambda_447c46b66cbb21333d1664f5793f81f3>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_447c46b66cbb21333d1664f5793f81f3>@@@ClipboardDataObjectTask@@QEAAJV<lambda_447c46b66cbb21333d1664f5793f81f3>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_447c46b66cbb21333d1664f5793f81f3> >"]}
 {"@id":"??$Set@UIMarshallingManager@@@@YAXAEAPEAUIMarshallingManager@@PEAU0@@Z","symbol_ids":["??$Set@UIMarshallingManager@@@@YAXAEAPEAUIMarshallingManager@@PEAU0@@Z","Set<IMarshallingManager>"]}
 {"@id":"??0MD_METHOD@@QEAA@XZ","symbol_ids":["??0MD_METHOD@@QEAA@XZ","MD_METHOD::MD_METHOD"]}
+{"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z","symbol_ids":["??0ResultException@wil@@QEAA@AEBV01@@Z","wil::ResultException::ResultException"]}
 {"@id":"??1CFont@@QEAA@XZ","symbol_ids":["??1CFont@@QEAA@XZ","CFont::~CFont"]}
 {"@id":"?Alloc@CallFrame@@QEAAPEAX_K@Z","symbol_ids":["?Alloc@CallFrame@@QEAAPEAX_K@Z","CallFrame::Alloc"]}
 {"@id":"?Disconnect@CProxyManagerImpl@CDdeObject@@UEAAXXZ","symbol_ids":["?Disconnect@CProxyManagerImpl@CDdeObject@@UEAAXXZ","CDdeObject::CProxyManagerImpl::Disconnect"]}
@@ -23,7 +24,6 @@
 {"@id":"?SaveTOC@COleCache@@AEAAJPEAUIStorage@@H@Z","symbol_ids":["?SaveTOC@COleCache@@AEAAJPEAUIStorage@@H@Z","COleCache::SaveTOC"]}
 {"@id":"?Skip@CEnumStatData@@UEAAJK@Z","symbol_ids":["?Skip@CEnumStatData@@UEAAJK@Z","CEnumStatData::Skip"]}
 {"@id":"?UtGetIconData@@YAJPEAUIDataObject@@AEBU_GUID@@PEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?UtGetIconData@@YAJPEAUIDataObject@@AEBU_GUID@@PEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","UtGetIconData"]}
-{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","wil::details::WilApi_SubscribeFeatureStateChangeNotification"]}
 {"@id":"OleSetAutoConvert","symbol_ids":["OleSetAutoConvert"]}
 {"@id":"__Interceptor_meth115","symbol_ids":["__Interceptor_meth115"]}
 {"@id":"__Interceptor_meth405","symbol_ids":["__Interceptor_meth405"]}

@@ -1,6 +1,5 @@
 {"@id":"?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z","symbol_ids":["?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z","Microsoft::WRL::ComPtr<TypeLibRegistrationEnumerator>::Attach"]}
 {"@id":"?CreateAccessor@?$AdHocInterceptorForwarders@UISearchProtocol@@UISearchProtocol2@@@@UEAAJPEBGPEAU_AUTHENTICATION_INFO@@PEAU_INCREMENTAL_ACCESS_INFO@@PEAU_ITEM_INFO@@PEAPEAUIUrlAccessor@@@Z","symbol_ids":["?CreateAccessor@?$AdHocInterceptorForwarders@UISearchProtocol@@UISearchProtocol2@@@@UEAAJPEBGPEAU_AUTHENTICATION_INFO@@PEAU_INCREMENTAL_ACCESS_INFO@@PEAU_ITEM_INFO@@PEAPEAUIUrlAccessor@@@Z","AdHocInterceptorForwarders<ISearchProtocol,ISearchProtocol2>::CreateAccessor"]}
-{"@id":"?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ","symbol_ids":["?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ","CALLFRAME_CACHE_ENTRY<TYPEINFOVTBL>::DeleteSelf"]}
 {"@id":"?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CCacheNode::GetDataHere"]}
 {"@id":"?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z","symbol_ids":["?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z","CArray<CFormatEtc>::GetItem"]}
 {"@id":"?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z","GetOwnerLink"]}
@@ -17,3 +16,4 @@
 {"@id":"__Interceptor_meth728","symbol_ids":["__Interceptor_meth728"]}
 {"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier","symbol_ids":["__imp_load_EdpGetAppLockerUniqueAppIdentifier"]}
 {"@id":"`SysInfo::GetRainbowPalette'::`1'::fin$0","symbol_ids":["`SysInfo::GetRainbowPalette'::`1'::fin$0"]}
+{"@id":"wil::details::lambda_call<<lambda_2e1c9c4fca2bd83b2812b8ab64129fec> >::~lambda_call<<lambda_2e1c9c4fca2bd83b2812b8ab64129fec> >","symbol_ids":["wil::details::lambda_call<<lambda_2e1c9c4fca2bd83b2812b8ab64129fec> >::~lambda_call<<lambda_2e1c9c4fca2bd83b2812b8ab64129fec> >"]}

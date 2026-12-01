@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 34 member(s).
+// Reconstructed from ole32.dll by Windissect. 33 member(s).
 class DDE_CHANNEL {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cancel@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@@Z
     virtual long Cancel(tagRPCOLEMESSAGE *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ContextInvoke@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcStubBuffer@@PEAUtagIPIDEntry@@PEAK@Z
-    virtual long ContextInvoke(tagRPCOLEMESSAGE *, IRpcStubBuffer *, tagIPIDEntry *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeBuffer@DDE_CHANNEL@@UEAAJPEAUtagRPCOLEMESSAGE@@@Z
     virtual long FreeBuffer(tagRPCOLEMESSAGE *);

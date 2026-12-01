@@ -84,8 +84,8 @@ private:
     // Symbol: ?SetIID@Interceptor@@EEAAJAEBU_GUID@@@Z
     virtual long SetIID(_GUID const &);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetMetaData@Interceptor@@AEAAJPEAUTYPEINFOVTBL@@@Z
-    long SetMetaData(TYPEINFOVTBL *);
+    // Symbol: ?SetMetaData@Interceptor@@AEAAJPEAUNdrTypeInfo@@@Z
+    long SetMetaData(NdrTypeInfo *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryCreateFromTypeInfo@Interceptor@@CAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAXPEAJ@Z
     static long TryCreateFromTypeInfo(_GUID const &, IUnknown *, ITypeInfo *, _GUID const &, void * *, long *);
