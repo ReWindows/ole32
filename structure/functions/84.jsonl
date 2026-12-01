@@ -1,0 +1,33 @@
+{"@id":"<lambda_40922ab18465b876057f1185cc36db8e>::operator()","symbol_ids":["<lambda_40922ab18465b876057f1185cc36db8e>::operator()","??R<lambda_40922ab18465b876057f1185cc36db8e>@@QEBAJXZ"]}
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AHPEAX@Z$1?GlobalUnlock@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AHPEAX@Z$1?GlobalUnlock@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","wil::details::unique_storage<wil::details::resource_policy<void *,int (__cdecl*)(void *),&GlobalUnlock,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::~unique_storage<wil::details::resource_policy<void *,int (__cdecl*)(void *),&GlobalUnlock,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >"]}
+{"@id":"??1CRgPv@@QEAA@XZ","symbol_ids":["??1CRgPv@@QEAA@XZ","CRgPv::~CRgPv"]}
+{"@id":"??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z","wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<unsigned short *,void (__cdecl*)(void *),&CoTaskMemFree,wistd::integral_constant<unsigned __int64,0>,unsigned short *,unsigned short *,0,std::nullptr_t> > >::operator="]}
+{"@id":"??_ECFrameFilter@@UEAAPEAXI@Z","symbol_ids":["??_ECFrameFilter@@UEAAPEAXI@Z","??_GCFrameFilter@@UEAAPEAXI@Z","CFrameFilter::`scalar deleting destructor'"]}
+{"@id":"?CleanupFn@COleCache@@EEAAXXZ","symbol_ids":["?CleanupFn@COleCache@@EEAAXXZ","COleCache::CleanupFn"]}
+{"@id":"?DestructElements@@YAXPEAPEAVCProperty@@H@Z","symbol_ids":["?DestructElements@@YAXPEAPEAVCProperty@@H@Z","DestructElements"]}
+{"@id":"?DragStarted@DragDropSession@DragDropTelemetry@@QEAAXPEBG@Z","symbol_ids":["?DragStarted@DragDropSession@DragDropTelemetry@@QEAAXPEBG@Z","DragDropTelemetry::DragDropSession::DragStarted"]}
+{"@id":"?IStreamToBase64@@YAJPEAUIStream@@PEAG_K@Z","symbol_ids":["?IStreamToBase64@@YAJPEAUIStream@@PEAG_K@Z","IStreamToBase64"]}
+{"@id":"?InnerQueryInterface@Interceptor@@EEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?InnerQueryInterface@Interceptor@@EEAAJAEBU_GUID@@PEAPEAX@Z","Interceptor::InnerQueryInterface"]}
+{"@id":"?OutCopy@CallFrame@@QEAAXPEAE0PEBE@Z","symbol_ids":["?OutCopy@CallFrame@@QEAAXPEAE0PEBE@Z","CallFrame::OutCopy"]}
+{"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBrokerInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBrokerInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IClipboardBrokerInternal>::QueryInterface"]}
+{"@id":"?QueryInterface@COleCache@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@COleCache@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@CMarshalImplPStream@@UEAAKXZ","symbol_ids":["?Release@CMarshalImplPStream@@UEAAKXZ","?Release@CTrackingCompositeMoniker@@UEAAKXZ","?Release@CTrackingFileMoniker@@UEAAKXZ","CMarshalImplPStream::Release","CTrackingCompositeMoniker::Release","CTrackingFileMoniker::Release"]}
+{"@id":"?SetParameters@CClassMoniker@@QEAAJPEBG@Z","symbol_ids":["?SetParameters@CClassMoniker@@QEAAJPEBG@Z","CClassMoniker::SetParameters"]}
+{"@id":"?Write@CStreamDummy@@UEAAJPEBXKPEAK@Z","symbol_ids":["?Write@CStreamDummy@@UEAAJPEBXKPEAK@Z","CStreamDummy::Write"]}
+{"@id":"?__scrt_initialize_type_info@@YAXXZ","symbol_ids":["?__scrt_initialize_type_info@@YAXXZ","__scrt_initialize_type_info"]}
+{"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","symbol_ids":["?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","wil::mutex_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_returncode_policy>::acquire"]}
+{"@id":"OleCreateEx","symbol_ids":["OleCreateEx"]}
+{"@id":"ShutdownCallFrame","symbol_ids":["ShutdownCallFrame"]}
+{"@id":"WppInitUm","symbol_ids":["WppInitUm"]}
+{"@id":"__Interceptor_meth1000","symbol_ids":["__Interceptor_meth1000"]}
+{"@id":"__Interceptor_meth234","symbol_ids":["__Interceptor_meth234"]}
+{"@id":"__Interceptor_meth254","symbol_ids":["__Interceptor_meth254"]}
+{"@id":"__Interceptor_meth369","symbol_ids":["__Interceptor_meth369"]}
+{"@id":"__Interceptor_meth691","symbol_ids":["__Interceptor_meth691"]}
+{"@id":"__Interceptor_meth783","symbol_ids":["__Interceptor_meth783"]}
+{"@id":"__Interceptor_meth876","symbol_ids":["__Interceptor_meth876"]}
+{"@id":"__Interceptor_meth905","symbol_ids":["__Interceptor_meth905"]}
+{"@id":"__Interceptor_meth907","symbol_ids":["__Interceptor_meth907"]}
+{"@id":"__imp_load_GetHGlobalFromILockBytes","symbol_ids":["__imp_load_GetHGlobalFromILockBytes"]}
+{"@id":"`CallFrame::Free'::`1'::fin$0","symbol_ids":["`CallFrame::Free'::`1'::fin$0"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"]}
