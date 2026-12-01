@@ -284,6 +284,9 @@ pub struct CFileMoniker { _opaque: [u8; 0] }
 pub struct CFileMonikerFactory { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CFilteredRunningObjectTable { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CFont { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -429,6 +432,9 @@ pub struct CPointerMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CPres { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CPrivAlloc { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CPrivDragDrop { _opaque: [u8; 0] }
