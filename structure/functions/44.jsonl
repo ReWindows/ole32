@@ -1,18 +1,2 @@
-{"@id":"?BindToStorage@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?BindToStorage@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","?BindToStorage@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","?BindToStorage@CPointerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","?BindToStorage@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","CClassMoniker::BindToStorage","CLUAMoniker::BindToStorage","CPointerMoniker::BindToStorage","CSessionMoniker::BindToStorage"]}
-{"@id":"?DoVerb@COleObjectImpl@CDdeObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z","symbol_ids":["?DoVerb@COleObjectImpl@CDdeObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z","CDdeObject::COleObjectImpl::DoVerb"]}
-{"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ","symbol_ids":["?InitHashTable@CMapKeyToValue@@AEAAHXZ","CMapKeyToValue::InitHashTable"]}
-{"@id":"?InitTypeInfoCache@@YAHXZ","symbol_ids":["?InitTypeInfoCache@@YAHXZ","InitTypeInfoCache"]}
-{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
-{"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","symbol_ids":["?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z","?wClassesMatchW@@YAJAEBU_GUID@@PEAG@Z","wClassesMatch","wClassesMatchW"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e94ab35932e2c950ff1cd9fa49af985e> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_e94ab35932e2c950ff1cd9fa49af985e> >"]}
-{"@id":"CoInitialize","symbol_ids":["CoInitialize"]}
-{"@id":"GetClassFileEx","symbol_ids":["GetClassFileEx"]}
-{"@id":"ULToOLE1Stream","symbol_ids":["ULToOLE1Stream"]}
-{"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > >::IterateOnChunks<<lambda_a3bb680b526324869928a17d38a1161c>,<lambda_2c45dc62b4785623d1880618b089cfb8> >","symbol_ids":["Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > >::IterateOnChunks<<lambda_a3bb680b526324869928a17d38a1161c>,<lambda_2c45dc62b4785623d1880618b089cfb8> >"]}
-{"@id":"__Interceptor_meth1019","symbol_ids":["__Interceptor_meth1019"]}
-{"@id":"__Interceptor_meth144","symbol_ids":["__Interceptor_meth144"]}
-{"@id":"__Interceptor_meth310","symbol_ids":["__Interceptor_meth310"]}
-{"@id":"__Interceptor_meth522","symbol_ids":["__Interceptor_meth522"]}
-{"@id":"__Interceptor_meth574","symbol_ids":["__Interceptor_meth574"]}
-{"@id":"__Interceptor_meth636","symbol_ids":["__Interceptor_meth636"]}
-{"@id":"`dynamic initializer for 'gTblLck''","symbol_ids":["`dynamic initializer for 'gTblLck''"]}
+{"@id":"CoInitialize","symbol_ids":["CoInitialize","CoInitialize_Forwarder"]}
+{"@id":"OleRundownClipboardBroker","symbol_ids":["OleRundownClipboardBroker","OleRundownClipboardBroker_Forwarder"]}
