@@ -1,17 +1,3 @@
-{"@id":"??$?HJ@?$SafeInt@JV?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@@QEBA?AV0@J@Z","symbol_ids":["??$?HJ@?$SafeInt@JV?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@@QEBA?AV0@J@Z","SafeInt<long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator+<long>"]}
-{"@id":"??$Make@VRegistryTypeLibRegistration@@AEAU_GUID@@AEAY0BAA@GAEAKPEAVReferencedRegistryKey@@VRegistryKey@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VRegistryTypeLibRegistration@@@12@AEAU_GUID@@AEAY0BAA@GAEAK$$QEAPEAVReferencedRegistryKey@@$$QEAVRegistryKey@@@Z","symbol_ids":["??$Make@VRegistryTypeLibRegistration@@AEAU_GUID@@AEAY0BAA@GAEAKPEAVReferencedRegistryKey@@VRegistryKey@@@Details@WRL@Microsoft@@YA?AV?$ComPtr@VRegistryTypeLibRegistration@@@12@AEAU_GUID@@AEAY0BAA@GAEAK$$QEAPEAVReferencedRegistryKey@@$$QEAVRegistryKey@@@Z","Microsoft::WRL::Details::Make<RegistryTypeLibRegistration,_GUID &,unsigned short (&)[256],unsigned long &,ReferencedRegistryKey *,RegistryKey>"]}
-{"@id":"??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_NtStatus@$00@details@wil@@YAJPEAXIPEBD110J@Z","wil::details::ReportFailure_NtStatus<1>"]}
-{"@id":"?AddRef@CFont@@WBA@EAAKXZ","symbol_ids":["?AddRef@CFont@@WBA@EAAKXZ"]}
-{"@id":"?Convert10TargetDevice@@YAJPEAXPEAPEAUtagDVTARGETDEVICE@@@Z","symbol_ids":["?Convert10TargetDevice@@YAJPEAXPEAPEAUtagDVTARGETDEVICE@@@Z","Convert10TargetDevice"]}
-{"@id":"?Drop@CDropTargetAdapter@@QEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z","symbol_ids":["?Drop@CDropTargetAdapter@@QEAAJPEAUIDataObject@@KU_POINTL@@PEAK@Z","CDropTargetAdapter::Drop"]}
-{"@id":"?FindDocObj@CDDEServer@@QEAAPEAVCDefClient@@PEAD@Z","symbol_ids":["?FindDocObj@CDDEServer@@QEAAPEAVCDefClient@@PEAD@Z","CDDEServer::FindDocObj"]}
-{"@id":"?IsDirty@CFileMoniker@@UEAAJXZ","symbol_ids":["?IsDirty@CFileMoniker@@UEAAJXZ","CFileMoniker::IsDirty"]}
-{"@id":"?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z","symbol_ids":["?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z","wil::details::PrintLoggingMessage"]}
-{"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragOperationInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragOperationInternal@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IDragOperationInternal>::QueryInterface"]}
-{"@id":"?QueryInterface@CUnkownOnlyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CUnkownOnlyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","CUnkownOnlyWrapper::QueryInterface"]}
-{"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z","symbol_ids":["?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z","wil::details::RecordSRUMFeatureUsage"]}
-{"@id":"?Request@COleStaticMutexSem@@QEAAXPEBDK0@Z","symbol_ids":["?Request@COleStaticMutexSem@@QEAAXPEBDK0@Z","COleStaticMutexSem::Request"]}
-{"@id":"?RuntimeClassInitialize@RegistryVerb@@QEAAJPEBGPEAUHKEY__@@@Z","symbol_ids":["?RuntimeClassInitialize@RegistryVerb@@QEAAJPEBGPEAUHKEY__@@@Z","RegistryVerb::RuntimeClassInitialize"]}
-{"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z","symbol_ids":["?ULongLongMult@@YAJ_K0PEA_K@Z","ULongLongMult"]}
-{"@id":"__Interceptor_meth217","symbol_ids":["__Interceptor_meth217"]}
+{"@id":"__imp_load_OleCreate","symbol_ids":["__imp_load_OleCreate"]}
+{"@id":"__imp_load_STGMEDIUM_UserFree","symbol_ids":["__imp_load_STGMEDIUM_UserFree"]}
 {"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}
