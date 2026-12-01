@@ -1,9 +1,18 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 26 member(s).
+// Reconstructed from ole32.dll by Windissect. 29 member(s).
 class OleClipboardTracing {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CClipClientDataWrapper_GetData@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@V?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z
+    static void CClipClientDataWrapper_GetData(long, tagFORMATETC *, tagSTGMEDIUM *, WindissectOpaque, WindissectOpaque);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CClipClientDataWrapper_GetDataHere@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@V?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z
+    static void CClipClientDataWrapper_GetDataHere(long, tagFORMATETC *, tagSTGMEDIUM *, WindissectOpaque, WindissectOpaque);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CClipClientDataWrapper_InnerClipDataQueryInterface@OleClipboardTracing@@SAXJAEBU_GUID@@PEAPEAXV?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@45@@Z
+    static void CClipClientDataWrapper_InnerClipDataQueryInterface(long, _GUID const &, void * *, WindissectOpaque, WindissectOpaque);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CClipDataObject_CacheDataPointerEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z
     static void CClipDataObject_CacheDataPointerEtw(long, IDataObject *, ClipboardDataObjectTask *);
