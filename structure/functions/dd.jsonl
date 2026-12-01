@@ -12,6 +12,7 @@
 {"@id":"?IsEnabled@DragDropTelemetry@@SA_NE_K@Z","symbol_ids":["?IsEnabled@DragDropTelemetry@@SA_NE_K@Z","DragDropTelemetry::IsEnabled"]}
 {"@id":"?QueryInterface@CStdClassFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CStdClassFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z","CStdClassFactory::QueryInterface"]}
 {"@id":"?Release@CPrivUnknown@CDefLink@@UEAAKXZ","symbol_ids":["?Release@CPrivUnknown@CDefLink@@UEAAKXZ","?Release@CPrivUnknown@CDefObject@@UEAAKXZ","CDefLink::CPrivUnknown::Release","CDefObject::CPrivUnknown::Release"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3894630712@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3894630712@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_3894630712>::ReportUsage"]}
 {"@id":"?SendMsgToChildren@@YAHPEAUHWND__@@I_K_J@Z","symbol_ids":["?SendMsgToChildren@@YAHPEAUHWND__@@I_K_J@Z","SendMsgToChildren"]}
 {"@id":"?SendOnLinkSrcChange@COAHolder@@QEAAJPEAUIMoniker@@@Z","symbol_ids":["?SendOnLinkSrcChange@COAHolder@@QEAAJPEAUIMoniker@@@Z","COAHolder::SendOnLinkSrcChange"]}
 {"@id":"?StopActivity@DragDropSession@DragDropTelemetry@@MEAAXXZ","symbol_ids":["?StopActivity@DragDropSession@DragDropTelemetry@@MEAAXXZ","DragDropTelemetry::DragDropSession::StopActivity"]}
