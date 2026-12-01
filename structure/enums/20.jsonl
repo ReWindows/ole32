@@ -1,0 +1,1 @@
+{"@id":"_PS_STD_HANDLE_STATE","bases":[],"enum_values":[{"name":"PsNeverDuplicate","value":0},{"name":"PsRequestDuplicate","value":1},{"name":"PsAlwaysDuplicate","value":2},{"name":"PsMaxStdHandleStates","value":3}],"fields":[],"index":4151,"kind":"enum","methods":[],"name":"_PS_STD_HANDLE_STATE","packed":false,"size":0,"underlying_type":116}
