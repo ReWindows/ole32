@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203408,"/size":16,"@id":"?AddRef@CDefLink@@WCA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41528,"/size":155,"@id":"?AssignDragDropEndpointProperty@@YAJPEAUHWND__@@PEAUIDropTarget@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660944,"/size":227,"@id":"?Clone@CEnumCategoriesOfClass@@UEAAJPEAPEAUIEnumGUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583164,"/size":65,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305568,"/size":23,"@id":"?GetUnmarshalClass@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358160,"/size":201,"@id":"?InnerQueryInterface@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201136,"/size":16,"@id":"?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617540,"/size":283,"@id":"?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529768,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_5c766238e7ecfc096ad323e8b4fac709> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530080,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_68eebd43c3211d99b39cdcfa39568db0> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532240,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_d9b1a1ec50443acaa4da30e2e7a71bdc> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173408,"/size":32,"@id":"__Interceptor_meth173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183584,"/size":32,"@id":"__Interceptor_meth491"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184416,"/size":32,"@id":"__Interceptor_meth517"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188832,"/size":32,"@id":"__Interceptor_meth655"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191680,"/size":32,"@id":"__Interceptor_meth744"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199744,"/size":32,"@id":"__Interceptor_meth996"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203584,"/size":16,"@id":"?AddRef@CDefLink@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41704,"/size":155,"@id":"?AssignDragDropEndpointProperty@@YAJPEAUHWND__@@PEAUIDropTarget@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660832,"/size":227,"@id":"?Clone@CEnumCategoriesOfClass@@UEAAJPEAPEAUIEnumGUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583020,"/size":65,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305600,"/size":23,"@id":"?GetUnmarshalClass@CPointerMoniker@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358112,"/size":201,"@id":"?InnerQueryInterface@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201312,"/size":16,"@id":"?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617428,"/size":283,"@id":"?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529496,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_5c766238e7ecfc096ad323e8b4fac709> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529912,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_68eebd43c3211d99b39cdcfa39568db0> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532176,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_d9b1a1ec50443acaa4da30e2e7a71bdc> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173584,"/size":32,"@id":"__Interceptor_meth173"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183760,"/size":32,"@id":"__Interceptor_meth491"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184592,"/size":32,"@id":"__Interceptor_meth517"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":32,"@id":"__Interceptor_meth655"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191856,"/size":32,"@id":"__Interceptor_meth744"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199920,"/size":32,"@id":"__Interceptor_meth996"}
