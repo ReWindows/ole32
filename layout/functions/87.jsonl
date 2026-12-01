@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":561376,"/size":69,"@id":"<lambda_3bc87657f753106a60a7ea3b850bed57>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507744,"/size":23,"@id":"??1String@Internal@Windows@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347616,"/size":49,"@id":"?AddRef@MarshallingChannel@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722892,"/size":413,"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702448,"/size":354,"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457148,"/size":203,"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371500,"/size":347,"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561696,"/size":69,"@id":"<lambda_3bc87657f753106a60a7ea3b850bed57>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507824,"/size":23,"@id":"??1String@Internal@Windows@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347824,"/size":49,"@id":"?AddRef@MarshallingChannel@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722972,"/size":413,"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702656,"/size":354,"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457340,"/size":203,"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371656,"/size":347,"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622712,"/size":413,"@id":"CreateEnumFormatEtc10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154768,"/size":16,"@id":"ObjectStublessClient15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82720,"/size":204,"@id":"OleTranslateColorExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784912,"/size":32,"@id":"SafeAllocaFreeToHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168560,"/size":32,"@id":"__Interceptor_meth266"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177776,"/size":32,"@id":"__Interceptor_meth554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183280,"/size":32,"@id":"__Interceptor_meth726"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184048,"/size":32,"@id":"__Interceptor_meth750"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188528,"/size":32,"@id":"__Interceptor_meth890"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189648,"/size":32,"@id":"__Interceptor_meth925"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757370,"/size":27,"@id":"`CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755811,"/size":12,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":16,"@id":"ObjectStublessClient15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82896,"/size":204,"@id":"OleTranslateColorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785056,"/size":32,"@id":"SafeAllocaFreeToHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168752,"/size":32,"@id":"__Interceptor_meth266"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177968,"/size":32,"@id":"__Interceptor_meth554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183472,"/size":32,"@id":"__Interceptor_meth726"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184240,"/size":32,"@id":"__Interceptor_meth750"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188720,"/size":32,"@id":"__Interceptor_meth890"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189840,"/size":32,"@id":"__Interceptor_meth925"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757450,"/size":27,"@id":"`CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755891,"/size":12,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}
