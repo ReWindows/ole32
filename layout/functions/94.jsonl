@@ -1,19 +1,19 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208896,"/size":16,"@id":"?AddRef@CClipClientDataWrapper@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208672,"/size":13,"@id":"?AddRef@CUnknownImpl@CDefClient@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541472,"/size":212,"@id":"?FlushClipboard@CClipboardBroker@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643204,"/size":93,"@id":"?GetBitmapData@CGenObject@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313744,"/size":50,"@id":"?GetClassID@CPointerMoniker@@UEAAJPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208720,"/size":13,"@id":"?AddRef@CUnknownImpl@CDefClient@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541392,"/size":212,"@id":"?FlushClipboard@CClipboardBroker@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643460,"/size":93,"@id":"?GetBitmapData@CGenObject@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313600,"/size":50,"@id":"?GetClassID@CPointerMoniker@@UEAAJPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112172,"/size":285,"@id":"?GetExtent@COleCache@@QEAAJKPEAUtagSIZE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656048,"/size":317,"@id":"?GetUserType@CDefLink@@UEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656176,"/size":317,"@id":"?GetUserType@CDefLink@@UEAAJKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101280,"/size":207,"@id":"?IsDirty@CDefObject@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110112,"/size":108,"@id":"?IsDirty@COleCache@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387872,"/size":286,"@id":"?Marshal@DISPATCH_SERVER_FRAME@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAXKPEAK33@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387808,"/size":286,"@id":"?Marshal@DISPATCH_SERVER_FRAME@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAXKPEAK33@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209068,"/size":22,"@id":"?RecordReturnPreRelease@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20768,"/size":64,"@id":"?Release@CComCat@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664576,"/size":296,"@id":"?SetUpdateOptions@CDefLink@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664528,"/size":296,"@id":"?SetUpdateOptions@CDefLink@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12752,"/size":80,"@id":"IMoniker_BindToObject_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179568,"/size":32,"@id":"__Interceptor_meth198"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191088,"/size":32,"@id":"__Interceptor_meth558"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171088,"/size":32,"@id":"__imp_load_StgIsStorageFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775087,"/size":135,"@id":"`_PictLoadURLSync'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775039,"/size":135,"@id":"`_PictLoadURLSync'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":40,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
