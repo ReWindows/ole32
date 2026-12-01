@@ -15,6 +15,7 @@
 {"@id":"?SendTerminateMsg@CDefClient@@AEAAXXZ","symbol_ids":["?SendTerminateMsg@CDefClient@@AEAAXXZ","CDefClient::SendTerminateMsg"]}
 {"@id":"?Update@CCacheNode@@QEAAJPEAUIDataObject@@KAEAH@Z","symbol_ids":["?Update@CCacheNode@@QEAAJPEAUIDataObject@@KAEAH@Z","CCacheNode::Update"]}
 {"@id":"?UtGetUNICODEData@@YAJKPEADPEAGPEAPEAG@Z","symbol_ids":["?UtGetUNICODEData@@YAJKPEADPEAGPEAPEAG@Z","UtGetUNICODEData"]}
+{"@id":"?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::EnabledStateManager>::destroy"]}
 {"@id":"?get_KeepOriginalFormat@CPicture@@W7EAAJPEAH@Z","symbol_ids":["?get_KeepOriginalFormat@CPicture@@W7EAAJPEAH@Z"]}
 {"@id":"EnumerateRegistryKeys","symbol_ids":["EnumerateRegistryKeys"]}
 {"@id":"InitCallFrame","symbol_ids":["InitCallFrame"]}

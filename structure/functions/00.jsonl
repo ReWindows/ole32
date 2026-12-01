@@ -8,6 +8,7 @@
 {"@id":"?GetRunningObjectTable@CBindCtx@@UEAAJPEAPEAUIRunningObjectTable@@@Z","symbol_ids":["?GetRunningObjectTable@CBindCtx@@UEAAJPEAPEAUIRunningObjectTable@@@Z","CBindCtx::GetRunningObjectTable"]}
 {"@id":"?InitSysConv@CDdeObject@@QEAAHXZ","symbol_ids":["?InitSysConv@CDdeObject@@QEAAHXZ","CDdeObject::InitSysConv"]}
 {"@id":"?ReleaseInterfaces@SSimpleWalker@@QEAAXXZ","symbol_ids":["?ReleaseInterfaces@SSimpleWalker@@QEAAXXZ","SSimpleWalker::ReleaseInterfaces"]}
+{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z","wil::details::ReportUsageToServiceDirect"]}
 {"@id":"?SetAssocValue@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAX@Z","symbol_ids":["?SetAssocValue@CMapKeyToValue@@AEBAXPEAUCAssoc@1@PEAX@Z","CMapKeyToValue::SetAssocValue"]}
 {"@id":"?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z","symbol_ids":["?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z","CLimitedEnum<IEnumFORMATETC,tagFORMATETC>::Skip"]}
 {"@id":"?UnmarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","symbol_ids":["?UnmarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z","CallFrame::UnmarshalParam"]}

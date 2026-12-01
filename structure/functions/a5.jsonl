@@ -8,6 +8,7 @@
 {"@id":"?Save@CCacheNode@@QEAAJPEAUIStorage@@HH@Z","symbol_ids":["?Save@CCacheNode@@QEAAJPEAUIStorage@@HH@Z","CCacheNode::Save"]}
 {"@id":"?SaveAsFile@CPicture@@UEAAJPEAUIStream@@HPEAJ@Z","symbol_ids":["?SaveAsFile@CPicture@@UEAAJPEAUIStream@@HPEAJ@Z","CPicture::SaveAsFile"]}
 {"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ","symbol_ids":["?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ","wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::destroy"]}
+{"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z","wil_details_FeatureReporting_RecordUsageInCache"]}
 {"@id":"BSTR_UserUnmarshal_XFG","symbol_ids":["BSTR_UserUnmarshal_XFG"]}
 {"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_69a057c63c786c100f3ea19039bf15ac> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_69a057c63c786c100f3ea19039bf15ac> >"]}
 {"@id":"CoAllowSetForegroundWindow","symbol_ids":["CoAllowSetForegroundWindow"]}

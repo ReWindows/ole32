@@ -10,6 +10,7 @@
 {"@id":"?QueryInterface@CPicture@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPicture@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetAdvise@CCacheViewImpl@COleCache@@UEAAJKKPEAUIAdviseSink@@@Z","symbol_ids":["?SetAdvise@CCacheViewImpl@COleCache@@UEAAJKKPEAUIAdviseSink@@@Z","COleCache::CCacheViewImpl::SetAdvise"]}
 {"@id":"?SetClientSite@CDefObject@@UEAAJPEAUIOleClientSite@@@Z","symbol_ids":["?SetClientSite@CDefObject@@UEAAJPEAUIOleClientSite@@@Z","CDefObject::SetClientSite"]}
+{"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","wil::details::WilApi_GetFeatureEnabledState"]}
 {"@id":"RegOpenOtherKeyExW","symbol_ids":["RegOpenOtherKeyExW"]}
 {"@id":"__Interceptor_meth753","symbol_ids":["__Interceptor_meth753"]}
 {"@id":"__Interceptor_meth76","symbol_ids":["__Interceptor_meth76"]}

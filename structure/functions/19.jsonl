@@ -15,6 +15,7 @@
 {"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
 {"@id":"__Interceptor_meth105","symbol_ids":["__Interceptor_meth105"]}
 {"@id":"__Interceptor_meth185","symbol_ids":["__Interceptor_meth185"]}
+{"@id":"__imp_load_WtdProcessString","symbol_ids":["__imp_load_WtdProcessString"]}
 {"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
 {"@id":"`CMap<unsigned short *,unsigned short * &,unsigned long,unsigned long &>::SetAt'::`1'::catch$0","symbol_ids":["`CMap<unsigned short *,unsigned short * &,unsigned long,unsigned long &>::SetAt'::`1'::catch$0"]}
 {"@id":"`dynamic atexit destructor for 'epatm''","symbol_ids":["`dynamic atexit destructor for 'epatm''"]}

@@ -16,6 +16,7 @@
 {"@id":"?ReleaseAllItems@CDefClient@@QEAAXXZ","symbol_ids":["?ReleaseAllItems@CDefClient@@QEAAXXZ","CDefClient::ReleaseAllItems"]}
 {"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","wil::StoredFailureInfo::SetFailureInfo"]}
 {"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","wil::details_abi::SubscriptionList::SubscribeUnderLock"]}
+{"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::EnabledStateManager>::construct"]}
 {"@id":"CoTryGetInterceptorForAppModelVirtualization","symbol_ids":["CoTryGetInterceptorForAppModelVirtualization"]}
 {"@id":"CreateObjrefMoniker","symbol_ids":["CreateObjrefMoniker"]}
 {"@id":"__Interceptor_meth339","symbol_ids":["__Interceptor_meth339"]}

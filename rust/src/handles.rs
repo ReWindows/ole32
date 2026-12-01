@@ -1517,6 +1517,9 @@ pub struct XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Wind
 pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_0a18120dc7dcec8cb07768015f9b0617 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1613,6 +1616,9 @@ pub struct lambda_9f3a313a80b1998716fcb00bc3974d23 { _opaque: [u8; 0] }
 pub struct lambda_a4e555621f6ed4efaaeeaa7992cb2190 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_b2e3b810243455f1068e53fb5cb0f92b { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1656,6 +1662,9 @@ pub struct lambda_f9b686faf07558546d2e0b9f147c5283 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fcb92e6a7323f565a84aeece59385ee4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_ffa983ffbf68526ea3a3e363083aba95 { _opaque: [u8; 0] }
