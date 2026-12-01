@@ -113,6 +113,8 @@ extern "C" {
 // Export: STGMEDIUM_UserSize64 (ABI unverified)
 // Export: STGMEDIUM_UserUnmarshal (ABI unverified)
 // Export: STGMEDIUM_UserUnmarshal64 (ABI unverified)
+// Export: OleConvertOLESTREAMToIStorage2 (ABI unverified)
+// Export: OleConvertOLESTREAMToIStorageEx2 (ABI unverified)
 // Export: ReadClassStg (ABI unverified)
 // Export: ReadClassStgStub (ABI unverified)
 // Export: ReadStorageProperties (ABI unverified)
