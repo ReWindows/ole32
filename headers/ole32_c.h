@@ -216,6 +216,8 @@ extern "C" {
 // Export: CoRegisterMessageFilter (ABI unverified)
 // Export: CoRegisterSurrogateEx (ABI unverified)
 // Export: CoUnloadingWOW (ABI unverified)
+// Export: OleConvertOLESTREAMToIStorage2 (ABI unverified)
+// Export: OleConvertOLESTREAMToIStorageEx2 (ABI unverified)
 // Export: CoCheckElevationEnabled (ABI unverified)
 // Export: CoGetSystemWow64DirectoryW (ABI unverified)
 // Export: DeletePatternAndExtensionTables (ABI unverified)
