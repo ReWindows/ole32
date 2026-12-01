@@ -8,7 +8,7 @@
     "claims": "build:records",
     "classes": "structure:value",
     "conflicts": "build:value",
-    "enums": "structure:value",
+    "enums": "structure:records",
     "evidence": "build:records",
     "functions": "structure:records",
     "pdb_records": "structure:value",

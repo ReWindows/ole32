@@ -1,15 +1,2 @@
-{"@id":"DestroyRunningObjectTable","symbol_ids":["DestroyRunningObjectTable"]}
-{"@id":"ReadOleStg","symbol_ids":["ReadOleStg"]}
-{"@id":"SNB_UserFree","symbol_ids":["SNB_UserFree"]}
-{"@id":"sub_00033284","symbol_ids":["sub_00033284"]}
-{"@id":"sub_00044D20","symbol_ids":["sub_00044D20"]}
-{"@id":"sub_0004F5F0","symbol_ids":["sub_0004F5F0"]}
-{"@id":"sub_00061420","symbol_ids":["sub_00061420"]}
-{"@id":"sub_0006A644","symbol_ids":["sub_0006A644"]}
-{"@id":"sub_00085E1C","symbol_ids":["sub_00085E1C"]}
-{"@id":"sub_00088778","symbol_ids":["sub_00088778"]}
-{"@id":"sub_000888B8","symbol_ids":["sub_000888B8"]}
-{"@id":"sub_000AC5F8","symbol_ids":["sub_000AC5F8"]}
-{"@id":"sub_000CF430","symbol_ids":["sub_000CF430"]}
-{"@id":"sub_000CFD30","symbol_ids":["sub_000CFD30"]}
-{"@id":"sub_000D1530","symbol_ids":["sub_000D1530"]}
+{"@id":"DestroyRunningObjectTable","symbol_ids":["DestroyRunningObjectTable","DestroyRunningObjectTable_Forwarder"]}
+{"@id":"__imp_load_CheckInitDde","symbol_ids":["__imp_load_CheckInitDde"]}
