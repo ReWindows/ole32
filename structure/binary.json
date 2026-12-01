@@ -1,9 +1,18 @@
 {
+  "dependencies": [
+    "GDI32.dll",
+    "KERNEL32.dll",
+    "KERNELBASE.dll",
+    "RPCRT4.dll",
+    "USER32.dll",
+    "combase.dll",
+    "ntdll.dll"
+  ],
   "file": "ole32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "08C3DA6EF1B84CD2BA46306E8530C077",
+  "pdb_guid": "F9482FA40371412389B340BB3D2FFB25",
   "pdb_name": "ole32.pdb",
-  "sha256": "435cb732f5b1d4713ca2986e8de01a18e4d22a397f06a7ea7f258b0d8ab847b2",
-  "timestamp": "1558408602"
+  "sha256": "3b7cee351376199586599793f89d1279c8fdc606d5455019149c2373635647af",
+  "timestamp": "1560400771"
 }
