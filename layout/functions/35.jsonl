@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":575928,"/size":108,"@id":"??$InvokeIfActive@V<lambda_25839262837d068401bf8c3397db2d8a>@@@ClipboardDataObjectTask@@QEAAJV<lambda_25839262837d068401bf8c3397db2d8a>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":873368,"/size":286,"@id":"??$MakeAndInitialize@VOleClassInfoDataFormatIterator@@UIOleDataFormatIterator@@PEAUIOleClassInfo@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@$$QEAPEAUIOleClassInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576008,"/size":108,"@id":"??$InvokeIfActive@V<lambda_25839262837d068401bf8c3397db2d8a>@@@ClipboardDataObjectTask@@QEAAJV<lambda_25839262837d068401bf8c3397db2d8a>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873448,"/size":286,"@id":"??$MakeAndInitialize@VOleClassInfoDataFormatIterator@@UIOleDataFormatIterator@@PEAUIOleClassInfo@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@$$QEAPEAUIOleClassInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100976,"/size":14,"@id":"?AddRef@CAbstractStream@@MEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176304,"/size":32,"@id":"?AddRef@CDdeServerCallMgr@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79564,"/size":41,"@id":"?CanBeAgedOut@?$CALLFRAME_CACHE_ENTRY@UINTERFACE_HELPER_CLSID@@@@QEAAHK@Z"}
@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101632,"/size":14,"@id":"?GetSizeMax@CLUAMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359472,"/size":58,"@id":"?Invoke@?$AdHocCallFrame@UIElementBehavior@@V<lambda_c9f70ef396276824209f5bb13f61de84>@@@@UEAAJPEAXZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448860,"/size":150,"@id":"?MakeGlobal@@YAPEAXPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832084,"/size":244,"@id":"?OnHelp@CPageHolder@@IEAAHPEAUtagNMHDR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832164,"/size":244,"@id":"?OnHelp@CPageHolder@@IEAAHPEAUtagNMHDR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307152,"/size":77,"@id":"?ParseDisplayName@CAntiMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860680,"/size":168,"@id":"?SetRegistryValue@@YAJUHREG@@PEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860760,"/size":168,"@id":"?SetRegistryValue@@YAJUHREG@@PEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":153,"@id":"ExecuteClipboardBrokerFunctionAndTryToRecoverIfFailureLikelyToIndicateBrokerAbnormalTermination<<lambda_c423ec492903d37bedc0b5c6ae7700cf> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":32,"@id":"__Interceptor_meth329"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151040,"/size":32,"@id":"__Interceptor_meth347"}
