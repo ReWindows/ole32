@@ -1,22 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":607888,"/size":48,"@id":"#ordinal822"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395196,"/size":18,"@id":"??$MakeAdHocCallFrame@UIOleInPlaceObject@@V<lambda_e225fcb61db02045a776fc8c7ed2b6cf>@@@@YA?AV?$AdHocCallFrame@UIOleInPlaceObject@@V<lambda_e225fcb61db02045a776fc8c7ed2b6cf>@@@@$$QEAV<lambda_e225fcb61db02045a776fc8c7ed2b6cf>@@PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397772,"/size":46,"@id":"??1?$AdHocInterceptor@UIOleWindow@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281744,"/size":28,"@id":"??1?$MakeAllocator@V?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237076,"/size":151,"@id":"?Acquire@Git@Details@Internal@Windows@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248448,"/size":154,"@id":"?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832992,"/size":76,"@id":"?GetHelpDir@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762068,"/size":1159,"@id":"?GetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104960,"/size":30,"@id":"?InternalRelease@?$ComPtr@UIClipboardTaskCompletion@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745632,"/size":98,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134848,"/size":195,"@id":"?QueryInterface@CSessionMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136328,"/size":381,"@id":"?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314688,"/size":255,"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376892,"/size":470,"@id":"?TryForAppModelVirtualization@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779536,"/size":352,"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850944,"/size":32,"@id":"__Interceptor_meth106"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852864,"/size":32,"@id":"__Interceptor_meth166"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853792,"/size":32,"@id":"__Interceptor_meth195"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868064,"/size":32,"@id":"__Interceptor_meth641"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884544,"/size":12,"@id":"`dynamic atexit destructor for 'g_sys''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847555,"/size":12,"@id":"wcscmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18512,"/size":30,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":96,"@id":"#ordinal822"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6917,"/size":18,"@id":"__imp_load_OleGetPackageClipboardOwner"}
