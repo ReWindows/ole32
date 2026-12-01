@@ -1,0 +1,38 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from ole32.dll by Windissect. 11 member(s).
+class CEnumClassesOfCategories {
+public:
+    // Category: Refcount | Source: PDB Internal
+    // Symbol: ?AddRef@CEnumClassesOfCategories@@UEAAKXZ
+    virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CEnumClassesOfCategories@@QEAA@XZ
+    CEnumClassesOfCategories();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Clone@CEnumClassesOfCategories@@UEAAJPEAPEAUIEnumGUID@@@Z
+    virtual long Clone(IEnumGUID * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Initialize@CEnumClassesOfCategories@@QEAAJKQEBU_GUID@@K0PEAUIEnumGUID@@@Z
+    long Initialize(unsigned long, _GUID const * const, unsigned long, _GUID const * const, IEnumGUID *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Next@CEnumClassesOfCategories@@UEAAJKPEAU_GUID@@PEAK@Z
+    virtual long Next(unsigned long, _GUID *, unsigned long *);
+    // Category: Refcount | Source: PDB Internal
+    // Symbol: ?QueryInterface@CEnumClassesOfCategories@@UEAAJAEBU_GUID@@PEAPEAX@Z
+    virtual long QueryInterface(_GUID const &, void * *);
+    // Category: Refcount | Source: PDB Internal
+    // Symbol: ?Release@CEnumClassesOfCategories@@UEAAKXZ
+    virtual unsigned long Release();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Reset@CEnumClassesOfCategories@@UEAAJXZ
+    virtual long Reset();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Skip@CEnumClassesOfCategories@@UEAAJK@Z
+    virtual long Skip(unsigned long);
+private:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetCategories@CEnumClassesOfCategories@@AEAAJKQEBU_GUID@@K0@Z
+    long SetCategories(unsigned long, _GUID const * const, unsigned long, _GUID const * const);
+};
