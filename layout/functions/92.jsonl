@@ -1,1 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19584,"/size":224,"@id":"OleFlushClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535404,"/size":145,"@id":"<lambda_836e7d385a2f66b21de6219d36735beb>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194752,"/size":16,"@id":"?AddRef@CPicture@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327176,"/size":133,"@id":"?CharPrevStub@@YAPEAGPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248560,"/size":212,"@id":"?CreateInstance@CStdClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592448,"/size":101,"@id":"?EnumDAdvise@CDefObject@@UEAAJPEAPEAUIEnumSTATDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556800,"/size":18,"@id":"?GetCanonicalFormatEtc@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525256,"/size":155,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_SuspendPerAppBroker@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525856,"/size":27,"@id":"?GetExternalReference@CClipboardBrokerExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746168,"/size":106,"@id":"?NewAssoc@?$CMap@PEAGAEAPEAGKAEAK@@IEAAPEAUCAssoc@1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64544,"/size":103,"@id":"?Release@CClipDataObject@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133920,"/size":40,"@id":"?Release@CallFrame@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71840,"/size":7,"@id":"?Reset@CEnumConnectionsImpl@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635504,"/size":498,"@id":"?UnbindSource@CDefLink@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90220,"/size":70,"@id":"?wCoIsOle1Class@@YAHAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265712,"/size":40,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252000,"/size":16,"@id":"FmtIdToPropStgName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808144,"/size":256,"@id":"IViewObject_Draw_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517312,"/size":192,"@id":"OleFlushClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158261,"/size":6,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149880,"/size":60,"@id":"_RTC_Terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161536,"/size":32,"@id":"__Interceptor_meth104"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163584,"/size":32,"@id":"__Interceptor_meth168"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168992,"/size":32,"@id":"__Interceptor_meth337"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159776,"/size":32,"@id":"__Interceptor_meth49"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5712,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

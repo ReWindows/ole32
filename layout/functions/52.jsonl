@@ -1,1 +1,20 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28781,"/size":12,"@id":"__imp_load_OleQueryLinkFromData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29140,"/size":86,"@id":"?AllButLast@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665040,"/size":243,"@id":"?CComCatCSCF_CreateInstance@@YAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553088,"/size":75,"@id":"?Commit@CLimitedWritableStorage@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384976,"/size":1593,"@id":"?Free@CallFrame@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625488,"/size":51,"@id":"?GetDataDelegate@CDefLink@@QEAAPEAUIDataObject@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":336,"@id":"?GetObjectParam@CBindCtx@@UEAAJPEAGPEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291648,"/size":268,"@id":"?IsEqual@CFileMoniker@@UEAAJPEAUIMoniker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558896,"/size":83,"@id":"?MTATaskCleanupWorker@ClipboardDataObjectTask@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562304,"/size":37,"@id":"?Reset@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275880,"/size":112,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655488,"/size":168,"@id":"?UtGetTempFileName@@YAJPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763360,"/size":65,"@id":"?WriteStorageProperties@@YAJPEAUIStorage@@AEBU_GUID@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15484,"/size":145,"@id":"?_IsRunning@CRunningObjectTable@@QEAAJPEAUIMoniker@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547076,"/size":127,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_c315d12cb20436e91ebeb687bfdd2fdb> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163968,"/size":32,"@id":"__Interceptor_meth180"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166912,"/size":32,"@id":"__Interceptor_meth272"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188832,"/size":32,"@id":"__Interceptor_meth957"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190176,"/size":32,"@id":"__Interceptor_meth999"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153823,"/size":12,"@id":"__imp_load_StgOpenPropStg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153077,"/size":135,"@id":"__imp_load_SxsOleAut32MapReferenceClsidToConfiguredClsid"}

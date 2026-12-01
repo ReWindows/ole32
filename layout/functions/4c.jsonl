@@ -1,4 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":160,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29299,"/size":12,"@id":"__imp_load_DoDragDrop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29251,"/size":12,"@id":"__imp_load_OleQueryCreateFromData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27472,"/size":384,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156416,"/size":11,"@id":"<lambda_d64c09e3389636de49564d6f505e1f63>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744276,"/size":36,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121032,"/size":123,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71344,"/size":13,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":224,"@id":"?GetMarshalSizeMax@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":8,"@id":"?InnerAddRef@Interceptor@@EEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527616,"/size":73,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":246,"@id":"?Release@CBindCtx@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11612,"/size":30,"@id":"?RoundDiv@@YAJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714448,"/size":68,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58804,"/size":156,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169120,"/size":32,"@id":"__Interceptor_meth341"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183520,"/size":32,"@id":"__Interceptor_meth791"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185696,"/size":32,"@id":"__Interceptor_meth859"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187136,"/size":32,"@id":"__Interceptor_meth904"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187936,"/size":32,"@id":"__Interceptor_meth929"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146656,"/size":212,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196096,"/size":5,"@id":"`dynamic atexit destructor for 'g_processToken''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5600,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

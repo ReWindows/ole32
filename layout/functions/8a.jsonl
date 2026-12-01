@@ -1,1 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11968,"/size":224,"@id":"RevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783328,"/size":43,"@id":"?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130424,"/size":366,"@id":"?CheckTypeInfo@@YAJPEAUITypeInfo@@PEAPEAU1@1PEAGPEAHPEAU_GUID@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126844,"/size":179,"@id":"?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495208,"/size":92,"@id":"?GetDataHere@CCacheNode@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501196,"/size":38,"@id":"?GetItem@?$CArray@VCFormatEtc@@@@QEAAPEAVCFormatEtc@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512660,"/size":492,"@id":"?GetOwnerLink@@YAJPEAUIDataObject@@PEAUtagSTGMEDIUM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594528,"/size":247,"@id":"?InitFromData@CDefObject@@UEAAJPEAUIDataObject@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587376,"/size":194,"@id":"?IsObjectMenu@CFrameFilter@@QEAAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304016,"/size":440,"@id":"?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194384,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193664,"/size":16,"@id":"?Release@CDefObject@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717008,"/size":58,"@id":"?put_Weight@CFont@@UEAAJF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190960,"/size":160,"@id":"COMInterceptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544684,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_317458df957f0d6b9f31816a041f528e> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806336,"/size":96,"@id":"IEnumSTATDATA_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62544,"/size":68,"@id":"RevokeDragDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172416,"/size":32,"@id":"__Interceptor_meth444"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180192,"/size":32,"@id":"__Interceptor_meth687"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181504,"/size":32,"@id":"__Interceptor_meth728"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154419,"/size":12,"@id":"__imp_load_EdpGetAppLockerUniqueAppIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703009,"/size":29,"@id":"`SysInfo::GetRainbowPalette'::`1'::fin$0"}

@@ -1,1 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6224,"/size":224,"@id":"CheckInitDde"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778920,"/size":229,"@id":"??$MakeAndInitialize@VComClassIterator@@UIComClassIterator@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIComClassIterator@@AEAVComClassIterator@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782044,"/size":191,"@id":"??0TypeLibRegistrationEnumerator@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192048,"/size":16,"@id":"?AddRef@Interceptor@@G7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440000,"/size":49,"@id":"?GetMoniker@COleObjectImpl@CDdeObject@@UEAAJKKPEAPEAUIMoniker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434800,"/size":17,"@id":"?IsConnected@CProxyManagerImpl@CDdeObject@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58300,"/size":28,"@id":"?IsEnabled@ComTrace@@SA_NE_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250016,"/size":362,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286016,"/size":94,"@id":"?OnStartBinding@DefaultIBindStatusCallback@@UEAAJKPEAUIBinding@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":16,"@id":"?QueryInterface@CFont@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192000,"/size":16,"@id":"?Release@CSessionMoniker@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":16,"@id":"?Release@ComPsClassFactory@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448764,"/size":201,"@id":"?SrvrHandleIncomingCall@@YAJPEAVCDDEServer@@PEAUHWND__@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529904,"/size":184,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToService@@YAXPEATwil_details_FeaturePropertyCache@@IPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324776,"/size":104,"@id":"CLSIDFromOle1Class"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":184,"@id":"CheckInitDde"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340976,"/size":112,"@id":"FLAG_STGMEDIUM_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774476,"/size":468,"@id":"RtlWriteDecodedUcsDataIntoSmartLBlobUcsWritingContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520116,"/size":127,"@id":"RunSyncOnMTAThread<<lambda_4f2bc6108acc8f8ce13bb87c996f4cac> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163264,"/size":32,"@id":"__Interceptor_meth158"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158720,"/size":32,"@id":"__Interceptor_meth16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166272,"/size":32,"@id":"__Interceptor_meth252"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169408,"/size":32,"@id":"__Interceptor_meth350"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188320,"/size":32,"@id":"__Interceptor_meth941"}

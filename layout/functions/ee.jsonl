@@ -1,1 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15328,"/size":240,"@id":"WriteFmtUserTypeStg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72208,"/size":14,"@id":"?AddRef@CallFrame@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552576,"/size":250,"@id":"?Clone@CLimitedWritableStream@@UEAAJPEAPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317204,"/size":110,"@id":"?DeleteExtent@CExtentList@@QEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255108,"/size":153,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624128,"/size":202,"@id":"?GetAbsMkFromRel@CDefLink@@AEAAJPEAPEAUIMoniker@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775876,"/size":153,"@id":"?GetPsmKeyFromProcessHandle@CallerIdentity@@YAJPEAXPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684416,"/size":26,"@id":"?GetRuntimeClassName@ChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719072,"/size":179,"@id":"?GetSizeMax@CPicture@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279728,"/size":490,"@id":"?GetTimeOfLastChange@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328228,"/size":922,"@id":"?HMETAFILEPICT_UserUnmarshalWorker64@@YAPEAEPEAKPEAEPEAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687808,"/size":60,"@id":"?Lookup@?$XHashMap@PEAUHSTRING__@@PEAUIInspectable@@UKeyTraits@?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@V?$CElementTraits@PEAUIInspectable@@@XWinRT@@@XWinRT@@QEAAJAEBQEAUHSTRING__@@PEAPEAVCPair@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256784,"/size":51,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391020,"/size":237,"@id":"?OutInit@CallFrame@@QEAAXPEAV1@PEAPEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426396,"/size":201,"@id":"?Poke@CDdeObject@@AEAAJGPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612672,"/size":94,"@id":"?QueryInterface@CEMfObject@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192320,"/size":16,"@id":"?QueryInterface@LEGACY_INTERCEPTOR@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527232,"/size":217,"@id":"?RegisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@PEAUIDropTarget@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655036,"/size":311,"@id":"?UtCompareTargetDevice@@YAHPEAUtagDVTARGETDEVICE@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486912,"/size":128,"@id":"OleIsRunning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519748,"/size":119,"@id":"RunSyncOnMTAThread<<lambda_060ccd6dc978ed2473e30738057e05f0> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84592,"/size":320,"@id":"WriteFmtUserTypeStg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176544,"/size":32,"@id":"__Interceptor_meth573"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180992,"/size":32,"@id":"__Interceptor_meth712"}
