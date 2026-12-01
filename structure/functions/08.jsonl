@@ -1,1 +1,26 @@
-{"@id":"IsBindMonikerPresent","symbol_ids":["IsBindMonikerPresent","IsCLSIDFromProgIDExPresent","IsCoDosDateTimeToFileTimePresent","IsCoFileTimeNowPresent","IsCoFileTimeToDosDateTimePresent","IsCoFreeAllLibrariesPresent","IsCoFreeLibraryPresent","IsCoLoadLibraryPresent","IsCreateAntiMonikerPresent","IsCreateClassMonikerPresent","IsCreateDataCachePresent","IsCreateGenericCompositePresent","IsCreateILockBytesOnHGlobalPresent","IsCreateObjrefMonikerPresent","IsGetClassFilePresent","IsOleCreateEmbeddingHelperPresent","IsOleFlushClipboardPresent","IsOleGetClipboardPresent","IsOleIsCurrentClipboardPresent","IsOleLoadFromStreamPresent","IsOleSetClipboardPresent","IsOleSetMenuDescriptorPresent","IsReadClassStgPresent","IsReadClassStmPresent","IsStgCreateDocfileOnILockBytesPresent","IsStgCreatePropSetStgPresent","IsStgCreateStorageExPresent","IsStgIsStorageFilePresent","IsStgOpenStoragePresent","IsWriteClassStgPresent","IsWriteClassStmPresent"]}
+{"@id":"?AddRef@LEGACY_INTERCEPTOR@@UEAAKXZ","symbol_ids":["?AddRef@LEGACY_INTERCEPTOR@@UEAAKXZ","LEGACY_INTERCEPTOR::AddRef"]}
+{"@id":"?Convert20TargetDevice@@YAJPEBUtagDVTARGETDEVICE@@PEAPEAX@Z","symbol_ids":["?Convert20TargetDevice@@YAJPEBUtagDVTARGETDEVICE@@PEAPEAX@Z","Convert20TargetDevice"]}
+{"@id":"?CountSegments@@YAHPEAG@Z","symbol_ids":["?CountSegments@@YAHPEAG@Z","CountSegments"]}
+{"@id":"?GetStm@CCacheNode@@QEAAPEAUIStream@@HK@Z","symbol_ids":["?GetStm@CCacheNode@@QEAAPEAUIStream@@HK@Z","CCacheNode::GetStm"]}
+{"@id":"?GetTimeOfLastChange@CFilteredRunningObjectTable@@EEAAJPEAUIMoniker@@PEAU_FILETIME@@@Z","symbol_ids":["?GetTimeOfLastChange@CFilteredRunningObjectTable@@EEAAJPEAUIMoniker@@PEAU_FILETIME@@@Z","CFilteredRunningObjectTable::GetTimeOfLastChange"]}
+{"@id":"?GetTimeOfLastChange@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","symbol_ids":["?GetTimeOfLastChange@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z","CItemMoniker::GetTimeOfLastChange"]}
+{"@id":"?Load@OLEAUTOMATION_FUNCTIONS@@AEAAXXZ","symbol_ids":["?Load@OLEAUTOMATION_FUNCTIONS@@AEAAXXZ","OLEAUTOMATION_FUNCTIONS::Load"]}
+{"@id":"?MarshalInterface@CMarshalImplPStream@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z","symbol_ids":["?MarshalInterface@CMarshalImplPStream@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z","CMarshalImplPStream::MarshalInterface"]}
+{"@id":"?OnLowResource@DefaultIBindStatusCallback@@UEAAJK@Z","symbol_ids":["?OnLowResource@DefaultIBindStatusCallback@@UEAAJK@Z","DefaultIBindStatusCallback::OnLowResource"]}
+{"@id":"?RequestData@CDefClient@@QEAAJPEAUHWND__@@GGPEAPEAX@Z","symbol_ids":["?RequestData@CDefClient@@QEAAJPEAUHWND__@@GGPEAPEAX@Z","CDefClient::RequestData"]}
+{"@id":"?SearchItem@CDefClient@@AEAAPEAV1@PEAG@Z","symbol_ids":["?SearchItem@CDefClient@@AEAAPEAV1@PEAG@Z","CDefClient::SearchItem"]}
+{"@id":"?Skip@CCompositeMonikerEnum@@UEAAJK@Z","symbol_ids":["?Skip@CCompositeMonikerEnum@@UEAAJK@Z","CCompositeMonikerEnum::Skip"]}
+{"@id":"?UtMFStmToPlaceableMFStm@@YAJPEAUIStream@@KJJ0@Z","symbol_ids":["?UtMFStmToPlaceableMFStm@@YAJPEAUIStream@@KJJ0@Z","UtMFStmToPlaceableMFStm"]}
+{"@id":"?_LocalFree@@YAXPEAX@Z","symbol_ids":["?_LocalFree@@YAXPEAX@Z","_LocalFree"]}
+{"@id":"?wCompatibleClasses@@YAJGG@Z","symbol_ids":["?wCompatibleClasses@@YAJGG@Z","wCompatibleClasses"]}
+{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_d5ed4b378e89d24d7ab73b157cd8aa34> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_d5ed4b378e89d24d7ab73b157cd8aa34> >"]}
+{"@id":"IEnumConnectionPoints_Next_Proxy","symbol_ids":["IEnumConnectionPoints_Next_Proxy"]}
+{"@id":"IsDeleteObjectPresent","symbol_ids":["IsDeleteObjectPresent"]}
+{"@id":"MTAThreadPoolWorker<<lambda_cd402b0c4cd6107e26eab4e8d790772b> >","symbol_ids":["MTAThreadPoolWorker<<lambda_cd402b0c4cd6107e26eab4e8d790772b> >"]}
+{"@id":"PropVariantCopy","symbol_ids":["PropVariantCopy"]}
+{"@id":"StringExValidateDestW","symbol_ids":["StringExValidateDestW"]}
+{"@id":"__Interceptor_meth696","symbol_ids":["__Interceptor_meth696"]}
+{"@id":"__Interceptor_meth743","symbol_ids":["__Interceptor_meth743"]}
+{"@id":"__Interceptor_meth800","symbol_ids":["__Interceptor_meth800"]}
+{"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}
+{"@id":"`ClassRegistration::Register'::`1'::fin$2","symbol_ids":["`ClassRegistration::Register'::`1'::fin$2"]}
