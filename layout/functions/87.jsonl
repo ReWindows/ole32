@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":534364,"/size":96,"@id":"??$InvokeIfActive@V<lambda_9d90f571bb068586cb712394869a611f>@@@ClipboardDataObjectTask@@QEAAJV<lambda_9d90f571bb068586cb712394869a611f>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534020,"/size":96,"@id":"??$InvokeIfActive@V<lambda_9d90f571bb068586cb712394869a611f>@@@ClipboardDataObjectTask@@QEAAJV<lambda_9d90f571bb068586cb712394869a611f>@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37304,"/size":18,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348224,"/size":18,"@id":"?AddRef@MarshallingChannel@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681616,"/size":413,"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662320,"/size":323,"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446408,"/size":203,"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369908,"/size":347,"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588580,"/size":399,"@id":"CreateEnumFormatEtc10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348208,"/size":18,"@id":"?AddRef@MarshallingChannel@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681520,"/size":413,"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662400,"/size":323,"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446344,"/size":203,"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369920,"/size":347,"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588596,"/size":399,"@id":"CreateEnumFormatEtc10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165760,"/size":16,"@id":"ObjectStublessClient15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40416,"/size":192,"@id":"OleTranslateColorExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140528,"/size":32,"@id":"SafeAllocaFreeToHeap"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194992,"/size":32,"@id":"__Interceptor_meth750"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199472,"/size":32,"@id":"__Interceptor_meth890"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200592,"/size":32,"@id":"__Interceptor_meth925"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712606,"/size":27,"@id":"`CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711041,"/size":29,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712510,"/size":27,"@id":"`CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710945,"/size":29,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}
