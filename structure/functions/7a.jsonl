@@ -4,6 +4,7 @@
 {"@id":"?DAdvise@CDragDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z","symbol_ids":["?DAdvise@CDragDataObject@@UEAAJPEAUtagFORMATETC@@KPEAUIAdviseSink@@PEAK@Z","CDragDataObject::DAdvise"]}
 {"@id":"?EnumVerbs@COleObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumOLEVERB@@@Z","symbol_ids":["?EnumVerbs@COleObjectImpl@CDdeObject@@UEAAJPEAPEAUIEnumOLEVERB@@@Z","?GetUserType@COleObjectImpl@CDdeObject@@UEAAJKPEAPEAG@Z","CDdeObject::COleObjectImpl::EnumVerbs","CDdeObject::COleObjectImpl::GetUserType"]}
 {"@id":"?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z","symbol_ids":["?InitFromRegDb@CEnumFmt10@@UEAAJPEAUHKEY__@@@Z","CEnumFmt10::InitFromRegDb"]}
+{"@id":"?OurRtlAllocateStringRoutine@?A0x44f273f4@@YAPEAX_K@Z","symbol_ids":["?OurRtlAllocateStringRoutine@?A0x44f273f4@@YAPEAX_K@Z","SafeAllocaAllocateFromHeap","`anonymous namespace'::OurRtlAllocateStringRoutine"]}
 {"@id":"?QueryInterface@CObjrefMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CObjrefMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"BSTR_UserFree64","symbol_ids":["BSTR_UserFree64"]}
 {"@id":"DestroyRunningObjectTable","symbol_ids":["DestroyRunningObjectTable"]}
