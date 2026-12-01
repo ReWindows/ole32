@@ -54,6 +54,6 @@
 {"/rva":1146816,"/size":0,"/vaddr":6443597760,"@id":"__hmod__api_ms_win_core_com_l1_1_2_dll"}
 {"/rva":968560,"/size":0,"/vaddr":6443419504,"@id":"__imp_LogicalToPhysicalDpiPointForWindow"}
 {"/rva":969896,"/size":0,"/vaddr":6443420840,"@id":"__imp_RegQueryInfoKeyA"}
-{"/rva":1021436,"/size":0,"/vaddr":6443472380,"@id":"_tlgEvent#58"}
+{"/rva":1021405,"/size":0,"/vaddr":6443472349,"@id":"_tlgEvent#58"}
 {"/procedure_size":116,"/rva":158832,"/size":116,"/vaddr":6442609776,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec>::ReportUsage"}
 {"/procedure_size":179,"/rva":282048,"/size":179,"/vaddr":6442732992,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal"}

@@ -50,7 +50,7 @@
 {"/procedure_size":37,"/rva":80268,"/size":37,"/vaddr":6442531212,"@id":"MD_INTERFACE::`scalar deleting destructor'"}
 {"/procedure_size":1411,"/rva":704000,"/size":1411,"/vaddr":6443154944,"@id":"MakeVerbList"}
 {"/procedure_size":168,"/rva":29392,"/size":168,"/vaddr":6442480336,"@id":"Microsoft::WRL::FtmBase::FtmBase"}
-{"/rva":1031912,"/size":0,"/vaddr":6443482856,"@id":"OLE_Clipboard_IsCurrentClipboard_Stop"}
+{"/rva":1031880,"/size":0,"/vaddr":6443482824,"@id":"OLE_Clipboard_IsCurrentClipboard_Stop"}
 {"/rva":509760,"/size":432,"/vaddr":6442960704,"@id":"OleCreateLinkEx"}
 {"/rva":133168,"/size":16,"/vaddr":6442584112,"@id":"SNB_UserFree64"}
 {"/procedure_size":43,"/rva":819624,"/size":43,"/vaddr":6443270568,"@id":"SysInfo::FScrPalette"}
@@ -67,5 +67,5 @@
 {"/rva":970608,"/size":0,"/vaddr":6443421552,"@id":"__imp__o__purecall"}
 {"/rva":997136,"/size":0,"/vaddr":6443448080,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
 {"/rva":1013942,"/size":0,"/vaddr":6443464886,"@id":"_tlgEvent#7"}
-{"/procedure_size":151,"/rva":141100,"/size":151,"/vaddr":6442592044,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::GetCurrentFeatureEnabledState"}
+{"/procedure_size":163,"/rva":141100,"/size":163,"/vaddr":6442592044,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::GetCurrentFeatureEnabledState"}
 {"/procedure_size":5,"/rva":164508,"/size":5,"/vaddr":6442615452,"@id":"wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HDC__ *,void (__cdecl*)(wil::window_dc) noexcept,&wil::window_dc::close,wistd::integral_constant<unsigned __int64,0>,wil::window_dc,HDC__ *,0,std::nullptr_t> > >::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HDC__ *,void (__cdecl*)(wil::window_dc) noexcept,&wil::window_dc::close,wistd::integral_constant<unsigned __int64,0>,wil::window_dc,HDC__ *,0,std::nullptr_t> > >"}

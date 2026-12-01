@@ -2,7 +2,7 @@
 {"/rva":47732,"/size":0,"/vaddr":6442498676,"@id":"??1CPrivDragDrop@@AEAA@XZ"}
 {"/rva":944160,"/size":0,"/vaddr":6443395104,"@id":"??_7MarshallingChannel@@6BIUnkInner@@@"}
 {"/rva":1029400,"/size":0,"/vaddr":6443480344,"@id":"??_C@_0BJ@LPIBPLMB@Embedding?7StdFileEditing@"}
-{"/rva":1040592,"/size":0,"/vaddr":6443491536,"@id":"??_C@_0CE@NFFJNKNE@TOKEN_SECURITY_ATTRIBUTE_TYPE_I@"}
+{"/rva":1040456,"/size":0,"/vaddr":6443491400,"@id":"??_C@_0CE@NFFJNKNE@TOKEN_SECURITY_ATTRIBUTE_TYPE_I@"}
 {"/rva":1001112,"/size":0,"/vaddr":6443452056,"@id":"??_C@_1BC@GLIGFLDD@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs@"}
 {"/rva":104960,"/size":0,"/vaddr":6442555904,"@id":"?AddRef@?$AdHocCallFrame@UISearchProtocol@@V<lambda_c3d9c36ff6c5e276434071298f6b4b2c>@@@@UEAAKXZ"}
 {"/rva":207120,"/size":32,"/vaddr":6442658064,"@id":"?AddRef@CClipClientDataWrapper@@WBA@EAAKXZ"}
@@ -54,12 +54,12 @@
 {"/rva":1147104,"/size":0,"/vaddr":6443598048,"@id":"HotPatchSpareGlobals"}
 {"/rva":996848,"/size":0,"/vaddr":6443447792,"@id":"IID_IEnumConnections"}
 {"/procedure_size":5,"/rva":583952,"/size":5,"/vaddr":6443034896,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IDragDropBroker,Microsoft::WRL::FtmBase>::QueryInterface"}
-{"/rva":1031976,"/size":0,"/vaddr":6443482920,"@id":"OLE_Clipboard_SetClipboard_Stop"}
+{"/rva":1031944,"/size":0,"/vaddr":6443482888,"@id":"OLE_Clipboard_SetClipboard_Stop"}
 {"/procedure_size":317,"/rva":334852,"/size":317,"/vaddr":6442785796,"@id":"WriteDoubleString"}
 {"/rva":169764,"/size":136,"/vaddr":6442620708,"@id":"__GSHandlerCheck_EH4"}
 {"/rva":176384,"/size":32,"/vaddr":6442627328,"@id":"__Interceptor_meth198"}
 {"/rva":187904,"/size":32,"/vaddr":6442638848,"@id":"__Interceptor_meth558"}
-{"/rva":1042600,"/size":0,"/vaddr":6443493544,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":1042592,"/size":0,"/vaddr":6443493536,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":969480,"/size":0,"/vaddr":6443420424,"@id":"__imp_FindResourceW"}
 {"/rva":969016,"/size":0,"/vaddr":6443419960,"@id":"__imp_GetDriveTypeW"}
 {"/rva":134166,"/size":18,"/vaddr":6442585110,"@id":"__imp_load_StgIsStorageFile"}

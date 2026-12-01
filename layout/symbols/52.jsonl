@@ -25,7 +25,7 @@
 {"/rva":766684,"/size":0,"/vaddr":6443217628,"@id":"?UtGetTempFileName@@YAJPEAG0@Z"}
 {"/rva":890192,"/size":0,"/vaddr":6443341136,"@id":"?WriteStorageProperties@@YAJPEAUIStorage@@AEBU_GUID@@GPEAG@Z"}
 {"/rva":230316,"/size":0,"/vaddr":6442681260,"@id":"?_IsRunning@CRunningObjectTable@@QEAAJPEAUIMoniker@@_N@Z"}
-{"/rva":1150280,"/size":0,"/vaddr":6443601224,"@id":"?g_fnRegisterBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@PEAPEAU2@K@ZEA"}
+{"/rva":1150272,"/size":0,"/vaddr":6443601216,"@id":"?g_fnRegisterBindStatusCallback@@3P6AJPEAUIBindCtx@@PEAUIBindStatusCallback@@PEAPEAU2@K@ZEA"}
 {"/procedure_size":48,"/rva":386640,"/size":48,"/vaddr":6442837584,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_0d32688c0356eaf1376562cb0fa29181> >::GetParamInfo"}
 {"/procedure_size":48,"/rva":394496,"/size":48,"/vaddr":6442845440,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_c0fa3d92ef3684ffb99dddd895e07e56> >::SetParam"}
 {"/procedure_size":563,"/rva":75204,"/size":563,"/vaddr":6442526148,"@id":"CALLFRAME_CACHE<INTERFACE_HELPER_CLSID>::AgeOutEntries"}

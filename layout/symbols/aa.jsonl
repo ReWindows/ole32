@@ -27,7 +27,7 @@
 {"/rva":24476,"/size":0,"/vaddr":6442475420,"@id":"?_PictLoadIconToPicInfo@@YAJPEAVCPicture@@PEAUIStream@@KKK@Z"}
 {"/rva":1018786,"/size":0,"/vaddr":6443469730,"@id":"?_tlgEvent@?5??StartActivity@DragDropSession_Initialize@DragDropTelemetry@@QEAAXPEBG0@Z@4U<unnamed-type-_tlgEvent>@?5??123@QEAAX00@Z@B"}
 {"/rva":1019929,"/size":0,"/vaddr":6443470873,"@id":"?_tlgEvent@?P@??DropCancelled@DragDropSession@DragDropTelemetry@@QEAAXXZ@4U<unnamed-type-_tlgEvent>@?P@??123@QEAAXXZ@B"}
-{"/rva":1150384,"/size":0,"/vaddr":6443601328,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
+{"/rva":1150376,"/size":0,"/vaddr":6443601320,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/procedure_size":48,"/rva":391920,"/size":48,"/vaddr":6442842864,"@id":"AdHocCallFrame<IElementBehavior,<lambda_c9f70ef396276824209f5bb13f61de84> >::Marshal"}
 {"/procedure_size":48,"/rva":385568,"/size":48,"/vaddr":6442836512,"@id":"AdHocCallFrame<IOleInPlaceObjectWindowless,<lambda_de8aae3bf856bab3be50d4e660b6e6f6> >::FreeParam"}
 {"/procedure_size":48,"/rva":385568,"/size":48,"/vaddr":6442836512,"@id":"AdHocCallFrame<IPersist,<lambda_77a2b2d0129bbc926517a2760e67553c> >::FreeParam"}
@@ -69,10 +69,10 @@
 {"/rva":969272,"/size":0,"/vaddr":6443420216,"@id":"__imp_InterlockedPushEntrySList"}
 {"/rva":1217496,"/size":0,"/vaddr":6443668440,"@id":"__imp_StgCreateDocfile"}
 {"/procedure_size":12,"/rva":826229,"/size":12,"/vaddr":6443277173,"@id":"`CFont::GetPropsetData'::`1'::dtor$0"}
-{"/rva":1147776,"/size":0,"/vaddr":6443598720,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
+{"/rva":1147760,"/size":0,"/vaddr":6443598704,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
 {"/rva":170099,"/size":12,"/vaddr":6442621043,"@id":"memcpy"}
 {"/procedure_size":167,"/rva":426128,"/size":167,"/vaddr":6442877072,"@id":"utl::vector<unsigned __int64,utl::allocator<unsigned __int64> >::_PushBackOne2<unsigned __int64 const &>"}
 {"/procedure_size":116,"/rva":158088,"/size":116,"/vaddr":6442609032,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec>::ReportUsage"}
 {"/procedure_size":168,"/rva":589220,"/size":168,"/vaddr":6443040164,"@id":"wil::details::FeatureStateManager::SubscribeToUsageFlush"}
 {"/procedure_size":47,"/rva":161620,"/size":47,"/vaddr":6442612564,"@id":"wil::wnf_publish_nothrow"}
-{"/rva":142440,"/size":252,"/vaddr":6442593384,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":142452,"/size":252,"/vaddr":6442593396,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

@@ -1,7 +1,7 @@
 {"/rva":143488,"/size":0,"/vaddr":6442594432,"@id":"??$ActivateInstance@UIJsonArray@Json@Data@Windows@@@Foundation@Windows@@YAJPEAUHSTRING__@@PEAPEAUIJsonArray@Json@Data@1@@Z"}
 {"/rva":358220,"/size":0,"/vaddr":6442809164,"@id":"??$Release@UIMarshallingManager@@@@YAXAEAPEAUIMarshallingManager@@@Z"}
 {"/rva":164520,"/size":0,"/vaddr":6442615464,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHDC__@@P6AXUwindow_dc@wil@@@_E$1?close@23@SAX0@ZU?$integral_constant@_K$0A@@wistd@@U23@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/rva":964664,"/size":0,"/vaddr":6443415608,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleDataFormatIterator@@@WRL@Microsoft@@6B@"}
+{"/rva":965552,"/size":0,"/vaddr":6443416496,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleDataFormatIterator@@@WRL@Microsoft@@6B@"}
 {"/rva":930752,"/size":0,"/vaddr":6443381696,"@id":"??_7CBaseMoniker@@6BIROTData@@@"}
 {"/rva":1000400,"/size":0,"/vaddr":6443451344,"@id":"??_C@_1EE@EHDAEFLK@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAO?$AAL?$AAE?$AAD?$AAr?$AAa?$AAg?$AAS?$AAy@"}
 {"/rva":385280,"/size":0,"/vaddr":6442836224,"@id":"?FindInterface@?$SimpleQIHelper@V?$CAggregatable@V?$AdHocInterceptor@UIPersist@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIPersist@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@U?$InterfaceList@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@@@SAPEAXPEAV?$CAggregatable@V?$AdHocInterceptor@UIPersist@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UIPersist@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@AEBU_GUID@@@Z"}
@@ -39,7 +39,7 @@
 {"/rva":1109306,"/size":0,"/vaddr":6443560250,"@id":"HGLOBAL_UserUnmarshal"}
 {"/rva":1110544,"/size":0,"/vaddr":6443561488,"@id":"HMONITOR_UserFree64"}
 {"/rva":4112,"/size":16,"/vaddr":6442455056,"@id":"IDispatch_Invoke_Proxy"}
-{"/rva":1041368,"/size":0,"/vaddr":6443492312,"@id":"IID_IOlePackagerLinkNotify"}
+{"/rva":1041360,"/size":0,"/vaddr":6443492304,"@id":"IID_IOlePackagerLinkNotify"}
 {"/procedure_size":106,"/rva":799264,"/size":106,"/vaddr":6443250208,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> >::GetIids"}
 {"/procedure_size":358,"/rva":565796,"/size":358,"/vaddr":6443016740,"@id":"OleIsCurrentClipboardInternal"}
 {"/procedure_size":245,"/rva":762092,"/size":245,"/vaddr":6443213036,"@id":"UtPlaceableMFStmToMSDrawNativeStm"}

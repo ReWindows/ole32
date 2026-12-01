@@ -28,7 +28,7 @@
 {"/rva":80620,"/size":0,"/vaddr":6442531564,"@id":"?Shutdown@?$CALLFRAME_CACHE@UNdrTypeInfo@@@@QEAAXXZ"}
 {"/rva":395200,"/size":0,"/vaddr":6442846144,"@id":"?Unmarshal@?$AdHocCallFrame@UIPersistPropertyBag@@V<lambda_202f74d2f2aaa89b3b4034f4f0d0d4a4>@@@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z"}
 {"/rva":1020479,"/size":0,"/vaddr":6443471423,"@id":"?_tlgEvent@?M@??StopActivity@DragDropSession@DragDropTelemetry@@MEAAXXZ@4U<unnamed-type-_tlgEvent>@?M@??123@MEAAXXZ@B"}
-{"/rva":1150376,"/size":0,"/vaddr":6443601320,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
+{"/rva":1150384,"/size":0,"/vaddr":6443601328,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/procedure_size":318,"/rva":386240,"/size":318,"/vaddr":6442837184,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_5f36165614e701fb976ba4b91ba80c82> >::GetNames"}
 {"/procedure_size":52,"/rva":384672,"/size":52,"/vaddr":6442835616,"@id":"AdHocCallFrame<IOleWindow,<lambda_3486a7fc69495c9349b1266d1aff572d> >::Copy"}
 {"/procedure_size":80,"/rva":385408,"/size":80,"/vaddr":6442836352,"@id":"AdHocInterceptor<ISearchProtocol2>::ForwardToSink"}
@@ -68,4 +68,4 @@
 {"/rva":1014273,"/size":0,"/vaddr":6443465217,"@id":"_tlgEvent#10"}
 {"/rva":1144690,"/size":0,"/vaddr":6443595634,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
 {"/procedure_size":52,"/rva":240208,"/size":52,"/vaddr":6442691152,"@id":"wil::ActivityBase<DragDropLogging,1,70368744177664,5,33554432,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<DragDropLogging,1,70368744177664,5,33554432,_TlgReflectorTag_Param0IsProviderType>"}
-{"/procedure_size":126,"/rva":141756,"/size":126,"/vaddr":6442592700,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::ReportUsage"}
+{"/procedure_size":126,"/rva":141768,"/size":126,"/vaddr":6442592712,"@id":"wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::ReportUsage"}

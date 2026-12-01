@@ -4,8 +4,8 @@
 {"/rva":39492,"/size":0,"/vaddr":6442490436,"@id":"??1Completer@?$static_lazy@VOleClipboardTracing@@@details@wil@@QEAA@XZ"}
 {"/rva":945768,"/size":0,"/vaddr":6443396712,"@id":"??_7?$CLimitedEnum@UIEnumSTATSTG@@UtagSTATSTG@@@@6B@"}
 {"/rva":961104,"/size":0,"/vaddr":6443412048,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIEnumFORMATETC@@@WRL@Microsoft@@6B@"}
-{"/rva":964856,"/size":0,"/vaddr":6443415800,"@id":"??_7TypeLibRegistrationReader@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
-{"/rva":1040912,"/size":0,"/vaddr":6443491856,"@id":"??_C@_1BEM@KNNDGOLC@?$AAC?$AAO?$AAM?$AA?5?$AAw?$AAi?$AAl?$AAl?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAu?$AAs@"}
+{"/rva":965480,"/size":0,"/vaddr":6443416424,"@id":"??_7TypeLibRegistrationReader@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
+{"/rva":1040800,"/size":0,"/vaddr":6443491744,"@id":"??_C@_1BEM@KNNDGOLC@?$AAC?$AAO?$AAM?$AA?5?$AAw?$AAi?$AAl?$AAl?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAu?$AAs@"}
 {"/rva":577888,"/size":0,"/vaddr":6443028832,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIClipboardTaskCompletion@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":794432,"/size":0,"/vaddr":6443245376,"@id":"??_GChunkView@?$NaiveSplitView@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
 {"/rva":384016,"/size":0,"/vaddr":6442834960,"@id":"?AddRef@?$CAggregatable@V?$AdHocInterceptor@UISearchProtocol@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UISearchProtocol@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@UEAAKXZ"}
@@ -36,7 +36,7 @@
 {"/rva":1109490,"/size":0,"/vaddr":6443560434,"@id":"HICON_UserMarshal"}
 {"/procedure_size":64,"/rva":405172,"/size":64,"/vaddr":6442856116,"@id":"InterfaceWalkerFree::InterfaceWalkerFree"}
 {"/procedure_size":97,"/rva":360400,"/size":97,"/vaddr":6442811344,"@id":"MarshallingChannel::InnerRelease"}
-{"/rva":1031864,"/size":0,"/vaddr":6443482808,"@id":"OLE_DragDrop_DoDragDrop_Start"}
+{"/rva":1031896,"/size":0,"/vaddr":6443482840,"@id":"OLE_DragDrop_DoDragDrop_Start"}
 {"/rva":70640,"/size":60,"/vaddr":6442521584,"@id":"OaDeleteCriticalSection"}
 {"/rva":760192,"/size":76,"/vaddr":6443211136,"@id":"OleConvertOLESTREAMToIStorageEx"}
 {"/procedure_size":53,"/rva":64544,"/size":53,"/vaddr":6442515488,"@id":"Release<IUnknown>"}

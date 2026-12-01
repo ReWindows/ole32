@@ -38,7 +38,7 @@
 {"/rva":995968,"/size":0,"/vaddr":6443446912,"@id":"IID_IRpcChannelBuffer2"}
 {"/procedure_size":83,"/rva":20064,"/size":83,"/vaddr":6442471008,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComClassIterator>::Release"}
 {"/procedure_size":93,"/rva":577888,"/size":93,"/vaddr":6443028832,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IClipboardTaskCompletion,Microsoft::WRL::FtmBase>::`scalar deleting destructor'"}
-{"/rva":1031992,"/size":0,"/vaddr":6443482936,"@id":"OLE_Clipboard_GetClipboard_Start"}
+{"/rva":1032008,"/size":0,"/vaddr":6443482952,"@id":"OLE_Clipboard_GetClipboard_Start"}
 {"/procedure_size":38,"/rva":74564,"/size":38,"/vaddr":6442525508,"@id":"StringCat"}
 {"/rva":1122020,"/size":0,"/vaddr":6443572964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":1121580,"/size":0,"/vaddr":6443572524,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}

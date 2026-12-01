@@ -37,7 +37,7 @@
 {"/procedure_size":221,"/rva":37292,"/size":221,"/vaddr":6442488236,"@id":"CreateCommonDdeWindow"}
 {"/procedure_size":53,"/rva":368272,"/size":53,"/vaddr":6442819216,"@id":"LEGACY_INTERCEPTOR::`scalar deleting destructor'"}
 {"/procedure_size":118,"/rva":798880,"/size":118,"/vaddr":6443249824,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Foundation::Collections::IMap<HSTRING__ *,IInspectable *>,Windows::Foundation::Collections::IIterable<Windows::Foundation::Collections::IKeyValuePair<HSTRING__ *,IInspectable *> *> >::GetIids"}
-{"/rva":1031608,"/size":0,"/vaddr":6443482552,"@id":"OLE_DragDrop_DragOperation_DoDrop_Start"}
+{"/rva":1031640,"/size":0,"/vaddr":6443482584,"@id":"OLE_DragDrop_DragOperation_DoDrop_Start"}
 {"/rva":230816,"/size":240,"/vaddr":6442681760,"@id":"OleDraw"}
 {"/procedure_size":694,"/rva":906844,"/size":694,"/vaddr":6443357788,"@id":"RegistryKey::ReadStringValueWorker<0,HSTRING__ *>"}
 {"/procedure_size":45,"/rva":814448,"/size":45,"/vaddr":6443265392,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::get_Size"}

@@ -48,7 +48,7 @@
 {"/procedure_size":49,"/rva":25616,"/size":49,"/vaddr":6442476560,"@id":"Microsoft::WRL::ComPtr<IOleDataFormatIterator>::InternalRelease"}
 {"/procedure_size":93,"/rva":143388,"/size":93,"/vaddr":6442594332,"@id":"Microsoft::WRL::Wrappers::HStringReference::HStringReference<unsigned short const *>"}
 {"/procedure_size":116,"/rva":652560,"/size":116,"/vaddr":6443103504,"@id":"StringCchCopyNW"}
-{"/rva":1079304,"/size":0,"/vaddr":6443530248,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":1079272,"/size":0,"/vaddr":6443530216,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":124040,"/size":84,"/vaddr":6442574984,"@id":"_Init_thread_notify"}
 {"/rva":1217344,"/size":0,"/vaddr":6443668288,"@id":"__imp_CoGetMalloc"}
 {"/rva":968184,"/size":0,"/vaddr":6443419128,"@id":"__imp_EnumClipboardFormats"}

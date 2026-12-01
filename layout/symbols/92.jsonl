@@ -3,12 +3,12 @@
 {"/rva":931272,"/size":0,"/vaddr":6443382216,"@id":"??_7CBaseMoniker@@6BIMoniker@@@"}
 {"/rva":929880,"/size":0,"/vaddr":6443380824,"@id":"??_7CClipDataObject@@6BIDataObjectEx@@@"}
 {"/rva":964304,"/size":0,"/vaddr":6443415248,"@id":"??_7CStreamDummy@@6B@"}
-{"/rva":965560,"/size":0,"/vaddr":6443416504,"@id":"??_7OleClassInfoVerb@@6B@"}
+{"/rva":965256,"/size":0,"/vaddr":6443416200,"@id":"??_7OleClassInfoVerb@@6B@"}
 {"/rva":946760,"/size":0,"/vaddr":6443397704,"@id":"??_7WeakReferenceImpl@Details@WRL@Microsoft@@6B@"}
 {"/rva":1030608,"/size":0,"/vaddr":6443481552,"@id":"??_C@_1BA@LEPJIIOK@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn@"}
 {"/rva":1036904,"/size":0,"/vaddr":6443487848,"@id":"??_C@_1BK@ICMLPJFM@?$AAC?$AAF?$AA_?$AAD?$AAS?$AAP?$AAB?$AAI?$AAT?$AAM?$AAA?$AAP@"}
 {"/rva":1029504,"/size":0,"/vaddr":6443480448,"@id":"??_C@_1BK@LDKEKHCG@?$AAS?$AAr?$AAv?$AAr?$AAW?$AAn?$AAd?$AAC?$AAl?$AAa?$AAs?$AAs@"}
-{"/rva":1032224,"/size":0,"/vaddr":6443483168,"@id":"??_C@_1EC@LNBCNHFI@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAB?$AAr?$AAo?$AAk?$AAe@"}
+{"/rva":1032368,"/size":0,"/vaddr":6443483312,"@id":"??_C@_1EC@LNBCNHFI@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa?$AAr?$AAd?$AAB?$AAr?$AAo?$AAk?$AAe@"}
 {"/rva":1024016,"/size":0,"/vaddr":6443474960,"@id":"??_C@_1FE@CLPMLNIC@?$AA?$CF?$AA?$CB?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?3?$AA?3?$AAF?$AAo?$AAu?$AAn@"}
 {"/rva":210160,"/size":32,"/vaddr":6442661104,"@id":"?AddRef@CPicture@@WCI@EAAKXZ"}
 {"/rva":85136,"/size":0,"/vaddr":6442536080,"@id":"?CreateInstance@CStdClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
@@ -31,7 +31,7 @@
 {"/procedure_size":48,"/rva":386112,"/size":48,"/vaddr":6442837056,"@id":"AdHocCallFrame<IOleInPlaceObject,<lambda_0d32688c0356eaf1376562cb0fa29181> >::GetMarshalSizeMax"}
 {"/procedure_size":55,"/rva":389696,"/size":55,"/vaddr":6442840640,"@id":"AdHocCallFrame<IOleWindow,<lambda_a07c95792dcef3326839cb72fdfd78fd> >::Invoke"}
 {"/procedure_size":42,"/rva":612728,"/size":42,"/vaddr":6443063672,"@id":"CAutoHandle<void *>::~CAutoHandle<void *>"}
-{"/procedure_size":174,"/rva":141576,"/size":174,"/vaddr":6442592520,"@id":"CClipDataObject::OnPastingData"}
+{"/procedure_size":174,"/rva":141588,"/size":174,"/vaddr":6442592532,"@id":"CClipDataObject::OnPastingData"}
 {"/procedure_size":164,"/rva":311460,"/size":164,"/vaddr":6442762404,"@id":"CFileMoniker::~CFileMoniker"}
 {"/procedure_size":206,"/rva":533120,"/size":206,"/vaddr":6442984064,"@id":"COleCache::OnRun"}
 {"/procedure_size":59,"/rva":628832,"/size":59,"/vaddr":6443079776,"@id":"CWrapperBase<IStream>::Release"}

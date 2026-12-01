@@ -47,7 +47,7 @@
 {"/rva":409380,"/size":84,"/vaddr":6442860324,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/procedure_size":5,"/rva":917104,"/size":5,"/vaddr":6443368048,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumUnknown,Microsoft::WRL::FtmBase>::QueryInterface"}
 {"/procedure_size":79,"/rva":91676,"/size":79,"/vaddr":6442542620,"@id":"OLEAUTOMATION_FUNCTIONS::IsVariant"}
-{"/rva":1031656,"/size":0,"/vaddr":6443482600,"@id":"OLE_DragDrop_DragOperation_SetDataObject_Stop"}
+{"/rva":1031624,"/size":0,"/vaddr":6443482568,"@id":"OLE_DragDrop_DragOperation_SetDataObject_Stop"}
 {"/procedure_size":8,"/rva":107680,"/size":8,"/vaddr":6442558624,"@id":"OleClassInfoDataFormatIterator::Reset"}
 {"/rva":38880,"/size":12,"/vaddr":6442489824,"@id":"OleInitialize"}
 {"/procedure_size":475,"/rva":755452,"/size":475,"/vaddr":6443206396,"@id":"ReadDibAsBitmap"}

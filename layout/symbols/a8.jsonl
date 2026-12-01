@@ -32,7 +32,7 @@
 {"/rva":243646,"/size":0,"/vaddr":6442694590,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
 {"/rva":1019825,"/size":0,"/vaddr":6443470769,"@id":"?_tlgEvent@?CB@??DropCancelled@DragDropSession@DragDropTelemetry@@QEAAXXZ@4U<unnamed-type-_tlgEvent>@?CB@??123@QEAAXXZ@B"}
 {"/rva":1150532,"/size":0,"/vaddr":6443601476,"@id":"?gfCheckedMacPICTRegSetting@@3HA"}
-{"/rva":1147836,"/size":0,"/vaddr":6443598780,"@id":"?s_fInit@CFont@@2HA"}
+{"/rva":1147820,"/size":0,"/vaddr":6443598764,"@id":"?s_fInit@CFont@@2HA"}
 {"/rva":1147384,"/size":0,"/vaddr":6443598328,"@id":"?uOleMessage@@3IA"}
 {"/procedure_size":48,"/rva":386640,"/size":48,"/vaddr":6442837584,"@id":"AdHocCallFrame<IPersist,<lambda_121ff239fc219aa2df927c67d0376548> >::GetParamInfo"}
 {"/procedure_size":7,"/rva":394576,"/size":7,"/vaddr":6442845520,"@id":"AdHocCallFrame<ISearchProtocol,<lambda_b0bb8e7a2c8a87ed1d1ad81cb190fffe> >::SetStackLocation"}
@@ -43,7 +43,7 @@
 {"/rva":1109166,"/size":0,"/vaddr":6443560110,"@id":"HGLOBAL_UserMarshal64"}
 {"/rva":1110694,"/size":0,"/vaddr":6443561638,"@id":"HMONITOR_UserSize"}
 {"/procedure_size":53,"/rva":368208,"/size":53,"/vaddr":6442819152,"@id":"LEGACY_FRAME::`scalar deleting destructor'"}
-{"/rva":1031800,"/size":0,"/vaddr":6443482744,"@id":"OLE_DragDrop_Unregister_Start"}
+{"/rva":1031832,"/size":0,"/vaddr":6443482776,"@id":"OLE_DragDrop_Unregister_Start"}
 {"/rva":232624,"/size":14,"/vaddr":6442683568,"@id":"OleIsCurrentClipboard"}
 {"/rva":133296,"/size":16,"/vaddr":6442584240,"@id":"STGMEDIUM_UserFree64"}
 {"/rva":171040,"/size":32,"/vaddr":6442621984,"@id":"__Interceptor_meth31"}

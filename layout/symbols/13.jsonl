@@ -2,9 +2,9 @@
 {"/rva":16004,"/size":0,"/vaddr":6442466948,"@id":"??0ComClassIterator@@QEAA@XZ"}
 {"/rva":426636,"/size":0,"/vaddr":6442877580,"@id":"??1CWriteInterfaceDataMarshalingStream@@UEAA@XZ"}
 {"/rva":940352,"/size":0,"/vaddr":6443391296,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIUnknown@@@WRL@Microsoft@@6B@"}
-{"/rva":946944,"/size":0,"/vaddr":6443397888,"@id":"??_7CBindHost@@6BCUnknown@@@"}
+{"/rva":946992,"/size":0,"/vaddr":6443397936,"@id":"??_7CBindHost@@6BCUnknown@@@"}
 {"/rva":951016,"/size":0,"/vaddr":6443401960,"@id":"??_7CPointerMoniker@@6BIMoniker@@@"}
-{"/rva":1042448,"/size":0,"/vaddr":6443493392,"@id":"??_C@_0BJ@CCLKKCED@UnAssignEndpointProperty@"}
+{"/rva":1042504,"/size":0,"/vaddr":6443493448,"@id":"??_C@_0BJ@CCLKKCED@UnAssignEndpointProperty@"}
 {"/rva":1031264,"/size":0,"/vaddr":6443482208,"@id":"??_C@_1GE@GDIMJKFG@?$AAA?$AAu?$AAt?$AAo?$AA?9?$AAf?$AAl?$AAu?$AAs?$AAh?$AA?5?$AAo?$AAf?$AA?5?$AAt@"}
 {"/rva":383312,"/size":0,"/vaddr":6442834256,"@id":"??_E?$AdHocInterceptor@UIPersistPropertyBag@@@@UEAAPEAXI@Z"}
 {"/rva":205872,"/size":0,"/vaddr":6442656816,"@id":"?AddRef@?$CAggregatable@V?$AdHocInterceptor@UISearchProtocol2@@@@U?$InterfaceList@V?$AdHocInterceptorForwarders@UISearchProtocol2@@U1@@@U?$ChainInterfaces@UICallInterceptor@@UICallIndirect@@VNil@Details@WRL@Microsoft@@V3456@V3456@V3456@V3456@V3456@V3456@V3456@@WRL@Microsoft@@@@U?$InterfaceList@$$V@@@@W7EAAKXZ"}
@@ -39,11 +39,11 @@
 {"/procedure_size":40,"/rva":310944,"/size":40,"/vaddr":6442761888,"@id":"DefaultIBindStatusCallback::OnObjectAvailable"}
 {"/procedure_size":89,"/rva":698648,"/size":89,"/vaddr":6443149592,"@id":"Microsoft::WRL::Details::Make<CEnumFmt10,unsigned long &>"}
 {"/procedure_size":28,"/rva":350024,"/size":28,"/vaddr":6442800968,"@id":"Microsoft::WRL::Details::MakeAllocator<TypeLibRegistrationEnumerator>::~MakeAllocator<TypeLibRegistrationEnumerator>"}
-{"/rva":1031784,"/size":0,"/vaddr":6443482728,"@id":"OLE_DragDrop_RegisterInternal_Stop"}
+{"/rva":1031752,"/size":0,"/vaddr":6443482696,"@id":"OLE_DragDrop_RegisterInternal_Stop"}
 {"/procedure_size":108,"/rva":925372,"/size":108,"/vaddr":6443376316,"@id":"SDDInfo::SDDInfo#1"}
 {"/procedure_size":7,"/rva":103744,"/size":7,"/vaddr":6442554688,"@id":"SSimpleWalker::AddRef"}
 {"/procedure_size":93,"/rva":574480,"/size":93,"/vaddr":6443025424,"@id":"Windows::Internal::GitPtrImpl<Windows::Internal::GitPtr>::Initialize<IClipboardBrokerInternal>"}
-{"/rva":1079328,"/size":0,"/vaddr":6443530272,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z208"}
+{"/rva":1079296,"/size":0,"/vaddr":6443530240,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z208"}
 {"/rva":174432,"/size":32,"/vaddr":6442625376,"@id":"__Interceptor_meth137"}
 {"/rva":180352,"/size":32,"/vaddr":6442631296,"@id":"__Interceptor_meth322"}
 {"/rva":191072,"/size":32,"/vaddr":6442642016,"@id":"__Interceptor_meth657"}

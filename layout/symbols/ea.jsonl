@@ -1,7 +1,7 @@
 {"/rva":942512,"/size":0,"/vaddr":6443393456,"@id":"??_7CFont@@6BIFont@@@"}
-{"/rva":964656,"/size":0,"/vaddr":6443415600,"@id":"??_7CSyncSync@@6BCUnknown@@@"}
+{"/rva":964600,"/size":0,"/vaddr":6443415544,"@id":"??_7CSyncSync@@6BCUnknown@@@"}
 {"/rva":960392,"/size":0,"/vaddr":6443411336,"@id":"??_7DragDropSession@DragDropTelemetry@@6B@"}
-{"/rva":1040672,"/size":0,"/vaddr":6443491616,"@id":"??_C@_0BJ@DCJNGGFH@RegHelpResumeImpersonate@"}
+{"/rva":1040720,"/size":0,"/vaddr":6443491664,"@id":"??_C@_0BJ@DCJNGGFH@RegHelpResumeImpersonate@"}
 {"/rva":1000024,"/size":0,"/vaddr":6443450968,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
 {"/rva":1025680,"/size":0,"/vaddr":6443476624,"@id":"??_C@_1BG@KBEGJGAI@?$AAI?$AAO?$AAl?$AAe?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@"}
 {"/rva":1026936,"/size":0,"/vaddr":6443477880,"@id":"??_C@_1BK@BJKAEEHA@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAm?$AAa?$AAb?$AAl?$AAe@"}
@@ -23,8 +23,8 @@
 {"/rva":97120,"/size":0,"/vaddr":6442548064,"@id":"?Write@CBaseMInterfacePointerMarshalingStream@@UEAAJPEBXKPEAK@Z"}
 {"/rva":865840,"/size":0,"/vaddr":6443316784,"@id":"?_PageHolderPageProc@@YAIPEAUHWND__@@IPEAU_PROPSHEETPAGEA@@@Z"}
 {"/rva":1013747,"/size":0,"/vaddr":6443464691,"@id":"?_tlgEvent@?3??NoisyError_@ComTrace@@QEAAXJPEBGAEBUDiagnosticsInfo@wil@@@Z@4U<unnamed-type-_tlgEvent>@?3??12@QEAAXJ01@Z@B"}
-{"/rva":1149624,"/size":0,"/vaddr":6443600568,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":1149656,"/size":0,"/vaddr":6443600600,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1149312,"/size":0,"/vaddr":6443600256,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1149280,"/size":0,"/vaddr":6443600224,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@3@XZ@4V453@A"}
 {"/procedure_size":48,"/rva":394496,"/size":48,"/vaddr":6442845440,"@id":"AdHocCallFrame<IOleWindow,<lambda_3486a7fc69495c9349b1266d1aff572d> >::SetParam"}
 {"/procedure_size":48,"/rva":386768,"/size":48,"/vaddr":6442837712,"@id":"AdHocCallFrame<IPersist,<lambda_77a2b2d0129bbc926517a2760e67553c> >::GetReturnValue"}
 {"/procedure_size":318,"/rva":386240,"/size":318,"/vaddr":6442837184,"@id":"AdHocCallFrame<IPersistPropertyBag,<lambda_f62c6972a04c90594c2afef0651ebd10> >::GetNames"}

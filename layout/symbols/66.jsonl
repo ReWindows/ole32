@@ -37,7 +37,7 @@
 {"/procedure_size":31,"/rva":749992,"/size":31,"/vaddr":6443200936,"@id":"IsStandardFormat"}
 {"/procedure_size":104,"/rva":114636,"/size":104,"/vaddr":6442565580,"@id":"Microsoft::WRL::Details::Make<CClipboardBroker>"}
 {"/procedure_size":93,"/rva":577888,"/size":93,"/vaddr":6443028832,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IEnumUnknown,Microsoft::WRL::FtmBase>::`scalar deleting destructor'"}
-{"/rva":1032008,"/size":0,"/vaddr":6443482952,"@id":"OLE_Clipboard_GetClipboard_Stop"}
+{"/rva":1031976,"/size":0,"/vaddr":6443482920,"@id":"OLE_Clipboard_GetClipboard_Stop"}
 {"/rva":1117323,"/size":0,"/vaddr":6443568267,"@id":"ObjectStublessClient5#1"}
 {"/procedure_size":124,"/rva":566160,"/size":124,"/vaddr":6443017104,"@id":"OleClipboardAggregateTelemetry::OleSetClipboardAggregate"}
 {"/rva":1080288,"/size":0,"/vaddr":6443531232,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
