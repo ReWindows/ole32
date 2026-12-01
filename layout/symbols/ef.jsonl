@@ -4,7 +4,7 @@
 {"/rva":833848,"/size":0,"/vaddr":6443284792,"@id":"??_7CFileMoniker@@6BIROTData@@@"}
 {"/rva":1089048,"/size":0,"/vaddr":6443539992,"@id":"??_C@_0CA@JKLAPAGI@CRunningObjectTable?3?3GetObjectW@"}
 {"/rva":1086160,"/size":0,"/vaddr":6443537104,"@id":"??_C@_1BE@FDOFKBIK@?$AAO?$AAl?$AAe?$AA1?$AAC?$AAl?$AAa?$AAs?$AAs@"}
-{"/rva":1102016,"/size":0,"/vaddr":6443552960,"@id":"??_C@_1EK@BDJGCPL@?$AA5?$AAf?$AA5?$AA4?$AAc?$AAe?$AA7?$AAd?$AA?9?$AA5?$AAb?$AA7?$AA9?$AA?9?$AA4@"}
+{"/rva":1101968,"/size":0,"/vaddr":6443552912,"@id":"??_C@_1EK@BDJGCPL@?$AA5?$AAf?$AA5?$AA4?$AAc?$AAe?$AA7?$AAd?$AA?9?$AA5?$AAb?$AA7?$AA9?$AA?9?$AA4@"}
 {"/rva":193184,"/size":0,"/vaddr":6442644128,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":806992,"/size":0,"/vaddr":6443257936,"@id":"?GetId@RegistryVerb@@UEAAJKPEAG@Z"}
 {"/rva":668304,"/size":0,"/vaddr":6443119248,"@id":"?RegisterClassImplCategories@CComCat@@UEAAJAEBU_GUID@@KQEAU2@@Z"}
@@ -34,9 +34,9 @@
 {"/procedure_size":36,"/rva":155696,"/size":36,"/vaddr":6442606640,"@id":"SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::operator-=<int>"}
 {"/procedure_size":178,"/rva":69056,"/size":178,"/vaddr":6442520000,"@id":"StringCat"}
 {"/rva":1024440,"/size":0,"/vaddr":6443475384,"@id":"_NDR64_RpcTransferSyntax"}
-{"/rva":1076565,"/size":0,"/vaddr":6443527509,"@id":"_TlgEvent#14"}
-{"/rva":1184896,"/size":0,"/vaddr":6443635840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-com-private-l1-1-1"}
-{"/rva":1184556,"/size":0,"/vaddr":6443635500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":1076560,"/size":0,"/vaddr":6443527504,"@id":"_TlgEvent#14"}
+{"/rva":1184848,"/size":0,"/vaddr":6443635792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-com-private-l1-1-1"}
+{"/rva":1184508,"/size":0,"/vaddr":6443635452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":167328,"/size":32,"/vaddr":6442618272,"@id":"__Interceptor_meth288"}
 {"/rva":170048,"/size":32,"/vaddr":6442620992,"@id":"__Interceptor_meth373"}
 {"/rva":1282112,"/size":0,"/vaddr":6443733056,"@id":"__imp_BSTR_UserSize64"}

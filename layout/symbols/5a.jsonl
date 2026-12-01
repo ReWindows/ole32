@@ -1,6 +1,6 @@
 {"/rva":156184,"/size":0,"/vaddr":6442607128,"@id":"??$?HK_KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@YA?AV?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@_KV0@@Z"}
 {"/rva":25336,"/size":0,"/vaddr":6442476280,"@id":"??1OAUTIL@@QEAA@XZ"}
-{"/rva":984016,"/size":0,"/vaddr":6443434960,"@id":"??_7CDefLink@@6BIRunnableObject@@@"}
+{"/rva":983624,"/size":0,"/vaddr":6443434568,"@id":"??_7CDefLink@@6BIRunnableObject@@@"}
 {"/rva":986880,"/size":0,"/vaddr":6443437824,"@id":"??_7CSyncSync@@6BISyncAdvise@@@"}
 {"/rva":1020032,"/size":0,"/vaddr":6443470976,"@id":"??_C@_1EE@HAOPKKMN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAs?$AAs@"}
 {"/rva":781516,"/size":0,"/vaddr":6443232460,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
@@ -24,8 +24,8 @@
 {"/procedure_size":134,"/rva":580368,"/size":134,"/vaddr":6443031312,"@id":"CDefObject::CAdvSinkImpl::OnRename"}
 {"/procedure_size":27,"/rva":536272,"/size":27,"/vaddr":6442987216,"@id":"CLimitedWritableStorage::SetClass"}
 {"/procedure_size":228,"/rva":305576,"/size":228,"/vaddr":6442756520,"@id":"CProcessExtensionTbl::CProcessExtensionTbl"}
-{"/rva":1165056,"/size":0,"/vaddr":6443616000,"@id":"CoGetStandardMarshal"}
-{"/rva":1168064,"/size":0,"/vaddr":6443619008,"@id":"CoTaskMemAlloc"}
+{"/rva":1165008,"/size":0,"/vaddr":6443615952,"@id":"CoGetStandardMarshal"}
+{"/rva":1168016,"/size":0,"/vaddr":6443618960,"@id":"CoTaskMemAlloc"}
 {"/rva":340216,"/size":152,"/vaddr":6442791160,"@id":"CreateCallback"}
 {"/procedure_size":403,"/rva":362992,"/size":403,"/vaddr":6442813936,"@id":"DISPATCH_SERVER_FRAME::Copy"}
 {"/rva":905984,"/size":0,"/vaddr":6443356928,"@id":"IBlockingLock_Ndr64ProcTable"}

@@ -1,5 +1,5 @@
 {"/rva":155572,"/size":0,"/vaddr":6442606516,"@id":"??$?YH@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@H@Z"}
-{"/rva":1097776,"/size":0,"/vaddr":6443548720,"@id":"??_C@_1BC@FEAAFABJ@?$AA?$AB?$AAO?$AAl?$AAe?$AAL?$AAi?$AAn?$AAk@"}
+{"/rva":1097760,"/size":0,"/vaddr":6443548704,"@id":"??_C@_1BC@FEAAFABJ@?$AA?$AB?$AAO?$AAl?$AAe?$AAL?$AAi?$AAn?$AAk@"}
 {"/rva":1087584,"/size":0,"/vaddr":6443538528,"@id":"??_C@_1CC@OOBDKNNG@?$AAP?$AAr?$AAo?$AAx?$AAy?$AAS?$AAt?$AAu?$AAb?$AAC?$AAl?$AAs?$AAi?$AAd?$AA3@"}
 {"/rva":1085056,"/size":0,"/vaddr":6443536000,"@id":"??_C@_1CI@NEBMKEGM@?$AAC?$AAo?$AAr?$AAo?$AAm?$AAa?$AAn?$AAd?$AAe?$AAl?$AAO?$AAb?$AAj?$AAS?$AAe@"}
 {"/rva":1019872,"/size":0,"/vaddr":6443470816,"@id":"??_C@_1EO@OAMAPFNA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
@@ -27,14 +27,14 @@
 {"/rva":190864,"/size":128,"/vaddr":6442641808,"@id":"COMInterceptor"}
 {"/procedure_size":29,"/rva":407392,"/size":29,"/vaddr":6442858336,"@id":"CPackagerMoniker::GetDisplayName"}
 {"/procedure_size":101,"/rva":528284,"/size":101,"/vaddr":6442979228,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_56b5ba632d587fa357900841a044505e> >"}
-{"/rva":1168235,"/size":0,"/vaddr":6443619179,"@id":"CoTestCancel"}
+{"/rva":1168187,"/size":0,"/vaddr":6443619131,"@id":"CoTestCancel"}
 {"/rva":915856,"/size":0,"/vaddr":6443366800,"@id":"IDummyHICONIncluder_Ndr64ProcTable"}
 {"/rva":826880,"/size":96,"/vaddr":6443277824,"@id":"IEnumSTATDATA_Next_Proxy"}
 {"/rva":927408,"/size":0,"/vaddr":6443378352,"@id":"IEnumUnknown_ServerInfo"}
 {"/rva":1018000,"/size":0,"/vaddr":6443468944,"@id":"IID_IProxyManager"}
 {"/rva":847400,"/size":0,"/vaddr":6443298344,"@id":"IOleCache2_ProxyInfo"}
 {"/procedure_size":9,"/rva":304492,"/size":9,"/vaddr":6442755436,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IUnknown>::InternalAddRef"}
-{"/rva":1176890,"/size":0,"/vaddr":6443627834,"@id":"NdrProxyForwardingFunction30"}
+{"/rva":1176842,"/size":0,"/vaddr":6443627786,"@id":"NdrProxyForwardingFunction30"}
 {"/rva":37408,"/size":76,"/vaddr":6442488352,"@id":"RevokeDragDrop"}
 {"/procedure_size":276,"/rva":256496,"/size":276,"/vaddr":6442707440,"@id":"RunningMoniker"}
 {"/rva":252240,"/size":16,"/vaddr":6442703184,"@id":"StgConvertPropertyToVariantStub"}

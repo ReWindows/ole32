@@ -1,6 +1,6 @@
 {"/rva":819776,"/size":0,"/vaddr":6443270720,"@id":"??0SDDInfo@@QEAA@PEAUHWND__@@AEAJ@Z"}
 {"/rva":531820,"/size":0,"/vaddr":6442982764,"@id":"??1?$CWrapperBase@UIEnumSTATSTG@@@@UEAA@XZ"}
-{"/rva":982336,"/size":0,"/vaddr":6443433280,"@id":"??_7CDragDropBroker@@6BIDragDropBroker@@@"}
+{"/rva":982288,"/size":0,"/vaddr":6443433232,"@id":"??_7CDragDropBroker@@6BIDragDropBroker@@@"}
 {"/rva":1027464,"/size":0,"/vaddr":6443478408,"@id":"??_C@_0BJ@OEKCOBEG@IClipboardBrokerInternal@"}
 {"/rva":1014672,"/size":0,"/vaddr":6443465616,"@id":"??_C@_1HA@NFIJJJEK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1084800,"/size":0,"/vaddr":6443535744,"@id":"??_C@_1O@NPIGPMID@?$AAM?$AAS?$AAD?$AAr?$AAa?$AAw@"}
@@ -33,14 +33,14 @@
 {"/procedure_size":156,"/rva":60580,"/size":156,"/vaddr":6442511524,"@id":"Interceptor::TryInterfaceHelperForOle32"}
 {"/procedure_size":43,"/rva":805100,"/size":43,"/vaddr":6443256044,"@id":"Microsoft::WRL::ComPtr<OleClassInfoDataFormatIterator>::Attach"}
 {"/procedure_size":168,"/rva":799628,"/size":168,"/vaddr":6443250572,"@id":"Microsoft::WRL::Details::RuntimeClassBaseT<2>::AsIID<Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistration,Microsoft::WRL::FtmBase> >"}
-{"/rva":1176001,"/size":0,"/vaddr":6443626945,"@id":"NdrProxyForwardingFunction22"}
+{"/rva":1175953,"/size":0,"/vaddr":6443626897,"@id":"NdrProxyForwardingFunction22"}
 {"/rva":152240,"/size":16,"/vaddr":6442603184,"@id":"NdrProxyForwardingFunction4"}
 {"/procedure_size":114,"/rva":584756,"/size":114,"/vaddr":6443035700,"@id":"OleRegGetString#1"}
 {"/procedure_size":150,"/rva":443212,"/size":150,"/vaddr":6442894156,"@id":"PostAckToClient"}
 {"/procedure_size":40,"/rva":130360,"/size":40,"/vaddr":6442581304,"@id":"Release<ITypeInfo>"}
 {"/rva":939456,"/size":0,"/vaddr":6443390400,"@id":"_IPropertySetStorageProxyVtbl"}
 {"/rva":1081575,"/size":0,"/vaddr":6443532519,"@id":"_TlgEvent#57"}
-{"/rva":1184916,"/size":0,"/vaddr":6443635860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1184868,"/size":0,"/vaddr":6443635812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":171584,"/size":32,"/vaddr":6442622528,"@id":"__Interceptor_meth421"}
 {"/rva":177504,"/size":32,"/vaddr":6442628448,"@id":"__Interceptor_meth606"}
 {"/rva":181984,"/size":32,"/vaddr":6442632928,"@id":"__Interceptor_meth746"}

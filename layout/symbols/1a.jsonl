@@ -5,8 +5,8 @@
 {"/rva":1083296,"/size":0,"/vaddr":6443534240,"@id":"??_C@_0BE@CNLGBFOE@UninitializeTracing@"}
 {"/rva":1058368,"/size":0,"/vaddr":6443509312,"@id":"??_C@_0BK@BKCJCJEL@IConnectionPointContainer@"}
 {"/rva":1087728,"/size":0,"/vaddr":6443538672,"@id":"??_C@_1CC@DLLGOJDO@?$AAG?$AAe?$AAt?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo?$AAC?$AAo?$AAu?$AAn@"}
-{"/rva":1101680,"/size":0,"/vaddr":6443552624,"@id":"??_C@_1CK@LJDOFFLJ@?$AAM?$AAS?$AA_?$AAA?$AAs?$AAy?$AAn?$AAc?$AAI?$AAm?$AAa?$AAg?$AAe?$AA_?$AAD@"}
-{"/rva":1095336,"/size":0,"/vaddr":6443546280,"@id":"??_C@_1CO@BOELLCNM@?$AAE?$AAd?$AAp?$AAG?$AAe?$AAt?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAF?$AAo@"}
+{"/rva":1101808,"/size":0,"/vaddr":6443552752,"@id":"??_C@_1CK@LJDOFFLJ@?$AAM?$AAS?$AA_?$AAA?$AAs?$AAy?$AAn?$AAc?$AAI?$AAm?$AAa?$AAg?$AAe?$AA_?$AAD@"}
+{"/rva":1095512,"/size":0,"/vaddr":6443546456,"@id":"??_C@_1CO@BOELLCNM@?$AAE?$AAd?$AAp?$AAG?$AAe?$AAt?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAF?$AAo@"}
 {"/rva":1083576,"/size":0,"/vaddr":6443534520,"@id":"??_C@_1CO@NDMHPNFN@?$AA?$CF?$AA?$CB?$AAW?$AAA?$AAI?$AAT?$AAS?$AAA?$AAT?$AAI?$AAS?$AAF?$AAI?$AAE?$AAD@"}
 {"/rva":122336,"/size":0,"/vaddr":6442573280,"@id":"??_GCClipDataObject@@MEAAPEAXI@Z"}
 {"/rva":361728,"/size":0,"/vaddr":6442812672,"@id":"??_GDISPATCH_SERVER_FRAME@@EEAAPEAXI@Z"}
@@ -41,13 +41,13 @@
 {"/rva":1214560,"/size":0,"/vaddr":6443665504,"@id":"GS_ContextRecord"}
 {"/rva":857040,"/size":0,"/vaddr":6443307984,"@id":"IAsyncInfo_Ndr64ProcTable"}
 {"/rva":1053376,"/size":0,"/vaddr":6443504320,"@id":"IDropTarget_FormatStringOffsetTable"}
-{"/rva":1174475,"/size":0,"/vaddr":6443625419,"@id":"IIDFromString"}
+{"/rva":1174427,"/size":0,"/vaddr":6443625371,"@id":"IIDFromString"}
 {"/rva":1087384,"/size":0,"/vaddr":6443538328,"@id":"IID_IExternalConnection"}
 {"/rva":885952,"/size":0,"/vaddr":6443336896,"@id":"IOleClientSite_SyntaxInfo"}
 {"/rva":934496,"/size":0,"/vaddr":6443385440,"@id":"IViewObject2_ServerInfo"}
 {"/procedure_size":38,"/rva":11404,"/size":38,"/vaddr":6442462348,"@id":"Microsoft::WRL::ComPtr<ITypeLibCatalogInternal>::InternalRelease"}
 {"/procedure_size":5,"/rva":511840,"/size":5,"/vaddr":6442962784,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IClipboardTaskCompletion,Microsoft::WRL::FtmBase>::AddRef"}
-{"/rva":1174723,"/size":0,"/vaddr":6443625667,"@id":"NdrOleInitializeExtension"}
+{"/rva":1174675,"/size":0,"/vaddr":6443625619,"@id":"NdrOleInitializeExtension"}
 {"/rva":12400,"/size":200,"/vaddr":6442463344,"@id":"OleCreatePictureIndirectExt"}
 {"/procedure_size":30,"/rva":721884,"/size":30,"/vaddr":6443172828,"@id":"SafeIntInternal::SafeIntExceptionHandler<SafeIntException>::SafeIntOnOverflow"}
 {"/procedure_size":59,"/rva":131388,"/size":59,"/vaddr":6442582332,"@id":"Set<ICallFrame>"}

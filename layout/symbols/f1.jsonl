@@ -25,7 +25,7 @@
 {"/rva":73952,"/size":0,"/vaddr":6442524896,"@id":"?Release@CCacheStream@@UEAAKXZ"}
 {"/rva":271056,"/size":0,"/vaddr":6442722000,"@id":"?Release@CCompositeMonikerEnum@@UEAAKXZ"}
 {"/rva":1212704,"/size":0,"/vaddr":6443663648,"@id":"?provider@?1???0OleClipboardAggregateTelemetry@@AEAA@XZ@4U_TlgProvider_t@@A"}
-{"/rva":1219012,"/size":0,"/vaddr":6443669956,"@id":"?s_cfPerformedDropEffect@CBrokeredClipDataObject@@0GA"}
+{"/rva":1219028,"/size":0,"/vaddr":6443669972,"@id":"?s_cfPerformedDropEffect@CBrokeredClipDataObject@@0GA"}
 {"/procedure_size":45,"/rva":715272,"/size":45,"/vaddr":6443166216,"@id":"AdditionHelper<long,long,6>::AdditionThrow<SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >"}
 {"/procedure_size":9,"/rva":75136,"/size":9,"/vaddr":6442526080,"@id":"CClipDataObject::AddRef"}
 {"/procedure_size":181,"/rva":581072,"/size":181,"/vaddr":6443032016,"@id":"CDefObject::ReleaseConnection"}
@@ -49,7 +49,7 @@
 {"/rva":252496,"/size":0,"/vaddr":6442703440,"@id":"StgOpenStorageOnHandle"}
 {"/procedure_size":80,"/rva":282968,"/size":80,"/vaddr":6442733912,"@id":"StringCbCopyW"}
 {"/procedure_size":171,"/rva":694576,"/size":171,"/vaddr":6443145520,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::SplitIterator::get_Current"}
-{"/rva":1094784,"/size":0,"/vaddr":6443545728,"@id":"_GUID_00000103_0000_0000_c000_000000000046"}
+{"/rva":1094768,"/size":0,"/vaddr":6443545712,"@id":"_GUID_00000103_0000_0000_c000_000000000046"}
 {"/rva":1020680,"/size":0,"/vaddr":6443471624,"@id":"_GUID_4bd682dd_7554_40e9_9a9b_82654ede7e62"}
 {"/rva":872576,"/size":0,"/vaddr":6443323520,"@id":"_IOleInPlaceActiveObjectProxyVtbl"}
 {"/rva":976816,"/size":0,"/vaddr":6443427760,"@id":"_ISupportErrorInfoStubVtbl"}

@@ -2,7 +2,7 @@
 {"/rva":834520,"/size":0,"/vaddr":6443285464,"@id":"??_7CCompositeMoniker@@6BIROTData@@@"}
 {"/rva":981552,"/size":0,"/vaddr":6443432496,"@id":"??_7CDdeServerCallMgr@@6B@"}
 {"/rva":844792,"/size":0,"/vaddr":6443295736,"@id":"??_7COleCache@@6BCRefExportCount@@@"}
-{"/rva":1096960,"/size":0,"/vaddr":6443547904,"@id":"??_C@_1BA@CDFJOPM@?$AAC?$AAF?$AA_?$AAT?$AAI?$AAF?$AAF@"}
+{"/rva":1097032,"/size":0,"/vaddr":6443547976,"@id":"??_C@_1BA@CDFJOPM@?$AAC?$AAF?$AA_?$AAT?$AAI?$AAF?$AAF@"}
 {"/rva":1090328,"/size":0,"/vaddr":6443541272,"@id":"??_C@_1BO@EHGCMCCM@?$AAS?$AAt?$AAd?$AAC?$AAo?$AAl?$AAo?$AAr?$AAS?$AAc?$AAh?$AAe?$AAm?$AAe@"}
 {"/rva":191200,"/size":16,"/vaddr":6442642144,"@id":"?AddRef@CClassMoniker@@WBA@EAAKXZ"}
 {"/rva":445712,"/size":0,"/vaddr":6442896656,"@id":"?CLSIDFromAtomWithTreatAs@@YAJPEAGPEAU_GUID@@PEAW4CNVTYP@@@Z"}
@@ -14,7 +14,7 @@
 {"/rva":29504,"/size":0,"/vaddr":6442480448,"@id":"?Register@TraceLoggingProvider@wil@@IEAAXQEBU_TlgProvider_t@@@Z"}
 {"/rva":118408,"/size":0,"/vaddr":6442569352,"@id":"?SafeReleaseAndNULL@@YAXPEAPEAUIUnknown@@@Z"}
 {"/rva":355720,"/size":0,"/vaddr":6442806664,"@id":"?TestRegistryValue@@YAJUHREG@@PEBG1@Z"}
-{"/rva":1218384,"/size":0,"/vaddr":6443669328,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
+{"/rva":1218400,"/size":0,"/vaddr":6443669344,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":67696,"/size":0,"/vaddr":6442518640,"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ"}
 {"/rva":1214176,"/size":0,"/vaddr":6443665120,"@id":"?s_wScrollInt@CDragOperation@@0JA"}
 {"/procedure_size":139,"/rva":410764,"/size":139,"/vaddr":6442861708,"@id":"CDdeObject::DeclareVisibility"}
@@ -45,7 +45,7 @@
 {"/rva":854160,"/size":0,"/vaddr":6443305104,"@id":"_IClipboardBrokerInternalProxyVtbl"}
 {"/rva":874864,"/size":0,"/vaddr":6443325808,"@id":"_IPersistStreamProxyVtbl"}
 {"/rva":753000,"/size":60,"/vaddr":6443203944,"@id":"_PictUISyncInit"}
-{"/rva":1184076,"/size":0,"/vaddr":6443635020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":1184028,"/size":0,"/vaddr":6443634972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":179264,"/size":32,"/vaddr":6442630208,"@id":"__Interceptor_meth661"}
 {"/rva":188096,"/size":32,"/vaddr":6442639040,"@id":"__Interceptor_meth937"}
 {"/rva":994992,"/size":0,"/vaddr":6443445936,"@id":"__imp_DeleteTimerQueueTimer"}

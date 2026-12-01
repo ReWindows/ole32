@@ -1,4 +1,4 @@
-{"/rva":1129776,"/size":0,"/vaddr":6443580720,"@id":"$xdatasym#2"}
+{"/rva":1129728,"/size":0,"/vaddr":6443580672,"@id":"$xdatasym#2"}
 {"/rva":1084384,"/size":0,"/vaddr":6443535328,"@id":"??_C@_0CA@CLLONGPM@com?2ole32?2com?2class?2pexttbl?4cxx@"}
 {"/rva":1058400,"/size":0,"/vaddr":6443509344,"@id":"??_C@_0O@CFOKGPNG@IBlockingLock@"}
 {"/rva":1088272,"/size":0,"/vaddr":6443539216,"@id":"??_C@_1BM@EIEIHOPJ@?$AAI?$AAn?$AAp?$AAr?$AAo?$AAc?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAr@"}
@@ -15,7 +15,7 @@
 {"/rva":87244,"/size":0,"/vaddr":6442538188,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
 {"/rva":250688,"/size":0,"/vaddr":6442701632,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":763956,"/size":0,"/vaddr":6443214900,"@id":"?SetOwnerTableHint@XSLOCK@@AEAAXV?$OPAQUE_HANDLE@$00@@PEAUOWNERENTRY@1@@Z"}
-{"/rva":1219184,"/size":0,"/vaddr":6443670128,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
+{"/rva":1219192,"/size":0,"/vaddr":6443670136,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
 {"/rva":1216116,"/size":0,"/vaddr":6443667060,"@id":"ApiSetExists_ext_ms_win_session_usermgr_l1_1_0"}
 {"/rva":848104,"/size":0,"/vaddr":6443299048,"@id":"ApiSetName_ext_ms_win_ntuser_windowstation_l1_1_2"}
 {"/procedure_size":201,"/rva":759404,"/size":201,"/vaddr":6443210348,"@id":"CBmpLoader::CreateDibSection"}
@@ -26,7 +26,7 @@
 {"/procedure_size":67,"/rva":765644,"/size":67,"/vaddr":6443216588,"@id":"CMapKeyToValue::InitHashTable"}
 {"/procedure_size":4,"/rva":74512,"/size":4,"/vaddr":6442525456,"@id":"CallFrame::GetReturnValue"}
 {"/rva":338768,"/size":128,"/vaddr":6442789712,"@id":"HBITMAP_UserUnmarshal64"}
-{"/rva":1174143,"/size":0,"/vaddr":6443625087,"@id":"HWND_UserMarshal"}
+{"/rva":1174095,"/size":0,"/vaddr":6443625039,"@id":"HWND_UserMarshal"}
 {"/rva":1057576,"/size":0,"/vaddr":6443508520,"@id":"IDataObject_FormatStringOffsetTable"}
 {"/rva":1013352,"/size":0,"/vaddr":6443464296,"@id":"IID_IOleLink"}
 {"/rva":1057696,"/size":0,"/vaddr":6443508640,"@id":"IRunnableObject_FormatStringOffsetTable"}
@@ -35,17 +35,17 @@
 {"/procedure_size":9,"/rva":514292,"/size":9,"/vaddr":6442965236,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumUnknown,Microsoft::WRL::FtmBase>::InternalAddRef"}
 {"/rva":1092264,"/size":0,"/vaddr":6443543208,"@id":"OLE_DragDrop_DragOperation_SetDataObject_Start"}
 {"/rva":151280,"/size":16,"/vaddr":6442602224,"@id":"ObjectStublessClient7"}
-{"/rva":1180103,"/size":0,"/vaddr":6443631047,"@id":"ObjectStublessClient7#1"}
+{"/rva":1180055,"/size":0,"/vaddr":6443630999,"@id":"ObjectStublessClient7#1"}
 {"/rva":128864,"/size":160,"/vaddr":6442579808,"@id":"PrivRegisterBindStatusCallback"}
 {"/procedure_size":136,"/rva":436480,"/size":136,"/vaddr":6442887424,"@id":"SendInitMsgToChildren"}
 {"/procedure_size":261,"/rva":647904,"/size":261,"/vaddr":6443098848,"@id":"StRead10NativeData"}
-{"/rva":1096480,"/size":0,"/vaddr":6443547424,"@id":"_GUID_84066cce_9a85_496d_9444_12646c933b4a"}
+{"/rva":1096464,"/size":0,"/vaddr":6443547408,"@id":"_GUID_84066cce_9a85_496d_9444_12646c933b4a"}
 {"/rva":1214000,"/size":0,"/vaddr":6443664944,"@id":"_Init_global_epoch"}
 {"/rva":162368,"/size":32,"/vaddr":6442613312,"@id":"__Interceptor_meth133"}
 {"/rva":169408,"/size":32,"/vaddr":6442620352,"@id":"__Interceptor_meth353"}
 {"/rva":172992,"/size":32,"/vaddr":6442623936,"@id":"__Interceptor_meth465"}
 {"/rva":184160,"/size":32,"/vaddr":6442635104,"@id":"__Interceptor_meth814"}
-{"/rva":1071808,"/size":0,"/vaddr":6443522752,"@id":"__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_3"}
+{"/rva":1071800,"/size":0,"/vaddr":6443522744,"@id":"__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_3"}
 {"/rva":1282688,"/size":0,"/vaddr":6443733632,"@id":"__imp_EdpGetEnterpriseIdForClipboard"}
 {"/rva":993568,"/size":0,"/vaddr":6443444512,"@id":"__imp_GetTempPathW"}
 {"/rva":990944,"/size":0,"/vaddr":6443441888,"@id":"__imp_NdrpReleaseTypeGenCookie"}

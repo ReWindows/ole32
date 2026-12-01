@@ -33,7 +33,7 @@
 {"/procedure_size":101,"/rva":528284,"/size":101,"/vaddr":6442979228,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_32dfadbef8f2a61c0d809fa552c11f81> >"}
 {"/procedure_size":3,"/rva":73824,"/size":3,"/vaddr":6442524768,"@id":"DDE_CHANNEL::IsConnected"}
 {"/rva":403632,"/size":96,"/vaddr":6442854576,"@id":"DestroyRunningObjectTable"}
-{"/rva":1101176,"/size":0,"/vaddr":6443552120,"@id":"IID_IDataTransfer"}
+{"/rva":1101096,"/size":0,"/vaddr":6443552040,"@id":"IID_IDataTransfer"}
 {"/rva":1027840,"/size":0,"/vaddr":6443478784,"@id":"IID_IThumbnailExtractor"}
 {"/rva":939808,"/size":0,"/vaddr":6443390752,"@id":"IPropertyStorage_SyntaxInfo"}
 {"/procedure_size":52,"/rva":18452,"/size":52,"/vaddr":6442469396,"@id":"Microsoft::WRL::Wrappers::HStringReference::CreateReference"}
@@ -44,7 +44,7 @@
 {"/procedure_size":342,"/rva":815232,"/size":342,"/vaddr":6443266176,"@id":"TypeLibRegistrationReader_CreateInstance"}
 {"/procedure_size":152,"/rva":656336,"/size":152,"/vaddr":6443107280,"@id":"UtGetHMFPICT"}
 {"/procedure_size":225,"/rva":693488,"/size":225,"/vaddr":6443144432,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::Split#1"}
-{"/rva":1077256,"/size":0,"/vaddr":6443528200,"@id":"_TlgEvent#19"}
+{"/rva":1077346,"/size":0,"/vaddr":6443528290,"@id":"_TlgEvent#19"}
 {"/rva":950224,"/size":0,"/vaddr":6443401168,"@id":"__FIEventHandler_1_Windows__CFoundation__CDiagnostics__CTracingStatusChangedEventArgs_ProxyInfo"}
 {"/rva":161408,"/size":32,"/vaddr":6442612352,"@id":"__Interceptor_meth103"}
 {"/rva":166432,"/size":32,"/vaddr":6442617376,"@id":"__Interceptor_meth260"}

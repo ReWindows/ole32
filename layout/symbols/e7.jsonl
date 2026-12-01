@@ -30,7 +30,7 @@
 {"/procedure_size":52,"/rva":394964,"/size":52,"/vaddr":6442845908,"@id":"CallFrame::GetHelper"}
 {"/procedure_size":135,"/rva":380256,"/size":135,"/vaddr":6442831200,"@id":"CallFrame::QueryInterface"}
 {"/procedure_size":157,"/rva":446116,"/size":157,"/vaddr":6442897060,"@id":"CreateUnicodeFromAnsi"}
-{"/rva":1171795,"/size":0,"/vaddr":6443622739,"@id":"HGLOBAL_UserFree#1"}
+{"/rva":1171747,"/size":0,"/vaddr":6443622691,"@id":"HGLOBAL_UserFree#1"}
 {"/rva":340384,"/size":0,"/vaddr":6442791328,"@id":"HMENU_UserSize64#1"}
 {"/procedure_size":32,"/rva":195271,"/size":32,"/vaddr":6442646215,"@id":"HrNt$filt$0"}
 {"/rva":342816,"/size":0,"/vaddr":6442793760,"@id":"IEnumSTATDATA_RemoteNext_Thunk"}
@@ -57,5 +57,5 @@
 {"/procedure_size":313,"/rva":250808,"/size":313,"/vaddr":6442701752,"@id":"wil::details_abi::ThreadLocalFailureInfo::Set"}
 {"/procedure_size":219,"/rva":792408,"/size":219,"/vaddr":6443243352,"@id":"wil::details_abi::UsageIndexProperty::Write"}
 {"/rva":990776,"/size":0,"/vaddr":6443441720,"@id":"KERNELBASE_NULL_THUNK_DATA"}
-{"/rva":1152800,"/size":0,"/vaddr":6443603744,"@id":"MPR_NULL_THUNK_DATA_DLB"}
+{"/rva":1152752,"/size":0,"/vaddr":6443603696,"@id":"MPR_NULL_THUNK_DATA_DLB"}
 {"/rva":993376,"/size":0,"/vaddr":6443444320,"@id":"api-ms-win-core-debug-l1-1-1_NULL_THUNK_DATA"}

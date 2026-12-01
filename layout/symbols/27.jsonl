@@ -35,8 +35,8 @@
 {"/procedure_size":6,"/rva":75040,"/size":6,"/vaddr":6442525984,"@id":"COleCache::CCacheDataImpl::DUnadvise"}
 {"/procedure_size":52,"/rva":534560,"/size":52,"/vaddr":6442985504,"@id":"CWrapperBase<IEnumFORMATETC>::`scalar deleting destructor'"}
 {"/procedure_size":5,"/rva":74448,"/size":5,"/vaddr":6442525392,"@id":"CallFrame::GetCallFrame"}
-{"/rva":1165567,"/size":0,"/vaddr":6443616511,"@id":"CoInitializeEx"}
-{"/rva":1167610,"/size":0,"/vaddr":6443618554,"@id":"CoRevokeInitializeSpy"}
+{"/rva":1165519,"/size":0,"/vaddr":6443616463,"@id":"CoInitializeEx"}
+{"/rva":1167562,"/size":0,"/vaddr":6443618506,"@id":"CoRevokeInitializeSpy"}
 {"/procedure_size":3,"/rva":73824,"/size":3,"/vaddr":6442524768,"@id":"ComPsClassFactory::LockServer"}
 {"/procedure_size":110,"/rva":73248,"/size":110,"/vaddr":6442524192,"@id":"FusionpOleRegGetMiscStatus"}
 {"/rva":977472,"/size":0,"/vaddr":6443428416,"@id":"IErrorInfo_ServerInfo"}
@@ -49,7 +49,7 @@
 {"/procedure_size":507,"/rva":354572,"/size":507,"/vaddr":6442805516,"@id":"RegisterUnregisterInterface"}
 {"/procedure_size":82,"/rva":672208,"/size":82,"/vaddr":6443123152,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >"}
 {"/rva":1080515,"/size":0,"/vaddr":6443531459,"@id":"_TlgEvent#40"}
-{"/rva":1185256,"/size":0,"/vaddr":6443636200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-winsvc-l1-1-0"}
+{"/rva":1185208,"/size":0,"/vaddr":6443636152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-winsvc-l1-1-0"}
 {"/rva":162560,"/size":32,"/vaddr":6442613504,"@id":"__Interceptor_meth139"}
 {"/rva":162624,"/size":32,"/vaddr":6442613568,"@id":"__Interceptor_meth141"}
 {"/rva":164640,"/size":32,"/vaddr":6442615584,"@id":"__Interceptor_meth204"}

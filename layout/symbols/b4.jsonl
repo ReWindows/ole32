@@ -21,9 +21,9 @@
 {"/rva":75200,"/size":0,"/vaddr":6442526144,"@id":"?SetData@CFormatOnlyDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z"}
 {"/rva":113800,"/size":0,"/vaddr":6442564744,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
 {"/rva":95224,"/size":0,"/vaddr":6442546168,"@id":"?UpdateCacheNodeForNative@COleCache@@AEAAPEAVCCacheNode@@XZ"}
-{"/rva":1096160,"/size":0,"/vaddr":6443547104,"@id":"?_TlgActivityPrivacyTag@?N@??DragStarted@DragDropSession@DragDropTelemetry@@QEAAXPEBG@Z@4_KB"}
+{"/rva":1096144,"/size":0,"/vaddr":6443547088,"@id":"?_TlgActivityPrivacyTag@?N@??DragStarted@DragDropSession@DragDropTelemetry@@QEAAXPEBG@Z@4_KB"}
 {"/rva":1216320,"/size":0,"/vaddr":6443667264,"@id":"?g_processToken@@3VProcessToken@@A"}
-{"/rva":1218568,"/size":0,"/vaddr":6443669512,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZEA"}
+{"/rva":1218584,"/size":0,"/vaddr":6443669528,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@ZEA"}
 {"/procedure_size":11,"/rva":298624,"/size":11,"/vaddr":6442749568,"@id":"CBaseMoniker::RelativePathTo"}
 {"/procedure_size":160,"/rva":539856,"/size":160,"/vaddr":6442990800,"@id":"CBrokeredClipDataObject::GetCanonicalFormatEtc"}
 {"/procedure_size":8,"/rva":73904,"/size":8,"/vaddr":6442524848,"@id":"CClassMoniker::AddRef"}
@@ -39,8 +39,8 @@
 {"/rva":900688,"/size":0,"/vaddr":6443351632,"@id":"IInterfaceFromWindowProp_Ndr64ProcTable"}
 {"/procedure_size":95,"/rva":592228,"/size":95,"/vaddr":6443043172,"@id":"Microsoft::WRL::Details::Make<CEnumFmt10,unsigned long &,unsigned long &>"}
 {"/procedure_size":404,"/rva":309032,"/size":404,"/vaddr":6442759976,"@id":"ParseEntry"}
-{"/rva":1099752,"/size":0,"/vaddr":6443550696,"@id":"_GUID_09335560_6c6b_5a26_9348_97b781132b20"}
-{"/rva":1184456,"/size":0,"/vaddr":6443635400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
+{"/rva":1099720,"/size":0,"/vaddr":6443550664,"@id":"_GUID_09335560_6c6b_5a26_9348_97b781132b20"}
+{"/rva":1184408,"/size":0,"/vaddr":6443635352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":164512,"/size":32,"/vaddr":6442615456,"@id":"__Interceptor_meth200"}
 {"/rva":165120,"/size":32,"/vaddr":6442616064,"@id":"__Interceptor_meth219"}
 {"/rva":174880,"/size":32,"/vaddr":6442625824,"@id":"__Interceptor_meth524"}

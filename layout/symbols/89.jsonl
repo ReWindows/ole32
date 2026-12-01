@@ -1,6 +1,6 @@
 {"/rva":1085224,"/size":0,"/vaddr":6443536168,"@id":"??_C@_1BG@OFMMOLFK@?$AAC?$AAo?$AAr?$AAe?$AAl?$AAC?$AAh?$AAa?$AAr?$AAt@"}
 {"/rva":1088568,"/size":0,"/vaddr":6443539512,"@id":"??_C@_1BI@IDMJHIIF@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAI?$AAc?$AAo?$AAn@"}
-{"/rva":1094032,"/size":0,"/vaddr":6443544976,"@id":"??_C@_1EC@LPIKHMFH@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
+{"/rva":1093872,"/size":0,"/vaddr":6443544816,"@id":"??_C@_1EC@LPIKHMFH@?$AAC?$AAC?$AAl?$AAi?$AAp?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
 {"/rva":74048,"/size":0,"/vaddr":6442524992,"@id":"?AddRef@CPointerMoniker@@UEAAKXZ"}
 {"/rva":406928,"/size":0,"/vaddr":6442857872,"@id":"?ComposeWith@CPackagerMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z"}
 {"/rva":91308,"/size":0,"/vaddr":6442542252,"@id":"?Create@CDefObject@@SAPEAUIUnknown@@PEAU2@AEBU_GUID@@KPEAUIClassFactory@@@Z"}
@@ -19,7 +19,7 @@
 {"/rva":507296,"/size":0,"/vaddr":6442958240,"@id":"?RuntimeBrokerDeadEtw@OleClipboardTracing@@SAXJJJJ@Z"}
 {"/rva":698960,"/size":0,"/vaddr":6443149904,"@id":"?Skip@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAJK@Z"}
 {"/rva":822716,"/size":0,"/vaddr":6443273660,"@id":"?Unadvise@CDataAdviseCache@@QEAAJPEAUIDataObject@@K@Z"}
-{"/rva":1219080,"/size":0,"/vaddr":6443670024,"@id":"?g_fLocks@@3IA"}
+{"/rva":1219088,"/size":0,"/vaddr":6443670032,"@id":"?g_fLocks@@3IA"}
 {"/rva":1214164,"/size":0,"/vaddr":6443665108,"@id":"?s_lastFailureSeen@?1??WasAlreadyReportedToTelemetry@TraceLoggingProvider@wil@@KA_NJ@Z@4JC"}
 {"/rva":419324,"/size":0,"/vaddr":6442870268,"@id":"?wAtomNameA@@YAPEADG@Z"}
 {"/procedure_size":140,"/rva":817504,"/size":140,"/vaddr":6443268448,"@id":"CAbstractStream::QueryInterface"}
@@ -37,7 +37,7 @@
 {"/rva":347248,"/size":176,"/vaddr":6442798192,"@id":"CallerLocalityIndicator_UserUnmarshal64"}
 {"/rva":340384,"/size":0,"/vaddr":6442791328,"@id":"HDC_UserSize64#1"}
 {"/procedure_size":5,"/rva":762272,"/size":5,"/vaddr":6443213216,"@id":"HPALETTE_UserMarshalExt"}
-{"/rva":974960,"/size":0,"/vaddr":6443425904,"@id":"IAisCOMInfo_Ndr64ProcTable"}
+{"/rva":975200,"/size":0,"/vaddr":6443426144,"@id":"IAisCOMInfo_Ndr64ProcTable"}
 {"/rva":1053616,"/size":0,"/vaddr":6443504560,"@id":"IContinue_FormatStringOffsetTable"}
 {"/rva":902496,"/size":0,"/vaddr":6443353440,"@id":"IDLLHost_SyntaxInfo"}
 {"/rva":937376,"/size":0,"/vaddr":6443388320,"@id":"IEnumConnectionPoints_SyntaxInfo"}

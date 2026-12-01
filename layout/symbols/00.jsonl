@@ -16,7 +16,7 @@
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"?Skip@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJK@Z"}
 {"/rva":381604,"/size":0,"/vaddr":6442832548,"@id":"?UnmarshalParam@CallFrame@@QEAAXAEAU_MIDL_STUB_MESSAGE@@AEBUPARAM_DESCRIPTION@@UPARAM_ATTRIBUTES@@PEAE@Z"}
 {"/rva":339864,"/size":0,"/vaddr":6442790808,"@id":"?WdtpRemotableHandle_UserSize@@YAKPEAKKPEA_J@Z"}
-{"/rva":1219168,"/size":0,"/vaddr":6443670112,"@id":"?g_GLBOPT_RoFlags@@3KA"}
+{"/rva":1219176,"/size":0,"/vaddr":6443670120,"@id":"?g_GLBOPT_RoFlags@@3KA"}
 {"/rva":419084,"/size":0,"/vaddr":6442870028,"@id":"?wAtomFromCLSID@@YAGAEBU_GUID@@@Z"}
 {"/rva":471208,"/size":0,"/vaddr":6442922152,"@id":"?wValidateCreateParams@@YAJKKKPEAKPEAUtagFORMATETC@@PEAUIAdviseSink@@0PEAUIOleClientSite@@PEAUIStorage@@@Z"}
 {"/procedure_size":57,"/rva":293332,"/size":57,"/vaddr":6442744276,"@id":"CBindCtx::CObjList::`scalar deleting destructor'"}
@@ -35,7 +35,7 @@
 {"/procedure_size":203,"/rva":68524,"/size":203,"/vaddr":6442519468,"@id":"Map<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::newAssoc"}
 {"/rva":271680,"/size":160,"/vaddr":6442722624,"@id":"MonikerCommonPrefixWith"}
 {"/rva":271840,"/size":496,"/vaddr":6442722784,"@id":"MonikerRelativePathTo"}
-{"/rva":1178633,"/size":0,"/vaddr":6443629577,"@id":"ObjectStublessClient20#1"}
+{"/rva":1178585,"/size":0,"/vaddr":6443629529,"@id":"ObjectStublessClient20#1"}
 {"/procedure_size":121,"/rva":40448,"/size":121,"/vaddr":6442491392,"@id":"OleClipboardTracing::CClipDataObject_EnumFormatEtcEtw"}
 {"/rva":439152,"/size":960,"/vaddr":6442890096,"@id":"SrvrWndProc"}
 {"/rva":927296,"/size":0,"/vaddr":6443378240,"@id":"_IEnumUnknownStubVtbl"}
@@ -64,6 +64,6 @@
 {"/rva":1067704,"/size":0,"/vaddr":6443518648,"@id":"__midl_frag645"}
 {"/rva":1069816,"/size":0,"/vaddr":6443520760,"@id":"__midl_frag91#1"}
 {"/rva":950816,"/size":0,"/vaddr":6443401760,"@id":"__x_Windows_CFoundation_CDiagnostics_CITracingStatusChangedEventArgs_SyntaxInfo"}
-{"/rva":1096064,"/size":0,"/vaddr":6443547008,"@id":"vKeyMap"}
+{"/rva":1096048,"/size":0,"/vaddr":6443546992,"@id":"vKeyMap"}
 {"/procedure_size":362,"/rva":249544,"/size":362,"/vaddr":6442700488,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize"}
 {"/rva":995008,"/size":0,"/vaddr":6443445952,"@id":"api-ms-win-core-threadpool-legacy-l1-1-0_NULL_THUNK_DATA"}

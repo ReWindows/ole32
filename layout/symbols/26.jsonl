@@ -42,10 +42,10 @@
 {"/rva":18512,"/size":16,"/vaddr":6442469456,"@id":"StgOpenStorageOnILockBytesStub"}
 {"/procedure_size":207,"/rva":677520,"/size":207,"/vaddr":6443128464,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::SplitIterator::EnsureForced"}
 {"/rva":865088,"/size":0,"/vaddr":6443316032,"@id":"_AsyncInterfaceTable"}
-{"/rva":1098056,"/size":0,"/vaddr":6443549000,"@id":"_GUID_00d489b0_06a7_0074_9ce0_065132561673"}
+{"/rva":1098032,"/size":0,"/vaddr":6443548976,"@id":"_GUID_00d489b0_06a7_0074_9ce0_065132561673"}
 {"/rva":924048,"/size":0,"/vaddr":6443374992,"@id":"_IOleInPlaceFrameStubVtbl"}
 {"/rva":1078133,"/size":0,"/vaddr":6443529077,"@id":"_TlgEvent#25"}
-{"/rva":1185236,"/size":0,"/vaddr":6443636180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-management-l1-1-0"}
+{"/rva":1185188,"/size":0,"/vaddr":6443636132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-management-l1-1-0"}
 {"/rva":172384,"/size":32,"/vaddr":6442623328,"@id":"__Interceptor_meth446"}
 {"/rva":159808,"/size":32,"/vaddr":6442610752,"@id":"__Interceptor_meth53"}
 {"/rva":179360,"/size":32,"/vaddr":6442630304,"@id":"__Interceptor_meth664"}

@@ -1,6 +1,6 @@
 {"/rva":1089752,"/size":0,"/vaddr":6443540696,"@id":"??_C@_02HPDBCLII@?$CC?$CJ@"}
 {"/rva":1058984,"/size":0,"/vaddr":6443509928,"@id":"??_C@_0BA@NCDHOGLA@IRunnableObject@"}
-{"/rva":1101776,"/size":0,"/vaddr":6443552720,"@id":"??_C@_1DC@LHJIPPOG@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAa?$AAs?$AAy@"}
+{"/rva":1101584,"/size":0,"/vaddr":6443552528,"@id":"??_C@_1DC@LHJIPPOG@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAa?$AAs?$AAy@"}
 {"/rva":298736,"/size":0,"/vaddr":6442749680,"@id":"??_ECLUAMoniker@@UEAAPEAXI@Z"}
 {"/rva":132992,"/size":0,"/vaddr":6442583936,"@id":"??_EDISPATCH_INTERCEPTOR@@UEAAPEAXI@Z"}
 {"/rva":73888,"/size":0,"/vaddr":6442524832,"@id":"?AddRef@CBindStatusCallback@@UEAAKXZ"}
@@ -32,7 +32,7 @@
 {"/procedure_size":80,"/rva":269680,"/size":80,"/vaddr":6442720624,"@id":"CTrackingCompositeMoniker::QueryInterface"}
 {"/procedure_size":317,"/rva":103972,"/size":317,"/vaddr":6442554916,"@id":"CheckBitmapBits"}
 {"/procedure_size":135,"/rva":40576,"/size":135,"/vaddr":6442491520,"@id":"ClipboardProcessUninitialize"}
-{"/rva":1173415,"/size":0,"/vaddr":6443624359,"@id":"HMONITOR_UserMarshal64"}
+{"/rva":1173367,"/size":0,"/vaddr":6443624311,"@id":"HMONITOR_UserMarshal64"}
 {"/rva":953224,"/size":0,"/vaddr":6443404168,"@id":"IClassFactory_Ndr64ProcTable"}
 {"/rva":1055464,"/size":0,"/vaddr":6443506408,"@id":"IDLLHost_FormatStringOffsetTable"}
 {"/procedure_size":81,"/rva":101244,"/size":81,"/vaddr":6442552188,"@id":"PutUNICODEProgID"}
@@ -61,6 +61,6 @@
 {"/rva":962112,"/size":0,"/vaddr":6443413056,"@id":"__midl_frag940"}
 {"/rva":155132,"/size":0,"/vaddr":6442606076,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":1214272,"/size":0,"/vaddr":6443665216,"@id":"s_rgbVGA"}
-{"/rva":1102416,"/size":0,"/vaddr":6443553360,"@id":"s_rgchBase64Encoding"}
+{"/rva":1102368,"/size":0,"/vaddr":6443553312,"@id":"s_rgchBase64Encoding"}
 {"/procedure_size":117,"/rva":659920,"/size":117,"/vaddr":6443110864,"@id":"wPreparePlaceableMFHeader"}
 {"/procedure_size":46,"/rva":87124,"/size":46,"/vaddr":6442538068,"@id":"wil::details::in1diag3::Return_Hr"}

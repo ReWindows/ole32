@@ -27,7 +27,7 @@
 {"/procedure_size":34,"/rva":689872,"/size":34,"/vaddr":6443140816,"@id":"CEnumCategoriesOfClass::Release"}
 {"/rva":1016376,"/size":0,"/vaddr":6443467320,"@id":"CLSID_StdGlobalInterfaceTable"}
 {"/procedure_size":110,"/rva":547600,"/size":110,"/vaddr":6442998544,"@id":"CLimitedWritableStream::Write"}
-{"/rva":1163252,"/size":0,"/vaddr":6443614196,"@id":"CoFreeUnusedLibraries"}
+{"/rva":1163204,"/size":0,"/vaddr":6443614148,"@id":"CoFreeUnusedLibraries"}
 {"/rva":152736,"/size":12,"/vaddr":6442603680,"@id":"CoUnloadingWOW"}
 {"/rva":1218920,"/size":0,"/vaddr":6443669864,"@id":"IAisMSIInfo__MIDL_AutoBindHandle"}
 {"/rva":959808,"/size":0,"/vaddr":6443410752,"@id":"IEnumSTATSTG_Ndr64ProcTable"}
@@ -39,7 +39,7 @@
 {"/procedure_size":12,"/rva":75360,"/size":12,"/vaddr":6442526304,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::ChunkView::get_Size"}
 {"/procedure_size":113,"/rva":763956,"/size":113,"/vaddr":6443214900,"@id":"XSLOCK::SetOwnerTableHint"}
 {"/rva":918112,"/size":0,"/vaddr":6443369056,"@id":"_ILanguageExceptionStackBackTraceStubVtbl"}
-{"/rva":1080773,"/size":0,"/vaddr":6443531717,"@id":"_TlgEvent#44"}
+{"/rva":1080744,"/size":0,"/vaddr":6443531688,"@id":"_TlgEvent#44"}
 {"/rva":164160,"/size":32,"/vaddr":6442615104,"@id":"__Interceptor_meth189"}
 {"/rva":159360,"/size":32,"/vaddr":6442610304,"@id":"__Interceptor_meth39"}
 {"/rva":993176,"/size":0,"/vaddr":6443444120,"@id":"__imp_InternalCallFrameExceptionFilter"}

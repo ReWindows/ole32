@@ -1,7 +1,7 @@
 {"/rva":984840,"/size":0,"/vaddr":6443435784,"@id":"??_7?$HashMap@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultHash@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@4567@U?$DefaultLifetimeTraits@PEAUIInspectable@@@4567@U?$DefaultHashMapOptions@PEAUHSTRING__@@PEAUIInspectable@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@@4567@@Internal@Collections@Foundation@Windows@@6B@"}
 {"/rva":1020280,"/size":0,"/vaddr":6443471224,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":1058912,"/size":0,"/vaddr":6443509856,"@id":"??_C@_09NOFPOOAM@IContinue@"}
-{"/rva":1021336,"/size":0,"/vaddr":6443472280,"@id":"??_C@_1BI@MCFIPKLG@?$AAE?$AAN?$AAH?$AAM?$AAE?$AAT?$AAA?$AAF?$AAI?$AAL?$AAE@"}
+{"/rva":1021288,"/size":0,"/vaddr":6443472232,"@id":"??_C@_1BI@MCFIPKLG@?$AAE?$AAN?$AAH?$AAM?$AAE?$AAT?$AAA?$AAF?$AAI?$AAL?$AAE@"}
 {"/rva":1018800,"/size":0,"/vaddr":6443469744,"@id":"??_C@_1EA@PGANHBFF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":511520,"/size":0,"/vaddr":6442962464,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIEnumUnknown@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":480160,"/size":0,"/vaddr":6442931104,"@id":"?AddRef@CCacheDataImpl@COleCache@@UEAAKXZ"}
@@ -38,8 +38,8 @@
 {"/procedure_size":110,"/rva":141984,"/size":110,"/vaddr":6442592928,"@id":"MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt"}
 {"/procedure_size":273,"/rva":810844,"/size":273,"/vaddr":6443261788,"@id":"TypeLibRegistrationEnumerator::NextVersionKey"}
 {"/procedure_size":268,"/rva":609784,"/size":268,"/vaddr":6443060728,"@id":"UtGetHEMFFromEMFStm"}
-{"/rva":1150248,"/size":0,"/vaddr":6443601192,"@id":"_CTA1J"}
-{"/rva":1185016,"/size":0,"/vaddr":6443635960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":1150240,"/size":0,"/vaddr":6443601184,"@id":"_CTA1J"}
+{"/rva":1184968,"/size":0,"/vaddr":6443635912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":190800,"/size":16,"/vaddr":6442641744,"@id":"__Interceptor_meth1022"}
 {"/rva":165152,"/size":32,"/vaddr":6442616096,"@id":"__Interceptor_meth220"}
 {"/rva":169568,"/size":32,"/vaddr":6442620512,"@id":"__Interceptor_meth358"}
@@ -64,5 +64,5 @@
 {"/rva":860936,"/size":0,"/vaddr":6443311880,"@id":"__midl_frag93"}
 {"/rva":964240,"/size":0,"/vaddr":6443415184,"@id":"__midl_frag952"}
 {"/rva":73824,"/size":0,"/vaddr":6442524768,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/rva":1098080,"/size":0,"/vaddr":6443549024,"@id":"g_oldkeyinfo"}
+{"/rva":1098048,"/size":0,"/vaddr":6443548992,"@id":"g_oldkeyinfo"}
 {"/procedure_size":100,"/rva":470580,"/size":100,"/vaddr":6442921524,"@id":"wQueryUseCustomLink"}

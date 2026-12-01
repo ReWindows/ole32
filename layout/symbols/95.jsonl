@@ -2,7 +2,7 @@
 {"/rva":983096,"/size":0,"/vaddr":6443434040,"@id":"??_7CDragOperation@@6B@"}
 {"/rva":1088232,"/size":0,"/vaddr":6443539176,"@id":"??_C@_0O@EKHANHEK@LoadTypeLibEx@"}
 {"/rva":1016496,"/size":0,"/vaddr":6443467440,"@id":"??_C@_1BI@HDJJJAGI@?$AA?$AC?$AAO?$AAl?$AAe?$AAP?$AAr?$AAe?$AAs?$AA0?$AA0?$AA0@"}
-{"/rva":1097112,"/size":0,"/vaddr":6443548056,"@id":"??_C@_1CA@PAADDBND@?$AAC?$AAF?$AA_?$AAO?$AAW?$AAN?$AAE?$AAR?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":1097200,"/size":0,"/vaddr":6443548144,"@id":"??_C@_1CA@PAADDBND@?$AAC?$AAF?$AA_?$AAO?$AAW?$AAN?$AAE?$AAR?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":568348,"/size":0,"/vaddr":6443019292,"@id":"??_GCDragDataObject@@QEAAPEAXI@Z"}
 {"/rva":193392,"/size":16,"/vaddr":6442644336,"@id":"?AddRef@CDefObject@@WBI@EAAKXZ"}
 {"/rva":492960,"/size":0,"/vaddr":6442943904,"@id":"?AddRef@CEnumStatData@@UEAAKXZ"}
@@ -37,8 +37,8 @@
 {"/procedure_size":14,"/rva":805216,"/size":14,"/vaddr":6443256160,"@id":"ComClassIterator::Clone"}
 {"/procedure_size":211,"/rva":254580,"/size":211,"/vaddr":6442705524,"@id":"ComTrace::Error_"}
 {"/procedure_size":131,"/rva":559100,"/size":131,"/vaddr":6443010044,"@id":"DragDropTelemetry::IsEnabled"}
-{"/rva":1170041,"/size":0,"/vaddr":6443620985,"@id":"GetHookInterface"}
-{"/rva":1172786,"/size":0,"/vaddr":6443623730,"@id":"HMENU_UserUnmarshal"}
+{"/rva":1169993,"/size":0,"/vaddr":6443620937,"@id":"GetHookInterface"}
+{"/rva":1172738,"/size":0,"/vaddr":6443623682,"@id":"HMENU_UserUnmarshal"}
 {"/rva":152160,"/size":16,"/vaddr":6442603104,"@id":"HSTRING_UserUnmarshal64"}
 {"/rva":1071480,"/size":0,"/vaddr":6443522424,"@id":"IAisCOMInfo_FormatStringOffsetTable"}
 {"/rva":826784,"/size":96,"/vaddr":6443277728,"@id":"IEnumOLEVERB_Next_Proxy"}
@@ -53,7 +53,7 @@
 {"/rva":917776,"/size":0,"/vaddr":6443368720,"@id":"_IHandleHolderStubVtbl"}
 {"/rva":924384,"/size":0,"/vaddr":6443375328,"@id":"_IOleInPlaceObjectStubVtbl"}
 {"/procedure_size":376,"/rva":728984,"/size":376,"/vaddr":6443179928,"@id":"_PictSaveMetaFile"}
-{"/rva":1185196,"/size":0,"/vaddr":6443636140,"@id":"__IMPORT_DESCRIPTOR_combase"}
+{"/rva":1185148,"/size":0,"/vaddr":6443636092,"@id":"__IMPORT_DESCRIPTOR_combase"}
 {"/rva":179520,"/size":32,"/vaddr":6442630464,"@id":"__Interceptor_meth669"}
 {"/rva":181472,"/size":32,"/vaddr":6442632416,"@id":"__Interceptor_meth730"}
 {"/rva":186432,"/size":32,"/vaddr":6442637376,"@id":"__Interceptor_meth885"}

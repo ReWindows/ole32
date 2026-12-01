@@ -1,6 +1,6 @@
 {"/rva":800264,"/size":0,"/vaddr":6443251208,"@id":"??$MakeAndInitialize@VComClassIterator@@UIComClassIterator@@$$V@Details@WRL@Microsoft@@YAJPEAPEAUIComClassIterator@@@Z"}
 {"/rva":571064,"/size":0,"/vaddr":6443022008,"@id":"??1CFrameFilter@@UEAA@XZ"}
-{"/rva":1021464,"/size":0,"/vaddr":6443472408,"@id":"??_C@_19CHLDDIME@?$AAS?$AAi?$AAz?$AAe@"}
+{"/rva":1021432,"/size":0,"/vaddr":6443472376,"@id":"??_C@_19CHLDDIME@?$AAS?$AAi?$AAz?$AAe@"}
 {"/rva":1017080,"/size":0,"/vaddr":6443468024,"@id":"??_C@_1BM@IBJOBPNE@?$AA_?$AAB?$AAS?$AAC?$AAB?$AA_?$AAH?$AAo?$AAl?$AAd?$AAe?$AAr?$AA_@"}
 {"/rva":1020512,"/size":0,"/vaddr":6443471456,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
 {"/rva":1013448,"/size":0,"/vaddr":6443464392,"@id":"??_C@_1DK@EOBHHLBI@?$AAM?$AAa?$AAx?$AAi?$AAm?$AAu?$AAm?$AAA?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AAA@"}
@@ -25,9 +25,9 @@
 {"/procedure_size":413,"/rva":715696,"/size":413,"/vaddr":6443166640,"@id":"CPicture::CallbackFuncForDraw"}
 {"/procedure_size":802,"/rva":745052,"/size":802,"/vaddr":6443195996,"@id":"CProperty::ReadFromStream"}
 {"/procedure_size":80,"/rva":269680,"/size":80,"/vaddr":6442720624,"@id":"CTrackingFileMoniker::QueryInterface"}
-{"/rva":1165492,"/size":0,"/vaddr":6443616436,"@id":"CoIncrementMTAUsage"}
+{"/rva":1165444,"/size":0,"/vaddr":6443616388,"@id":"CoIncrementMTAUsage"}
 {"/rva":328416,"/size":0,"/vaddr":6442779360,"@id":"FLAG_STGMEDIUM_UserFree"}
-{"/rva":1171175,"/size":0,"/vaddr":6443622119,"@id":"HBRUSH_UserUnmarshal"}
+{"/rva":1171127,"/size":0,"/vaddr":6443622071,"@id":"HBRUSH_UserUnmarshal"}
 {"/rva":318768,"/size":128,"/vaddr":6442769712,"@id":"HENHMETAFILE_UserUnmarshal64"}
 {"/rva":931584,"/size":0,"/vaddr":6443382528,"@id":"IDataObject_StubThunkTable"}
 {"/rva":1014288,"/size":0,"/vaddr":6443465232,"@id":"IID_IClassFactory"}
@@ -55,6 +55,6 @@
 {"/rva":1069280,"/size":0,"/vaddr":6443520224,"@id":"__midl_frag861"}
 {"/procedure_size":12,"/rva":5936,"/size":12,"/vaddr":6442456880,"@id":"`dynamic initializer for 'g_mxsSingleThreadOle''"}
 {"/rva":1217824,"/size":0,"/vaddr":6443668768,"@id":"gPFactory"}
-{"/rva":1150664,"/size":0,"/vaddr":6443601608,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":1150616,"/size":0,"/vaddr":6443601560,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
 {"/rva":994248,"/size":0,"/vaddr":6443445192,"@id":"api-ms-win-core-psm-key-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":996216,"/size":0,"/vaddr":6443447160,"@id":"ntdll_NULL_THUNK_DATA"}

@@ -2,7 +2,7 @@
 {"/rva":1083336,"/size":0,"/vaddr":6443534280,"@id":"??_C@_15MAOEGKJF@?$AA?$CF?$AAS@"}
 {"/rva":1085752,"/size":0,"/vaddr":6443536696,"@id":"??_C@_1BG@EIALJMKN@?$AAW?$AAP?$AAG?$AAr?$AAa?$AAp?$AAh?$AAi?$AAc?$AAs@"}
 {"/rva":1083808,"/size":0,"/vaddr":6443534752,"@id":"??_C@_1EC@DJKNHLNO@?$AA?$CF?$AA?$CB?$AAU?$AAn?$AAm?$AAa?$AAr?$AAs?$AAh?$AAa?$AAl?$AAi?$AAn?$AAg?$AAP@"}
-{"/rva":1098040,"/size":0,"/vaddr":6443548984,"@id":"??_C@_1M@DFKENGJN@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs@"}
+{"/rva":1098008,"/size":0,"/vaddr":6443548952,"@id":"??_C@_1M@DFKENGJN@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs@"}
 {"/rva":104304,"/size":0,"/vaddr":6442555248,"@id":"?Cache@COleCache@@UEAAJPEAUtagFORMATETC@@KPEAK@Z"}
 {"/rva":773384,"/size":0,"/vaddr":6443224328,"@id":"?Encode@?$CRtlSmartUcsEncoderTraitsBase@V?$CRtlSmartUcsEncoderTraits@U_LUNICODE_STRING@@@@@@SAJQEBK_KPEAU_RTL_SMART_LBLOB_WRITING_CONTEXT@@@Z"}
 {"/rva":294464,"/size":0,"/vaddr":6442745408,"@id":"?GetDisplayName@CPointerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z"}
@@ -30,7 +30,7 @@
 {"/procedure_size":16,"/rva":18208,"/size":16,"/vaddr":6442469152,"@id":"CPicture::IsPending"}
 {"/procedure_size":167,"/rva":288000,"/size":167,"/vaddr":6442738944,"@id":"CPointerMoniker::ComposeWith"}
 {"/procedure_size":49,"/rva":51232,"/size":49,"/vaddr":6442502176,"@id":"CRunningObjectTable::GetObjectW"}
-{"/rva":1168381,"/size":0,"/vaddr":6443619325,"@id":"CoUnmarshalHresult"}
+{"/rva":1168333,"/size":0,"/vaddr":6443619277,"@id":"CoUnmarshalHresult"}
 {"/procedure_size":104,"/rva":555688,"/size":104,"/vaddr":6443006632,"@id":"GetControlKeysState"}
 {"/rva":974704,"/size":0,"/vaddr":6443425648,"@id":"IAisCOMInfo_SyntaxInfo"}
 {"/rva":846632,"/size":0,"/vaddr":6443297576,"@id":"IEnumFORMATETC_ProxyInfo"}
@@ -58,4 +58,4 @@
 {"/procedure_size":34,"/rva":195490,"/size":34,"/vaddr":6442646434,"@id":"`CallFrame::WalkWorker'::`1'::fin$0"}
 {"/procedure_size":540,"/rva":310292,"/size":540,"/vaddr":6442761236,"@id":"wCLSIDFromOle1Class#1"}
 {"/procedure_size":175,"/rva":448572,"/size":175,"/vaddr":6442899516,"@id":"wCompatibleClasses"}
-{"/rva":1153536,"/size":0,"/vaddr":6443604480,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1153488,"/size":0,"/vaddr":6443604432,"@id":"ext-ms-win-feclient-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

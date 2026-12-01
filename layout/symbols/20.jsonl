@@ -21,7 +21,7 @@
 {"/procedure_size":18,"/rva":74912,"/size":18,"/vaddr":6442525856,"@id":"CDdeObject::COleObjectImpl::GetUserClassID"}
 {"/procedure_size":136,"/rva":594576,"/size":136,"/vaddr":6443045520,"@id":"CEnumFmt10::InitFromScratch"}
 {"/procedure_size":6,"/rva":73952,"/size":6,"/vaddr":6442524896,"@id":"CRunningObjectTable::AddRef"}
-{"/rva":1161571,"/size":0,"/vaddr":6443612515,"@id":"CStdStubBuffer2_CountRefs#1"}
+{"/rva":1161523,"/size":0,"/vaddr":6443612467,"@id":"CStdStubBuffer2_CountRefs#1"}
 {"/procedure_size":1152,"/rva":399116,"/size":1152,"/vaddr":6442850060,"@id":"ClassRegistration::Unregister"}
 {"/rva":314064,"/size":76,"/vaddr":6442765008,"@id":"CoFileTimeToDosDateTime"}
 {"/rva":311740,"/size":84,"/vaddr":6442762684,"@id":"GUIDFromString"}

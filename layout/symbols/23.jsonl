@@ -44,7 +44,7 @@
 {"/rva":174368,"/size":32,"/vaddr":6442625312,"@id":"__Interceptor_meth508"}
 {"/rva":179232,"/size":32,"/vaddr":6442630176,"@id":"__Interceptor_meth660"}
 {"/rva":189344,"/size":32,"/vaddr":6442640288,"@id":"__Interceptor_meth976"}
-{"/rva":1071800,"/size":0,"/vaddr":6443522744,"@id":"__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1"}
+{"/rva":1071808,"/size":0,"/vaddr":6443522752,"@id":"__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1"}
 {"/rva":991424,"/size":0,"/vaddr":6443442368,"@id":"__imp_RegisterClipboardFormatW"}
 {"/rva":1282576,"/size":0,"/vaddr":6443733520,"@id":"__imp_StgPropertyLengthAsVariant"}
 {"/rva":152514,"/size":18,"/vaddr":6442603458,"@id":"__imp_load_LPSAFEARRAY_Size"}
@@ -65,5 +65,5 @@
 {"/rva":1066272,"/size":0,"/vaddr":6443517216,"@id":"__x_Windows_CFoundation_CDiagnostics_CIAsyncCausalityTracerStatics_FormatStringOffsetTable"}
 {"/rva":851616,"/size":0,"/vaddr":6443302560,"@id":"_iinspectablederived_ProxyVtblList"}
 {"/rva":1017648,"/size":0,"/vaddr":6443468592,"@id":"_pRawDllMain"}
-{"/rva":1101408,"/size":0,"/vaddr":6443552352,"@id":"rghrDosToHresult"}
+{"/rva":1101360,"/size":0,"/vaddr":6443552304,"@id":"rghrDosToHresult"}
 {"/procedure_size":86,"/rva":785964,"/size":86,"/vaddr":6443236908,"@id":"wil::details::NtStatusToHr"}

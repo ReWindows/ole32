@@ -3,7 +3,7 @@
 {"/rva":848944,"/size":0,"/vaddr":6443299888,"@id":"??_7?$CALLFRAME_CACHE@UTYPEINFOVTBL@@@@6B@"}
 {"/rva":981432,"/size":0,"/vaddr":6443432376,"@id":"??_7CUnknownImpl@CDdeObject@@6B@"}
 {"/rva":1017392,"/size":0,"/vaddr":6443468336,"@id":"??_C@_0BB@GOIJCOAM@VARIANT_UserFree@"}
-{"/rva":1021512,"/size":0,"/vaddr":6443472456,"@id":"??_C@_19EEIDFNHG@?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":1021552,"/size":0,"/vaddr":6443472496,"@id":"??_C@_19EEIDFNHG@?$AAB?$AAo?$AAl?$AAd@"}
 {"/rva":1015296,"/size":0,"/vaddr":6443466240,"@id":"??_C@_1CI@KHLMNLCD@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AAH?$AAe?$AAl?$AAp?$AAe?$AAr@"}
 {"/rva":1085456,"/size":0,"/vaddr":6443536400,"@id":"??_C@_1O@DAIGLGAC@?$AAC?$AAl?$AAt?$AAe?$AAs?$AAt@"}
 {"/rva":306304,"/size":0,"/vaddr":6442757248,"@id":"?CleanupExtEntry@@YAXPEAUSHashChain@@@Z"}
@@ -12,7 +12,7 @@
 {"/rva":783312,"/size":0,"/vaddr":6443234256,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/rva":620832,"/size":0,"/vaddr":6443071776,"@id":"?GetSourceMoniker@CDefLink@@UEAAJPEAPEAUIMoniker@@@Z"}
 {"/rva":73968,"/size":0,"/vaddr":6442524912,"@id":"?GetTimeOfLastChange@CBaseMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z"}
-{"/rva":1219128,"/size":0,"/vaddr":6443670072,"@id":"?ITA_DISPLAY@@3GA"}
+{"/rva":1219144,"/size":0,"/vaddr":6443670088,"@id":"?ITA_DISPLAY@@3GA"}
 {"/rva":11404,"/size":0,"/vaddr":6442462348,"@id":"?InternalRelease@?$ComPtr@UIClipboardProtectionServices@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":402056,"/size":0,"/vaddr":6442853000,"@id":"?LoadResultFromScm@CRotMonikerEnum@@QEAAJPEAU_MkInterfaceList@@@Z"}
 {"/rva":379096,"/size":0,"/vaddr":6442830040,"@id":"?NdrClientZeroOut@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEPEAE@Z"}
@@ -40,7 +40,7 @@
 {"/rva":478224,"/size":136,"/vaddr":6442929168,"@id":"ReadM1ClassStm"}
 {"/procedure_size":40,"/rva":130360,"/size":40,"/vaddr":6442581304,"@id":"Release<ICallInterceptor>"}
 {"/rva":926848,"/size":0,"/vaddr":6443377792,"@id":"_IEnumFORMATETCStubVtbl"}
-{"/rva":1077402,"/size":0,"/vaddr":6443528346,"@id":"_TlgEvent#20"}
+{"/rva":1077478,"/size":0,"/vaddr":6443528422,"@id":"_TlgEvent#20"}
 {"/rva":1080993,"/size":0,"/vaddr":6443531937,"@id":"_TlgEvent#47"}
 {"/rva":1082355,"/size":0,"/vaddr":6443533299,"@id":"_Tlgg_hCombaseTraceLoggingProviderProv_Meta"}
 {"/rva":161696,"/size":32,"/vaddr":6442612640,"@id":"__Interceptor_meth112"}

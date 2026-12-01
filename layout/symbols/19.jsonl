@@ -1,8 +1,8 @@
 {"/rva":303860,"/size":0,"/vaddr":6442754804,"@id":"??$ComTraceMessageT@PEAU_GUID@@KK@@YAXPEBD0HW4TraceLevel@@PEBGPEAU_GUID@@KK@Z"}
-{"/rva":1096552,"/size":0,"/vaddr":6443547496,"@id":"??_C@_02GMHACPFF@?$CFu@"}
-{"/rva":1101192,"/size":0,"/vaddr":6443552136,"@id":"??_C@_0BJ@FAHHFKOJ@CreatePropertySheetPageW@"}
+{"/rva":1096640,"/size":0,"/vaddr":6443547584,"@id":"??_C@_02GMHACPFF@?$CFu@"}
+{"/rva":1101176,"/size":0,"/vaddr":6443552120,"@id":"??_C@_0BJ@FAHHFKOJ@CreatePropertySheetPageW@"}
 {"/rva":1059448,"/size":0,"/vaddr":6443510392,"@id":"??_C@_0N@NFCMABGO@IEnumSTATSTG@"}
-{"/rva":1021432,"/size":0,"/vaddr":6443472376,"@id":"??_C@_1O@CLFFMAJJ@?$AAW?$AAe?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":1021504,"/size":0,"/vaddr":6443472448,"@id":"??_C@_1O@CLFFMAJJ@?$AAW?$AAe?$AAi?$AAg?$AAh?$AAt@"}
 {"/rva":122336,"/size":0,"/vaddr":6442573280,"@id":"??_ECClipDataObject@@MEAAPEAXI@Z"}
 {"/rva":73920,"/size":0,"/vaddr":6442524864,"@id":"?AddRef@CRotMonikerEnum@@UEAAKXZ"}
 {"/rva":407360,"/size":0,"/vaddr":6442858304,"@id":"?Enum@CPackagerMoniker@@UEAAJHPEAPEAUIEnumMoniker@@@Z"}
@@ -25,7 +25,7 @@
 {"/procedure_size":51,"/rva":295680,"/size":51,"/vaddr":6442746624,"@id":"CPointerMoniker::Release"}
 {"/procedure_size":14,"/rva":755776,"/size":14,"/vaddr":6443206720,"@id":"CSyncSync::OnContinue"}
 {"/rva":346720,"/size":64,"/vaddr":6442797664,"@id":"CallerLocalityIndicator_UserMarshal"}
-{"/rva":1168305,"/size":0,"/vaddr":6443619249,"@id":"CoUninitialize"}
+{"/rva":1168257,"/size":0,"/vaddr":6443619201,"@id":"CoUninitialize"}
 {"/procedure_size":325,"/rva":116248,"/size":325,"/vaddr":6442567192,"@id":"DibDraw"}
 {"/rva":336032,"/size":208,"/vaddr":6442786976,"@id":"HPALETTE_UserSize"}
 {"/rva":342192,"/size":48,"/vaddr":6442793136,"@id":"IAdviseSink_RemoteOnClose_Thunk"}
@@ -34,10 +34,10 @@
 {"/rva":892536,"/size":0,"/vaddr":6443343480,"@id":"IViewObject2_ProxyInfo"}
 {"/procedure_size":262,"/rva":815744,"/size":262,"/vaddr":6443266688,"@id":"LoadSystemProc"}
 {"/procedure_size":80,"/rva":68736,"/size":80,"/vaddr":6442519680,"@id":"Map<MAP_KEY_GUID,TYPEINFOVTBL *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::find"}
-{"/rva":1177574,"/size":0,"/vaddr":6443628518,"@id":"NdrProxyForwardingFunction8"}
+{"/rva":1177526,"/size":0,"/vaddr":6443628470,"@id":"NdrProxyForwardingFunction8"}
 {"/rva":329428,"/size":60,"/vaddr":6442780372,"@id":"NukeHandleAndReleasePunk"}
-{"/rva":1177850,"/size":0,"/vaddr":6443628794,"@id":"ObjectStublessClient11#1"}
-{"/rva":1177937,"/size":0,"/vaddr":6443628881,"@id":"ObjectStublessClient12#1"}
+{"/rva":1177802,"/size":0,"/vaddr":6443628746,"@id":"ObjectStublessClient11#1"}
+{"/rva":1177889,"/size":0,"/vaddr":6443628833,"@id":"ObjectStublessClient12#1"}
 {"/procedure_size":85,"/rva":49312,"/size":85,"/vaddr":6442500256,"@id":"ParseClassID"}
 {"/procedure_size":95,"/rva":73364,"/size":95,"/vaddr":6442524308,"@id":"RegHelpResumeImpersonate"}
 {"/rva":252400,"/size":16,"/vaddr":6442703344,"@id":"StgGetIFillLockBytesOnFileStub"}

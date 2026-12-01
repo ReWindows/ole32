@@ -6,7 +6,7 @@
 {"/rva":834184,"/size":0,"/vaddr":6443285128,"@id":"??_7CDAHolder@@6BIDataAdviseHolder@@@"}
 {"/rva":987536,"/size":0,"/vaddr":6443438480,"@id":"??_7TypeLibRegistrationEnumerator@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
 {"/rva":1089664,"/size":0,"/vaddr":6443540608,"@id":"??_C@_1BI@OOHMIKKD@?$AAD?$AAD?$AAE?$AA?5?$AAC?$AAh?$AAa?$AAn?$AAn?$AAe?$AAl@"}
-{"/rva":1094576,"/size":0,"/vaddr":6443545520,"@id":"??_C@_1CA@PCFNPDAM@?$AAP?$AAa?$AAs?$AAt?$AAe?$AA?5?$AAS?$AAu?$AAc?$AAc?$AAe?$AAe?$AAd?$AAe?$AAd@"}
+{"/rva":1094672,"/size":0,"/vaddr":6443545616,"@id":"??_C@_1CA@PCFNPDAM@?$AAP?$AAa?$AAs?$AAt?$AAe?$AA?5?$AAS?$AAu?$AAc?$AAc?$AAe?$AAe?$AAd?$AAe?$AAd@"}
 {"/rva":479440,"/size":0,"/vaddr":6442930384,"@id":"??_ECRefExportCount@@UEAAPEAXI@Z"}
 {"/rva":74992,"/size":0,"/vaddr":6442525936,"@id":"?AddRef@CDragDataObject@@UEAAKXZ"}
 {"/rva":73968,"/size":0,"/vaddr":6442524912,"@id":"?EnumConnectionPoints@CFont@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z"}
@@ -45,7 +45,7 @@
 {"/procedure_size":74,"/rva":675552,"/size":74,"/vaddr":6443126496,"@id":"Windows::Foundation::Collections::Internal::SimpleKeyValuePair<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,0>::AddRef"}
 {"/rva":870576,"/size":0,"/vaddr":6443321520,"@id":"_AsyncIRundownProxyVtbl"}
 {"/rva":923600,"/size":0,"/vaddr":6443374544,"@id":"_IParseDisplayNameStubVtbl"}
-{"/rva":1184676,"/size":0,"/vaddr":6443635620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-error-l1-1-0"}
+{"/rva":1184628,"/size":0,"/vaddr":6443635572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-error-l1-1-0"}
 {"/rva":165472,"/size":32,"/vaddr":6442616416,"@id":"__Interceptor_meth230"}
 {"/rva":169728,"/size":32,"/vaddr":6442620672,"@id":"__Interceptor_meth363"}
 {"/rva":170464,"/size":32,"/vaddr":6442621408,"@id":"__Interceptor_meth386"}
@@ -71,4 +71,4 @@
 {"/rva":1068464,"/size":0,"/vaddr":6443519408,"@id":"__midl_frag810"}
 {"/rva":150354,"/size":0,"/vaddr":6442601298,"@id":"__stdio_common_vswprintf"}
 {"/procedure_size":571,"/rva":562584,"/size":571,"/vaddr":6443013528,"@id":"wil::StoredFailureInfo::SetFailureInfo"}
-{"/rva":1153200,"/size":0,"/vaddr":6443604144,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1153152,"/size":0,"/vaddr":6443604096,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}

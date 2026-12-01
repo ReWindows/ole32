@@ -11,7 +11,7 @@
 {"/rva":73968,"/size":0,"/vaddr":6442524912,"@id":"?GetCallContext@CDdeServerCallMgr@@UEAAJPEAUtagRPCOLEMESSAGE@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":708636,"/size":0,"/vaddr":6443159580,"@id":"?NewFcr@CFont@@QEAAJPEAH@Z"}
 {"/rva":14088,"/size":0,"/vaddr":6442465032,"@id":"?OleAlloc@@YAPEAXK@Z"}
-{"/rva":1219240,"/size":0,"/vaddr":6443670184,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
+{"/rva":1219248,"/size":0,"/vaddr":6443670192,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
 {"/rva":422412,"/size":0,"/vaddr":6442873356,"@id":"?wVerifyFormatEtc@@YAJPEAUtagFORMATETC@@@Z"}
 {"/procedure_size":361,"/rva":488788,"/size":361,"/vaddr":6442939732,"@id":"CCacheNode::SaveTOCEntry"}
 {"/procedure_size":11,"/rva":709760,"/size":11,"/vaddr":6443160704,"@id":"CNotifyCP::Release"}
@@ -19,7 +19,7 @@
 {"/rva":57120,"/size":204,"/vaddr":6442508064,"@id":"CreateGenericComposite"}
 {"/procedure_size":524,"/rva":32144,"/size":524,"/vaddr":6442483088,"@id":"CreateNewEventEntry"}
 {"/rva":252144,"/size":16,"/vaddr":6442703088,"@id":"GetHGlobalFromILockBytesStub"}
-{"/rva":1171128,"/size":0,"/vaddr":6443622072,"@id":"HBRUSH_UserSize64"}
+{"/rva":1171080,"/size":0,"/vaddr":6443622024,"@id":"HBRUSH_UserSize64"}
 {"/procedure_size":522,"/rva":334980,"/size":522,"/vaddr":6442785924,"@id":"HPALETTE_UserUnmarshalWorker"}
 {"/rva":342816,"/size":80,"/vaddr":6442793760,"@id":"IEnumUnknown_RemoteNext_Thunk"}
 {"/rva":1055928,"/size":0,"/vaddr":6443506872,"@id":"IID_IEnumConnectionPoints"}
@@ -32,7 +32,7 @@
 {"/rva":252320,"/size":80,"/vaddr":6442703264,"@id":"StgCreateStorageExStub"}
 {"/procedure_size":266,"/rva":657572,"/size":266,"/vaddr":6443108516,"@id":"UtHMFToMFStm"}
 {"/procedure_size":85,"/rva":673016,"/size":85,"/vaddr":6443123960,"@id":"XWinRT::ComLock::ComLock"}
-{"/rva":1150560,"/size":0,"/vaddr":6443601504,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_edputil_policy_l1_1_0_dll"}
+{"/rva":1150512,"/size":0,"/vaddr":6443601456,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_edputil_policy_l1_1_0_dll"}
 {"/rva":157692,"/size":36,"/vaddr":6442608636,"@id":"__GSHandlerCheck"}
 {"/rva":160512,"/size":32,"/vaddr":6442611456,"@id":"__Interceptor_meth75"}
 {"/rva":160704,"/size":32,"/vaddr":6442611648,"@id":"__Interceptor_meth81"}

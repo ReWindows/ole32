@@ -26,13 +26,13 @@
 {"/rva":96236,"/size":0,"/vaddr":6442547180,"@id":"?StmToClipfmt@@YAJAEAVCStmBufRead@@PEAK1W4TXTTYPE@@@Z"}
 {"/rva":728984,"/size":0,"/vaddr":6443179928,"@id":"?_PictSaveMetaFile@@YAJPEAUIStream@@PEAVCPicture@@PEAJ@Z"}
 {"/rva":1218712,"/size":0,"/vaddr":6443669656,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
-{"/rva":1218096,"/size":0,"/vaddr":6443669040,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":1218112,"/size":0,"/vaddr":6443669056,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/procedure_size":69,"/rva":261760,"/size":69,"/vaddr":6442712704,"@id":"CClassMoniker::ReleaseMarshalData"}
 {"/procedure_size":511,"/rva":661840,"/size":511,"/vaddr":6443112784,"@id":"CComCat::EnumClassesOfCategories"}
 {"/procedure_size":102,"/rva":613204,"/size":102,"/vaddr":6443064148,"@id":"CDefLink::BeginUpdates"}
 {"/procedure_size":243,"/rva":628416,"/size":243,"/vaddr":6443079360,"@id":"CDefLink::SetUpdateOptions"}
 {"/procedure_size":344,"/rva":701636,"/size":344,"/vaddr":6443152580,"@id":"CFont::~CFont"}
-{"/rva":1097456,"/size":0,"/vaddr":6443548400,"@id":"DEFVERB"}
+{"/rva":1097472,"/size":0,"/vaddr":6443548416,"@id":"DEFVERB"}
 {"/rva":337824,"/size":304,"/vaddr":6442788768,"@id":"HBITMAP_UserMarshal64"}
 {"/rva":336240,"/size":216,"/vaddr":6442787184,"@id":"HPALETTE_UserSize64"}
 {"/rva":928672,"/size":0,"/vaddr":6443379616,"@id":"IEnumOLEVERB_ServerInfo"}
@@ -62,6 +62,6 @@
 {"/rva":974200,"/size":0,"/vaddr":6443425144,"@id":"__midl_frag482"}
 {"/rva":1051660,"/size":0,"/vaddr":6443502604,"@id":"__midl_frag692"}
 {"/rva":878152,"/size":0,"/vaddr":6443329096,"@id":"__midl_frag697"}
-{"/rva":1219032,"/size":0,"/vaddr":6443669976,"@id":"ptl"}
+{"/rva":1219040,"/size":0,"/vaddr":6443669984,"@id":"ptl"}
 {"/rva":158103,"/size":12,"/vaddr":6442609047,"@id":"strcmp"}
 {"/procedure_size":99,"/rva":549608,"/size":99,"/vaddr":6443000552,"@id":"wil::details::static_lazy<DragDropTelemetry>::Completer::~Completer"}

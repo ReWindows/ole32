@@ -19,7 +19,7 @@
 {"/rva":1216608,"/size":0,"/vaddr":6443667552,"@id":"?g_hinst@@3PEAUHINSTANCE__@@EA"}
 {"/rva":41764,"/size":0,"/vaddr":6442492708,"@id":"?get@?$static_lazy@VOleClipboardTracing@@@details@wil@@QEAAPEAVOleClipboardTracing@@P6AXXZ@Z"}
 {"/rva":194848,"/size":16,"/vaddr":6442645792,"@id":"?get_Attributes@CPicture@@W7EAAJPEAK@Z"}
-{"/rva":1218368,"/size":0,"/vaddr":6443669312,"@id":"?instance@?1??Get@OleClipboardAggregateTelemetry@@CAAEAPEBU_TlgProvider_t@@XZ@4V2@A"}
+{"/rva":1218384,"/size":0,"/vaddr":6443669328,"@id":"?instance@?1??Get@OleClipboardAggregateTelemetry@@CAAEAPEBU_TlgProvider_t@@XZ@4V2@A"}
 {"/procedure_size":136,"/rva":71644,"/size":136,"/vaddr":6442522588,"@id":"CALLFRAME_CACHE<TYPEINFOVTBL>::`scalar deleting destructor'"}
 {"/procedure_size":3,"/rva":73824,"/size":3,"/vaddr":6442524768,"@id":"CDdeServerCallMgr::IsConnected"}
 {"/procedure_size":75,"/rva":538672,"/size":75,"/vaddr":6442989616,"@id":"CLimitedWritableStorage::DestroyElement"}
@@ -37,7 +37,7 @@
 {"/procedure_size":33,"/rva":43552,"/size":33,"/vaddr":6442494496,"@id":"IsOleInitialized"}
 {"/rva":27568,"/size":0,"/vaddr":6442478512,"@id":"MIDL_user_free"}
 {"/procedure_size":73,"/rva":381840,"/size":73,"/vaddr":6442832784,"@id":"OLEAUTOMATION_FUNCTIONS::SafeArrayMarshal"}
-{"/rva":1183913,"/size":0,"/vaddr":6443634857,"@id":"WdtpInterfacePointer_UserUnmarshal64"}
+{"/rva":1183865,"/size":0,"/vaddr":6443634809,"@id":"WdtpInterfacePointer_UserUnmarshal64"}
 {"/procedure_size":26,"/rva":680288,"/size":26,"/vaddr":6443131232,"@id":"Windows::Foundation::Collections::Internal::HashMap<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultHash<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *> > >::View::GetRuntimeClassName"}
 {"/rva":870520,"/size":0,"/vaddr":6443321464,"@id":"_IOplockStorageProxyVtbl"}
 {"/rva":170176,"/size":32,"/vaddr":6442621120,"@id":"__Interceptor_meth377"}

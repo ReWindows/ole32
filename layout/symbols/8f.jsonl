@@ -2,8 +2,8 @@
 {"/rva":1017464,"/size":0,"/vaddr":6443468408,"@id":"??_C@_0BB@FGOLACCN@VARIANT_UserSize@"}
 {"/rva":1017864,"/size":0,"/vaddr":6443468808,"@id":"??_C@_0BJ@PGPPEPCC@WakeAllConditionVariable@"}
 {"/rva":1059008,"/size":0,"/vaddr":6443509952,"@id":"??_C@_0N@BNKNJEOP@IAdviseSink2@"}
-{"/rva":1096208,"/size":0,"/vaddr":6443547152,"@id":"??_C@_1EC@IDIAMJPJ@?$AAC?$AAo?$AAU?$AAn?$AAm?$AAa?$AAr?$AAs?$AAh?$AAa?$AAl?$AAI?$AAn?$AAt?$AAe@"}
-{"/rva":1096536,"/size":0,"/vaddr":6443547480,"@id":"??_C@_1O@FHBGLCIO@?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?2@"}
+{"/rva":1096160,"/size":0,"/vaddr":6443547104,"@id":"??_C@_1EC@IDIAMJPJ@?$AAC?$AAo?$AAU?$AAn?$AAm?$AAa?$AAr?$AAs?$AAh?$AAa?$AAl?$AAI?$AAn?$AAt?$AAe@"}
+{"/rva":1096624,"/size":0,"/vaddr":6443547568,"@id":"??_C@_1O@FHBGLCIO@?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?2@"}
 {"/rva":304272,"/size":0,"/vaddr":6442755216,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIUnknown@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":191824,"/size":16,"/vaddr":6442642768,"@id":"?AddRef@CSessionMoniker@@WCI@EAAKXZ"}
 {"/rva":716516,"/size":0,"/vaddr":6443167460,"@id":"?Create@CGdiCustodian@@SAJPEAPEAV1@@Z"}
@@ -38,11 +38,11 @@
 {"/procedure_size":43,"/rva":519576,"/size":43,"/vaddr":6442970520,"@id":"Microsoft::WRL::ComPtr<ClipboardDataObjectTask>::Attach"}
 {"/procedure_size":38,"/rva":11404,"/size":38,"/vaddr":6442462348,"@id":"Microsoft::WRL::ComPtr<IDropTarget>::InternalRelease"}
 {"/procedure_size":5,"/rva":812080,"/size":5,"/vaddr":6443263024,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistrationReader,Microsoft::WRL::FtmBase>::QueryInterface"}
-{"/rva":1174813,"/size":0,"/vaddr":6443625757,"@id":"NdrProxyForwardingFunction10"}
+{"/rva":1174765,"/size":0,"/vaddr":6443625709,"@id":"NdrProxyForwardingFunction10"}
 {"/procedure_size":110,"/rva":639208,"/size":110,"/vaddr":6443090152,"@id":"RankOfPres"}
 {"/procedure_size":79,"/rva":674576,"/size":79,"/vaddr":6443125520,"@id":"Windows::Foundation::Collections::Internal::SimpleKeyValuePair<HSTRING__ *,IInspectable *,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable *>,0>::`scalar deleting destructor'"}
 {"/rva":921248,"/size":0,"/vaddr":6443372192,"@id":"_IOplockStorageStubVtbl"}
-{"/rva":1219140,"/size":0,"/vaddr":6443670084,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxlnUlovDCUxlnUgcuUgcuzfcUhgzgrxUlyquivUznwGEUhgwkxsOlyq@TxfAuxStaticLib"}
+{"/rva":1219148,"/size":0,"/vaddr":6443670092,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxlnUlovDCUxlnUgcuUgcuzfcUhgzgrxUlyquivUznwGEUhgwkxsOlyq@TxfAuxStaticLib"}
 {"/rva":172000,"/size":32,"/vaddr":6442622944,"@id":"__Interceptor_meth434"}
 {"/rva":187104,"/size":32,"/vaddr":6442638048,"@id":"__Interceptor_meth906"}
 {"/rva":189728,"/size":32,"/vaddr":6442640672,"@id":"__Interceptor_meth988"}

@@ -2,7 +2,7 @@
 {"/rva":819484,"/size":0,"/vaddr":6443270428,"@id":"??$ComTraceMessageT@PEAUHWND__@@IK@@YAXPEBD0HW4TraceLevel@@PEBGPEAUHWND__@@IK@Z"}
 {"/rva":1065384,"/size":0,"/vaddr":6443516328,"@id":"??_C@_0BE@PCGCNGDH@IEnumSTATPROPSETSTG@"}
 {"/rva":1057824,"/size":0,"/vaddr":6443508768,"@id":"??_C@_0BM@GJFBEDEE@ILanguageExceptionErrorInfo@"}
-{"/rva":1100712,"/size":0,"/vaddr":6443551656,"@id":"??_C@_1BA@HCGAPAAI@?$AAO?$AAl?$AAd?$AAF?$AAo?$AAn?$AAt@"}
+{"/rva":1100784,"/size":0,"/vaddr":6443551728,"@id":"??_C@_1BA@HCGAPAAI@?$AAO?$AAl?$AAd?$AAF?$AAo?$AAn?$AAt@"}
 {"/rva":1088112,"/size":0,"/vaddr":6443539056,"@id":"??_C@_1BM@KADAJJA@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr?$AA3?$AA2@"}
 {"/rva":1021136,"/size":0,"/vaddr":6443472080,"@id":"??_C@_1CM@FOPLDNOJ@?$AAS?$AAu?$AAp?$AAp?$AAr?$AAe?$AAs?$AAs?$AAA?$AAS?$AAT?$AAA?$AAA?$AAu?$AAt@"}
 {"/rva":1084288,"/size":0,"/vaddr":6443535232,"@id":"??_C@_1CO@JDEABKMG@?$AA?$CF?$AA?$CB?$AAG?$AAU?$AAI?$AAD?$AA?$CB?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?$CF?$AA?$CB?$AAW?$AAI@"}
@@ -38,7 +38,7 @@
 {"/procedure_size":56,"/rva":741744,"/size":56,"/vaddr":6443192688,"@id":"CPictioFileStream::Read"}
 {"/procedure_size":13,"/rva":74048,"/size":13,"/vaddr":6442524992,"@id":"CSessionMoniker::AddRef"}
 {"/procedure_size":8,"/rva":260704,"/size":8,"/vaddr":6442711648,"@id":"CSessionMoniker::Inverse"}
-{"/rva":1165425,"/size":0,"/vaddr":6443616369,"@id":"CoImpersonateClient"}
+{"/rva":1165377,"/size":0,"/vaddr":6443616321,"@id":"CoImpersonateClient"}
 {"/procedure_size":292,"/rva":76900,"/size":292,"/vaddr":6442527844,"@id":"GetPackagedPLMClipboardOwnerInternal"}
 {"/rva":967648,"/size":0,"/vaddr":6443418592,"@id":"IAdviseSink2_Ndr64ProcTable"}
 {"/rva":928480,"/size":0,"/vaddr":6443379424,"@id":"IEnumFORMATETC_SyntaxInfo"}
@@ -68,7 +68,7 @@
 {"/rva":946600,"/size":0,"/vaddr":6443397544,"@id":"__midl_frag259"}
 {"/rva":967872,"/size":0,"/vaddr":6443418816,"@id":"__midl_frag336#1"}
 {"/rva":1051928,"/size":0,"/vaddr":6443502872,"@id":"__midl_frag348#1"}
-{"/rva":1104592,"/size":0,"/vaddr":6443555536,"@id":"__real@bff0000000000000"}
+{"/rva":1104552,"/size":0,"/vaddr":6443555496,"@id":"__real@bff0000000000000"}
 {"/rva":153097,"/size":0,"/vaddr":6442604041,"@id":"__tailMerge_advapi32_dll"}
 {"/rva":1217440,"/size":0,"/vaddr":6443668384,"@id":"s_cErrorCount"}
 {"/procedure_size":96,"/rva":25040,"/size":96,"/vaddr":6442475984,"@id":"wil::details::RtlDllShutdownInProgress"}

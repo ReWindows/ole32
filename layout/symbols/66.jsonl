@@ -2,7 +2,7 @@
 {"/rva":801204,"/size":0,"/vaddr":6443252148,"@id":"??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z"}
 {"/rva":755344,"/size":0,"/vaddr":6443206288,"@id":"??0CSyncSync@@AEAA@PEAVCPicture@@PEAUIImageFilter@@@Z"}
 {"/rva":29860,"/size":0,"/vaddr":6442480804,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
-{"/rva":1097168,"/size":0,"/vaddr":6443548112,"@id":"??_C@_1BA@PCLOOLL@?$AAC?$AAF?$AA_?$AAR?$AAI?$AAF?$AAF@"}
+{"/rva":1097048,"/size":0,"/vaddr":6443547992,"@id":"??_C@_1BA@PCLOOLL@?$AAC?$AAF?$AA_?$AAR?$AAI?$AAF?$AAF@"}
 {"/rva":1016568,"/size":0,"/vaddr":6443467512,"@id":"??_C@_1BC@LOHHOIN@?$AA?$AB?$AAC?$AAo?$AAm?$AAp?$AAO?$AAb?$AAj@"}
 {"/rva":1091408,"/size":0,"/vaddr":6443542352,"@id":"??_C@_1CE@HJLJKNLJ@?$AAO?$AAl?$AAe?$AAF?$AAl?$AAu?$AAs?$AAh?$AAC?$AAl?$AAi?$AAp?$AAb?$AAo?$AAa@"}
 {"/rva":497552,"/size":0,"/vaddr":6442948496,"@id":"??_EGitPtr@Internal@Windows@@UEAAPEAXI@Z"}
@@ -29,9 +29,9 @@
 {"/rva":1086696,"/size":0,"/vaddr":6443537640,"@id":"CLSID_HJWIN1_0"}
 {"/procedure_size":142,"/rva":716976,"/size":142,"/vaddr":6443167920,"@id":"CPicture::GetIDsOfNames"}
 {"/procedure_size":127,"/rva":527052,"/size":127,"/vaddr":6442977996,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_081b6c7677eb82075ed79974a043e870> >"}
-{"/rva":1168758,"/size":0,"/vaddr":6443619702,"@id":"CoWaitForMultipleHandles"}
+{"/rva":1168710,"/size":0,"/vaddr":6443619654,"@id":"CoWaitForMultipleHandles"}
 {"/procedure_size":101,"/rva":137988,"/size":101,"/vaddr":6442588932,"@id":"CopyString"}
-{"/rva":1172027,"/size":0,"/vaddr":6443622971,"@id":"HGLOBAL_UserSize64#1"}
+{"/rva":1171979,"/size":0,"/vaddr":6443622923,"@id":"HGLOBAL_UserSize64#1"}
 {"/rva":340384,"/size":0,"/vaddr":6442791328,"@id":"HMENU_UserSize#1"}
 {"/rva":1055960,"/size":0,"/vaddr":6443506904,"@id":"IConnectionPoint_FormatStringOffsetTable"}
 {"/rva":847208,"/size":0,"/vaddr":6443298152,"@id":"IFillLockBytes_ProxyInfo"}
@@ -46,12 +46,12 @@
 {"/procedure_size":9,"/rva":304492,"/size":9,"/vaddr":6442755436,"@id":"Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IEnumFORMATETC>::InternalAddRef"}
 {"/procedure_size":82,"/rva":511520,"/size":82,"/vaddr":6442962464,"@id":"Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IEnumUnknown,Microsoft::WRL::FtmBase>::`scalar deleting destructor'"}
 {"/rva":1092632,"/size":0,"/vaddr":6443543576,"@id":"OLE_Clipboard_GetClipboard_Stop"}
-{"/rva":1179933,"/size":0,"/vaddr":6443630877,"@id":"ObjectStublessClient5#1"}
+{"/rva":1179885,"/size":0,"/vaddr":6443630829,"@id":"ObjectStublessClient5#1"}
 {"/procedure_size":333,"/rva":76300,"/size":333,"/vaddr":6442527244,"@id":"OleClipboardAggregateTelemetry::OleSetClipboardAggregate"}
 {"/procedure_size":53,"/rva":155968,"/size":53,"/vaddr":6442606912,"@id":"SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::operator*<unsigned __int64>"}
 {"/rva":875168,"/size":0,"/vaddr":6443326112,"@id":"_IEnumFORMATETCProxyVtbl"}
 {"/rva":1074792,"/size":0,"/vaddr":6443525736,"@id":"_TlgEvent"}
-{"/rva":1150496,"/size":0,"/vaddr":6443601440,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
+{"/rva":1150448,"/size":0,"/vaddr":6443601392,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
 {"/rva":165184,"/size":32,"/vaddr":6442616128,"@id":"__Interceptor_meth221"}
 {"/rva":188352,"/size":32,"/vaddr":6442639296,"@id":"__Interceptor_meth945"}
 {"/rva":189280,"/size":32,"/vaddr":6442640224,"@id":"__Interceptor_meth974"}
@@ -69,7 +69,7 @@
 {"/rva":1065277,"/size":0,"/vaddr":6443516221,"@id":"__midl_frag433"}
 {"/rva":853240,"/size":0,"/vaddr":6443304184,"@id":"__midl_frag7"}
 {"/rva":1069476,"/size":0,"/vaddr":6443520420,"@id":"__midl_frag886"}
-{"/rva":1106976,"/size":0,"/vaddr":6443557920,"@id":"__rtc_tzz"}
+{"/rva":1106928,"/size":0,"/vaddr":6443557872,"@id":"__rtc_tzz"}
 {"/rva":149308,"/size":16,"/vaddr":6442600252,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":1017648,"/size":0,"/vaddr":6443468592,"@id":"_pDefaultRawDllMain"}
 {"/procedure_size":94,"/rva":144892,"/size":94,"/vaddr":6442595836,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}

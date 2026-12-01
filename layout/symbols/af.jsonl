@@ -21,7 +21,7 @@
 {"/rva":692416,"/size":0,"/vaddr":6443143360,"@id":"?Skip@CEnumCategories@@UEAAJK@Z"}
 {"/rva":595824,"/size":0,"/vaddr":6443046768,"@id":"?Skip@CEnumFmt@@UEAAJK@Z"}
 {"/rva":101944,"/size":0,"/vaddr":6442552888,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":1218016,"/size":0,"/vaddr":6443668960,"@id":"?g_cObjs@@3IA"}
+{"/rva":1217976,"/size":0,"/vaddr":6443668920,"@id":"?g_cObjs@@3IA"}
 {"/rva":1216564,"/size":0,"/vaddr":6443667508,"@id":"?g_cfScreenPicture@@3GA"}
 {"/rva":1217872,"/size":0,"/vaddr":6443668816,"@id":"?g_listHead@?$DedicatedAllocator@UDISPATCH_SERVER_FRAME@@@@0T_SLIST_HEADER@@A"}
 {"/procedure_size":72,"/rva":641588,"/size":72,"/vaddr":6443092532,"@id":"CClass::Reset"}
@@ -32,7 +32,7 @@
 {"/procedure_size":171,"/rva":121856,"/size":171,"/vaddr":6442572800,"@id":"COleCache::CCacheDataImpl::GetData"}
 {"/rva":341648,"/size":64,"/vaddr":6442792592,"@id":"IAdviseSink_RemoteOnDataChange_Thunk"}
 {"/rva":953416,"/size":0,"/vaddr":6443404360,"@id":"IEnumString_Ndr64ProcTable"}
-{"/rva":1103856,"/size":0,"/vaddr":6443554800,"@id":"IID_IRemUnknown#1"}
+{"/rva":1103808,"/size":0,"/vaddr":6443554752,"@id":"IID_IRemUnknown#1"}
 {"/rva":343888,"/size":64,"/vaddr":6442794832,"@id":"IStream_RemoteSeek_Thunk"}
 {"/rva":977536,"/size":0,"/vaddr":6443428480,"@id":"ITypeFactory_ServerInfo"}
 {"/rva":1026680,"/size":0,"/vaddr":6443477624,"@id":"IWeakReference_FormatStringOffsetTable"}
@@ -46,7 +46,7 @@
 {"/rva":950584,"/size":0,"/vaddr":6443401528,"@id":"UserMarshalRoutines#4"}
 {"/rva":871072,"/size":0,"/vaddr":6443322016,"@id":"_IRemUnknownProxyVtbl"}
 {"/rva":148576,"/size":104,"/vaddr":6442599520,"@id":"_Init_thread_footer"}
-{"/rva":1184516,"/size":0,"/vaddr":6443635460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-string-l1-1-0"}
+{"/rva":1184468,"/size":0,"/vaddr":6443635412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-string-l1-1-0"}
 {"/rva":163840,"/size":32,"/vaddr":6442614784,"@id":"__Interceptor_meth179"}
 {"/rva":165408,"/size":32,"/vaddr":6442616352,"@id":"__Interceptor_meth228"}
 {"/rva":179168,"/size":32,"/vaddr":6442630112,"@id":"__Interceptor_meth658"}

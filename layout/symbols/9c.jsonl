@@ -2,7 +2,7 @@
 {"/rva":74384,"/size":0,"/vaddr":6442525328,"@id":"??0MD_METHOD@@QEAA@XZ"}
 {"/rva":701636,"/size":0,"/vaddr":6443152580,"@id":"??1CFont@@QEAA@XZ"}
 {"/rva":1058000,"/size":0,"/vaddr":6443508944,"@id":"??_C@_09IALLEJG@IPipeByte@"}
-{"/rva":1101584,"/size":0,"/vaddr":6443552528,"@id":"??_C@_0BB@JAPLBLOO@CreateURLMoniker@"}
+{"/rva":1101664,"/size":0,"/vaddr":6443552608,"@id":"??_C@_0BB@JAPLBLOO@CreateURLMoniker@"}
 {"/rva":1016760,"/size":0,"/vaddr":6443467704,"@id":"??_C@_1BC@NHAHDJOE@?$AAC?$AAO?$AAN?$AAT?$AAE?$AAN?$AAT?$AAS@"}
 {"/rva":347624,"/size":0,"/vaddr":6442798568,"@id":"?Alloc@CallFrame@@QEAAPEAX_K@Z"}
 {"/rva":423760,"/size":0,"/vaddr":6442874704,"@id":"?Disconnect@CProxyManagerImpl@CDdeObject@@UEAAXXZ"}
@@ -28,7 +28,7 @@
 {"/rva":654852,"/size":0,"/vaddr":6443105796,"@id":"?UtGetIconData@@YAJPEAUIDataObject@@AEBU_GUID@@PEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
 {"/rva":792312,"/size":0,"/vaddr":6443243256,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":1216652,"/size":0,"/vaddr":6443667596,"@id":"?g_cfEmbeddedObject@@3GA"}
-{"/rva":1216696,"/size":0,"/vaddr":6443667640,"@id":"?s_cFcr@CFont@@2HA"}
+{"/rva":1216704,"/size":0,"/vaddr":6443667648,"@id":"?s_cFcr@CFont@@2HA"}
 {"/procedure_size":137,"/rva":430752,"/size":137,"/vaddr":6442881696,"@id":"CDdeObject::COleObjectImpl::Unadvise"}
 {"/procedure_size":223,"/rva":459076,"/size":223,"/vaddr":6442910020,"@id":"CDefClient::SendTerminateMsg"}
 {"/procedure_size":262,"/rva":620560,"/size":262,"/vaddr":6443071504,"@id":"CDefLink::GetSourceDisplayName"}
@@ -36,7 +36,7 @@
 {"/rva":1087000,"/size":0,"/vaddr":6443537944,"@id":"CLSID_Note_It"}
 {"/procedure_size":139,"/rva":765460,"/size":139,"/vaddr":6443216404,"@id":"CMapKeyToValue::GetAssocAt"}
 {"/procedure_size":14,"/rva":74800,"/size":14,"/vaddr":6442525744,"@id":"CPackagerMoniker::GetClassID"}
-{"/rva":1161665,"/size":0,"/vaddr":6443612609,"@id":"CStdStubBuffer2_Disconnect#1"}
+{"/rva":1161617,"/size":0,"/vaddr":6443612561,"@id":"CStdStubBuffer2_Disconnect#1"}
 {"/rva":902048,"/size":0,"/vaddr":6443352992,"@id":"IClassActivator_ProxyInfo"}
 {"/rva":1052952,"/size":0,"/vaddr":6443503896,"@id":"IOleContainer_FormatStringOffsetTable"}
 {"/procedure_size":157,"/rva":800100,"/size":157,"/vaddr":6443251044,"@id":"Microsoft::WRL::Details::Make<RegistryTypeLibRegistration,_GUID &,unsigned short (&)[256],unsigned long &,ReferencedRegistryKey *,RegistryKey>"}
