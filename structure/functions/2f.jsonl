@@ -1,4 +1,4 @@
-{"@id":"??$ComTraceMessageT@PEBGPEAGJ@@YAXPEBD0HW4TraceLevel@@PEBG2PEAGJ@Z","symbol_ids":["??$ComTraceMessageT@PEBGPEAGJ@@YAXPEBD0HW4TraceLevel@@PEBG2PEAGJ@Z","ComTraceMessageT<unsigned short const * __ptr64,unsigned short * __ptr64,long>"]}
+{"@id":"??$ComTraceMessageT@PEBGPEAGJ@@YAXPEBD0HW4TraceLevel@@PEBG2PEAGJ@Z","symbol_ids":["??$ComTraceMessageT@PEBGPEAGJ@@YAXPEBD0HW4TraceLevel@@PEBG2PEAGJ@Z","ComTraceMessageT<unsigned short const *,unsigned short *,long>"]}
 {"@id":"??1CCacheNode@@QEAA@XZ","symbol_ids":["??1CCacheNode@@QEAA@XZ","CCacheNode::~CCacheNode"]}
 {"@id":"?CommonPrefixWith@CBaseMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","symbol_ids":["?CommonPrefixWith@CBaseMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","CBaseMoniker::CommonPrefixWith"]}
 {"@id":"?EnumAdvise@CDAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","symbol_ids":["?EnumAdvise@CDAHolder@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CDAHolder::EnumAdvise"]}
@@ -12,8 +12,8 @@
 {"@id":"?QueryInterface@CTrackingCompositeMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CTrackingCompositeMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","?QueryInterface@CTrackingFileMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","CTrackingCompositeMoniker::QueryInterface","CTrackingFileMoniker::QueryInterface"]}
 {"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","wil::details_abi::RawUsageIndex::RecordUsageInternal"]}
 {"@id":"?Revoke@CRunningObjectTable@@UEAAJK@Z","symbol_ids":["?Revoke@CRunningObjectTable@@UEAAJK@Z","CRunningObjectTable::Revoke"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_a05f3355ca5afb7996fbcc9007abea38> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_a05f3355ca5afb7996fbcc9007abea38> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_c3f3759d61fca236259167a213a345ce> >"]}
 {"@id":"ComTraceMessageWorker","symbol_ids":["ComTraceMessageWorker"]}
+{"@id":"RunSyncOnMTAThread<<lambda_acbbe6d18a978d7bf2cb06affbc8b61b> >","symbol_ids":["RunSyncOnMTAThread<<lambda_acbbe6d18a978d7bf2cb06affbc8b61b> >","RunSyncOnMTAThread<<lambda_ceb8f1db0b0f2dc512542b4e425d8ca5> >"]}
 {"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
 {"@id":"__Interceptor_meth232","symbol_ids":["__Interceptor_meth232"]}
 {"@id":"__Interceptor_meth546","symbol_ids":["__Interceptor_meth546"]}

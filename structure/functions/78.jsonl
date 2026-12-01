@@ -1,4 +1,6 @@
+{"@id":"<lambda_3aa8babb2821f2228e7076c7bcc65b4a>::operator()","symbol_ids":["<lambda_3aa8babb2821f2228e7076c7bcc65b4a>::operator()"]}
 {"@id":"??0COlePropertySheet@@QEAA@PEAUtagOCPFIPARAMS@@@Z","symbol_ids":["??0COlePropertySheet@@QEAA@PEAUtagOCPFIPARAMS@@@Z","COlePropertySheet::COlePropertySheet"]}
+{"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","symbol_ids":["??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","wistd::__function::__base<bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"]}
 {"@id":"?CopyFrom@CEnumConnectionsImpl@@QEAAJPEAVCRgPv@@@Z","symbol_ids":["?CopyFrom@CEnumConnectionsImpl@@QEAAJPEAVCRgPv@@@Z","CEnumConnectionsImpl::CopyFrom"]}
 {"@id":"?FreeDataChain@CPlex@@QEAAXXZ","symbol_ids":["?FreeDataChain@CPlex@@QEAAXXZ","CPlex::FreeDataChain"]}
 {"@id":"?GetStackSize@LEGACY_INTERCEPTOR@@UEAAJKPEAK@Z","symbol_ids":["?GetStackSize@LEGACY_INTERCEPTOR@@UEAAJKPEAK@Z","LEGACY_INTERCEPTOR::GetStackSize"]}
@@ -8,7 +10,7 @@
 {"@id":"?OnDataChange@CAdviseSinkImpl@CDefClient@@UEAAXPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?OnDataChange@CAdviseSinkImpl@CDefClient@@UEAAXPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CDefClient::CAdviseSinkImpl::OnDataChange"]}
 {"@id":"?RuntimeClassInitialize@ClipboardDataObjectTask@@QEAAJK@Z","symbol_ids":["?RuntimeClassInitialize@ClipboardDataObjectTask@@QEAAJK@Z","ClipboardDataObjectTask::RuntimeClassInitialize"]}
 {"@id":"?get@?$static_lazy@VDragDropLogging@@@details@wil@@QEAAPEAVDragDropLogging@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VDragDropLogging@@@details@wil@@QEAAPEAVDragDropLogging@@P6AXXZ@Z","wil::details::static_lazy<DragDropLogging>::get"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::resource_policy<void * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::ReleaseMutex,wistd::integral_constant<unsigned __int64,2>,void * __ptr64,0,std::nullptr_t> >::reset"]}
+{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_90c58536661702964630d6bd2c4c001f> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_90c58536661702964630d6bd2c4c001f> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_baecf777eea7d88e008ba381e7d7d0c9> >"]}
 {"@id":"Concatenate","symbol_ids":["Concatenate"]}
 {"@id":"OleMetafilePictFromIconAndLabel","symbol_ids":["OleMetafilePictFromIconAndLabel"]}
 {"@id":"__Interceptor_meth268","symbol_ids":["__Interceptor_meth268"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 24 member(s).
+// Reconstructed from ole32.dll by Windissect. 22 member(s).
 class OleClipboardTracing {
 public:
     // Category: Method | Source: PDB Internal
@@ -41,20 +41,14 @@ public:
     // Symbol: ?CClipboardBroker_FlushClipboardEtw@OleClipboardTracing@@SAXJ@Z
     static void CClipboardBroker_FlushClipboardEtw(long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CClipboardBroker_GetClipboardEtw@OleClipboardTracing@@SAXJPEAPEAUIDataObject@@PEAK@Z
-    static void CClipboardBroker_GetClipboardEtw(long, IDataObject * *, unsigned long *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CClipboardBroker_GetExternalReferenceEtw@OleClipboardTracing@@SAXJPEAPEAUIClipboardBroker@@@Z
-    static void CClipboardBroker_GetExternalReferenceEtw(long, IClipboardBroker * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CClipboardBroker_IsCurrentClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@@Z
     static void CClipboardBroker_IsCurrentClipboardEtw(long, IDataObject *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CClipboardBroker_OleGetClipboardBrokerEtw@OleClipboardTracing@@SAXJPEAPEAUIUnknown@@@Z
-    static void CClipboardBroker_OleGetClipboardBrokerEtw(long, IUnknown * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?CClipboardBroker_OleGetSessionClipboardBrokerEtw@OleClipboardTracing@@SAXJPEAPEAUIClipboardBroker@@@Z
     static void CClipboardBroker_OleGetSessionClipboardBrokerEtw(long, IClipboardBroker * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CClipboardBroker_OleRundownClipboardBrokerEtw@OleClipboardTracing@@SAXJ@Z
+    static void CClipboardBroker_OleRundownClipboardBrokerEtw(long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CClipboardBroker_SetClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@@Z
     static void CClipboardBroker_SetClipboardEtw(long, IDataObject *);

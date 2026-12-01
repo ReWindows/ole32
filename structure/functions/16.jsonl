@@ -1,12 +1,10 @@
-{"@id":"??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEBU_GUID@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEBU_GUID@@@Z","symbol_ids":["??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEBU_GUID@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEBU_GUID@@@Z","Microsoft::WRL::Details::MakeAndInitialize<RegistryDataFormatIterator,IOleDataFormatIterator,_GUID const & __ptr64>"]}
+{"@id":"??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEBU_GUID@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEBU_GUID@@@Z","symbol_ids":["??$MakeAndInitialize@VRegistryDataFormatIterator@@UIOleDataFormatIterator@@AEBU_GUID@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEBU_GUID@@@Z","Microsoft::WRL::Details::MakeAndInitialize<RegistryDataFormatIterator,IOleDataFormatIterator,_GUID const &>"]}
 {"@id":"?Create@CDefClient@@SAJPEAVCDDEServer@@PEAUIUnknown@@PEAGHHHPEAPEAUHWND__@@@Z","symbol_ids":["?Create@CDefClient@@SAJPEAVCDDEServer@@PEAUIUnknown@@PEAGHHHPEAPEAUHWND__@@@Z","CDefClient::Create"]}
 {"@id":"?Create@CItemMoniker@@SAPEAV1@PEBG0@Z","symbol_ids":["?Create@CItemMoniker@@SAPEAV1@PEBG0@Z","CItemMoniker::Create"]}
 {"@id":"?DuplicateAtom@@YAGG@Z","symbol_ids":["?DuplicateAtom@@YAGG@Z","DuplicateAtom"]}
 {"@id":"?IsPathSeparator@@YAHG@Z","symbol_ids":["?IsPathSeparator@@YAHG@Z","?IsSeparator@@YAHG@Z","IsPathSeparator","IsSeparator"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_f8eda90bb6b1d74b375c39bdbde1f58a> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_f8eda90bb6b1d74b375c39bdbde1f58a> >"]}
 {"@id":"GetStandardPresentation","symbol_ids":["GetStandardPresentation"]}
 {"@id":"OleCreateLinkToFile","symbol_ids":["OleCreateLinkToFile"]}
 {"@id":"__Interceptor_meth447","symbol_ids":["__Interceptor_meth447"]}
 {"@id":"__Interceptor_meth678","symbol_ids":["__Interceptor_meth678"]}
 {"@id":"__scrt_is_nonwritable_in_current_image$filt$0","symbol_ids":["__scrt_is_nonwritable_in_current_image$filt$0"]}
-{"@id":"_o_free","symbol_ids":["_o_free","free"]}

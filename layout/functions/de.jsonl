@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152984,"/size":60,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541888,"/size":140,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502736,"/size":80,"@id":"?GetUNICODEProgID@@YAJPEAVCompObjStmData@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262040,"/size":71,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426832,"/size":77,"@id":"?QueryInterface@CFilteredRunningObjectTable@@EEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208176,"/size":15,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577120,"/size":100,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531316,"/size":167,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717836,"/size":64,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738144,"/size":77,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351328,"/size":80,"@id":"ASYNC_STGMEDIUM_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189728,"/size":32,"@id":"__Interceptor_meth578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195712,"/size":32,"@id":"__Interceptor_meth765"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197440,"/size":32,"@id":"__Interceptor_meth819"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199488,"/size":32,"@id":"__Interceptor_meth883"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":32,"@id":"__Interceptor_meth977"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6144,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141624,"/size":60,"@id":"??$SetConcurrent@UICallFrameEvents@@@@YAXAEAPEAUICallFrameEvents@@PEAU0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21360,"/size":179,"@id":"?GetExternalReference@CClipboardBroker@@UEAAJPEAPEAUIClipboardBroker@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475616,"/size":80,"@id":"?GetUNICODEProgID@@YAJPEAVCompObjStmData@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248248,"/size":71,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399312,"/size":77,"@id":"?QueryInterface@CFilteredRunningObjectTable@@EEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192784,"/size":15,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541760,"/size":100,"@id":"?RenameElement@CLimitedWritableStorage@@UEAAJPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503172,"/size":167,"@id":"?RenderCurrentFormat@@YAJPEAUHWND__@@IPEAUtagSTGMEDIUM@@PEAUIDataObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689788,"/size":64,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710000,"/size":77,"@id":"?get_Weight@CFont@@UEAAJPEAF@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325488,"/size":80,"@id":"ASYNC_STGMEDIUM_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492688,"/size":108,"@id":"MTAThreadPoolWorker<<lambda_2c8f2a792b4da02e47c1023e6a4a2993> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174272,"/size":32,"@id":"__Interceptor_meth578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180256,"/size":32,"@id":"__Interceptor_meth765"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181984,"/size":32,"@id":"__Interceptor_meth819"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184032,"/size":32,"@id":"__Interceptor_meth883"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187040,"/size":32,"@id":"__Interceptor_meth977"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6000,"/size":12,"@id":"`dynamic initializer for 'g_RotSem''"}

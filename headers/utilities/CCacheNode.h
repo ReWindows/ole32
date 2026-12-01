@@ -5,11 +5,11 @@
 class CCacheNode {
 public:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CCacheNode@@QEAA@PEAUtagFORMATETC@@KPEAUIStorage@@@Z
-    CCacheNode(tagFORMATETC *, unsigned long, IStorage *);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CCacheNode@@QEAA@XZ
     CCacheNode();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CCacheNode@@QEAA@PEAUtagFORMATETC@@KPEAUIStorage@@@Z
+    CCacheNode(tagFORMATETC *, unsigned long, IStorage *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DiscardPresentation@CCacheNode@@QEAAJPEAUIStream@@@Z
     long DiscardPresentation(IStream *);

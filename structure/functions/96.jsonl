@@ -6,7 +6,7 @@
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z","wil::details::RecordLog"]}
 {"@id":"?Register@TraceLoggingProvider@wil@@IEAAXQEBU_TlgProvider_t@@@Z","symbol_ids":["?Register@TraceLoggingProvider@wil@@IEAAXQEBU_TlgProvider_t@@@Z","wil::TraceLoggingProvider::Register"]}
 {"@id":"?TestRegistryValue@@YAJUHREG@@PEBG1@Z","symbol_ids":["?TestRegistryValue@@YAJUHREG@@PEBG1@Z","TestRegistryValue"]}
-{"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ","symbol_ids":["?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ","EnumMap<MAP_KEY_GUID,INTERFACE_HELPER_CLSID * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::next"]}
+{"@id":"?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ","symbol_ids":["?next@?$EnumMap@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@UEAAHXZ","EnumMap<MAP_KEY_GUID,INTERFACE_HELPER_CLSID *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::next"]}
 {"@id":"_PictUISyncInit","symbol_ids":["_PictUISyncInit"]}
 {"@id":"__Interceptor_meth661","symbol_ids":["__Interceptor_meth661"]}
 {"@id":"__Interceptor_meth937","symbol_ids":["__Interceptor_meth937"]}

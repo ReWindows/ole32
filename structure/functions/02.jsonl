@@ -1,7 +1,5 @@
-{"@id":"<lambda_d920a0a3d4a387d1d77e21b11a8b43bc>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_d920a0a3d4a387d1d77e21b11a8b43bc>::<lambda_invoker_cdecl>"]}
 {"@id":"??1Git@Details@Internal@Windows@@QEAA@XZ","symbol_ids":["??1Git@Details@Internal@Windows@@QEAA@XZ","Windows::Internal::Details::Git::~Git"]}
 {"@id":"??_GCPunkForRelease@@AEAAPEAXI@Z","symbol_ids":["??_GCPunkForRelease@@AEAAPEAXI@Z","CPunkForRelease::`scalar deleting destructor'"]}
-{"@id":"?Construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?Construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::EnabledStateManager>::Construct"]}
 {"@id":"?GetPv@CRgPv@@QEAAPEAXI@Z","symbol_ids":["?GetPv@CRgPv@@QEAAPEAXI@Z","CRgPv::GetPv"]}
 {"@id":"?LoadOleAut32@OLEAUTOMATION_FUNCTIONS@@AEAAJXZ","symbol_ids":["?LoadOleAut32@OLEAUTOMATION_FUNCTIONS@@AEAAJXZ","OLEAUTOMATION_FUNCTIONS::LoadOleAut32"]}
 {"@id":"?QueryGetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@@Z","symbol_ids":["?QueryGetData@CClipClientDataWrapper@@UEAAJPEAUtagFORMATETC@@@Z","CClipClientDataWrapper::QueryGetData"]}
@@ -9,7 +7,7 @@
 {"@id":"?QueryInterface@CMonikerFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CMonikerFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ShiftToEnd@?$CArray@VCCacheNode@@@@QEAAHK@Z","symbol_ids":["?ShiftToEnd@?$CArray@VCCacheNode@@@@QEAAHK@Z","CArray<CCacheNode>::ShiftToEnd"]}
 {"@id":"?UpdateAdviseCounts@CDdeObject@@AEAAJGHH@Z","symbol_ids":["?UpdateAdviseCounts@CDdeObject@@AEAAJGHH@Z","CDdeObject::UpdateAdviseCounts"]}
-{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,MD_INTERFACE * __ptr64,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
+{"@id":"?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","symbol_ids":["?grow@?$Map@VMAP_KEY_GUID@@PEAUMD_INTERFACE@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXXZ","Map<MAP_KEY_GUID,MD_INTERFACE *,MAP_HASHER<MAP_KEY_GUID>,AllocateThrow>::grow"]}
 {"@id":"?wWriteFmtUserType@@YAJPEAUIStorage@@AEBU_GUID@@@Z","symbol_ids":["?wWriteFmtUserType@@YAJPEAUIStorage@@AEBU_GUID@@@Z","wWriteFmtUserType"]}
 {"@id":"ASYNC_STGMEDIUM_UserUnmarshal64","symbol_ids":["ASYNC_STGMEDIUM_UserUnmarshal64"]}
 {"@id":"GetObjectFromRotByPath","symbol_ids":["GetObjectFromRotByPath"]}

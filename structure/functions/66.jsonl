@@ -1,4 +1,5 @@
-{"@id":"??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z","symbol_ids":["??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z","Microsoft::WRL::Details::MakeAndInitialize<OleClassInfoVerb,IOleVerb,HSTRING__ * __ptr64,HSTRING__ * __ptr64>"]}
+{"@id":"<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>::operator()","symbol_ids":["<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>::operator()"]}
+{"@id":"??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z","symbol_ids":["??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z","Microsoft::WRL::Details::MakeAndInitialize<OleClassInfoVerb,IOleVerb,HSTRING__ *,HSTRING__ *>"]}
 {"@id":"??0CSyncSync@@AEAA@PEAVCPicture@@PEAUIImageFilter@@@Z","symbol_ids":["??0CSyncSync@@AEAA@PEAVCPicture@@PEAUIImageFilter@@@Z","CSyncSync::CSyncSync"]}
 {"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ","symbol_ids":["??1TraceLoggingProvider@wil@@MEAA@XZ","wil::TraceLoggingProvider::~TraceLoggingProvider"]}
 {"@id":"?AdviseOn@CDdeObject@@AEAAJGH@Z","symbol_ids":["?AdviseOn@CDdeObject@@AEAAJGH@Z","CDdeObject::AdviseOn"]}
@@ -11,7 +12,7 @@
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z","wil::details::ResultStringSize"]}
 {"@id":"?Save@CDefLink@@UEAAJPEAUIStorage@@H@Z","symbol_ids":["?Save@CDefLink@@UEAAJPEAUIStorage@@H@Z","CDefLink::Save"]}
 {"@id":"?UnlinkCall@ClipboardDataObjectTask@@AEAAXPEAVCancellableCall@@@Z","symbol_ids":["?UnlinkCall@ClipboardDataObjectTask@@AEAAXPEAVCancellableCall@@@Z","ClipboardDataObjectTask::UnlinkCall"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::resource_policy<void * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void * __ptr64,0,std::nullptr_t> >::reset"]}
+{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_081b6c7677eb82075ed79974a043e870> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_081b6c7677eb82075ed79974a043e870> >"]}
 {"@id":"IStream_RemoteCopyTo_Thunk","symbol_ids":["IStream_RemoteCopyTo_Thunk"]}
 {"@id":"IsStandardFormat","symbol_ids":["IsStandardFormat"]}
 {"@id":"__Interceptor_meth221","symbol_ids":["__Interceptor_meth221"]}

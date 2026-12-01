@@ -1,5 +1,4 @@
-{"@id":"<lambda_012517fa75a64dd8e80ee8bbbeb3de75>::operator()","symbol_ids":["<lambda_012517fa75a64dd8e80ee8bbbeb3de75>::operator()","<lambda_732143f6fb7d65db03dfd5ef760ef48e>::operator()"]}
-{"@id":"??$MakeAndInitialize@VRegistryVerbIterator@@UIOleVerbIterator@@AEAPEBG@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEBG@Z","symbol_ids":["??$MakeAndInitialize@VRegistryVerbIterator@@UIOleVerbIterator@@AEAPEBG@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEBG@Z","Microsoft::WRL::Details::MakeAndInitialize<RegistryVerbIterator,IOleVerbIterator,unsigned short const * __ptr64 & __ptr64>"]}
+{"@id":"??$MakeAndInitialize@VRegistryVerbIterator@@UIOleVerbIterator@@AEAPEBG@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEBG@Z","symbol_ids":["??$MakeAndInitialize@VRegistryVerbIterator@@UIOleVerbIterator@@AEAPEBG@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEBG@Z","Microsoft::WRL::Details::MakeAndInitialize<RegistryVerbIterator,IOleVerbIterator,unsigned short const * &>"]}
 {"@id":"??0CClipDataObject@@IEAA@XZ","symbol_ids":["??0CClipDataObject@@IEAA@XZ","CClipDataObject::CClipDataObject"]}
 {"@id":"??_ELEGACY_INTERCEPTOR@@UEAAPEAXI@Z","symbol_ids":["??_ELEGACY_INTERCEPTOR@@UEAAPEAXI@Z","??_GLEGACY_INTERCEPTOR@@UEAAPEAXI@Z","LEGACY_INTERCEPTOR::`scalar deleting destructor'"]}
 {"@id":"?AddRef@MarshallingChannel@@W7EAAKXZ","symbol_ids":["?AddRef@MarshallingChannel@@W7EAAKXZ"]}
@@ -16,9 +15,11 @@
 {"@id":"?SetMetaData@Interceptor@@AEAAJPEAUTYPEINFOVTBL@@@Z","symbol_ids":["?SetMetaData@Interceptor@@AEAAJPEAUTYPEINFOVTBL@@@Z","Interceptor::SetMetaData"]}
 {"@id":"?UtDupPtr@@YAPEAXPEAX_K@Z","symbol_ids":["?UtDupPtr@@YAPEAXPEAX_K@Z","UtDupPtr"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","wil::details::WilFailFast"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::reset"]}
 {"@id":"?wCreateStgAroundNative@@YAJPEAXGGW4CNVTYP@@GPEAPEAUIStorage@@PEAPEAUILockBytes@@@Z","symbol_ids":["?wCreateStgAroundNative@@YAJPEAXGGW4CNVTYP@@GPEAPEAUIStorage@@PEAPEAUILockBytes@@@Z","wCreateStgAroundNative"]}
 {"@id":"?wGetMonikerAndClassFromObject@@YAJPEAUIDataObject@@PEAPEAUIMoniker@@PEAU_GUID@@@Z","symbol_ids":["?wGetMonikerAndClassFromObject@@YAJPEAUIDataObject@@PEAPEAUIMoniker@@PEAU_GUID@@@Z","wGetMonikerAndClassFromObject"]}
 {"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z","wil_details_StagingConfig_Free"]}
+{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_6d542ea311a46020d30b3ebc4539ced7> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_6d542ea311a46020d30b3ebc4539ced7> >"]}
 {"@id":"IOleInPlaceActiveObject_TranslateAccelerator_Proxy","symbol_ids":["IOleInPlaceActiveObject_TranslateAccelerator_Proxy"]}
 {"@id":"WdtpInterfacePointer_UserSize","symbol_ids":["WdtpInterfacePointer_UserSize"]}
 {"@id":"__Interceptor_meth140","symbol_ids":["__Interceptor_meth140"]}
@@ -32,3 +33,4 @@
 {"@id":"__Interceptor_meth897","symbol_ids":["__Interceptor_meth897"]}
 {"@id":"__Interceptor_meth972","symbol_ids":["__Interceptor_meth972"]}
 {"@id":"`CallFrame::WalkFrame'::`1'::filt$0","symbol_ids":["`CallFrame::WalkFrame'::`1'::filt$0"]}
+{"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::__clone","wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::__move"]}

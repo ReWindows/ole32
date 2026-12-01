@@ -1,5 +1,4 @@
-{"@id":"<lambda_2e30380dc1bded0b43035f0eb91461df>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_2e30380dc1bded0b43035f0eb91461df>::<lambda_invoker_cdecl>"]}
-{"@id":"??A?$CMap@PEAGAEAPEAGKAEAK@@QEAAAEAKAEAPEAG@Z","symbol_ids":["??A?$CMap@PEAGAEAPEAGKAEAK@@QEAAAEAKAEAPEAG@Z","CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::operator[]"]}
+{"@id":"??A?$CMap@PEAGAEAPEAGKAEAK@@QEAAAEAKAEAPEAG@Z","symbol_ids":["??A?$CMap@PEAGAEAPEAGKAEAK@@QEAAAEAKAEAPEAG@Z","CMap<unsigned short *,unsigned short * &,unsigned long,unsigned long &>::operator[]"]}
 {"@id":"??_ECFormatOnlyDataObject@@UEAAPEAXI@Z","symbol_ids":["??_ECFormatOnlyDataObject@@UEAAPEAXI@Z","??_GCFormatOnlyDataObject@@UEAAPEAXI@Z","CFormatOnlyDataObject::`scalar deleting destructor'"]}
 {"@id":"?Attach@?$ComPtr@VClipboardDataObjectTask@@@WRL@Microsoft@@QEAAXPEAVClipboardDataObjectTask@@@Z","symbol_ids":["?Attach@?$ComPtr@VClipboardDataObjectTask@@@WRL@Microsoft@@QEAAXPEAVClipboardDataObjectTask@@@Z","Microsoft::WRL::ComPtr<ClipboardDataObjectTask>::Attach"]}
 {"@id":"?ChangeData@CMfObject@@AEAAJPEAXH@Z","symbol_ids":["?ChangeData@CMfObject@@AEAAJPEAXH@Z","CMfObject::ChangeData"]}
@@ -14,10 +13,9 @@
 {"@id":"?Release@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAKXZ","symbol_ids":["?Release@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAKXZ","CSCMergedEnum<IEnumGUID,_GUID>::Release"]}
 {"@id":"?Reset@TypeLibRegistrationEnumerator@@UEAAJXZ","symbol_ids":["?Reset@TypeLibRegistrationEnumerator@@UEAAJXZ","TypeLibRegistrationEnumerator::Reset"]}
 {"@id":"?SelectPicture@CPicture@@UEAAJPEAUHDC__@@PEAPEAU2@PEAI@Z","symbol_ids":["?SelectPicture@CPicture@@UEAAJPEAUHDC__@@PEAPEAU2@PEAI@Z","CPicture::SelectPicture"]}
-{"@id":"?SetAt@?$CMap@PEAGAEAPEAGKAEAK@@QEAAJAEAPEAGAEAK@Z","symbol_ids":["?SetAt@?$CMap@PEAGAEAPEAGKAEAK@@QEAAJAEAPEAGAEAK@Z","CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt"]}
+{"@id":"?SetAt@?$CMap@PEAGAEAPEAGKAEAK@@QEAAJAEAPEAGAEAK@Z","symbol_ids":["?SetAt@?$CMap@PEAGAEAPEAGKAEAK@@QEAAJAEAPEAGAEAK@Z","CMap<unsigned short *,unsigned short * &,unsigned long,unsigned long &>::SetAt"]}
 {"@id":"?Unmarshal@DISPATCH_CLIENT_FRAME@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z","symbol_ids":["?Unmarshal@DISPATCH_CLIENT_FRAME@@UEAAJPEAXKKPEAU__MIDL_ICallFrame_0004@@PEAK@Z","DISPATCH_CLIENT_FRAME::Unmarshal"]}
 {"@id":"?UtHGLOBALtoStm@@YAJPEAXKPEAUIStream@@@Z","symbol_ids":["?UtHGLOBALtoStm@@YAJPEAXKPEAUIStream@@@Z","UtHGLOBALtoStm"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_5bdf0635d78d1e44fcdb1388b6d52605> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_5bdf0635d78d1e44fcdb1388b6d52605> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_957ee05484208960331633cc2bb45715> >"]}
 {"@id":"GetGuidString","symbol_ids":["GetGuidString"]}
 {"@id":"OleIconToCursorExt$catch$0","symbol_ids":["OleIconToCursorExt$catch$0"]}
 {"@id":"__Interceptor_meth113","symbol_ids":["__Interceptor_meth113"]}

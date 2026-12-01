@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 23 member(s).
+// Reconstructed from ole32.dll by Windissect. 24 member(s).
 class CMfObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CallbackFuncForDraw@CMfObject@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z
     int CallbackFuncForDraw(HDC__*, tagHANDLETABLE *, tagMETARECORD & const *, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CallbackFuncForGetColorSet@CMfObject@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z
+    int CallbackFuncForGetColorSet(HDC__*, tagHANDLETABLE *, tagMETARECORD & const *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DiscardHPRES@CMfObject@@UEAAXXZ
     virtual void DiscardHPRES();

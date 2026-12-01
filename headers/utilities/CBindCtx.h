@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 14 member(s).
+// Reconstructed from ole32.dll by Windissect. 13 member(s).
 class CBindCtx {
 public:
     class CObjList;
@@ -45,8 +45,4 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetBindOptions@CBindCtx@@UEAAJPEAUtagBIND_OPTS@@@Z
     virtual long SetBindOptions(tagBIND_OPTS *);
-private:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CBindCtx@@AEAA@_N@Z
-    CBindCtx(bool);
 };

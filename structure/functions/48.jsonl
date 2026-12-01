@@ -12,6 +12,7 @@
 {"@id":"?QueryInterface@CBaseMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CBaseMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z","symbol_ids":["?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z","wil::details::in1diag3::Return_Win32"]}
 {"@id":"?SetClipboardDataObject@@YAJPEAUHWND__@@PEAUIDataObject@@1PEAPEAX@Z","symbol_ids":["?SetClipboardDataObject@@YAJPEAUHWND__@@PEAUIDataObject@@1PEAPEAX@Z","SetClipboardDataObject"]}
+{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_c44edb339ff6223e663ad4cffd1e49bf> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_c44edb339ff6223e663ad4cffd1e49bf> >"]}
 {"@id":"IsInOut","symbol_ids":["IsInOut"]}
 {"@id":"Ole1ClassFromCLSID2","symbol_ids":["Ole1ClassFromCLSID2"]}
 {"@id":"StringVPrintfWorkerW#1","symbol_ids":["StringVPrintfWorkerW"]}

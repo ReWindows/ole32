@@ -1,6 +1,4 @@
-{"@id":"<lambda_f5067654dd76f6a4ad905cb0c55e5cba>::operator()","symbol_ids":["<lambda_f5067654dd76f6a4ad905cb0c55e5cba>::operator()"]}
 {"@id":"??_GCDefClient@@AEAAPEAXI@Z","symbol_ids":["??_GCDefClient@@AEAAPEAXI@Z","CDefClient::`scalar deleting destructor'"]}
-{"@id":"?AlignAndZeroGap@@YAXPEAPEAEE@Z","symbol_ids":["?AlignAndZeroGap@@YAXPEAPEAEE@Z","AlignAndZeroGap"]}
 {"@id":"?CreateClipDataObjectFromPersistedData@@YAJPEAPEAUIDataObject@@PEAK@Z","symbol_ids":["?CreateClipDataObjectFromPersistedData@@YAJPEAPEAUIDataObject@@PEAK@Z","CreateClipDataObjectFromPersistedData"]}
 {"@id":"?GenericObjectToIStorage@@YAJAEBVCGenericObject@@PEAUIStorage@@PEBUtagDVTARGETDEVICE@@@Z","symbol_ids":["?GenericObjectToIStorage@@YAJAEBVCGenericObject@@PEAUIStorage@@PEBUtagDVTARGETDEVICE@@@Z","GenericObjectToIStorage"]}
 {"@id":"?GetAndTranslateOle1@CClipDataObject@@AEAAJIPEAPEAG00PEAPEAD@Z","symbol_ids":["?GetAndTranslateOle1@CClipDataObject@@AEAAJIPEAPEAG00PEAPEAD@Z","CClipDataObject::GetAndTranslateOle1"]}
@@ -15,6 +13,7 @@
 {"@id":"?Ut10NativeStmToContentsStm@@YAJPEAUIStorage@@AEBU_GUID@@H@Z","symbol_ids":["?Ut10NativeStmToContentsStm@@YAJPEAUIStorage@@AEBU_GUID@@H@Z","Ut10NativeStmToContentsStm"]}
 {"@id":"?Walk@OAUTIL@@QEAAJPEAUtagVARIANT@@@Z","symbol_ids":["?Walk@OAUTIL@@QEAAJPEAUtagVARIANT@@@Z","OAUTIL::Walk"]}
 {"@id":"?_MfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z","symbol_ids":["?_MfCallbackFuncForDraw@@YAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z","_MfCallbackFuncForDraw"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *),&wil::details::ReleaseMutex,wistd::integral_constant<unsigned __int64,2>,void *,void *,0,std::nullptr_t> >::reset"]}
 {"@id":"CleanROTForApartment","symbol_ids":["CleanROTForApartment"]}
 {"@id":"StgConvertPropertyToVariant","symbol_ids":["StgConvertPropertyToVariant","StgConvertPropertyToVariantStub"]}
 {"@id":"__Interceptor_meth111","symbol_ids":["__Interceptor_meth111"]}

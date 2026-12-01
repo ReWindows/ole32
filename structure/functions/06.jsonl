@@ -5,7 +5,6 @@
 {"@id":"?HandsOffStorage@CPersistStgImpl@CDdeObject@@UEAAJXZ","symbol_ids":["?HandsOffStorage@CPersistStgImpl@CDdeObject@@UEAAJXZ","CDdeObject::CPersistStgImpl::HandsOffStorage"]}
 {"@id":"?Initialize@CComCat@@AEAAJPEAUIUnknown@@@Z","symbol_ids":["?Initialize@CComCat@@AEAAJPEAUIUnknown@@@Z","CComCat::Initialize"]}
 {"@id":"?InitializeTracing@@YAXPEBG@Z","symbol_ids":["?InitializeTracing@@YAXPEBG@Z","InitializeTracing"]}
-{"@id":"?InternalRelease@?$ComPtr@UIComCatalogSCM@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@UIComCatalogSCM@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UIDataObjectEx@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UIRegistration@@@WRL@Microsoft@@IEAAKXZ","Microsoft::WRL::ComPtr<IComCatalogSCM>::InternalRelease","Microsoft::WRL::ComPtr<IDataObjectEx>::InternalRelease","Microsoft::WRL::ComPtr<IRegistration>::InternalRelease"]}
 {"@id":"?QueryInterface@CClassMoniker@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CClassMoniker@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RtlpGenericBase64Encode@@YAJPEBU_LBLOB@@PEAU_RTL_SMART_LBLOB_UCSCHAR_WRITING_CONTEXT@@@Z","symbol_ids":["?RtlpGenericBase64Encode@@YAJPEBU_LBLOB@@PEAU_RTL_SMART_LBLOB_UCSCHAR_WRITING_CONTEXT@@@Z","RtlpGenericBase64Encode"]}
 {"@id":"?RuntimeClassInitialize@OleClassInfoDataFormatIterator@@QEAAJAEBV1@@Z","symbol_ids":["?RuntimeClassInitialize@OleClassInfoDataFormatIterator@@QEAAJAEBV1@@Z","OleClassInfoDataFormatIterator::RuntimeClassInitialize"]}

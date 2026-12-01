@@ -1,6 +1,7 @@
 {"@id":"??0?$ComPtr@UIUnknown@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??0?$ComPtr@UIUnknown@@@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::ComPtr<IUnknown>::ComPtr<IUnknown>"]}
 {"@id":"?AddRef@CAdviseSinkImpl@COleCache@@UEAAKXZ","symbol_ids":["?AddRef@CAdviseSinkImpl@COleCache@@UEAAKXZ","COleCache::CAdviseSinkImpl::AddRef"]}
 {"@id":"?AddRef@CDefLink@@WBI@EAAKXZ","symbol_ids":["?AddRef@CDefLink@@WBI@EAAKXZ"]}
+{"@id":"?CallbackFuncForGetColorSet@CMfObject@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z","symbol_ids":["?CallbackFuncForGetColorSet@CMfObject@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z","CMfObject::CallbackFuncForGetColorSet"]}
 {"@id":"?CreateRainbowPalette@@YAJPEAPEAUHPALETTE__@@@Z","symbol_ids":["?CreateRainbowPalette@@YAJPEAPEAUHPALETTE__@@@Z","CreateRainbowPalette"]}
 {"@id":"?DeleteAllItems@?$CArray@VCCacheNode@@@@QEAAXXZ","symbol_ids":["?DeleteAllItems@?$CArray@VCCacheNode@@@@QEAAXXZ","CArray<CCacheNode>::DeleteAllItems"]}
 {"@id":"?GetClassID@CClassMoniker@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CClassMoniker@@UEAAJPEAU_GUID@@@Z","CClassMoniker::GetClassID"]}
@@ -16,7 +17,6 @@
 {"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","wil::details_abi::RawUsageIndex::SkipValues"]}
 {"@id":"?StmToClipfmt@@YAJAEAVCStmBufRead@@PEAK1W4TXTTYPE@@@Z","symbol_ids":["?StmToClipfmt@@YAJAEAVCStmBufRead@@PEAK1W4TXTTYPE@@@Z","StmToClipfmt"]}
 {"@id":"?_PictSaveMetaFile@@YAJPEAUIStream@@PEAVCPicture@@PEAJ@Z","symbol_ids":["?_PictSaveMetaFile@@YAJPEAUIStream@@PEAVCPicture@@PEAJ@Z","_PictSaveMetaFile"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_3324e86836eabbf77796d4737eb43294> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_3324e86836eabbf77796d4737eb43294> >"]}
 {"@id":"HBITMAP_UserMarshal64","symbol_ids":["HBITMAP_UserMarshal64"]}
 {"@id":"HPALETTE_UserSize64","symbol_ids":["HPALETTE_UserSize64"]}
 {"@id":"ObjectStublessClient5","symbol_ids":["ObjectStublessClient5"]}

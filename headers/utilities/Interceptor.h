@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 41 member(s).
+// Reconstructed from ole32.dll by Windissect. 43 member(s).
 class Interceptor {
 public:
     // Category: Method | Source: PDB Internal
@@ -11,11 +11,17 @@ public:
     // Symbol: ?For@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z
     static long For(_GUID const &, IUnknown *, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?ForOle32@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z
+    static long ForOle32(_GUID const &, IUnknown *, _GUID const &, void * *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z
     static long ForTypeInfo(_GUID const &, IUnknown *, ITypeInfo *, _GUID const &, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryInterfaceHelper@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAXPEAH@Z
     static long TryInterfaceHelper(_GUID const &, IUnknown *, _GUID const &, void * *, int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryInterfaceHelperForOle32@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAXPEAH@Z
+    static long TryInterfaceHelperForOle32(_GUID const &, IUnknown *, _GUID const &, void * *, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryTypeLib@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@0PEAPEAX@Z
     static long TryTypeLib(_GUID const &, IUnknown *, _GUID const &, void * *);
