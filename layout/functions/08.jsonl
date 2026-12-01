@@ -1,1 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27944,"/size":84,"@id":"IsBindMonikerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153216,"/size":21,"@id":"?AddRef@LEGACY_INTERCEPTOR@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450240,"/size":646,"@id":"?Convert20TargetDevice@@YAJPEBUtagDVTARGETDEVICE@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301880,"/size":187,"@id":"?CountSegments@@YAHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511108,"/size":316,"@id":"?GetStm@CCacheNode@@QEAAPEAUIStream@@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426528,"/size":34,"@id":"?GetTimeOfLastChange@CFilteredRunningObjectTable@@EEAAJPEAUIMoniker@@PEAU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":124,"@id":"?GetTimeOfLastChange@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAU_FILETIME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68388,"/size":306,"@id":"?Load@OLEAUTOMATION_FUNCTIONS@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69472,"/size":191,"@id":"?MarshalInterface@CMarshalImplPStream@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297952,"/size":29,"@id":"?OnLowResource@DefaultIBindStatusCallback@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479732,"/size":288,"@id":"?RequestData@CDefClient@@QEAAJPEAUHWND__@@GGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480028,"/size":94,"@id":"?SearchItem@CDefClient@@AEAAPEAV1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296992,"/size":76,"@id":"?Skip@CCompositeMonikerEnum@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682276,"/size":165,"@id":"?UtMFStmToPlaceableMFStm@@YAJPEAUIStream@@KJJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397008,"/size":7,"@id":"?_LocalFree@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473460,"/size":175,"@id":"?wCompatibleClasses@@YAJGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562872,"/size":158,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_d5ed4b378e89d24d7ab73b157cd8aa34> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830496,"/size":96,"@id":"IEnumConnectionPoints_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163800,"/size":84,"@id":"IsDeleteObjectPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154944,"/size":32,"@id":"PropVariantCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281528,"/size":54,"@id":"StringExValidateDestW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193232,"/size":32,"@id":"__Interceptor_meth696"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194736,"/size":32,"@id":"__Interceptor_meth743"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196560,"/size":32,"@id":"__Interceptor_meth800"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160512,"/size":104,"@id":"_vsnwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423283,"/size":80,"@id":"`ClassRegistration::Register'::`1'::fin$2"}

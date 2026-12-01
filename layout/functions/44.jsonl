@@ -1,1 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11008,"/size":224,"@id":"CoInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284672,"/size":32,"@id":"?BindToStorage@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453744,"/size":503,"@id":"?DoVerb@COleObjectImpl@CDdeObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789956,"/size":67,"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70992,"/size":224,"@id":"?InitTypeInfoCache@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117108,"/size":471,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444188,"/size":106,"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563600,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_e94ab35932e2c950ff1cd9fa49af985e> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64624,"/size":20,"@id":"CoInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310772,"/size":508,"@id":"GetClassFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668424,"/size":47,"@id":"ULToOLE1Stream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694752,"/size":135,"@id":"Windows::Foundation::Collections::Internal::NaiveSplitView<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<IInspectable * __ptr64>,Windows::Foundation::Collections::Internal::DefaultHashMapOptions<HSTRING__ * __ptr64,IInspectable * __ptr64,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64> > >::IterateOnChunks<<lambda_a3bb680b526324869928a17d38a1161c>,<lambda_2c45dc62b4785623d1880618b089cfb8> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203568,"/size":32,"@id":"__Interceptor_meth1019"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175568,"/size":32,"@id":"__Interceptor_meth144"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180880,"/size":32,"@id":"__Interceptor_meth310"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187664,"/size":32,"@id":"__Interceptor_meth522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189328,"/size":32,"@id":"__Interceptor_meth574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191312,"/size":32,"@id":"__Interceptor_meth636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6064,"/size":12,"@id":"`dynamic initializer for 'gTblLck''"}
