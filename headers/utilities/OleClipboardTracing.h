@@ -32,8 +32,8 @@ public:
     // Symbol: ?CClipDataObject_GetDataHereImplEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@_NW4FormatMatchFlag@@PEAUIDataObject@@PEAVClipboardDataObjectTask@@@Z
     static void CClipDataObject_GetDataHereImplEtw(long, tagFORMATETC *, tagSTGMEDIUM *, bool, int, IDataObject *, ClipboardDataObjectTask *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CClipDataObject_MatchFormatetcEtw@OleClipboardTracing@@SAXW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@H@Z
-    static void CClipDataObject_MatchFormatetcEtw(int, tagFORMATETC *, int, int *, int);
+    // Symbol: ?CClipDataObject_MatchFormatetcEtw@OleClipboardTracing@@SAXW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@@Z
+    static void CClipDataObject_MatchFormatetcEtw(int, tagFORMATETC *, int, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CClipDataObject_QueryGetDataEtw@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@W4FormatMatchFlag@@@Z
     static void CClipDataObject_QueryGetDataEtw(long, tagFORMATETC *, int);
@@ -67,6 +67,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CClipboardBroker_SetClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@@Z
     static void CClipboardBroker_SetClipboardEtw(long, IDataObject *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ClipboardProcessUninitializeEtw@OleClipboardTracing@@SAXXZ
+    static void ClipboardProcessUninitializeEtw();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPackagedPLMClipboardOwnerInternalEtw@OleClipboardTracing@@SAXJPEAUHWND__@@PEAPEBGPEAK@Z
     static void GetPackagedPLMClipboardOwnerInternalEtw(long, HWND__*, unsigned short const * *, unsigned long *);
@@ -82,9 +85,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OleSetClipboardEtw@OleClipboardTracing@@SAXJPEAUIDataObject@@_N@Z
     static void OleSetClipboardEtw(long, IDataObject *, bool);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Provider@OleClipboardTracing@@SAQEBU_TlgProvider_t@@XZ
-    static _TlgProvider_t const * const Provider();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RuntimeBrokerDeadEtw@OleClipboardTracing@@SAXJJJJ@Z
     static void RuntimeBrokerDeadEtw(long, long, long, long);

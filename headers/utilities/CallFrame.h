@@ -47,11 +47,11 @@ public:
     // Symbol: ?CopyWorker@CallFrame@@QEAAXPEAEPEAPEAEPEBEH@Z
     void CopyWorker(unsigned char *, unsigned char * *, unsigned char const *, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Free@CallFrame@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z
-    virtual long Free(ICallFrame *, ICallFrameWalker *, ICallFrameWalker *, unsigned long, ICallFrameWalker *, unsigned long);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Free@CallFrame@@QEAAXPEAX@Z
     void Free(void *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Free@CallFrame@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z
+    virtual long Free(ICallFrame *, ICallFrameWalker *, ICallFrameWalker *, unsigned long, ICallFrameWalker *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeEmbeddedPointers@CallFrame@@QEAAXPEAEPEBE@Z
     void FreeEmbeddedPointers(unsigned char *, unsigned char const *);

@@ -1,12 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":593560,"/size":95,"@id":"??$Make@VCEnumFmt10@@AEAKAEAK@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCEnumFmt10@@@12@AEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93620,"/size":11,"@id":"??1CUnknown@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608460,"/size":102,"@id":"?BeginUpdates@CDefLink@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371936,"/size":33,"@id":"?GetUnmarshaller@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAUIMarshalSomeone@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219200,"/size":16,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIEnumUnknown@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439216,"/size":25,"@id":"?Release@CDataObjectImpl@CDdeObject@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604160,"/size":77,"@id":"?Release@CEMfObject@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537820,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_5d17e68e01ef651e0e77787afdb5fd39> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364352,"/size":48,"@id":"IDataObject_RemoteGetDataHere_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186032,"/size":32,"@id":"__Interceptor_meth123"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205104,"/size":32,"@id":"__Interceptor_meth719"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169644,"/size":456,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584360,"/size":95,"@id":"??$Make@VCEnumFmt10@@AEAKAEAK@Details@WRL@Microsoft@@YA?AV?$ComPtr@VCEnumFmt10@@@12@AEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89012,"/size":11,"@id":"??1CUnknown@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599420,"/size":102,"@id":"?BeginUpdates@CDefLink@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357344,"/size":33,"@id":"?GetUnmarshaller@MarshallingChannel@@UEAAJAEBU_GUID@@PEAPEAUIMarshalSomeone@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421232,"/size":25,"@id":"?Release@CDataObjectImpl@CDdeObject@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595136,"/size":77,"@id":"?Release@CEMfObject@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528472,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_5d17e68e01ef651e0e77787afdb5fd39> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349632,"/size":48,"@id":"IDataObject_RemoteGetDataHere_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169904,"/size":32,"@id":"__Interceptor_meth123"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188976,"/size":32,"@id":"__Interceptor_meth719"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159232,"/size":444,"@id":"__isa_available_init"}

@@ -2,12 +2,13 @@
 #include "../windissect_forwards.h"
 
 // Reconstructed from ole32.dll by Windissect. 2 member(s).
-class HAS_INTERFACES {
+class CBaseRPCTimeout {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Add@HAS_INTERFACES@@QEAAXAEBU1@@Z
-    void Add(HAS_INTERFACES const &);
+    // Symbol: ?Disarm@CBaseRPCTimeout@@QEAAXXZ
+    void Disarm();
+private:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Update@HAS_INTERFACES@@QEBAXAEAJ@Z
-    void Update(long &) const;
+    // Symbol: ?s_Callback@CBaseRPCTimeout@@CAXPEAXE@Z
+    static void s_Callback(void *, unsigned char);
 };

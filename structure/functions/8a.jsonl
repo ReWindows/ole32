@@ -1,4 +1,3 @@
-{"@id":"??$?YH@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@H@Z","symbol_ids":["??$?YH@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@H@Z","SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::operator+=<int>"]}
 {"@id":"?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z","symbol_ids":["?Attach@?$ComPtr@VTypeLibRegistrationEnumerator@@@WRL@Microsoft@@QEAAXPEAVTypeLibRegistrationEnumerator@@@Z","Microsoft::WRL::ComPtr<TypeLibRegistrationEnumerator>::Attach"]}
 {"@id":"?CheckTypeInfo@@YAJPEAUITypeInfo@@PEAPEAU1@1PEAGPEAHPEAU_GUID@@1@Z","symbol_ids":["?CheckTypeInfo@@YAJPEAUITypeInfo@@PEAPEAU1@1PEAGPEAHPEAU_GUID@@1@Z","CheckTypeInfo"]}
 {"@id":"?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ","symbol_ids":["?DeleteSelf@?$CALLFRAME_CACHE_ENTRY@UTYPEINFOVTBL@@@@QEAAXXZ","CALLFRAME_CACHE_ENTRY<TYPEINFOVTBL>::DeleteSelf"]}
@@ -8,6 +7,7 @@
 {"@id":"?InitFromData@CDefObject@@UEAAJPEAUIDataObject@@HK@Z","symbol_ids":["?InitFromData@CDefObject@@UEAAJPEAUIDataObject@@HK@Z","CDefObject::InitFromData"]}
 {"@id":"?IsObjectMenu@CFrameFilter@@QEAAXII@Z","symbol_ids":["?IsObjectMenu@CFrameFilter@@QEAAXII@Z","CFrameFilter::IsObjectMenu"]}
 {"@id":"?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z","symbol_ids":["?ParseDisplayName@CItemMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z","CItemMoniker::ParseDisplayName"]}
+{"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMapView@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"]}
 {"@id":"?Release@CDefObject@@WCA@EAAKXZ","symbol_ids":["?Release@CDefObject@@WCA@EAAKXZ"]}
 {"@id":"?put_Weight@CFont@@UEAAJF@Z","symbol_ids":["?put_Weight@CFont@@UEAAJF@Z","CFont::put_Weight"]}
 {"@id":"COMInterceptor","symbol_ids":["COMInterceptor"]}

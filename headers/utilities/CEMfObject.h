@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 17 member(s).
+// Reconstructed from ole32.dll by Windissect. 15 member(s).
 class CEMfObject {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CEMfObject@@UEAAKXZ
     virtual unsigned long AddRef();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CallbackFuncForDraw@CEMfObject@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEBXH_N@Z
-    int CallbackFuncForDraw(HDC__*, tagHANDLETABLE *, void const *, int, bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DiscardHPRES@CEMfObject@@UEAAXXZ
     virtual void DiscardHPRES();
@@ -53,7 +50,4 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LoadHPRES@CEMfObject@@AEAAPEAUHENHMETAFILE__@@XZ
     HENHMETAFILE__* LoadHPRES();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UpdateSizes@CEMfObject@@AEAAJHPEAUHENHMETAFILE__@@K@Z
-    long UpdateSizes(int, HENHMETAFILE__*, unsigned long);
 };

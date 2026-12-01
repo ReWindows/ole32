@@ -1,16 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729844,"/size":36,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143176,"/size":123,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":224,"@id":"?GetMarshalSizeMax@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72272,"/size":8,"@id":"?InnerAddRef@Interceptor@@EEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73792,"/size":260,"@id":"?Release@CBindCtx@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23620,"/size":30,"@id":"?RoundDiv@@YAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702080,"/size":68,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41192,"/size":156,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193008,"/size":32,"@id":"__Interceptor_meth341"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207408,"/size":32,"@id":"__Interceptor_meth791"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209584,"/size":32,"@id":"__Interceptor_meth859"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211024,"/size":32,"@id":"__Interceptor_meth904"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211824,"/size":32,"@id":"__Interceptor_meth929"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167168,"/size":212,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220624,"/size":5,"@id":"`dynamic atexit destructor for 'g_processToken''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723060,"/size":36,"@id":"??_GCProperty@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147716,"/size":123,"@id":"?AddExtent@CExtentList@@QEAAJPEBU_MONIKEREXTENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87728,"/size":13,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardBroker@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82368,"/size":224,"@id":"?GetMarshalSizeMax@CMarshalImplPStream@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59872,"/size":8,"@id":"?InnerAddRef@Interceptor@@EEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512656,"/size":73,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIDragDropBroker@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54160,"/size":260,"@id":"?Release@CBindCtx@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14984,"/size":30,"@id":"?RoundDiv@@YAJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693200,"/size":68,"@id":"?SetRatio@CFont@@UEAAJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80764,"/size":156,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176880,"/size":32,"@id":"__Interceptor_meth341"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191280,"/size":32,"@id":"__Interceptor_meth791"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193456,"/size":32,"@id":"__Interceptor_meth859"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194896,"/size":32,"@id":"__Interceptor_meth904"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195696,"/size":32,"@id":"__Interceptor_meth929"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156752,"/size":212,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204336,"/size":5,"@id":"`dynamic atexit destructor for 'g_processToken''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 84 member(s).
+// Reconstructed from ole32.dll by Windissect. 83 member(s).
 class CPicture {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -34,9 +34,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMarshalSizeMax@CPicture@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z
     virtual long GetMarshalSizeMax(_GUID const &, void *, unsigned long, void *, unsigned long, unsigned long *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetMember@CPicture@@QEAAJKPEAUtagSTGMEDIUM@@@Z
-    long GetMember(unsigned long, tagSTGMEDIUM *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSizeMax@CPicture@@UEAAJPEAT_ULARGE_INTEGER@@@Z
     virtual long GetSizeMax(_ULARGE_INTEGER *);

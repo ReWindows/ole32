@@ -1,4 +1,3 @@
-{"@id":"??$?YK@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@K@Z","symbol_ids":["??$?YK@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@K@Z","SafeInt<unsigned long,SafeIntExceptionHandler<SafeIntTransmitException> >::operator+=<unsigned long>"]}
 {"@id":"??1?$CWrapperBase@UIStream@@@@UEAA@XZ","symbol_ids":["??1?$CWrapperBase@UIStream@@@@UEAA@XZ","CWrapperBase<IStream>::~CWrapperBase<IStream>"]}
 {"@id":"??_EComTrace@@UEAAPEAXI@Z","symbol_ids":["??_EComTrace@@UEAAPEAXI@Z","??_GComTrace@@UEAAPEAXI@Z","ComTrace::`scalar deleting destructor'"]}
 {"@id":"?AddRef@Interceptor@@GBI@EAAKXZ","symbol_ids":["?AddRef@Interceptor@@GBI@EAAKXZ"]}
@@ -9,6 +8,7 @@
 {"@id":"?GetDisplayName@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","symbol_ids":["?GetDisplayName@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z","CCompositeMoniker::GetDisplayName"]}
 {"@id":"?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z","symbol_ids":["?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z","OleClassInfoVerb::GetDisplayName"]}
 {"@id":"?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z","symbol_ids":["?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z","CDdeObject::CProxyManagerImpl::LockConnection"]}
+{"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"]}
 {"@id":"?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ","symbol_ids":["?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ","ComClassIterator::RuntimeClassInitialize"]}
 {"@id":"?put_Strikethrough@CFont@@UEAAJH@Z","symbol_ids":["?put_Strikethrough@CFont@@UEAAJH@Z","CFont::put_Strikethrough"]}
 {"@id":"?wIsOldServer@@YAHG@Z","symbol_ids":["?wIsOldServer@@YAHG@Z","wIsOldServer"]}

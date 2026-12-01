@@ -1,6 +1,5 @@
 {"@id":"<lambda_56826768d7de29d088611d7a51e75d86>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_56826768d7de29d088611d7a51e75d86>::<lambda_invoker_cdecl>"]}
 {"@id":"<lambda_a05f3355ca5afb7996fbcc9007abea38>::operator()","symbol_ids":["<lambda_a05f3355ca5afb7996fbcc9007abea38>::operator()","<lambda_c3f3759d61fca236259167a213a345ce>::operator()"]}
-{"@id":"??$?HKHV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@YA?AV?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@HV0@@Z","symbol_ids":["??$?HKHV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@YA?AV?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@HV0@@Z","operator+<unsigned long,int,SafeIntExceptionHandler<SafeIntTransmitException> >"]}
 {"@id":"??1CFileMoniker@@EEAA@XZ","symbol_ids":["??1CFileMoniker@@EEAA@XZ","CFileMoniker::~CFileMoniker"]}
 {"@id":"??_G?$CArray@VCFormatEtc@@@@AEAAPEAXI@Z","symbol_ids":["??_G?$CArray@VCFormatEtc@@@@AEAAPEAXI@Z","CArray<CFormatEtc>::`scalar deleting destructor'"]}
 {"@id":"?CopyTo@CReadOnlyStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z","symbol_ids":["?CopyTo@CReadOnlyStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z","CReadOnlyStorage::CopyTo"]}
@@ -19,7 +18,6 @@
 {"@id":"?_EnsureCapacity@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJ_K@Z","symbol_ids":["?_EnsureCapacity@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJ_K@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_EnsureCapacity"]}
 {"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_37882e9aebea603ddd711ba0c20e2c09> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_37882e9aebea603ddd711ba0c20e2c09> >"]}
 {"@id":"DeletePatternAndExtensionTables","symbol_ids":["DeletePatternAndExtensionTables"]}
-{"@id":"HACCEL_UserUnmarshal","symbol_ids":["HACCEL_UserUnmarshal","HACCEL_UserUnmarshal64","HDC_UserUnmarshal","HDC_UserUnmarshal64","HICON_UserUnmarshal","HICON_UserUnmarshal64","HMENU_UserUnmarshal","HMENU_UserUnmarshal64","HWND_UserUnmarshal","HWND_UserUnmarshal64"]}
 {"@id":"StgOpenStorage","symbol_ids":["StgOpenStorage","StgOpenStorageStub"]}
 {"@id":"__Interceptor_meth402","symbol_ids":["__Interceptor_meth402"]}
 {"@id":"__Interceptor_meth418","symbol_ids":["__Interceptor_meth418"]}

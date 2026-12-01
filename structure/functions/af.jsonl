@@ -1,4 +1,4 @@
-{"@id":"?AddRef@CBindCtx@@UEAAKXZ","symbol_ids":["?AddRef@CBindCtx@@UEAAKXZ","?AddRef@CClassObj@@UEAAKXZ","?AddRef@CCompositeMonikerEnum@@UEAAKXZ","?AddRef@CInterfaceFromWindowProp@@UEAAKXZ","?AddRef@CPrivDragDrop@@UEAAKXZ","?AddRef@CPunkForRelease@@UEAAKXZ","?AddRef@CRotMonikerEnum@@UEAAKXZ","?AddRef@CUrlMonWrapper@@UEAAKXZ","CBindCtx::AddRef","CClassObj::AddRef","CCompositeMonikerEnum::AddRef","CInterfaceFromWindowProp::AddRef","CPrivDragDrop::AddRef","CPunkForRelease::AddRef","CRotMonikerEnum::AddRef","CUrlMonWrapper::AddRef"]}
+{"@id":"?AddRef@CBindCtx@@UEAAKXZ","symbol_ids":["?AddRef@CBindCtx@@UEAAKXZ","?AddRef@CClassObj@@UEAAKXZ","?AddRef@CCompositeMonikerEnum@@UEAAKXZ","?AddRef@CContinue@@UEAAKXZ","?AddRef@CInterfaceFromWindowProp@@UEAAKXZ","?AddRef@CPrivDragDrop@@UEAAKXZ","?AddRef@CPunkForRelease@@UEAAKXZ","?AddRef@CRotMonikerEnum@@UEAAKXZ","?AddRef@CUrlMonWrapper@@UEAAKXZ","CBindCtx::AddRef","CClassObj::AddRef","CCompositeMonikerEnum::AddRef","CContinue::AddRef","CInterfaceFromWindowProp::AddRef","CPrivDragDrop::AddRef","CPunkForRelease::AddRef","CRotMonikerEnum::AddRef","CUrlMonWrapper::AddRef"]}
 {"@id":"?CLSIDFromAtom@@YAHGPEAU_GUID@@@Z","symbol_ids":["?CLSIDFromAtom@@YAHGPEAU_GUID@@@Z","CLSIDFromAtom"]}
 {"@id":"?GetDataHere@CDefObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetDataHere@CDefObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CDefObject::GetDataHere"]}
 {"@id":"?GetGuid@RegistryTypeLibRegistration@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetGuid@RegistryTypeLibRegistration@@UEAAJPEAU_GUID@@@Z","RegistryTypeLibRegistration::GetGuid"]}
@@ -9,7 +9,6 @@
 {"@id":"?Skip@CEnumCategories@@UEAAJK@Z","symbol_ids":["?Skip@CEnumCategories@@UEAAJK@Z","CEnumCategories::Skip"]}
 {"@id":"?Skip@CEnumFmt@@UEAAJK@Z","symbol_ids":["?Skip@CEnumFmt@@UEAAJK@Z","CEnumFmt::Skip"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z","StringCchCopyA"]}
-{"@id":"?wCLSIDFromOle1Class@@YAJPEBGPEAU_GUID@@H@Z","symbol_ids":["?wCLSIDFromOle1Class@@YAJPEBGPEAU_GUID@@H@Z","wCLSIDFromOle1Class"]}
 {"@id":"IStream_RemoteSeek_Thunk","symbol_ids":["IStream_RemoteSeek_Thunk"]}
 {"@id":"OleGetPackageClipboardOwner","symbol_ids":["OleGetPackageClipboardOwner"]}
 {"@id":"OleLoad","symbol_ids":["OleLoad"]}

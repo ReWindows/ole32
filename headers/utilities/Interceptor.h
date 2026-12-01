@@ -33,11 +33,11 @@ private:
     // Symbol: ?CreateFromTypeInfo@Interceptor@@CAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z
     static long CreateFromTypeInfo(_GUID const &, IUnknown *, ITypeInfo *, _GUID const &, void * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetIID@Interceptor@@EEAAJPEAU_GUID@@PEAHPEAKPEAPEAG@Z
-    virtual long GetIID(_GUID *, int *, unsigned long *, unsigned short * *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetIID@Interceptor@@EEAAJPEAU_GUID@@@Z
     virtual long GetIID(_GUID *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetIID@Interceptor@@EEAAJPEAU_GUID@@PEAHPEAKPEAPEAG@Z
+    virtual long GetIID(_GUID *, int *, unsigned long *, unsigned short * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMethodInfo@Interceptor@@EEAAJKPEAU__MIDL_ICallFrame_0001@@PEAPEAG@Z
     virtual long GetMethodInfo(unsigned long, __MIDL_ICallFrame_0001*, unsigned short * *);
