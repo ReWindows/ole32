@@ -1,15 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":541916,"/size":38,"@id":"<lambda_d9b1a1ec50443acaa4da30e2e7a71bdc>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136140,"/size":202,"@id":"?CClipDataObject_EnumFormatEtcEtw@OleClipboardTracing@@SAXJKPEAPEAUIEnumFORMATETC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110356,"/size":288,"@id":"?CallbackFuncForDraw@CMfObject@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556480,"/size":102,"@id":"?CancelDrag@CDragOperation@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502548,"/size":217,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447404,"/size":76,"@id":"?ScanNumArg@@YAPEADPEADPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308256,"/size":16,"@id":"CoFreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314096,"/size":28,"@id":"CoTreatAsClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9680,"/size":176,"@id":"IBindCtx_GetBindOptions_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164768,"/size":16,"@id":"ObjectStublessClient8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170832,"/size":32,"@id":"__Interceptor_meth10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":32,"@id":"__Interceptor_meth305"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183024,"/size":32,"@id":"__Interceptor_meth391"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185488,"/size":32,"@id":"__Interceptor_meth468"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188144,"/size":32,"@id":"__Interceptor_meth551"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":80,"@id":"OleCreateDragOperationInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12176,"/size":16,"@id":"OleRegGetUserType#1"}
