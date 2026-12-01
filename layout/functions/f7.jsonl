@@ -1,23 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":517384,"/size":21,"@id":"<lambda_dc756092126b13cc5d1647f6f84e76ce>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787744,"/size":133,"@id":"?AllocEntry@CInternalPageAllocator@@QEAAPEAUtagPageEntry@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127512,"/size":209,"@id":"?GetDisplayNameLength@CFileMoniker@@QEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757012,"/size":312,"@id":"?GetHelpDirW@CPageHolder@@IEAAHPEAGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":168,"@id":"?GetObjectW@CRunningObjectTable@@UEAAJPEAUIMoniker@@PEAPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19296,"/size":90,"@id":"?GetSizeMax@CItemMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626040,"/size":129,"@id":"?LogMacPictMsg@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259620,"/size":55,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400944,"/size":72,"@id":"?QueryInterface@SSimpleWalker@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153872,"/size":35,"@id":"?SetAsBaseFor@DISPATCH_INTERCEPTOR@@UEAAJPEAUMD_INTERFACE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770632,"/size":185,"@id":"?WriteNameDictToStream@CPropertySection@@QEAAHPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542560,"/size":416,"@id":"?serverThreadStart@ClipboardBrokerFactory@@CAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823664,"/size":32,"@id":"AsyncIAdviseSink_Finish_OnDataChange_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162528,"/size":16,"@id":"CoInitializeWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505152,"/size":292,"@id":"CreateDataCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827456,"/size":80,"@id":"IFillLockBytes_FillAppend_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20240,"/size":16,"@id":"StgOpenStorageOnILockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125488,"/size":64,"@id":"_TlgCreateSz"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179872,"/size":32,"@id":"__Interceptor_meth359"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181376,"/size":32,"@id":"__Interceptor_meth406"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":32,"@id":"__Interceptor_meth825"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160360,"/size":12,"@id":"_o_memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":38,"@id":"`dynamic initializer for 'ClipboardBrokerFactory::s_initCS''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":256,"@id":"CreateDataCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28028,"/size":84,"@id":"IsCheckInitDdePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":272,"@id":"StgOpenStorageOnILockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29287,"/size":18,"@id":"__imp_load_OleStartDragOperationInternal"}
