@@ -103,6 +103,6 @@ private:
     // Symbol: ?OleIsClipboardFormatAvailable@CClipDataObject@@AEAAHI@Z
     int OleIsClipboardFormatAvailable(unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?OnPastingData@CClipDataObject@@AEAAXPEAUtagSTGMEDIUM@@PEAUtagFORMATETC@@@Z
-    void OnPastingData(tagSTGMEDIUM *, tagFORMATETC *);
+    // Symbol: ?OnPastingData@CClipDataObject@@AEAAXPEBUtagSTGMEDIUM@@QEAUtagFORMATETC@@@Z
+    void OnPastingData(tagSTGMEDIUM const *, tagFORMATETC * const);
 };

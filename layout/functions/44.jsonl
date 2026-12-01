@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268864,"/size":43,"@id":"?BindToStorage@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431552,"/size":519,"@id":"?DoVerb@COleObjectImpl@CDdeObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869080,"/size":74,"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43560,"/size":251,"@id":"?InitTypeInfoCache@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421112,"/size":107,"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96704,"/size":24,"@id":"CoInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301812,"/size":508,"@id":"GetClassFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733348,"/size":58,"@id":"ULToOLE1Stream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175280,"/size":32,"@id":"__Interceptor_meth1019"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147280,"/size":32,"@id":"__Interceptor_meth144"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152592,"/size":32,"@id":"__Interceptor_meth310"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159376,"/size":32,"@id":"__Interceptor_meth522"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161040,"/size":32,"@id":"__Interceptor_meth574"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163024,"/size":32,"@id":"__Interceptor_meth636"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":12,"@id":"`dynamic initializer for 'gTblLck''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271552,"/size":43,"@id":"?BindToStorage@CClassMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434240,"/size":519,"@id":"?DoVerb@COleObjectImpl@CDdeObject@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871704,"/size":74,"@id":"?InitHashTable@CMapKeyToValue@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44744,"/size":251,"@id":"?InitTypeInfoCache@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423800,"/size":107,"@id":"?wClassesMatch@@YAJAEBU_GUID@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97888,"/size":24,"@id":"CoInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304500,"/size":508,"@id":"GetClassFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735972,"/size":58,"@id":"ULToOLE1Stream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177968,"/size":32,"@id":"__Interceptor_meth1019"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":32,"@id":"__Interceptor_meth144"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155280,"/size":32,"@id":"__Interceptor_meth310"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162064,"/size":32,"@id":"__Interceptor_meth522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163728,"/size":32,"@id":"__Interceptor_meth574"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165712,"/size":32,"@id":"__Interceptor_meth636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5648,"/size":12,"@id":"`dynamic initializer for 'gTblLck''"}
