@@ -3,6 +3,7 @@
 {"@id":"??1CBrokeredClipDataObject@@AEAA@XZ","symbol_ids":["??1CBrokeredClipDataObject@@AEAA@XZ","CBrokeredClipDataObject::~CBrokeredClipDataObject"]}
 {"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UIClipboardBroker@@U?$InterfaceList@UICommonClipboardServices@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ","symbol_ids":["?AddRef@?$RuntimeClass@U?$InterfaceList@UIClipboardBroker@@U?$InterfaceList@UICommonClipboardServices@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"]}
 {"@id":"?FlushViaUser32Render@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z","symbol_ids":["?FlushViaUser32Render@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z","FlushViaUser32Render"]}
+{"@id":"?OurRtlAllocateStringRoutine@?A0x3d34b47f@@YAPEAX_K@Z","symbol_ids":["?OurRtlAllocateStringRoutine@?A0x3d34b47f@@YAPEAX_K@Z","SafeAllocaAllocateFromHeap","`anonymous namespace'::OurRtlAllocateStringRoutine"]}
 {"@id":"?RegisterItem@CDefClient@@AEAAJPEAGPEAPEAV1@H@Z","symbol_ids":["?RegisterItem@CDefClient@@AEAAJPEAGPEAPEAV1@H@Z","CDefClient::RegisterItem"]}
 {"@id":"?Revoke@CDefClient@@QEAAJH@Z","symbol_ids":["?Revoke@CDefClient@@QEAAJH@Z","CDefClient::Revoke"]}
 {"@id":"?SetStateBits@CLimitedWritableStorage@@UEAAJKK@Z","symbol_ids":["?SetStateBits@CLimitedWritableStorage@@UEAAJKK@Z","CLimitedWritableStorage::SetStateBits"]}

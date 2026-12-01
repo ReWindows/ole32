@@ -30,7 +30,7 @@
 {"/rva":1146976,"/size":0,"/vaddr":6443597920,"@id":"?g_EnumCache@@3UEnumVerbCache@@A"}
 {"/rva":457088,"/size":0,"/vaddr":6442908032,"@id":"?wCompatibleClasses@@YAJGG@Z"}
 {"/procedure_size":42,"/rva":503468,"/size":42,"/vaddr":6442954412,"@id":"CArray<CStatData>::GetItem"}
-{"/procedure_size":103,"/rva":53664,"/size":103,"/vaddr":6442504608,"@id":"CBindCtx::GetBindOptions"}
+{"/procedure_size":103,"/rva":53344,"/size":103,"/vaddr":6442504288,"@id":"CBindCtx::GetBindOptions"}
 {"/procedure_size":7,"/rva":195120,"/size":7,"/vaddr":6442646064,"@id":"CDdeServerCallMgr::DebugServerQueryInterface"}
 {"/rva":1096278,"/size":0,"/vaddr":6443547222,"@id":"CLIPFORMAT_UserMarshal64#1"}
 {"/rva":1029120,"/size":0,"/vaddr":6443480064,"@id":"CLSID_CharPres_30"}

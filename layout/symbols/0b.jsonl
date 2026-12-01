@@ -17,7 +17,7 @@
 {"/rva":193376,"/size":16,"/vaddr":6442644320,"@id":"?QueryInterface@CCompositeMoniker@@G7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":659948,"/size":0,"/vaddr":6443110892,"@id":"?UpdateRelMkFromAbsMk@CDefLink@@AEAAXPEAUIMoniker@@@Z"}
 {"/rva":1145960,"/size":0,"/vaddr":6443596904,"@id":"?s_pServerBroker@ClipboardBrokerFactory@@0PEAVCBrokerInstanceHolder@@EA"}
-{"/procedure_size":169,"/rva":53840,"/size":169,"/vaddr":6442504784,"@id":"CBindCtx::QueryInterface"}
+{"/procedure_size":169,"/rva":53520,"/size":169,"/vaddr":6442504464,"@id":"CBindCtx::QueryInterface"}
 {"/procedure_size":296,"/rva":256640,"/size":296,"/vaddr":6442707584,"@id":"CClassMoniker::ParseDisplayName"}
 {"/procedure_size":14,"/rva":469872,"/size":14,"/vaddr":6442920816,"@id":"CDefClient::CAdviseSinkImpl::OnDataChange"}
 {"/procedure_size":366,"/rva":90128,"/size":366,"/vaddr":6442541072,"@id":"CDefObject::Load"}

@@ -10,7 +10,7 @@
 {"/rva":632992,"/size":0,"/vaddr":6443083936,"@id":"?Release@CEMfObject@@UEAAKXZ"}
 {"/procedure_size":32,"/rva":576640,"/size":32,"/vaddr":6443027584,"@id":"CClipDataObject::DUnadvise"}
 {"/procedure_size":222,"/rva":581460,"/size":222,"/vaddr":6443032404,"@id":"CClipDataObject::GetOle2FromOle1"}
-{"/procedure_size":119,"/rva":76232,"/size":119,"/vaddr":6442527176,"@id":"CClipDataObject::~CClipDataObject"}
+{"/procedure_size":119,"/rva":76140,"/size":119,"/vaddr":6442527084,"@id":"CClipDataObject::~CClipDataObject"}
 {"/procedure_size":441,"/rva":45088,"/size":441,"/vaddr":6442496032,"@id":"CCompositeMoniker::BindToObject"}
 {"/procedure_size":146,"/rva":45728,"/size":146,"/vaddr":6442496672,"@id":"CCompositeMoniker::QueryInterface"}
 {"/procedure_size":3,"/rva":195216,"/size":3,"/vaddr":6442646160,"@id":"CDdeObject::CRpcStubBufferImpl::Connect"}

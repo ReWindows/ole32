@@ -26,7 +26,7 @@
 {"/rva":997936,"/size":0,"/vaddr":6443448880,"@id":"AsyncIAdviseSink_Ndr64ProcTable"}
 {"/procedure_size":239,"/rva":489584,"/size":239,"/vaddr":6442940528,"@id":"CArray<CCacheNode>::DeleteItem"}
 {"/procedure_size":192,"/rva":452204,"/size":192,"/vaddr":6442903148,"@id":"CDefClient::ReleaseObjPtrs"}
-{"/procedure_size":206,"/rva":19572,"/size":206,"/vaddr":6442470516,"@id":"CEnumClassesOfCategories::Initialize"}
+{"/procedure_size":206,"/rva":19436,"/size":206,"/vaddr":6442470380,"@id":"CEnumClassesOfCategories::Initialize"}
 {"/procedure_size":405,"/rva":582464,"/size":405,"/vaddr":6443033408,"@id":"CEnumFormatEtcDataArray::Next"}
 {"/procedure_size":369,"/rva":713200,"/size":369,"/vaddr":6443164144,"@id":"CFont::IsEqual"}
 {"/procedure_size":117,"/rva":409504,"/size":117,"/vaddr":6442860448,"@id":"CInterfaceFromWindowProp::QueryInterface"}

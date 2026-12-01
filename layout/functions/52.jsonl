@@ -5,9 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564544,"/size":75,"@id":"?Commit@CLimitedWritableStorage@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375024,"/size":1595,"@id":"?Free@CallFrame@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646572,"/size":51,"@id":"?GetDataDelegate@CDefLink@@QEAAPEAUIDataObject@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":312,"@id":"?GetObjectParam@CBindCtx@@UEAAJPEAGPEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54224,"/size":312,"@id":"?GetObjectParam@CBindCtx@@UEAAJPEAGPEAPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278720,"/size":268,"@id":"?IsEqual@CFileMoniker@@UEAAJPEAUIMoniker@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569600,"/size":103,"@id":"?MTATaskCleanupWorker@ClipboardDataObjectTask@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782040,"/size":28,"@id":"?OurRtlReallocateStringRoutine@?A0x3d34b47f@@YAPEAX_KPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23536,"/size":5,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UIClipboardBroker@@U?$InterfaceList@UICommonClipboardServices@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544480,"/size":5,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$VectorOptions@PEAUHSTRING__@@$0A@$00$0A@@3456@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573312,"/size":47,"@id":"?Reset@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJXZ"}

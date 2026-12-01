@@ -14,7 +14,7 @@
 {"/rva":546720,"/size":0,"/vaddr":6442997664,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
 {"/rva":198080,"/size":0,"/vaddr":6442649024,"@id":"?Skip@CEnumConnectionsImpl@@UEAAJK@Z"}
 {"/rva":498920,"/size":0,"/vaddr":6442949864,"@id":"?Unfreeze@CCacheNode@@QEAAJAEAH@Z"}
-{"/procedure_size":52,"/rva":53776,"/size":52,"/vaddr":6442504720,"@id":"CBindCtx::SetBindOptions"}
+{"/procedure_size":52,"/rva":53456,"/size":52,"/vaddr":6442504400,"@id":"CBindCtx::SetBindOptions"}
 {"/procedure_size":3,"/rva":195216,"/size":3,"/vaddr":6442646160,"@id":"CDdeServerCallMgr::SendReceive"}
 {"/procedure_size":496,"/rva":279632,"/size":496,"/vaddr":6442730576,"@id":"CFileMoniker::Load"}
 {"/procedure_size":25,"/rva":723264,"/size":25,"/vaddr":6443174208,"@id":"CPicture::GetClassID"}
