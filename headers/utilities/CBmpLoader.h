@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 7 member(s).
+// Reconstructed from ole32.dll by Windissect. 8 member(s).
 class CBmpLoader {
 public:
     // Category: Method | Source: PDB Internal
@@ -17,6 +17,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CrackCoreHeader@CBmpLoader@@AEAAJXZ
     long CrackCoreHeader();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CrackHeader@CBmpLoader@@AEAAJXZ
+    long CrackHeader();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CrackInfoHeader@CBmpLoader@@AEAAJXZ
     long CrackInfoHeader();

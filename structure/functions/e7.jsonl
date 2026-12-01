@@ -1,3 +1,4 @@
+{"@id":"<lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>","?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CAXPEAX@Z"]}
 {"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIClipboardTaskCompletion@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassBaseT<2>::AsIID<Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IClipboardTaskCompletion,Microsoft::WRL::FtmBase> >"]}
 {"@id":"??_ETYPEINFOVTBL@@EEAAPEAXI@Z","symbol_ids":["??_ETYPEINFOVTBL@@EEAAPEAXI@Z","??_GTYPEINFOVTBL@@EEAAPEAXI@Z","TYPEINFOVTBL::`scalar deleting destructor'"]}
 {"@id":"?Create@CBrokerInstanceHolder@@SAJPEAUIClipboardBroker@@PEAPEAV1@@Z","symbol_ids":["?Create@CBrokerInstanceHolder@@SAJPEAUIClipboardBroker@@PEAPEAV1@@Z","CBrokerInstanceHolder::Create"]}
@@ -17,3 +18,4 @@
 {"@id":"MessageFilterProc","symbol_ids":["MessageFilterProc"]}
 {"@id":"OleSaveToStream","symbol_ids":["OleSaveToStream"]}
 {"@id":"__Interceptor_meth981","symbol_ids":["__Interceptor_meth981"]}
+{"@id":"__imp_load_ObjectStublessClient3","symbol_ids":["__imp_load_ObjectStublessClient3"]}

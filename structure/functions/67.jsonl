@@ -1,6 +1,5 @@
 {"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIOleVerb@@@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IOleVerb>::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IOleVerb>"]}
 {"@id":"??_ECCacheStream@@UEAAPEAXI@Z","symbol_ids":["??_ECCacheStream@@UEAAPEAXI@Z","??_GCCacheStream@@UEAAPEAXI@Z","CCacheStream::`scalar deleting destructor'"]}
-{"@id":"??_GCCacheNode@@QEAAPEAXI@Z","symbol_ids":["??_GCCacheNode@@QEAAPEAXI@Z","CCacheNode::`scalar deleting destructor'"]}
 {"@id":"?CommonPrefixWith@CPackagerMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","symbol_ids":["?CommonPrefixWith@CPackagerMoniker@@UEAAJPEAUIMoniker@@PEAPEAU2@@Z","CPackagerMoniker::CommonPrefixWith"]}
 {"@id":"?Create@CClipDataObject@@SAJPEAUFORMATETCDATAARRAY@@W4CreateClipDataObjectOptions@@PEAPEAUIDataObject@@@Z","symbol_ids":["?Create@CClipDataObject@@SAJPEAUFORMATETCDATAARRAY@@W4CreateClipDataObjectOptions@@PEAPEAUIDataObject@@@Z","CClipDataObject::Create"]}
 {"@id":"?GetData@CFont@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetData@CFont@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","?GetDataHere@CFont@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CFont::GetData","CFont::GetDataHere"]}
@@ -12,12 +11,12 @@
 {"@id":"?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z","symbol_ids":["?OleCallBack@CDdeObject@@QEAAJHPEAVDDE_CHANNEL@@@Z","CDdeObject::OleCallBack"]}
 {"@id":"?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z","symbol_ids":["?OnDisconnect@CRunningObjectTable@@UEAAXPEAX@Z","CRunningObjectTable::OnDisconnect"]}
 {"@id":"?get@?$static_lazy@VComTrace@@@details@wil@@QEAAPEAVComTrace@@P6AXXZ@Z","symbol_ids":["?get@?$static_lazy@VComTrace@@@details@wil@@QEAAPEAVComTrace@@P6AXXZ@Z","wil::details::static_lazy<ComTrace>::get"]}
-{"@id":"IViewObject_RemoteContinue","symbol_ids":["IViewObject_RemoteContinue"]}
 {"@id":"OleInitializeEx","symbol_ids":["OleInitializeEx"]}
 {"@id":"__Interceptor_meth448","symbol_ids":["__Interceptor_meth448"]}
 {"@id":"__Interceptor_meth73","symbol_ids":["__Interceptor_meth73"]}
 {"@id":"__Interceptor_meth820","symbol_ids":["__Interceptor_meth820"]}
 {"@id":"__Interceptor_meth987","symbol_ids":["__Interceptor_meth987"]}
 {"@id":"__Interceptor_meth993","symbol_ids":["__Interceptor_meth993"]}
+{"@id":"__imp_load_WindowsGetStringRawBuffer","symbol_ids":["__imp_load_WindowsGetStringRawBuffer"]}
 {"@id":"`CCacheStream::Copy'::`1'::fin$0","symbol_ids":["`CCacheStream::Copy'::`1'::fin$0"]}
 {"@id":"`dynamic atexit destructor for 'g_oaUtil''","symbol_ids":["`dynamic atexit destructor for 'g_oaUtil''"]}

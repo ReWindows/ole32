@@ -1,4 +1,6 @@
+{"@id":"<lambda_4c4750689b6c93cb8171d924b1771aa7>::operator()","symbol_ids":["<lambda_4c4750689b6c93cb8171d924b1771aa7>::operator()"]}
 {"@id":"??$?HK@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@@QEBA?AV0@K@Z","symbol_ids":["??$?HK@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntException@@@SafeIntInternal@@@@QEBA?AV0@K@Z","SafeInt<unsigned long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator+<unsigned long>"]}
+{"@id":"??$InvokeIfActive@V<lambda_6d542ea311a46020d30b3ebc4539ced7>@@@ClipboardDataObjectTask@@QEAAJV<lambda_6d542ea311a46020d30b3ebc4539ced7>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_6d542ea311a46020d30b3ebc4539ced7>@@@ClipboardDataObjectTask@@QEAAJV<lambda_6d542ea311a46020d30b3ebc4539ced7>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_6d542ea311a46020d30b3ebc4539ced7> >"]}
 {"@id":"?CreateDlg@CHlprDialog@@UEAAPEAUHWND__@@PEAUHINSTANCE__@@PEBGPEAU2@@Z","symbol_ids":["?CreateDlg@CHlprDialog@@UEAAPEAUHWND__@@PEAUHINSTANCE__@@PEBGPEAU2@@Z","CHlprDialog::CreateDlg"]}
 {"@id":"?DoVerb@CDefLink@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z","symbol_ids":["?DoVerb@CDefLink@@UEAAJJPEAUtagMSG@@PEAUIOleClientSite@@JPEAUHWND__@@PEBUtagRECT@@@Z","CDefLink::DoVerb"]}
 {"@id":"?Empty@CCacheStream@@UEAAJXZ","symbol_ids":["?Empty@CCacheStream@@UEAAJXZ","CCacheStream::Empty"]}
@@ -9,7 +11,6 @@
 {"@id":"?QueryInterface@CDAHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDAHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z","CDAHolder::QueryInterface"]}
 {"@id":"?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","symbol_ids":["?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ","wil::details::ThreadFailureCallbackHolder::StartWatching"]}
 {"@id":"?UnmarshalFromEndpointProperty@@YAJPEAUHWND__@@HHPEAPEAUIUnknown@@PEAH@Z","symbol_ids":["?UnmarshalFromEndpointProperty@@YAJPEAUHWND__@@HHPEAPEAUIUnknown@@PEAH@Z","UnmarshalFromEndpointProperty"]}
-{"@id":"AsyncIAdviseSink2_Finish_RemoteOnLinkSrcChange_Thunk","symbol_ids":["AsyncIAdviseSink2_Finish_RemoteOnLinkSrcChange_Thunk"]}
 {"@id":"ComPs_NdrDllGetClassObject","symbol_ids":["ComPs_NdrDllGetClassObject"]}
 {"@id":"CreateTlgAggregateSession","symbol_ids":["CreateTlgAggregateSession"]}
 {"@id":"OleLoadPictureFileExt","symbol_ids":["OleLoadPictureFileExt"]}

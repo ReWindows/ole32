@@ -1,3 +1,4 @@
+{"@id":"<lambda_91edef8d42eb1b1bc134e5f0ff5fabb1>::operator()","symbol_ids":["<lambda_91edef8d42eb1b1bc134e5f0ff5fabb1>::operator()","??R<lambda_91edef8d42eb1b1bc134e5f0ff5fabb1>@@QEBAJXZ"]}
 {"@id":"?AddRef@CSessionMoniker@@WCI@EAAKXZ","symbol_ids":["?AddRef@CSessionMoniker@@WCI@EAAKXZ"]}
 {"@id":"?Create@CGdiCustodian@@SAJPEAPEAV1@@Z","symbol_ids":["?Create@CGdiCustodian@@SAJPEAPEAV1@@Z","CGdiCustodian::Create"]}
 {"@id":"?GetCanonicalFormatEtc@CCacheDataImpl@COleCache@@UEAAJPEAUtagFORMATETC@@0@Z","symbol_ids":["?GetCanonicalFormatEtc@CCacheDataImpl@COleCache@@UEAAJPEAUtagFORMATETC@@0@Z","COleCache::CCacheDataImpl::GetCanonicalFormatEtc"]}
@@ -10,11 +11,13 @@
 {"@id":"?UpdateCache@COleCache@@UEAAJPEAUIDataObject@@KPEAX@Z","symbol_ids":["?UpdateCache@COleCache@@UEAAJPEAUIDataObject@@KPEAX@Z","COleCache::UpdateCache"]}
 {"@id":"?_FHbmpsOfHicon@@YAJPEAUHICON__@@PEAPEAUHBITMAP__@@1@Z","symbol_ids":["?_FHbmpsOfHicon@@YAJPEAUHICON__@@PEAPEAUHBITMAP__@@1@Z","_FHbmpsOfHicon"]}
 {"@id":"?_PageHolderDlgProc@@YA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?_PageHolderDlgProc@@YA_JPEAUHWND__@@I_K_J@Z","_PageHolderDlgProc"]}
-{"@id":"?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z","wil_details_FeaturePropertyCache_ReportUsageToServiceDirect"]}
 {"@id":"InlineIsEqualGUID","symbol_ids":["InlineIsEqualGUID"]}
 {"@id":"RankOfPres","symbol_ids":["RankOfPres"]}
 {"@id":"__Interceptor_meth434","symbol_ids":["__Interceptor_meth434"]}
 {"@id":"__Interceptor_meth906","symbol_ids":["__Interceptor_meth906"]}
 {"@id":"__Interceptor_meth988","symbol_ids":["__Interceptor_meth988"]}
+{"@id":"__imp_load_CoGetCancelObject","symbol_ids":["__imp_load_CoGetCancelObject"]}
+{"@id":"__imp_load_WindowsDuplicateString","symbol_ids":["__imp_load_WindowsDuplicateString"]}
+{"@id":"_tlgKeywordOn","symbol_ids":["_tlgKeywordOn"]}
 {"@id":"`CallFrame::CopyWorker'::`1'::fin$2","symbol_ids":["`CallFrame::CopyWorker'::`1'::fin$2"]}
 {"@id":"`Interceptor::Unmarshal'::`1'::filt$0","symbol_ids":["`Interceptor::Unmarshal'::`1'::filt$0"]}

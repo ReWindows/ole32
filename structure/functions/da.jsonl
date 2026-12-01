@@ -1,4 +1,4 @@
-{"@id":"<lambda_be18d0e1c9460e7bb92c1a447c19d4fe>::operator()","symbol_ids":["<lambda_be18d0e1c9460e7bb92c1a447c19d4fe>::operator()"]}
+{"@id":"<lambda_be18d0e1c9460e7bb92c1a447c19d4fe>::operator()","symbol_ids":["<lambda_be18d0e1c9460e7bb92c1a447c19d4fe>::operator()","??R<lambda_be18d0e1c9460e7bb92c1a447c19d4fe>@@QEBAJXZ"]}
 {"@id":"??$Construct@UIInspectable@@@InterfaceLifetimeTraits@XWinRT@@SAJPEAPEAUIInspectable@@PEAU2@@Z","symbol_ids":["??$Construct@UIInspectable@@@InterfaceLifetimeTraits@XWinRT@@SAJPEAPEAUIInspectable@@PEAU2@@Z","XWinRT::InterfaceLifetimeTraits::Construct<IInspectable>"]}
 {"@id":"??$Release@UMD_INTERFACE@@@@YAXAEAPEAUMD_INTERFACE@@@Z","symbol_ids":["??$Release@UMD_INTERFACE@@@@YAXAEAPEAUMD_INTERFACE@@@Z","Release<MD_INTERFACE>"]}
 {"@id":"??_ECBaseMInterfacePointerMarshalingStream@@MEAAPEAXI@Z","symbol_ids":["??_ECBaseMInterfacePointerMarshalingStream@@MEAAPEAXI@Z","??_ECReadInterfaceDataFromInternalSourceMarshalingStream@@UEAAPEAXI@Z","??_ECWriteInterfaceDataMarshalingStream@@UEAAPEAXI@Z","??_GCBaseMInterfacePointerMarshalingStream@@MEAAPEAXI@Z","??_GCReadInterfaceDataFromInternalSourceMarshalingStream@@UEAAPEAXI@Z","??_GCWriteInterfaceDataMarshalingStream@@UEAAPEAXI@Z","CBaseMInterfacePointerMarshalingStream::`scalar deleting destructor'","CReadInterfaceDataFromInternalSourceMarshalingStream::`scalar deleting destructor'","CWriteInterfaceDataMarshalingStream::`scalar deleting destructor'"]}
@@ -14,8 +14,6 @@
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"?UtGetClassID@@YAHPEAUIUnknown@@PEAU_GUID@@@Z","symbol_ids":["?UtGetClassID@@YAHPEAUIUnknown@@PEAU_GUID@@@Z","UtGetClassID"]}
 {"@id":"?VerifyCallerIsClipboardOwner@@YAPEAUHWND__@@PEBG@Z","symbol_ids":["?VerifyCallerIsClipboardOwner@@YAPEAUHWND__@@PEBG@Z","VerifyCallerIsClipboardOwner"]}
-{"@id":"ASYNC_STGMEDIUM_UserSize64","symbol_ids":["ASYNC_STGMEDIUM_UserSize64"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_901244bbe6ff11f30bcc324ded8f1e54> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_901244bbe6ff11f30bcc324ded8f1e54> >"]}
 {"@id":"HMETAFILEPICT_UserSize64","symbol_ids":["HMETAFILEPICT_UserSize64"]}
-{"@id":"HSTRING_UserFree","symbol_ids":["HSTRING_UserFree"]}
+{"@id":"McGenEventWrite_EventWriteTransfer","symbol_ids":["McGenEventWrite_EventWriteTransfer"]}
 {"@id":"__Interceptor_meth992","symbol_ids":["__Interceptor_meth992"]}

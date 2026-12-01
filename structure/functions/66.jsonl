@@ -1,4 +1,4 @@
-{"@id":"<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>::operator()","symbol_ids":["<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>::operator()"]}
+{"@id":"<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>::operator()","symbol_ids":["<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>::operator()","??R<lambda_f3ee3880bbfa881d18ec7e87344dd5a6>@@QEBAJXZ"]}
 {"@id":"??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z","symbol_ids":["??$MakeAndInitialize@VOleClassInfoVerb@@UIOleVerb@@PEAUHSTRING__@@PEAU3@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerb@@$$QEAPEAUHSTRING__@@1@Z","Microsoft::WRL::Details::MakeAndInitialize<OleClassInfoVerb,IOleVerb,HSTRING__ *,HSTRING__ *>"]}
 {"@id":"??0CSyncSync@@AEAA@PEAVCPicture@@PEAUIImageFilter@@@Z","symbol_ids":["??0CSyncSync@@AEAA@PEAVCPicture@@PEAUIImageFilter@@@Z","CSyncSync::CSyncSync"]}
 {"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ","symbol_ids":["??1TraceLoggingProvider@wil@@MEAA@XZ","wil::TraceLoggingProvider::~TraceLoggingProvider"]}
@@ -12,10 +12,12 @@
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBD@Z","wil::details::ResultStringSize"]}
 {"@id":"?Save@CDefLink@@UEAAJPEAUIStorage@@H@Z","symbol_ids":["?Save@CDefLink@@UEAAJPEAUIStorage@@H@Z","CDefLink::Save"]}
 {"@id":"?UnlinkCall@ClipboardDataObjectTask@@AEAAXPEAVCancellableCall@@@Z","symbol_ids":["?UnlinkCall@ClipboardDataObjectTask@@AEAAXPEAVCancellableCall@@@Z","ClipboardDataObjectTask::UnlinkCall"]}
+{"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z","symbol_ids":["?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z","wil::details::UnregisterWilFeatureConfigurationChange"]}
 {"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_081b6c7677eb82075ed79974a043e870> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_081b6c7677eb82075ed79974a043e870> >"]}
-{"@id":"IStream_RemoteCopyTo_Thunk","symbol_ids":["IStream_RemoteCopyTo_Thunk"]}
 {"@id":"IsStandardFormat","symbol_ids":["IsStandardFormat"]}
 {"@id":"__Interceptor_meth221","symbol_ids":["__Interceptor_meth221"]}
 {"@id":"__Interceptor_meth945","symbol_ids":["__Interceptor_meth945"]}
 {"@id":"__Interceptor_meth974","symbol_ids":["__Interceptor_meth974"]}
+{"@id":"__imp_load_CoGetCurrentProcess","symbol_ids":["__imp_load_CoGetCurrentProcess"]}
+{"@id":"__imp_load_WindowsDeleteString","symbol_ids":["__imp_load_WindowsDeleteString"]}
 {"@id":"__scrt_get_dyn_tls_init_callback","symbol_ids":["__scrt_get_dyn_tls_init_callback"]}

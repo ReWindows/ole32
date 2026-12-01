@@ -4,6 +4,8 @@
 {"@id":"?GetDataHere@CClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetDataHere@CClipDataObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CClipDataObject::GetDataHere"]}
 {"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","symbol_ids":["?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","wil::TraceLoggingProvider::OnErrorReported"]}
 {"@id":"?ReleaseObjPtrs@CDefClient@@QEAAJXZ","symbol_ids":["?ReleaseObjPtrs@CDefClient@@QEAAJXZ","CDefClient::ReleaseObjPtrs"]}
+{"@id":"?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z","symbol_ids":["?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z","wil::details::ReportFailure_Win32Msg"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ReportOpenClassesRootFailure@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ReportOpenClassesRootFailure@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_ReportOpenClassesRootFailure>::ReportUsage"]}
 {"@id":"?wConvertIStorageToOLESTREAM@@YAJPEAUIStorage@@PEAU_OLESTREAM@@PEAVCGenericObject@@@Z","symbol_ids":["?wConvertIStorageToOLESTREAM@@YAJPEAUIStorage@@PEAU_OLESTREAM@@PEAVCGenericObject@@@Z","wConvertIStorageToOLESTREAM"]}
 {"@id":"CreateEnumFormatEtc","symbol_ids":["CreateEnumFormatEtc"]}
 {"@id":"OLE2StmToMoniker","symbol_ids":["OLE2StmToMoniker"]}

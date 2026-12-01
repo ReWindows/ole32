@@ -1,4 +1,5 @@
 {"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??0UsageIndexes@details_abi@wil@@QEAA@XZ","wil::details_abi::UsageIndexes::UsageIndexes"]}
+{"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>"]}
 {"@id":"?ClipboardProcessUninitialize@@YAXXZ","symbol_ids":["?ClipboardProcessUninitialize@@YAXXZ","ClipboardProcessUninitialize"]}
 {"@id":"?Create@CCompositeMonikerEnum@@SAPEAUIEnumMoniker@@HPEAVCCompositeMoniker@@@Z","symbol_ids":["?Create@CCompositeMonikerEnum@@SAPEAUIEnumMoniker@@HPEAVCCompositeMoniker@@@Z","CCompositeMonikerEnum::Create"]}
 {"@id":"?DialogProc@DefaultIBindStatusCallback@@EEAA_JPEAUHWND__@@I_K_J@Z","symbol_ids":["?DialogProc@DefaultIBindStatusCallback@@EEAA_JPEAUHWND__@@I_K_J@Z","DefaultIBindStatusCallback::DialogProc"]}
@@ -12,3 +13,4 @@
 {"@id":"__Interceptor_meth75","symbol_ids":["__Interceptor_meth75"]}
 {"@id":"__Interceptor_meth81","symbol_ids":["__Interceptor_meth81"]}
 {"@id":"__Interceptor_meth991","symbol_ids":["__Interceptor_meth991"]}
+{"@id":"__imp_load_CleanupOleStateInAllTls","symbol_ids":["__imp_load_CleanupOleStateInAllTls"]}

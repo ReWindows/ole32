@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 24 member(s).
+// Reconstructed from ole32.dll by Windissect. 23 member(s).
 class CCacheNode {
 public:
     // Category: Ctor | Source: PDB Internal

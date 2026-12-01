@@ -13,10 +13,9 @@
 {"@id":"CoFileTimeToDosDateTime","symbol_ids":["CoFileTimeToDosDateTime"]}
 {"@id":"GUIDFromString","symbol_ids":["GUIDFromString"]}
 {"@id":"GetBitmapAsDib","symbol_ids":["GetBitmapAsDib"]}
-{"@id":"IViewObject_RemoteGetAdvise_Thunk","symbol_ids":["IViewObject_RemoteGetAdvise_Thunk"]}
-{"@id":"LPSAFEARRAY_UserSize","symbol_ids":["LPSAFEARRAY_UserSize"]}
 {"@id":"PutStandardPresentation","symbol_ids":["PutStandardPresentation"]}
 {"@id":"WriteClipformatStm","symbol_ids":["WriteClipformatStm"]}
 {"@id":"__Interceptor_meth614","symbol_ids":["__Interceptor_meth614"]}
 {"@id":"__Interceptor_meth80","symbol_ids":["__Interceptor_meth80"]}
 {"@id":"__Interceptor_meth971","symbol_ids":["__Interceptor_meth971"]}
+{"@id":"__imp_load_CoInitializeWOW","symbol_ids":["__imp_load_CoInitializeWOW"]}

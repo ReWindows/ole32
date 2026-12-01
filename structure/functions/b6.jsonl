@@ -1,4 +1,5 @@
 {"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UITypeLibRegistration@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z","Microsoft::WRL::Details::RuntimeClassBaseT<2>::AsIID<Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ITypeLibRegistration,Microsoft::WRL::FtmBase> >"]}
+{"@id":"??1?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAA@XZ","symbol_ids":["??1?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAA@XZ","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::~NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >"]}
 {"@id":"?BindToObject@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?BindToObject@CLUAMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","CLUAMoniker::BindToObject"]}
 {"@id":"?GetClassID@CFont@@W7EAAJPEAU_GUID@@@Z","symbol_ids":["?GetClassID@CFont@@W7EAAJPEAU_GUID@@@Z"]}
 {"@id":"?GetClientSite@CDefObject@@UEAAJPEAPEAUIOleClientSite@@@Z","symbol_ids":["?GetClientSite@CDefObject@@UEAAJPEAPEAUIOleClientSite@@@Z","CDefObject::GetClientSite"]}
@@ -13,9 +14,9 @@
 {"@id":"CreateClassMoniker","symbol_ids":["CreateClassMoniker"]}
 {"@id":"CreateItemMoniker","symbol_ids":["CreateItemMoniker"]}
 {"@id":"DecodeBase64","symbol_ids":["DecodeBase64"]}
-{"@id":"IViewObject_RemoteDraw_Thunk","symbol_ids":["IViewObject_RemoteDraw_Thunk"]}
-{"@id":"IsStdIdentity","symbol_ids":["IsStdIdentity"]}
 {"@id":"__Interceptor_meth1023","symbol_ids":["__Interceptor_meth1023"]}
 {"@id":"__Interceptor_meth394","symbol_ids":["__Interceptor_meth394"]}
 {"@id":"__Interceptor_meth622","symbol_ids":["__Interceptor_meth622"]}
 {"@id":"__Interceptor_meth665","symbol_ids":["__Interceptor_meth665"]}
+{"@id":"__imp_load_InternalCoUnregisterDisconnectCallback","symbol_ids":["__imp_load_InternalCoUnregisterDisconnectCallback"]}
+{"@id":"__imp_load_PropVariantCopy","symbol_ids":["__imp_load_PropVariantCopy"]}

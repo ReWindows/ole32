@@ -5,12 +5,6 @@
 pub struct AdditionHelper_long__long__6 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AdditionHelper_unsigned_long__int__6 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AdditionHelper_unsigned_long__uint64_t__4 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct AdditionHelper_unsigned_long__unsigned_long__1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -63,9 +57,6 @@ pub struct CArray_struct__GUID__struct__GUID { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CBaseMInterfacePointerMarshalingStream { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CBaseMarshalingStreamOnBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CBaseMoniker { _opaque: [u8; 0] }
@@ -138,9 +129,6 @@ pub struct CCompositeMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CCompositeMonikerEnum { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CContinue { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDAHolder { _opaque: [u8; 0] }
@@ -299,6 +287,9 @@ pub struct CFont { _opaque: [u8; 0] }
 pub struct CFontEventsCP { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CFormatEtc { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CFormatOnlyDataObject { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -354,9 +345,6 @@ pub struct CMap_unsigned_short____unsigned_short______unsigned_long__unsigned_lo
 
 #[repr(C)]
 pub struct CMarshalImplPStream { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CMarshalingStreamOnUserMarshalCallback { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CMfObject { _opaque: [u8; 0] }
@@ -455,9 +443,6 @@ pub struct CPropertySection { _opaque: [u8; 0] }
 pub struct CPropertySet { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CPunkForRelease { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CROTItem { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -495,12 +480,6 @@ pub struct CSCMergedEnum_struct_IEnumCATEGORYINFO__struct_tagCATEGORYINFO { _opa
 
 #[repr(C)]
 pub struct CSCMergedEnum_struct_IEnumGUID__struct__GUID { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CSafeBindCtx { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CSafeMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CSafeRefCount { _opaque: [u8; 0] }
@@ -548,9 +527,6 @@ pub struct CUnkownOnlyWrapper { _opaque: [u8; 0] }
 pub struct CUrlMonWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CUserMarshalInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CWrapperBase_struct_IEnumFORMATETC { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -576,9 +552,6 @@ pub struct CallerIdentity { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CancellableCall { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CarefulBufferReader { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CarefullyQueryNewInterfaceContext { _opaque: [u8; 0] }
@@ -716,6 +689,9 @@ pub struct Map_class_MAP_KEY_GUID__struct_TYPEINFOVTBL____struct_MAP_HASHER_clas
 pub struct MarshallingChannel { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_CEnumCategoriesOfCatalogClass { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -755,13 +731,13 @@ pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal
 pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________Chunk { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__NaiveSplitView_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________ChunkView { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__SimpleKeyValuePair_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____0 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IApplicationAssociationRegistration { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IBindCtx { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_ICallingProcessInfo { _opaque: [u8; 0] }
@@ -819,6 +795,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IImpersonateClipboardOwner { _opaque: [u8
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IInspectable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IMoniker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IOSTaskCompletion { _opaque: [u8; 0] }
@@ -974,9 +953,6 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_IWeakReference { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1070,9 +1046,6 @@ pub struct OleClassInfoVerb { _opaque: [u8; 0] }
 pub struct OleClassInfoVerbIterator { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct OleClipboardAggregateTelemetry { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct OleClipboardLock { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -1115,16 +1088,10 @@ pub struct SDDInfo { _opaque: [u8; 0] }
 pub struct SSimpleWalker { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct SafeIntInternal_SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SafeInt_unsigned_long__class_SafeIntExceptionHandler_class_SafeIntTransmitException { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeInt_unsigned_long__class_SafeIntInternal__SafeIntExceptionHandler_class_SafeIntException { _opaque: [u8; 0] }
@@ -1226,13 +1193,160 @@ pub struct XWinRT_SerializingLockPolicy { _opaque: [u8; 0] }
 pub struct XWinRT_StringEquals { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct XWinRT_StringHash { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct XWinRT_XHashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultHash_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_IInspectable_____struct_Windows__Foundation__Collections__Internal__DefaultHashMapOptions_struct_HSTRING_____struct_IInspectable____struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING__________KeyTraits__class_XWinRT__CElementTraits_struct_IInspectable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct private__static_struct__TlgProvider_t_const_______cdecl_OleClipboardAggregateTelemetry_Get_void____2__instance { _opaque: [u8; 0] }
+pub struct lambda_0a18120dc7dcec8cb07768015f9b0617 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_0af4e0d39f1baf150bffc82cb6b60ba7 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_14b25aaf0db7771cb0bb6bcb1052a1a0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_19600923239bd138db611a3bcd35a184 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_1bddd38f1c2c61820f0511b0dcb5aeed { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_1d7dcc53cb7b04382455cc4b0de5f8d7 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_239dc36ff89ef9343f5be4bc17d5a8ef { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_25839262837d068401bf8c3397db2d8a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_276c39db18535f17382b3e205d26374d { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_301f3587bff926b4515b80b83f6cb3c1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_32dfadbef8f2a61c0d809fa552c11f81 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_40922ab18465b876057f1185cc36db8e { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_447c46b66cbb21333d1664f5793f81f3 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_56826768d7de29d088611d7a51e75d86 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_56b5ba632d587fa357900841a044505e { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5c690cab17f385c97bf7142c1739781b { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_623afaff1ea6960797c30da1c8e48c6d { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_67bd47486a8986df7d6cb4f09c809e77 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_6d542ea311a46020d30b3ebc4539ced7 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_715367da935c5581b17c1a3be965339d { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_7d1fe11c787a4af78d8dd42692fd1f09 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_85adfdbc59dc2fecc6c73766ac5726d0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_901244bbe6ff11f30bcc324ded8f1e54 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_90c58536661702964630d6bd2c4c001f { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_91edef8d42eb1b1bc134e5f0ff5fabb1 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_9248f5e097f132b19a75522d4d896069 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_9ee25847ed46d519a0f8b2a7b76ad1cb { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_9f3a313a80b1998716fcb00bc3974d23 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_a4e555621f6ed4efaaeeaa7992cb2190 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_b2e3b810243455f1068e53fb5cb0f92b { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_baecf777eea7d88e008ba381e7d7d0c9 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_be18d0e1c9460e7bb92c1a447c19d4fe { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_c2debb2788f3ef9f8ec79bcf639a9eba { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_c44edb339ff6223e663ad4cffd1e49bf { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_c61124bf9311369ccd740ead4f8d81ee { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_c872922831fd730eeb00b9f94a70a074 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_d171dd235d7ccf127f18467165bcf888 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_d88a98539f99aa8d705874cde434eb96 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_de72991bb9618b65cb2927d0cc7a4ae8 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_e174a29c410f404b3b2cf06c7a80a00b { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_f3ee3880bbfa881d18ec7e87344dd5a6 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_f8a79a44bba2ee3470b25df359f31864 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_f9b686faf07558546d2e0b9f147c5283 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fcb92e6a7323f565a84aeece59385ee4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

@@ -1,3 +1,4 @@
+{"@id":"??1MD_INTERFACE@@AEAA@XZ","symbol_ids":["??1MD_INTERFACE@@AEAA@XZ","MD_INTERFACE::~MD_INTERFACE"]}
 {"@id":"?AddRef@CClipClientDataWrapper@@UEAAKXZ","symbol_ids":["?AddRef@CClipClientDataWrapper@@UEAAKXZ","CClipClientDataWrapper::AddRef"]}
 {"@id":"?AddRef@CPointerMoniker@@W7EAAKXZ","symbol_ids":["?AddRef@CPointerMoniker@@W7EAAKXZ"]}
 {"@id":"?ComposeWith@CSessionMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z","symbol_ids":["?ComposeWith@CSessionMoniker@@UEAAJPEAUIMoniker@@HPEAPEAU2@@Z","CSessionMoniker::ComposeWith"]}
@@ -15,7 +16,7 @@
 {"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","symbol_ids":["?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","wil_details_MapReportingKind"]}
 {"@id":"CreatePointerMoniker","symbol_ids":["CreatePointerMoniker"]}
 {"@id":"GetPresentationObject","symbol_ids":["GetPresentationObject"]}
-{"@id":"LPSAFEARRAY_UserSize64","symbol_ids":["LPSAFEARRAY_UserSize64"]}
+{"@id":"LocalFree","symbol_ids":["LocalFree"]}
 {"@id":"__Interceptor_meth148","symbol_ids":["__Interceptor_meth148"]}
 {"@id":"__Interceptor_meth293","symbol_ids":["__Interceptor_meth293"]}
 {"@id":"__Interceptor_meth689","symbol_ids":["__Interceptor_meth689"]}

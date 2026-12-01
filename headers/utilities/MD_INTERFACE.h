@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 5 member(s).
+// Reconstructed from ole32.dll by Windissect. 6 member(s).
 class MD_INTERFACE {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,4 +16,8 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetMetaData@MD_INTERFACE@@QEAAJPEAUTYPEINFOVTBL@@PEBUtagCInterfaceStubHeader@@PEBD@Z
     long SetMetaData(TYPEINFOVTBL *, tagCInterfaceStubHeader const *, char const *);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1MD_INTERFACE@@AEAA@XZ
+    ~MD_INTERFACE();
 };

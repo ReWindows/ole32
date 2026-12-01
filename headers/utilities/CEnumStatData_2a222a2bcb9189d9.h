@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 10 member(s).
+// Reconstructed from ole32.dll by Windissect. 11 member(s).
 class CEnumStatData {
 public:
     // Category: Refcount | Source: PDB Internal

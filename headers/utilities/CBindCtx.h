@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 13 member(s).
+// Reconstructed from ole32.dll by Windissect. 14 member(s).
 class CBindCtx {
 public:
     class CObjList;
@@ -9,6 +9,9 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CBindCtx@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@CBindCtx@@SAPEAUIBindCtx@@_N@Z
+    static IBindCtx * Create(bool);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnumObjectParam@CBindCtx@@UEAAJPEAPEAUIEnumString@@@Z
     virtual long EnumObjectParam(IEnumString * *);

@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 6 member(s).
+// Reconstructed from ole32.dll by Windissect. 7 member(s).
 class OleDragDropTracing {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CDragOperation_DropTargetChanged@OleDragDropTracing@@SAXI@Z
+    static void CDragOperation_DropTargetChanged(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CDragOperation_IsDropAllowed@OleDragDropTracing@@SAX_NPEBG@Z
     static void CDragOperation_IsDropAllowed(bool, unsigned short const *);

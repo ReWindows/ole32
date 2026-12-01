@@ -12,7 +12,6 @@
 {"@id":"?Release@CEnumVerb@@EEAAKXZ","symbol_ids":["?Release@CEnumVerb@@EEAAKXZ","CEnumVerb::Release"]}
 {"@id":"?SetIID@DISPATCH_INTERCEPTOR@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetIID@DISPATCH_INTERCEPTOR@@UEAAJAEBU_GUID@@@Z","DISPATCH_INTERCEPTOR::SetIID"]}
 {"@id":"?Stat@CLimitedWritableStorage@@UEAAJPEAUtagSTATSTG@@K@Z","symbol_ids":["?Stat@CLimitedWritableStorage@@UEAAJPEAUtagSTATSTG@@K@Z","?Stat@CReadOnlyStorage@@UEAAJPEAUtagSTATSTG@@K@Z","CLimitedWritableStorage::Stat","CReadOnlyStorage::Stat"]}
-{"@id":"?StaticOpen@RegistryKey@@CAJPEAUHKEY__@@PEBGKPEAPEAU2@@Z","symbol_ids":["?StaticOpen@RegistryKey@@CAJPEAUHKEY__@@PEBGKPEAPEAU2@@Z","RegistryKey::StaticOpen"]}
 {"@id":"InternalVerifyStackAvailable","symbol_ids":["InternalVerifyStackAvailable"]}
 {"@id":"OleQueryCreateFromData","symbol_ids":["OleQueryCreateFromData"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
@@ -21,3 +20,5 @@
 {"@id":"__Interceptor_meth497","symbol_ids":["__Interceptor_meth497"]}
 {"@id":"__Interceptor_meth580","symbol_ids":["__Interceptor_meth580"]}
 {"@id":"__Interceptor_meth711","symbol_ids":["__Interceptor_meth711"]}
+{"@id":"__imp_load_CoIncrementMTAUsage","symbol_ids":["__imp_load_CoIncrementMTAUsage"]}
+{"@id":"__imp_load_CoWaitForMultipleHandles","symbol_ids":["__imp_load_CoWaitForMultipleHandles"]}

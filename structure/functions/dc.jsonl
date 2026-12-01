@@ -2,6 +2,7 @@
 {"@id":"??$LogTokenInfo@AEAPEAX@ComTrace@@SAXAEAPEAX@Z","symbol_ids":["??$LogTokenInfo@AEAPEAX@ComTrace@@SAXAEAPEAX@Z","ComTrace::LogTokenInfo<void * &>"]}
 {"@id":"??$MakeAndInitialize@VOleClassInfoVerbIterator@@UIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Z","symbol_ids":["??$MakeAndInitialize@VOleClassInfoVerbIterator@@UIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Details@WRL@Microsoft@@YAJPEAPEAUIOleVerbIterator@@AEAPEAUIOleClassInfo@@@Z","Microsoft::WRL::Details::MakeAndInitialize<OleClassInfoVerbIterator,IOleVerbIterator,IOleClassInfo * &>"]}
 {"@id":"??0CEnumFmt@@QEAA@PEAUIOleDataFormatIterator@@K@Z","symbol_ids":["??0CEnumFmt@@QEAA@PEAUIOleDataFormatIterator@@K@Z","CEnumFmt::CEnumFmt"]}
+{"@id":"?Acquire@Git@Details@Internal@Windows@@QEAAJXZ","symbol_ids":["?Acquire@Git@Details@Internal@Windows@@QEAAJXZ","Windows::Internal::Details::Git::Acquire"]}
 {"@id":"?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z","symbol_ids":["?FlushTextViaGetData@@YAXPEAUHWND__@@PEAUFORMATETCDATAARRAY@@@Z","FlushTextViaGetData"]}
 {"@id":"?GetHelpDir@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z","symbol_ids":["?GetHelpDir@RegistryTypeLibRegistration@@UEAAJPEAPEAG@Z","RegistryTypeLibRegistration::GetHelpDir"]}
 {"@id":"?GetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z","symbol_ids":["?GetPropsetData@CFont@@QEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@AEBU_GUID@@@Z","CFont::GetPropsetData"]}
@@ -10,7 +11,6 @@
 {"@id":"?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z","symbol_ids":["?SetParamMetaData@MD_METHOD@@QEAAXPEAUMD_PARAM@@@Z","MD_METHOD::SetParamMetaData"]}
 {"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
 {"@id":"?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z","symbol_ids":["?VgaPalIx@@YAHPEAUtagRGBQUAD@@@Z","VgaPalIx"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_239dc36ff89ef9343f5be4bc17d5a8ef> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_239dc36ff89ef9343f5be4bc17d5a8ef> >"]}
 {"@id":"__Interceptor_meth106","symbol_ids":["__Interceptor_meth106"]}
 {"@id":"__Interceptor_meth166","symbol_ids":["__Interceptor_meth166"]}
 {"@id":"__Interceptor_meth195","symbol_ids":["__Interceptor_meth195"]}

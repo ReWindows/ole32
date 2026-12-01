@@ -1,3 +1,4 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U?$_tlgWrapSz@D@@U1@U1@U2@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333AEBU?$_tlgWrapSz@D@@3343333@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U1@U?$_tlgWrapSz@D@@U1@U1@U2@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@333AEBU?$_tlgWrapSz@D@@3343333@Z","_tlgWriteTemplate<long __cdecl(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer,_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4> >"]}
 {"@id":"??1RoVariant@@QEAA@XZ","symbol_ids":["??1RoVariant@@QEAA@XZ","RoVariant::~RoVariant"]}
 {"@id":"?AddRef@CallFrame@@W7EAAKXZ","symbol_ids":["?AddRef@CallFrame@@W7EAAKXZ"]}
 {"@id":"?BindToObject@CBaseMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?BindToObject@CBaseMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","?BindToStorage@CBaseMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","?BindToStorage@CPackagerMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@AEBU_GUID@@PEAPEAX@Z","CBaseMoniker::BindToObject","CBaseMoniker::BindToStorage","CPackagerMoniker::BindToStorage"]}
@@ -12,12 +13,8 @@
 {"@id":"?Release@COleCache@@WBA@EAAKXZ","symbol_ids":["?Release@COleCache@@WBA@EAAKXZ"]}
 {"@id":"?Release@CPicture@@WCA@EAAKXZ","symbol_ids":["?Release@CPicture@@WCA@EAAKXZ"]}
 {"@id":"?UpdateFr@CFont@@QEAAJPEAUHFONT__@@PEAUtagTEXTMETRICW@@QEAG@Z","symbol_ids":["?UpdateFr@CFont@@QEAAJPEAUHFONT__@@PEAUtagTEXTMETRICW@@QEAG@Z","CFont::UpdateFr"]}
-{"@id":"AsyncIAdviseSink_Finish_RemoteOnSave_Thunk","symbol_ids":["AsyncIAdviseSink_Finish_RemoteOnSave_Thunk"]}
-{"@id":"HSTRING_UserFree64","symbol_ids":["HSTRING_UserFree64"]}
-{"@id":"IEnumUnknown_Next_Proxy","symbol_ids":["IEnumUnknown_Next_Proxy"]}
-{"@id":"IViewObject_Freeze_Proxy","symbol_ids":["IViewObject_Freeze_Proxy"]}
+{"@id":"ComputeEventEntryHash","symbol_ids":["ComputeEventEntryHash"]}
 {"@id":"IsRoInitializeASTAAllowedInDesktop","symbol_ids":["IsRoInitializeASTAAllowedInDesktop"]}
 {"@id":"__Interceptor_meth429","symbol_ids":["__Interceptor_meth429"]}
 {"@id":"__Interceptor_meth891","symbol_ids":["__Interceptor_meth891"]}
-{"@id":"_winrt_mega_IID_Lookup","symbol_ids":["_winrt_mega_IID_Lookup"]}
 {"@id":"`SysInfo::SysCreateStream'::`1'::dtor$0","symbol_ids":["`SysInfo::SysCreateStream'::`1'::dtor$0"]}

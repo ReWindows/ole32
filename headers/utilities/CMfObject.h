@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 24 member(s).
+// Reconstructed from ole32.dll by Windissect. 25 member(s).
 class CMfObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -56,6 +56,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CleanStack@CMfObject@@AEAAXXZ
     void CleanStack();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetHmfp@CMfObject@@AEAAPEAXXZ
+    void * GetHmfp();
     // Category: Method | Source: PDB Internal
     // Symbol: ?LoadHPRES@CMfObject@@AEAAPEAXXZ
     void * LoadHPRES();

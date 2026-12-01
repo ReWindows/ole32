@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 10 member(s).
+// Reconstructed from ole32.dll by Windissect. 53 member(s).
 class ClipboardDataObjectTask {
 public:
     // Category: Ctor | Source: PDB Internal

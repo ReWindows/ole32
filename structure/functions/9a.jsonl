@@ -1,4 +1,5 @@
-{"@id":"??$Destroy@UIInspectable@@@InterfaceLifetimeTraits@XWinRT@@SAXPEAPEAUIInspectable@@@Z","symbol_ids":["??$Destroy@UIInspectable@@@InterfaceLifetimeTraits@XWinRT@@SAXPEAPEAUIInspectable@@@Z","??1CSafeBindCtx@@QEAA@XZ","??1CSafeMoniker@@QEAA@XZ","?Release@CStmBufRead@@QEAAXXZ","?Release@CStmBufWrite@@QEAAXXZ","CSafeBindCtx::~CSafeBindCtx","CSafeMoniker::~CSafeMoniker","CStmBufRead::Release","CStmBufWrite::Release","XWinRT::InterfaceLifetimeTraits::Destroy<IInspectable>"]}
+{"@id":"<lambda_581248f407c7911efac43e17b5ab3bb9>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_581248f407c7911efac43e17b5ab3bb9>::<lambda_invoker_cdecl>"]}
+{"@id":"??$Destroy@UIInspectable@@@InterfaceLifetimeTraits@XWinRT@@SAXPEAPEAUIInspectable@@@Z","symbol_ids":["??$Destroy@UIInspectable@@@InterfaceLifetimeTraits@XWinRT@@SAXPEAPEAUIInspectable@@@Z","?Release@CStmBufRead@@QEAAXXZ","?Release@CStmBufWrite@@QEAAXXZ","CStmBufRead::Release","CStmBufWrite::Release","XWinRT::InterfaceLifetimeTraits::Destroy<IInspectable>"]}
 {"@id":"??$MakeAndInitialize@VOleClassInfoDataFormatIterator@@UIOleDataFormatIterator@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEAVOleClassInfoDataFormatIterator@@@Z","symbol_ids":["??$MakeAndInitialize@VOleClassInfoDataFormatIterator@@UIOleDataFormatIterator@@AEAV1@@Details@WRL@Microsoft@@YAJPEAPEAUIOleDataFormatIterator@@AEAVOleClassInfoDataFormatIterator@@@Z","Microsoft::WRL::Details::MakeAndInitialize<OleClassInfoDataFormatIterator,IOleDataFormatIterator,OleClassInfoDataFormatIterator &>"]}
 {"@id":"??1CDdeObject@@AEAA@XZ","symbol_ids":["??1CDdeObject@@AEAA@XZ","CDdeObject::~CDdeObject"]}
 {"@id":"?Clone@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJPEAPEAUIEnumFORMATETC@@@Z","symbol_ids":["?Clone@?$CLimitedEnum@UIEnumFORMATETC@@UtagFORMATETC@@@@UEAAJPEAPEAUIEnumFORMATETC@@@Z","CLimitedEnum<IEnumFORMATETC,tagFORMATETC>::Clone"]}
@@ -11,13 +12,9 @@
 {"@id":"?Revoke@CDDEServer@@QEAAJXZ","symbol_ids":["?Revoke@CDDEServer@@QEAAJXZ","CDDEServer::Revoke"]}
 {"@id":"?wClearWaitState@@YAHPEAVDDE_CHANNEL@@@Z","symbol_ids":["?wClearWaitState@@YAHPEAVDDE_CHANNEL@@@Z","wClearWaitState"]}
 {"@id":"?wGlobalAddAtom@@YAGPEBG@Z","symbol_ids":["?wGlobalAddAtom@@YAGPEBG@Z","wGlobalAddAtom"]}
-{"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_b2e3b810243455f1068e53fb5cb0f92b> >","symbol_ids":["ClipboardDataObjectTask::InvokeIfActive<<lambda_b2e3b810243455f1068e53fb5cb0f92b> >"]}
-{"@id":"FLAG_STGMEDIUM_UserSize","symbol_ids":["FLAG_STGMEDIUM_UserSize"]}
-{"@id":"IBindCtx_RemoteSetBindOptions_Thunk","symbol_ids":["IBindCtx_RemoteSetBindOptions_Thunk"]}
 {"@id":"NotEqual","symbol_ids":["NotEqual"]}
 {"@id":"__Interceptor_meth194","symbol_ids":["__Interceptor_meth194"]}
 {"@id":"__Interceptor_meth227","symbol_ids":["__Interceptor_meth227"]}
 {"@id":"__Interceptor_meth70","symbol_ids":["__Interceptor_meth70"]}
 {"@id":"__Interceptor_meth701","symbol_ids":["__Interceptor_meth701"]}
 {"@id":"__Interceptor_meth71","symbol_ids":["__Interceptor_meth71"]}
-{"@id":"__imp_load_LPSAFEARRAY_UserFree64","symbol_ids":["__imp_load_LPSAFEARRAY_UserFree64"]}

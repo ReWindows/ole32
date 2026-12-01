@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 18 member(s).
+// Reconstructed from ole32.dll by Windissect. 20 member(s).
 class SysInfo {
 public:
     // Category: Method | Source: PDB Internal
@@ -44,6 +44,9 @@ public:
     // Symbol: ?GetStockBitmap@SysInfo@@QEAAJPEAPEAUHBITMAP__@@@Z
     long GetStockBitmap(HBITMAP__* *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?Init@SysInfo@@SAJPEAU1@@Z
+    static long Init(SysInfo *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?SysCreateStream@SysInfo@@QEAAJKPEAKPEAPEAUIStream@@@Z
     long SysCreateStream(unsigned long, unsigned long *, IStream * *);
     // Category: Method | Source: PDB Internal
@@ -55,6 +58,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SysOpenStream@SysInfo@@QEAAJKKPEAPEAUIStream@@@Z
     long SysOpenStream(unsigned long, unsigned long, IStream * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Uninit@SysInfo@@SAXPEAU1@_N@Z
+    static void Uninit(SysInfo *, bool);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DecrementStreamCount@SysInfo@@AEAAXXZ

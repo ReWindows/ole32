@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 80 member(s).
+// Reconstructed from ole32.dll by Windissect. 81 member(s).
 class CFont {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -76,6 +76,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Hdc@CFont@@QEAAPEAUHDC__@@XZ
     HDC__* Hdc();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitFontObject@CFont@@SAJXZ
+    static long InitFontObject();
     // Category: Method | Source: PE Export
     // Symbol: ?InitNew@CFont@@UEAAJXZ
     virtual long InitNew();

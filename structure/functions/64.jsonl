@@ -1,3 +1,4 @@
+{"@id":"??$InvokeIfActive@V<lambda_d171dd235d7ccf127f18467165bcf888>@@@ClipboardDataObjectTask@@QEAAJV<lambda_d171dd235d7ccf127f18467165bcf888>@@@Z","symbol_ids":["??$InvokeIfActive@V<lambda_d171dd235d7ccf127f18467165bcf888>@@@ClipboardDataObjectTask@@QEAAJV<lambda_d171dd235d7ccf127f18467165bcf888>@@@Z","??$InvokeIfActive@V<lambda_fcb92e6a7323f565a84aeece59385ee4>@@@ClipboardDataObjectTask@@QEAAJV<lambda_fcb92e6a7323f565a84aeece59385ee4>@@@Z","ClipboardDataObjectTask::InvokeIfActive<<lambda_d171dd235d7ccf127f18467165bcf888> >","ClipboardDataObjectTask::InvokeIfActive<<lambda_fcb92e6a7323f565a84aeece59385ee4> >"]}
 {"@id":"??0?$ComPtr@UIUnknown@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??0?$ComPtr@UIUnknown@@@WRL@Microsoft@@QEAA@XZ","Microsoft::WRL::ComPtr<IUnknown>::ComPtr<IUnknown>"]}
 {"@id":"?AddRef@CAdviseSinkImpl@COleCache@@UEAAKXZ","symbol_ids":["?AddRef@CAdviseSinkImpl@COleCache@@UEAAKXZ","COleCache::CAdviseSinkImpl::AddRef"]}
 {"@id":"?AddRef@CDefLink@@WBI@EAAKXZ","symbol_ids":["?AddRef@CDefLink@@WBI@EAAKXZ"]}
@@ -17,8 +18,6 @@
 {"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","wil::details_abi::RawUsageIndex::SkipValues"]}
 {"@id":"?StmToClipfmt@@YAJAEAVCStmBufRead@@PEAK1W4TXTTYPE@@@Z","symbol_ids":["?StmToClipfmt@@YAJAEAVCStmBufRead@@PEAK1W4TXTTYPE@@@Z","StmToClipfmt"]}
 {"@id":"?_PictSaveMetaFile@@YAJPEAUIStream@@PEAVCPicture@@PEAJ@Z","symbol_ids":["?_PictSaveMetaFile@@YAJPEAUIStream@@PEAVCPicture@@PEAJ@Z","_PictSaveMetaFile"]}
-{"@id":"HBITMAP_UserMarshal64","symbol_ids":["HBITMAP_UserMarshal64"]}
-{"@id":"HPALETTE_UserSize64","symbol_ids":["HPALETTE_UserSize64"]}
 {"@id":"ObjectStublessClient5","symbol_ids":["ObjectStublessClient5"]}
 {"@id":"__Interceptor_meth267","symbol_ids":["__Interceptor_meth267"]}
 {"@id":"__Interceptor_meth27","symbol_ids":["__Interceptor_meth27"]}
@@ -27,4 +26,6 @@
 {"@id":"__Interceptor_meth718","symbol_ids":["__Interceptor_meth718"]}
 {"@id":"__Interceptor_meth986","symbol_ids":["__Interceptor_meth986"]}
 {"@id":"__Interceptor_meth99","symbol_ids":["__Interceptor_meth99"]}
+{"@id":"__imp_load_CoDisconnectObject","symbol_ids":["__imp_load_CoDisconnectObject"]}
+{"@id":"__imp_load_InternalDoATClassCreate","symbol_ids":["__imp_load_InternalDoATClassCreate"]}
 {"@id":"strcmp","symbol_ids":["strcmp"]}

@@ -1,27 +1,25 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":519368,"/size":139,"@id":"<lambda_27a1cab33e266522ee12881589f1a48d>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155612,"/size":34,"@id":"??$?YK@?$SafeInt@KV?$SafeIntExceptionHandler@VSafeIntTransmitException@@@@@@QEAAAEAV0@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532060,"/size":112,"@id":"??1?$CWrapperBase@UIStream@@@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125216,"/size":43,"@id":"??_EComTrace@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191952,"/size":16,"@id":"?AddRef@Interceptor@@GBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418868,"/size":43,"@id":"?CanCallBack@CDdeObject@@AEAAHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615232,"/size":267,"@id":"?CleanupFn@CDefLink@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286048,"/size":155,"@id":"?CreateInstance@CObjrefMonikerFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74864,"/size":7,"@id":"?DebugServerQueryInterface@CDdeServerCallMgr@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265376,"/size":496,"@id":"?GetDisplayName@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806128,"/size":128,"@id":"?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424976,"/size":90,"@id":"?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194224,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812936,"/size":353,"@id":"?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714832,"/size":64,"@id":"?put_Strikethrough@CFont@@UEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421132,"/size":331,"@id":"?wIsOldServer@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451456,"/size":61,"@id":"?wSetTymed@@YAJPEAUtagFORMATETC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256992,"/size":80,"@id":"CreateAntiMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252080,"/size":16,"@id":"CreateILockBytesOnHGlobal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251888,"/size":40,"@id":"MIDL_user_allocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519240,"/size":119,"@id":"RunSyncOnMTAThread<<lambda_27a1cab33e266522ee12881589f1a48d> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341192,"/size":188,"@id":"WdtpInterfacePointer_UserSize64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164928,"/size":32,"@id":"__Interceptor_meth213"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174240,"/size":32,"@id":"__Interceptor_meth504"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154808,"/size":18,"@id":"__imp_load_EdpRequestAccessForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195530,"/size":32,"@id":"`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195568,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523288,"/size":140,"@id":"<lambda_27a1cab33e266522ee12881589f1a48d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536608,"/size":112,"@id":"??1?$CWrapperBase@UIStream@@@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138176,"/size":44,"@id":"??_EComTrace@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216688,"/size":16,"@id":"?AddRef@Interceptor@@GBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414092,"/size":45,"@id":"?CanCallBack@CDdeObject@@AEAAHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626496,"/size":268,"@id":"?CleanupFn@CDefLink@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312624,"/size":156,"@id":"?CreateInstance@CObjrefMonikerFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85680,"/size":8,"@id":"?DebugServerQueryInterface@CDdeServerCallMgr@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291600,"/size":496,"@id":"?GetDisplayName@CCompositeMoniker@@EEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818736,"/size":135,"@id":"?GetDisplayName@OleClassInfoVerb@@UEAAJKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420832,"/size":91,"@id":"?LockConnection@CProxyManagerImpl@CDdeObject@@UEAAJHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218976,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IMap@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@U?$IIterable@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825880,"/size":434,"@id":"?RuntimeClassInitialize@ComClassIterator@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729312,"/size":65,"@id":"?put_Strikethrough@CFont@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416660,"/size":338,"@id":"?wIsOldServer@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449068,"/size":62,"@id":"?wSetTymed@@YAJPEAUtagFORMATETC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283248,"/size":80,"@id":"CreateAntiMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276816,"/size":32,"@id":"CreateILockBytesOnHGlobal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276768,"/size":48,"@id":"MIDL_user_allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521060,"/size":150,"@id":"RunSyncOnMTAThread<<lambda_27a1cab33e266522ee12881589f1a48d> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189664,"/size":32,"@id":"__Interceptor_meth213"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198976,"/size":32,"@id":"__Interceptor_meth504"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167207,"/size":18,"@id":"__imp_load_EdpRequestAccessForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220488,"/size":32,"@id":"`MAP<XSLOCK,MAP_KEY_GUID,TYPEINFOVTBL *>::SetAt'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220526,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
