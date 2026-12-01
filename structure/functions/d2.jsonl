@@ -3,6 +3,7 @@
 {"@id":"?EnsureCLSIDIsRegistered@@YAXAEBU_GUID@@PEAUIStorage@@@Z","symbol_ids":["?EnsureCLSIDIsRegistered@@YAXAEBU_GUID@@PEAUIStorage@@@Z","EnsureCLSIDIsRegistered"]}
 {"@id":"?EnumClassesOfCategories@CsCatInfo@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z","symbol_ids":["?EnumClassesOfCategories@CsCatInfo@@UEAAJKQEBU_GUID@@K0PEAPEAUIEnumGUID@@@Z","CsCatInfo::EnumClassesOfCategories"]}
 {"@id":"?FreeValue@CProperty@@AEAAXXZ","symbol_ids":["?FreeValue@CProperty@@AEAAXXZ","CProperty::FreeValue"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec>::GetCurrentFeatureEnabledState"]}
 {"@id":"?GetFileName@ImagePath@@SAXIPEAG@Z","symbol_ids":["?GetFileName@ImagePath@@SAXIPEAG@Z","ImagePath::GetFileName"]}
 {"@id":"?GetScrBitCount@SysInfo@@QEAAJPEAH@Z","symbol_ids":["?GetScrBitCount@SysInfo@@QEAAJPEAH@Z","SysInfo::GetScrBitCount"]}
 {"@id":"?PageTranslateAccelerator@CPageHolder@@QEAAJPEAUtagMSG@@H@Z","symbol_ids":["?PageTranslateAccelerator@CPageHolder@@QEAAJPEAUtagMSG@@H@Z","CPageHolder::PageTranslateAccelerator"]}

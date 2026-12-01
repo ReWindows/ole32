@@ -4,6 +4,7 @@
 {"@id":"??0?$CALLFRAME_CACHE@UNdrTypeInfo@@@@QEAA@XZ","symbol_ids":["??0?$CALLFRAME_CACHE@UNdrTypeInfo@@@@QEAA@XZ","CALLFRAME_CACHE<NdrTypeInfo>::CALLFRAME_CACHE<NdrTypeInfo>"]}
 {"@id":"??1CFileMoniker@@EEAA@XZ","symbol_ids":["??1CFileMoniker@@EEAA@XZ","CFileMoniker::~CFileMoniker"]}
 {"@id":"?CopyTo@CReadOnlyStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z","symbol_ids":["?CopyTo@CReadOnlyStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z","CReadOnlyStorage::CopyTo"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec>::GetCachedFeatureEnabledState"]}
 {"@id":"?GetColorSet@CEMfObject@@UEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z","symbol_ids":["?GetColorSet@CEMfObject@@UEAAJPEAXPEAUHDC__@@PEAPEAUtagLOGPALETTE@@@Z","CEMfObject::GetColorSet"]}
 {"@id":"?GetData@CDefClient@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","symbol_ids":["?GetData@CDefClient@@AEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z","CDefClient::GetData"]}
 {"@id":"?GetThreadIntegrityLevel@@YAJPEAK@Z","symbol_ids":["?GetThreadIntegrityLevel@@YAJPEAK@Z","GetThreadIntegrityLevel"]}

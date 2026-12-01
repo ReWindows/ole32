@@ -5,6 +5,7 @@
 class DragDropTelemetry {
 public:
     class DragDropSession;
+    class DragDropSession_Initialize;
 public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsEnabled@DragDropTelemetry@@SA_NE_K@Z

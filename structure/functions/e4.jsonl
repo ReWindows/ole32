@@ -2,6 +2,7 @@
 {"@id":"??$ReportFailure_Win32Msg@$01@details@wil@@YAJPEAXIPEBD110K1PEAD@Z","symbol_ids":["??$ReportFailure_Win32Msg@$01@details@wil@@YAJPEAXIPEBD110K1PEAD@Z","wil::details::ReportFailure_Win32Msg<2>"]}
 {"@id":"??1CPointerMoniker@@UEAA@XZ","symbol_ids":["??1CPointerMoniker@@UEAA@XZ","CPointerMoniker::~CPointerMoniker"]}
 {"@id":"??1LEGACY_INTERCEPTOR@@UEAA@XZ","symbol_ids":["??1LEGACY_INTERCEPTOR@@UEAA@XZ","LEGACY_INTERCEPTOR::~LEGACY_INTERCEPTOR"]}
+{"@id":"??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ","symbol_ids":["??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ","wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder"]}
 {"@id":"?AddItem@?$CArray@VCStatData@@@@QEAAKAEBVCStatData@@@Z","symbol_ids":["?AddItem@?$CArray@VCStatData@@@@QEAAKAEBVCStatData@@@Z","CArray<CStatData>::AddItem"]}
 {"@id":"?DynLoad@@YAJPEADPEAPEAX@Z","symbol_ids":["?DynLoad@@YAJPEADPEAPEAX@Z","DynLoad"]}
 {"@id":"?First@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ","symbol_ids":["?First@CCompositeMoniker@@QEAAPEAUIMoniker@@XZ","CCompositeMoniker::First"]}
@@ -11,6 +12,7 @@
 {"@id":"?QueryInterface@CPageHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPageHolder@@UEAAJAEBU_GUID@@PEAPEAX@Z","CPageHolder::QueryInterface"]}
 {"@id":"?QueryInterface@ComPsClassFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@ComPsClassFactory@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@CDragDataObject@@UEAAKXZ","symbol_ids":["?Release@CDragDataObject@@UEAAKXZ","CDragDataObject::Release"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SystrayCopilot@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SystrayCopilot@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_SystrayCopilot>::ReportUsage"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","wil::details::FeatureStateManager::SubscribeToEnabledStateChanges"]}
 {"@id":"__Interceptor_meth626","symbol_ids":["__Interceptor_meth626"]}
 {"@id":"__Interceptor_meth663","symbol_ids":["__Interceptor_meth663"]}

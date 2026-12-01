@@ -14,6 +14,7 @@
 {"@id":"?OnStopBinding@DefaultIBindStatusCallback@@UEAAJJPEBG@Z","symbol_ids":["?OnStopBinding@DefaultIBindStatusCallback@@UEAAJJPEBG@Z","DefaultIBindStatusCallback::OnStopBinding"]}
 {"@id":"?QueryInterface@CPointerMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPointerMoniker@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReadAnsiStringStream@@YAJPEAUIStream@@AEAPEADAEAG@Z","symbol_ids":["?ReadAnsiStringStream@@YAJPEAUIStream@@AEAPEADAEAG@Z","ReadAnsiStringStream"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","wil::details::FeatureImpl<__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec>::ReportUsage"]}
 {"@id":"?Revert@CReadOnlyStorage@@UEAAJXZ","symbol_ids":["?Revert@CReadOnlyStorage@@UEAAJXZ","CReadOnlyStorage::Revert"]}
 {"@id":"?RuntimeClassInitialize@RegistryVerbIterator@@QEAAJPEBG@Z","symbol_ids":["?RuntimeClassInitialize@RegistryVerbIterator@@QEAAJPEBG@Z","RegistryVerbIterator::RuntimeClassInitialize"]}
 {"@id":"?Save@CMfObject@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Save@CMfObject@@UEAAJPEAUIStream@@@Z","CMfObject::Save"]}
