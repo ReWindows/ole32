@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284912,"/size":46,"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455876,"/size":159,"@id":"?ReleaseObjPtrs@CDefClient@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414004,"/size":89,"@id":"?ReportFailure_Win32Msg@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188416,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ReportOpenClassesRootFailure@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671032,"/size":76,"@id":"?wConvertIStorageToOLESTREAM@@YAJPEAUIStorage@@PEAU_OLESTREAM@@PEAVCGenericObject@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188408,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ReportOpenClassesRootFailure@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671800,"/size":76,"@id":"?wConvertIStorageToOLESTREAM@@YAJPEAUIStorage@@PEAU_OLESTREAM@@PEAVCGenericObject@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619588,"/size":252,"@id":"CreateEnumFormatEtc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663640,"/size":62,"@id":"OLE2StmToMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663772,"/size":62,"@id":"OLE2StmToMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190560,"/size":32,"@id":"__Interceptor_meth30"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190784,"/size":32,"@id":"__Interceptor_meth37"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212192,"/size":32,"@id":"__Interceptor_meth706"}

@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":458304,"/size":158,"@id":"?CLSIDFromAtom@@YAHGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604160,"/size":295,"@id":"?GetDataHere@CDefObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86800,"/size":12,"@id":"?GetGuid@RegistryTypeLibRegistration@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796352,"/size":12,"@id":"?HWND_UserMarshalExt@@YAPEAEPEAKPEAEPEAPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796816,"/size":12,"@id":"?HWND_UserMarshalExt@@YAPEAEPEAKPEAEPEAPEAUHWND__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458124,"/size":171,"@id":"?IsRunningInThisTask@@YAJPEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739136,"/size":44,"@id":"?NewFontCharSetOfFaceCallBack@@YAHPEAUtagENUMLOGFONTEXW@@PEAUtagNEWTEXTMETRICEXW@@HPEAUFONTFACEDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739760,"/size":44,"@id":"?NewFontCharSetOfFaceCallBack@@YAHPEAUtagENUMLOGFONTEXW@@PEAUtagNEWTEXTMETRICEXW@@HPEAUFONTFACEDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226240,"/size":16,"@id":"?Release@CPicture@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86864,"/size":8,"@id":"?Reset@OleClassInfoDataFormatIterator@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721296,"/size":278,"@id":"?Skip@CEnumCategories@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722064,"/size":278,"@id":"?Skip@CEnumCategories@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621888,"/size":129,"@id":"?Skip@CEnumFmt@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114888,"/size":109,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536416,"/size":64,"@id":"OleGetPackageClipboardOwner"}
@@ -22,4 +22,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165668,"/size":18,"@id":"__imp_load_InternalCreateIdentityHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165241,"/size":18,"@id":"__imp_load_InternalIrotIsRunning2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226650,"/size":38,"@id":"`SysInfo::GetColorBitmap'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794775,"/size":39,"@id":"`_PictCallbackBindHost'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795239,"/size":39,"@id":"`_PictCallbackBindHost'::`1'::fin$0"}

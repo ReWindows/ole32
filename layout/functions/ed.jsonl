@@ -10,8 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":434880,"/size":123,"@id":"?Connect@CProxyManagerImpl@CDdeObject@@UEAAJU_GUID@@AEBU3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128848,"/size":161,"@id":"?GetSizeMax@CFileMoniker@@UEAAJPEAT_ULARGE_INTEGER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522180,"/size":54,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181616,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_1119562042@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810736,"/size":36,"@id":"?reset@?$unique_ptr@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811200,"/size":36,"@id":"?reset@?$unique_ptr@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281984,"/size":32,"@id":"CoGetSystemWow64DirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9688,"/size":459,"@id":"InsertEventEntryInLookUpTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134860,"/size":232,"@id":"TlgUnregisterAggregateProvider"}
