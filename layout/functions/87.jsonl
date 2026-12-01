@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165548,"/size":26,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370720,"/size":18,"@id":"?AddRef@MarshallingChannel@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704756,"/size":413,"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686336,"/size":316,"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105424,"/size":64,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIOleDataFormatIterator@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456772,"/size":203,"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391576,"/size":347,"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594216,"/size":330,"@id":"CreateEnumFormatEtc10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171424,"/size":16,"@id":"ObjectStublessClient15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165644,"/size":26,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370912,"/size":18,"@id":"?AddRef@MarshallingChannel@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705156,"/size":413,"@id":"?CallbackFuncForDraw@CPicture@@QEAAHPEAUHDC__@@PEAUtagHANDLETABLE@@PEFAUtagMETARECORD@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686832,"/size":316,"@id":"?Clone@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAJPEAPEAUIEnumCATEGORYINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105424,"/size":81,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIOleDataFormatIterator@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456836,"/size":203,"@id":"?ScanCommand@@YAGPEADGPEAPEADPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391768,"/size":347,"@id":"?StubPreCheck@DISPATCH_SERVER_FRAME@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594280,"/size":330,"@id":"CreateEnumFormatEtc10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171520,"/size":16,"@id":"ObjectStublessClient15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":188,"@id":"OleTranslateColorExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39744,"/size":32,"@id":"SafeAllocaFreeToHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190432,"/size":32,"@id":"__Interceptor_meth266"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199648,"/size":32,"@id":"__Interceptor_meth554"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205152,"/size":32,"@id":"__Interceptor_meth726"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205920,"/size":32,"@id":"__Interceptor_meth750"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210400,"/size":32,"@id":"__Interceptor_meth890"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211520,"/size":32,"@id":"__Interceptor_meth925"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734998,"/size":27,"@id":"`CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733434,"/size":29,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190608,"/size":32,"@id":"__Interceptor_meth266"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199824,"/size":32,"@id":"__Interceptor_meth554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205328,"/size":32,"@id":"__Interceptor_meth726"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206096,"/size":32,"@id":"__Interceptor_meth750"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":32,"@id":"__Interceptor_meth890"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211696,"/size":32,"@id":"__Interceptor_meth925"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735398,"/size":27,"@id":"`CMap<unsigned short * __ptr64,unsigned short * __ptr64 & __ptr64,unsigned long,unsigned long & __ptr64>::SetAt'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733834,"/size":29,"@id":"`CPropertySet::ReadFromStream'::`1'::dtor$0"}

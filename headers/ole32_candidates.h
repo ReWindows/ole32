@@ -207,6 +207,7 @@
 #include "utilities/ClpboardOwnerState.h"
 #include "utilities/CompObjStmData.h"
 #include "utilities/XLOCK.h"
+#include "utilities/StrongReference.h"
 #include "utilities/HString.h"
 #include "utilities/SyncLockExclusive.h"
 #include "utilities/ComLock.h"
