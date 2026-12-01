@@ -305,7 +305,7 @@ pub unsafe fn MAP_class_XSLOCK__class_MAP_KEY_GUID__struct_MD_INTERFACE_MAP_clas
 
 /// Refcount | PDB Internal | ABI __cdecl | ?AddRef@CFontEventsCP@@UEAAKXZ
 pub unsafe fn CFontEventsCP_AddRef(this: *mut CFontEventsCP) -> u32 {
-    let address = crate::resolve(0x32500);
+    let address = crate::resolve(0x32510);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CFontEventsCP) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -1033,7 +1033,7 @@ pub unsafe fn CFontEventsCP_Release(this: *mut CFontEventsCP) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertAt@CArrayFValue@@QEAAHHPEAXH@Z
 pub unsafe fn CArrayFValue_InsertAt(this: *mut CArrayFValue, p0: i32, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xb27b4);
+    let address = crate::resolve(0xb27a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CArrayFValue, i32, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)

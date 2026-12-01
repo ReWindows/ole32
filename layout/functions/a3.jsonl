@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":43,"@id":"??_EINTERFACE_HELPER_CLSID@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207056,"/size":16,"@id":"?AddRef@CDefObject@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604456,"/size":131,"@id":"?DuCacheDelegate@@YAPEAXPEAPEAUIUnknown@@AEBU_GUID@@PEAPEAXPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543856,"/size":264,"@id":"?EnumFormatEtc@CBrokeredClipDataObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543792,"/size":264,"@id":"?EnumFormatEtc@CBrokeredClipDataObject@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101584,"/size":208,"@id":"?GetData@CCacheDataImpl@COleCache@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271920,"/size":45,"@id":"?IsSystemMoniker@CCompositeMoniker@@EEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32364,"/size":78,"@id":"?OleFree@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701744,"/size":375,"@id":"?OnActivate@CPageHolder@@IEAAIPEAUtagNMHDR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422016,"/size":268,"@id":"?ParseDisplayName@COleItemContainerImpl@CDdeObject@@UEAAJPEAUIBindCtx@@PEAGPEAKPEAPEAUIMoniker@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531328,"/size":161,"@id":"?QueryInterface@CEnumFormatEtcDataArray@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509248,"/size":33,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531264,"/size":161,"@id":"?QueryInterface@CEnumFormatEtcDataArray@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509184,"/size":33,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298336,"/size":112,"@id":"?RevokeObjectBound@CBindCtx@@UEAAJPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264944,"/size":107,"@id":"?Save@CClassMoniker@@UEAAJPEAUIStream@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603792,"/size":165,"@id":"?Save@CGenObject@@UEAAJPEAUIStream@@@Z"}
