@@ -1,4 +1,3 @@
-{"@id":"??$RunSyncOnMTAThread@V<lambda_da8c7d27633fffcdef50e9dedc4d5a3e>@@@@YAJV<lambda_da8c7d27633fffcdef50e9dedc4d5a3e>@@@Z","symbol_ids":["??$RunSyncOnMTAThread@V<lambda_da8c7d27633fffcdef50e9dedc4d5a3e>@@@@YAJV<lambda_da8c7d27633fffcdef50e9dedc4d5a3e>@@@Z","RunSyncOnMTAThread<<lambda_da8c7d27633fffcdef50e9dedc4d5a3e> >"]}
 {"@id":"??1CRunningObjectTable@@QEAA@XZ","symbol_ids":["??1CRunningObjectTable@@QEAA@XZ","CRunningObjectTable::~CRunningObjectTable"]}
 {"@id":"?AddRef@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ","symbol_ids":["?AddRef@?$CSCMergedEnum@UIEnumCATEGORYINFO@@UtagCATEGORYINFO@@@@UEAAKXZ","?AddRef@?$CSCMergedEnum@UIEnumGUID@@U_GUID@@@@UEAAKXZ","CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::AddRef","CSCMergedEnum<IEnumGUID,_GUID>::AddRef"]}
 {"@id":"?Clone@CEnumSTATDATA@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","symbol_ids":["?Clone@CEnumSTATDATA@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CEnumSTATDATA::Clone"]}
@@ -7,7 +6,6 @@
 {"@id":"?EnumAdvise@CDefLink@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","symbol_ids":["?EnumAdvise@CDefLink@@UEAAJPEAPEAUIEnumSTATDATA@@@Z","CDefLink::EnumAdvise"]}
 {"@id":"?GetMarshalSizeMax@CallFrame@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAK@Z","symbol_ids":["?GetMarshalSizeMax@CallFrame@@UEAAJPEAU__MIDL_ICallFrame_0004@@W4tagMSHLFLAGS@@PEAK@Z","CallFrame::GetMarshalSizeMax"]}
 {"@id":"?Load@CLUAMoniker@@UEAAJPEAUIStream@@@Z","symbol_ids":["?Load@CLUAMoniker@@UEAAJPEAUIStream@@@Z","CLUAMoniker::Load"]}
-{"@id":"?OurRtlAllocateStringRoutine@?A0x9efa630f@@YAPEAX_K@Z","symbol_ids":["?OurRtlAllocateStringRoutine@?A0x9efa630f@@YAPEAX_K@Z","SafeAllocaAllocateFromHeap","`anonymous namespace'::OurRtlAllocateStringRoutine"]}
 {"@id":"?PictSetSize@CPicture@@QEAAJXZ","symbol_ids":["?PictSetSize@CPicture@@QEAAJXZ","CPicture::PictSetSize"]}
 {"@id":"?RegisterClassXXXCategories@CComCat@@AEAAJAEBU_GUID@@KQEAU2@PEBG@Z","symbol_ids":["?RegisterClassXXXCategories@CComCat@@AEAAJAEBU_GUID@@KQEAU2@PEBG@Z","CComCat::RegisterClassXXXCategories"]}
 {"@id":"?RemoveWndProc@CFrameFilter@@QEAAXXZ","symbol_ids":["?RemoveWndProc@CFrameFilter@@QEAAXXZ","CFrameFilter::RemoveWndProc"]}
