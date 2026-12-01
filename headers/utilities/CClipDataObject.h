@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 36 member(s).
+// Reconstructed from ole32.dll by Windissect. 37 member(s).
 class CClipDataObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -40,6 +40,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?QueryGetData@CClipDataObject@@UEAAJPEAUtagFORMATETC@@@Z
     virtual long QueryGetData(tagFORMATETC *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?QueryGetDataEx@CClipDataObject@@UEAAJPEAUtagFORMATETC@@H@Z
+    virtual long QueryGetDataEx(tagFORMATETC *, int);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CClipDataObject@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
@@ -91,8 +94,8 @@ private:
     // Symbol: ?InternalRelease@CClipDataObject@@AEAAKXZ
     unsigned long InternalRelease();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?MatchFormatetc@CClipDataObject@@AEAA?AW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@@Z
-    int MatchFormatetc(tagFORMATETC *, int, int *);
+    // Symbol: ?MatchFormatetc@CClipDataObject@@AEAA?AW4FormatMatchFlag@@PEAUtagFORMATETC@@HPEAW4tagTYMED@@H@Z
+    int MatchFormatetc(tagFORMATETC *, int, int *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OleGetClipboardData@CClipDataObject@@AEAAJIPEAPEAX@Z
     long OleGetClipboardData(unsigned int, void * *);
