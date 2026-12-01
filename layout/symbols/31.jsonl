@@ -10,7 +10,7 @@
 {"/rva":93664,"/size":0,"/vaddr":6442544608,"@id":"?GetClipboardData@CDefObject@@UEAAJKPEAPEAUIDataObject@@@Z"}
 {"/rva":404688,"/size":0,"/vaddr":6442855632,"@id":"?IsRunning@CRunningObjectTable@@UEAAJPEAUIMoniker@@@Z"}
 {"/rva":571232,"/size":0,"/vaddr":6443022176,"@id":"?QueryGetData@CBrokeredClipDataObject@@UEAAJPEAUtagFORMATETC@@@Z"}
-{"/rva":52656,"/size":0,"/vaddr":6442503600,"@id":"?RegisterObjectParam@CBindCtx@@UEAAJPEAGPEAUIUnknown@@@Z"}
+{"/rva":52336,"/size":0,"/vaddr":6442503280,"@id":"?RegisterObjectParam@CBindCtx@@UEAAJPEAGPEAUIUnknown@@@Z"}
 {"/rva":293968,"/size":0,"/vaddr":6442744912,"@id":"?RelativePathTo@CAntiMoniker@@EEAAJPEAUIMoniker@@PEAPEAU2@@Z"}
 {"/rva":438992,"/size":0,"/vaddr":6442889936,"@id":"?SetClientSite@COleObjectImpl@CDdeObject@@UEAAJPEAUIOleClientSite@@@Z"}
 {"/procedure_size":335,"/rva":69964,"/size":335,"/vaddr":6442520908,"@id":"CALLFRAME_CACHE<TYPEINFOVTBL>::Shutdown"}

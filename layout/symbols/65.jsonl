@@ -16,6 +16,7 @@
 {"/rva":194992,"/size":0,"/vaddr":6442645936,"@id":"?SetReturnValue@LEGACY_FRAME@@UEAAXJ@Z"}
 {"/rva":91856,"/size":0,"/vaddr":6442542800,"@id":"?Stop@CDefObject@@QEAAJXZ"}
 {"/rva":456836,"/size":0,"/vaddr":6442907780,"@id":"?UtilQueryProtocol@@YAHGPEAG@Z"}
+{"/rva":1147824,"/size":0,"/vaddr":6443598768,"@id":"?g_pfnRtlErrorReportFunction@?A0x82d3028d@@3P6AXPEBU_RTL_CALL_SITE@ErrorHandling@Windows@@AEBU_GUID@@K@ZEA"}
 {"/rva":73544,"/size":0,"/vaddr":6442524488,"@id":"?releaseAssoc@?$Map@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@U?$MAP_HASHER@VMAP_KEY_GUID@@@@UAllocateThrow@@@@AEAAXPEAVAssoc@1@@Z"}
 {"/procedure_size":32,"/rva":576640,"/size":32,"/vaddr":6443027584,"@id":"CClipDataObject::DAdvise"}
 {"/procedure_size":98,"/rva":424608,"/size":98,"/vaddr":6442875552,"@id":"CDdeObject::CUnknownImpl::Release"}
