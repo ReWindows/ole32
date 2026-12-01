@@ -7512,6 +7512,22 @@ inline void CDdeObject__CProxyManagerImpl_vslot_8_SetMapping(void* self, void* p
     return function_ptr(self, p0);
 }
 
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IRpcChannelBuffer3_vslot_16_SendReceive2_2(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IRpcChannelBuffer3_vslot_20_GetBuffer2_2(void* self, void* p0, const void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
+    return function_ptr(self, p0, p1);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t CDdeServerCallMgr_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -7558,22 +7574,6 @@ inline void CDdeObject__CProxyManagerImpl_vslot_8_SetMapping(void* self, void* p
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
     return function_ptr(self, p0);
-}
-
-// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IRpcChannelBuffer3_vslot_16_SendReceive2_2(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IRpcChannelBuffer3_vslot_20_GetBuffer2_2(void* self, void* p0, const void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
-    return function_ptr(self, p0, p1);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
