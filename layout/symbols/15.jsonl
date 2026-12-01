@@ -1,7 +1,7 @@
 {"/rva":816840,"/size":0,"/vaddr":6443267784,"@id":"??_7CClassMoniker@@6BIROTData@@@"}
 {"/rva":193216,"/size":0,"/vaddr":6442644160,"@id":"?AddRef@ComPsClassFactory@@UEAAKXZ"}
 {"/rva":119124,"/size":0,"/vaddr":6442570068,"@id":"?AddReservedItem@?$CArray@VCCacheNode@@@@QEAAHAEBVCCacheNode@@K@Z"}
-{"/rva":770992,"/size":0,"/vaddr":6443221936,"@id":"?CLIPFORMAT_UserMarshalExt@@YAPEAEPEAKPEAEPEAG@Z"}
+{"/rva":770960,"/size":0,"/vaddr":6443221904,"@id":"?CLIPFORMAT_UserMarshalExt@@YAPEAEPEAKPEAEPEAG@Z"}
 {"/rva":366992,"/size":0,"/vaddr":6442817936,"@id":"?GetIID@LEGACY_INTERCEPTOR@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":131528,"/size":0,"/vaddr":6442582472,"@id":"?IsFileMoniker@@YAPEAVCFileMoniker@@PEAUIMoniker@@@Z"}
 {"/rva":25692,"/size":0,"/vaddr":6442476636,"@id":"?OleIsCurrentClipboardInternal@@YAJPEAUIDataObject@@PEBG_N@Z"}
@@ -22,12 +22,12 @@
 {"/procedure_size":166,"/rva":583136,"/size":166,"/vaddr":6443034080,"@id":"CEnumFormatEtcDataArray::QueryInterface"}
 {"/procedure_size":24,"/rva":711776,"/size":24,"/vaddr":6443162720,"@id":"CFont::GetSizeMax"}
 {"/procedure_size":179,"/rva":16496,"/size":179,"/vaddr":6442467440,"@id":"CItemMoniker::GetComparisonData"}
-{"/rva":1029872,"/size":0,"/vaddr":6443480816,"@id":"CLSID_ExcelMacrosheet"}
+{"/rva":1029904,"/size":0,"/vaddr":6443480848,"@id":"CLSID_ExcelMacrosheet"}
 {"/procedure_size":256,"/rva":570960,"/size":256,"/vaddr":6443021904,"@id":"CReadOnlyStorage::OpenStream"}
 {"/procedure_size":74,"/rva":147752,"/size":74,"/vaddr":6442598696,"@id":"DISABLED_FEATURES::GetDisableAll"}
 {"/procedure_size":149,"/rva":270148,"/size":149,"/vaddr":6442721092,"@id":"DefaultIBindStatusCallback::DefaultIBindStatusCallback"}
-{"/rva":841428,"/size":0,"/vaddr":6443292372,"@id":"IInspectable_FormatStringOffsetTable"}
-{"/rva":851912,"/size":0,"/vaddr":6443302856,"@id":"IWinRTInprocActivator_ProxyInfo"}
+{"/rva":841460,"/size":0,"/vaddr":6443292404,"@id":"IInspectable_FormatStringOffsetTable"}
+{"/rva":851944,"/size":0,"/vaddr":6443302888,"@id":"IWinRTInprocActivator_ProxyInfo"}
 {"/rva":167088,"/size":32,"/vaddr":6442618032,"@id":"__Interceptor_meth225"}
 {"/rva":172304,"/size":32,"/vaddr":6442623248,"@id":"__Interceptor_meth388"}
 {"/rva":181648,"/size":32,"/vaddr":6442632592,"@id":"__Interceptor_meth680"}
@@ -39,15 +39,15 @@
 {"/rva":1208464,"/size":0,"/vaddr":6443659408,"@id":"__imp_SafeArrayAllocData"}
 {"/rva":156240,"/size":32,"/vaddr":6442607184,"@id":"__imp_load_StgConvertPropertyToVariant"}
 {"/rva":157904,"/size":32,"/vaddr":6442608848,"@id":"__imp_load_StgIsStorageILockBytes"}
-{"/rva":996384,"/size":0,"/vaddr":6443447328,"@id":"__midl_frag1050"}
-{"/rva":908320,"/size":0,"/vaddr":6443359264,"@id":"__midl_frag1170"}
-{"/rva":988320,"/size":0,"/vaddr":6443439264,"@id":"__midl_frag1554"}
-{"/rva":914336,"/size":0,"/vaddr":6443365280,"@id":"__midl_frag1744"}
-{"/rva":917201,"/size":0,"/vaddr":6443368145,"@id":"__midl_frag1856"}
-{"/rva":917273,"/size":0,"/vaddr":6443368217,"@id":"__midl_frag1873"}
-{"/rva":995104,"/size":0,"/vaddr":6443446048,"@id":"__midl_frag455"}
-{"/rva":839632,"/size":0,"/vaddr":6443290576,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/procedure_size":28,"/rva":782040,"/size":28,"/vaddr":6443232984,"@id":"`anonymous namespace'::OurRtlReallocateStringRoutine"}
+{"/rva":996416,"/size":0,"/vaddr":6443447360,"@id":"__midl_frag1050"}
+{"/rva":908352,"/size":0,"/vaddr":6443359296,"@id":"__midl_frag1170"}
+{"/rva":988352,"/size":0,"/vaddr":6443439296,"@id":"__midl_frag1554"}
+{"/rva":914368,"/size":0,"/vaddr":6443365312,"@id":"__midl_frag1744"}
+{"/rva":917233,"/size":0,"/vaddr":6443368177,"@id":"__midl_frag1856"}
+{"/rva":917305,"/size":0,"/vaddr":6443368249,"@id":"__midl_frag1873"}
+{"/rva":995136,"/size":0,"/vaddr":6443446080,"@id":"__midl_frag455"}
+{"/rva":839664,"/size":0,"/vaddr":6443290608,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
+{"/procedure_size":28,"/rva":782008,"/size":28,"/vaddr":6443232952,"@id":"`anonymous namespace'::OurRtlReallocateStringRoutine"}
 {"/procedure_size":12,"/rva":14848,"/size":12,"/vaddr":6442465792,"@id":"`dynamic initializer for 'epatm''"}
 {"/procedure_size":22,"/rva":195740,"/size":22,"/vaddr":6442646684,"@id":"wil::details::RecordReturnPreRelease"}
 {"/procedure_size":187,"/rva":509480,"/size":187,"/vaddr":6442960424,"@id":"wil::details::ThreadFailureCallbackHolder::GetContextAndNotifyFailure"}

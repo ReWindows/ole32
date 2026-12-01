@@ -145,7 +145,7 @@ pub unsafe fn Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details_
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCObjList@CBindCtx@@QEAAPEAXI@Z
 pub unsafe fn CBindCtx_CObjList_scalar_deleting_destructor(this: *mut CBindCtx_CObjList, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x47d24);
+    let address = crate::resolve(0x47dd4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CBindCtx_CObjList, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)

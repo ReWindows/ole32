@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71084,"/size":128,"@id":"?LockExclusive@XSLOCK@@QEAAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371504,"/size":170,"@id":"?ReleaseMarshalData@DISPATCH_CLIENT_FRAME@@UEAAJPEAXKKKPEAU__MIDL_ICallFrame_0004@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689068,"/size":174,"@id":"?UtHDIBToDIBFileStm@@YAJPEAXKPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785960,"/size":226,"@id":"?_GetPlmSentinel@@YAJPEBG0W4GET_PACKAGE_SENTINEL_DISPOSITION@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785928,"/size":226,"@id":"?_GetPlmSentinel@@YAJPEBG0W4GET_PACKAGE_SENTINEL_DISPOSITION@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159344,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79120,"/size":160,"@id":"CreateOleAdviseHolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37344,"/size":104,"@id":"GetRunningObjectTable"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169616,"/size":32,"@id":"__Interceptor_meth304"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170608,"/size":32,"@id":"__Interceptor_meth335"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184784,"/size":32,"@id":"__Interceptor_meth778"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767171,"/size":27,"@id":"`CBmpLoader::CrackInfoHeader'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767143,"/size":27,"@id":"`CBmpLoader::CrackInfoHeader'::`1'::catch$0"}

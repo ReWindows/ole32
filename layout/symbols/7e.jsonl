@@ -15,20 +15,20 @@
 {"/rva":122684,"/size":0,"/vaddr":6442573628,"@id":"?SetPictExt@CMfObject@@AEAAXPEAUHDC__@@HH@Z"}
 {"/rva":425344,"/size":0,"/vaddr":6442876288,"@id":"?TLSGetDdeClientWindow@@YAPEAXXZ"}
 {"/rva":339088,"/size":80,"/vaddr":6442790032,"@id":"AsyncIAdviseSink_Begin_RemoteOnViewChange_Thunk"}
-{"/rva":953728,"/size":0,"/vaddr":6443404672,"@id":"AsyncIRemUnknownN_ServerInfo"}
+{"/rva":953760,"/size":0,"/vaddr":6443404704,"@id":"AsyncIRemUnknownN_ServerInfo"}
 {"/procedure_size":171,"/rva":37692,"/size":171,"/vaddr":6442488636,"@id":"CArrayFValue::SetSize"}
 {"/procedure_size":3,"/rva":195216,"/size":3,"/vaddr":6442646160,"@id":"CClassMoniker::DisconnectObject"}
 {"/procedure_size":450,"/rva":714368,"/size":450,"/vaddr":6443165312,"@id":"CFont::Load"}
 {"/procedure_size":75,"/rva":564544,"/size":75,"/vaddr":6443015488,"@id":"CLimitedWritableStorage::Commit"}
-{"/procedure_size":257,"/rva":564736,"/size":257,"/vaddr":6443015680,"@id":"CLimitedWritableStream::CopyTo"}
+{"/procedure_size":257,"/rva":564992,"/size":257,"/vaddr":6443015936,"@id":"CLimitedWritableStream::CopyTo"}
 {"/procedure_size":119,"/rva":763152,"/size":119,"/vaddr":6443214096,"@id":"CNotifyCP::Unadvise"}
 {"/procedure_size":16,"/rva":295136,"/size":16,"/vaddr":6442746080,"@id":"CPointerMoniker::GetMarshalSizeMax"}
 {"/procedure_size":27,"/rva":566480,"/size":27,"/vaddr":6443017424,"@id":"CReadOnlyStorage::RenameElement"}
 {"/procedure_size":111,"/rva":704416,"/size":111,"/vaddr":6443155360,"@id":"CSCMergedEnum<IEnumCATEGORYINFO,tagCATEGORYINFO>::QueryInterface"}
-{"/rva":848736,"/size":0,"/vaddr":6443299680,"@id":"IAsyncInfo_SyntaxInfo"}
-{"/rva":857984,"/size":0,"/vaddr":6443308928,"@id":"IAsyncInfo_table"}
-{"/rva":1010000,"/size":0,"/vaddr":6443460944,"@id":"IErrorInfo_FormatStringOffsetTable"}
-{"/rva":905272,"/size":0,"/vaddr":6443356216,"@id":"IParseDisplayName_Ndr64ProcTable"}
+{"/rva":848768,"/size":0,"/vaddr":6443299712,"@id":"IAsyncInfo_SyntaxInfo"}
+{"/rva":858016,"/size":0,"/vaddr":6443308960,"@id":"IAsyncInfo_table"}
+{"/rva":1010032,"/size":0,"/vaddr":6443460976,"@id":"IErrorInfo_FormatStringOffsetTable"}
+{"/rva":905304,"/size":0,"/vaddr":6443356248,"@id":"IParseDisplayName_Ndr64ProcTable"}
 {"/rva":834640,"/size":0,"/vaddr":6443285584,"@id":"ISequentialStream_ProxyInfo"}
 {"/procedure_size":49,"/rva":721328,"/size":49,"/vaddr":6443172272,"@id":"SafeInt<long,SafeIntInternal::SafeIntExceptionHandler<SafeIntException> >::operator*<long>"}
 {"/rva":250272,"/size":0,"/vaddr":6442701216,"@id":"StgIsStorageFile"}
@@ -43,12 +43,12 @@
 {"/rva":1208712,"/size":0,"/vaddr":6443659656,"@id":"__imp_GetHGlobalFromILockBytes"}
 {"/rva":798664,"/size":0,"/vaddr":6443249608,"@id":"__imp_OpenFileMappingW"}
 {"/rva":797272,"/size":0,"/vaddr":6443248216,"@id":"__imp_StringFromGUID2"}
-{"/rva":851732,"/size":0,"/vaddr":6443302676,"@id":"__midl_frag130"}
-{"/rva":908008,"/size":0,"/vaddr":6443358952,"@id":"__midl_frag1387"}
-{"/rva":904176,"/size":0,"/vaddr":6443355120,"@id":"__midl_frag1524"}
-{"/rva":842324,"/size":0,"/vaddr":6443293268,"@id":"__midl_frag23"}
-{"/rva":994948,"/size":0,"/vaddr":6443445892,"@id":"__midl_frag444#1"}
-{"/rva":987880,"/size":0,"/vaddr":6443438824,"@id":"__midl_frag526"}
-{"/rva":986992,"/size":0,"/vaddr":6443437936,"@id":"__midl_frag74#1"}
+{"/rva":851764,"/size":0,"/vaddr":6443302708,"@id":"__midl_frag130"}
+{"/rva":908040,"/size":0,"/vaddr":6443358984,"@id":"__midl_frag1387"}
+{"/rva":904208,"/size":0,"/vaddr":6443355152,"@id":"__midl_frag1524"}
+{"/rva":842356,"/size":0,"/vaddr":6443293300,"@id":"__midl_frag23"}
+{"/rva":994980,"/size":0,"/vaddr":6443445924,"@id":"__midl_frag444#1"}
+{"/rva":987912,"/size":0,"/vaddr":6443438856,"@id":"__midl_frag526"}
+{"/rva":987024,"/size":0,"/vaddr":6443437968,"@id":"__midl_frag74#1"}
 {"/procedure_size":12,"/rva":199616,"/size":12,"/vaddr":6442650560,"@id":"`dynamic atexit destructor for 'gTblLck''"}
-{"/rva":844352,"/size":0,"/vaddr":6443295296,"@id":"iinspectablederived__MIDL_ProcFormatString"}
+{"/rva":844384,"/size":0,"/vaddr":6443295328,"@id":"iinspectablederived__MIDL_ProcFormatString"}
