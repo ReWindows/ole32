@@ -1,0 +1,16 @@
+{"@id":"?AddEntry@CProcessExtensionTbl@@AEAAJAEBU_GUID@@PEBGK@Z","symbol_ids":["?AddEntry@CProcessExtensionTbl@@AEAAJAEBU_GUID@@PEBGK@Z","CProcessExtensionTbl::AddEntry"]}
+{"@id":"?CheckDownloadRegistrySettings@@YAKXZ","symbol_ids":["?CheckDownloadRegistrySettings@@YAKXZ","CheckDownloadRegistrySettings"]}
+{"@id":"?Commit@CPictioFileStream@@UEAAJK@Z","symbol_ids":["?Commit@CPictioFileStream@@UEAAJK@Z","?LockRegion@CAbstractStream@@MEAAJT_ULARGE_INTEGER@@0K@Z","?LockRegion@CPictioFileStream@@UEAAJT_ULARGE_INTEGER@@0K@Z","?Revert@CPictioFileStream@@UEAAJXZ","?UnlockRegion@CAbstractStream@@MEAAJT_ULARGE_INTEGER@@0K@Z","?UnlockRegion@CPictioFileStream@@UEAAJT_ULARGE_INTEGER@@0K@Z","CAbstractStream::LockRegion","CAbstractStream::UnlockRegion","CPictioFileStream::Commit","CPictioFileStream::LockRegion","CPictioFileStream::Revert","CPictioFileStream::UnlockRegion"]}
+{"@id":"?EnumFormatEtc@CClipClientDataWrapper@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","symbol_ids":["?EnumFormatEtc@CClipClientDataWrapper@@UEAAJKPEAPEAUIEnumFORMATETC@@@Z","CClipClientDataWrapper::EnumFormatEtc"]}
+{"@id":"?GetOwnerTableHint@XSLOCK@@AEAAKV?$OPAQUE_HANDLE@$00@@@Z","symbol_ids":["?GetOwnerTableHint@XSLOCK@@AEAAKV?$OPAQUE_HANDLE@$00@@@Z","XSLOCK::GetOwnerTableHint"]}
+{"@id":"?IsEqual@CItemMoniker@@UEAAJPEAUIMoniker@@@Z","symbol_ids":["?IsEqual@CItemMoniker@@UEAAJPEAUIMoniker@@@Z","CItemMoniker::IsEqual"]}
+{"@id":"?IsReduced@@YAHPEAUIMoniker@@@Z","symbol_ids":["?IsReduced@@YAHPEAUIMoniker@@@Z","IsReduced"]}
+{"@id":"?Release@CEnumFmt@@UEAAKXZ","symbol_ids":["?Release@CEnumFmt@@UEAAKXZ","CEnumFmt::Release"]}
+{"@id":"?Save@CAntiMoniker@@EEAAJPEAUIStream@@H@Z","symbol_ids":["?Save@CAntiMoniker@@EEAAJPEAUIStream@@H@Z","CAntiMoniker::Save"]}
+{"@id":"?SetData@COleCache@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","symbol_ids":["?SetData@COleCache@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@H@Z","COleCache::SetData"]}
+{"@id":"StgPropertyLengthAsVariant","symbol_ids":["StgPropertyLengthAsVariant","StgPropertyLengthAsVariantStub"]}
+{"@id":"WriteStringStream","symbol_ids":["WriteStringStream"]}
+{"@id":"__Interceptor_meth153","symbol_ids":["__Interceptor_meth153"]}
+{"@id":"__Interceptor_meth157","symbol_ids":["__Interceptor_meth157"]}
+{"@id":"__Interceptor_meth493","symbol_ids":["__Interceptor_meth493"]}
+{"@id":"__Interceptor_meth572","symbol_ids":["__Interceptor_meth572"]}
