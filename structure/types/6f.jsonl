@@ -1,2 +1,2 @@
-{"@id":"IDropSource","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"lpVtbl","offset":0,"type_index":4551,"width":8}],"index":4558,"kind":"struct","methods":[],"name":"IDropSource","packed":false,"size":8}
-{"@id":"IStream","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"lpVtbl","offset":0,"type_index":6421,"width":8}],"index":6426,"kind":"struct","methods":[],"name":"IStream","packed":false,"size":8}
+{"@id":"IDropSource","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"lpVtbl","offset":0,"type_index":4469,"width":8}],"index":4474,"kind":"struct","methods":[],"name":"IDropSource","packed":false,"size":8}
+{"@id":"IStream","bases":[],"enum_values":[],"fields":[{"access":"public","is_static":false,"name":"lpVtbl","offset":0,"type_index":6449,"width":8}],"index":6452,"kind":"struct","methods":[],"name":"IStream","packed":false,"size":8}
