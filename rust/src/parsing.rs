@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0COlePropertySheet@@QEAA@PEAUtagOCPFIPARAMS@@@Z
 pub unsafe fn COlePropertySheet_COlePropertySheet(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb2250);
+    let address = crate::resolve(0xb2220);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -17,7 +17,7 @@ pub unsafe fn COlePropertySheet_COlePropertySheet(p0: *mut ::core::ffi::c_void) 
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1COlePropertySheet@@QEAA@XZ
 pub unsafe fn COlePropertySheet_COlePropertySheet_2(this: *mut COlePropertySheet) -> () {
-    let address = crate::resolve(0xb26ec);
+    let address = crate::resolve(0xb26bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COlePropertySheet) -> () = ::core::mem::transmute(address);
     f(this)
@@ -25,7 +25,7 @@ pub unsafe fn COlePropertySheet_COlePropertySheet_2(this: *mut COlePropertySheet
 
 /// Method | PDB Internal | ABI __cdecl | ?CreatePages@COlePropertySheet@@IEAAXAEBV?$CArray@U_GUID@@AEAU1@@@@Z
 pub unsafe fn COlePropertySheet_CreatePages(this: *mut COlePropertySheet, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb27f4);
+    let address = crate::resolve(0xb27c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COlePropertySheet, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -33,7 +33,7 @@ pub unsafe fn COlePropertySheet_CreatePages(this: *mut COlePropertySheet, p0: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?DoModal@COlePropertySheet@@QEAAHXZ
 pub unsafe fn COlePropertySheet_DoModal(this: *mut COlePropertySheet) -> i32 {
-    let address = crate::resolve(0xb2918);
+    let address = crate::resolve(0xb28e8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COlePropertySheet) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -41,7 +41,7 @@ pub unsafe fn COlePropertySheet_DoModal(this: *mut COlePropertySheet) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPageIDs@COlePropertySheet@@IEAAXAEAV?$CArray@U_GUID@@AEAU1@@@@Z
 pub unsafe fn COlePropertySheet_GetPageIDs(this: *mut COlePropertySheet, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb2d3c);
+    let address = crate::resolve(0xb2d0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COlePropertySheet, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -49,7 +49,7 @@ pub unsafe fn COlePropertySheet_GetPageIDs(this: *mut COlePropertySheet, p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?PreTranslateAccelerator@COlePropertySheet@@QEAAJPEAUtagMSG@@H@Z
 pub unsafe fn COlePropertySheet_PreTranslateAccelerator(this: *mut COlePropertySheet, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xb35d4);
+    let address = crate::resolve(0xb35a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COlePropertySheet, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -57,7 +57,7 @@ pub unsafe fn COlePropertySheet_PreTranslateAccelerator(this: *mut COlePropertyS
 
 /// Method | PDB Internal | ABI __cdecl | ?SiteTranslateAccelerator@COlePropertySheet@@QEAAJPEAUtagMSG@@H@Z
 pub unsafe fn COlePropertySheet_SiteTranslateAccelerator(this: *mut COlePropertySheet, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xb3be8);
+    let address = crate::resolve(0xb3bb8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COlePropertySheet, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
