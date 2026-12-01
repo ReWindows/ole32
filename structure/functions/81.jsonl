@@ -16,7 +16,6 @@
 {"@id":"?_Delete@?$unique_ptr@VEdpDataPackageProtectMap@@U?$default_delete@VEdpDataPackageProtectMap@@@wistd@@@wistd@@AEAAXXZ","symbol_ids":["?_Delete@?$unique_ptr@VEdpDataPackageProtectMap@@U?$default_delete@VEdpDataPackageProtectMap@@@wistd@@@wistd@@AEAAXXZ","wistd::unique_ptr<EdpDataPackageProtectMap,wistd::default_delete<EdpDataPackageProtectMap> >::_Delete"]}
 {"@id":"?_PictLoadMetaFile@@YAJPEAVCPicture@@PEAUIStream@@J@Z","symbol_ids":["?_PictLoadMetaFile@@YAJPEAVCPicture@@PEAUIStream@@J@Z","_PictLoadMetaFile"]}
 {"@id":"?_PictLoadSyncImage@@YAJAEBU_GUID@@PEAVCPicture@@PEAUIStream@@@Z","symbol_ids":["?_PictLoadSyncImage@@YAJAEBU_GUID@@PEAVCPicture@@PEAUIStream@@@Z","_PictLoadSyncImage"]}
-{"@id":"?wConvertOLESTREAMToIStorage@@YAJPEAU_OLESTREAM@@PEAUIStorage@@PEAVCGenericObject@@@Z","symbol_ids":["?wConvertOLESTREAMToIStorage@@YAJPEAU_OLESTREAM@@PEAUIStorage@@PEAVCGenericObject@@@Z","wConvertOLESTREAMToIStorage"]}
 {"@id":"AsyncIAdviseSink_Begin_OnRename_Proxy","symbol_ids":["AsyncIAdviseSink_Begin_OnRename_Proxy"]}
 {"@id":"HGLOBAL_UserSize64","symbol_ids":["HGLOBAL_UserSize64"]}
 {"@id":"IOleInPlaceActiveObject_RemoteTranslateAccelerator_Thunk","symbol_ids":["IOleInPlaceActiveObject_RemoteTranslateAccelerator_Thunk"]}
