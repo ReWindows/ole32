@@ -1,22 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":558048,"/size":11,"@id":"<lambda_0848725669dc34d597b453f3030d4ed5>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412568,"/size":402,"@id":"??0CDdeObject@@AEAA@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543284,"/size":33,"@id":"??0CLimitedWritableStorage@@QEAA@PEAUIStorage@@PEAVClipboardDataObjectTask@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80288,"/size":45,"@id":"??1CBaseMInterfacePointerMarshalingStream@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208192,"/size":16,"@id":"?AddRef@CDefObject@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608784,"/size":121,"@id":"?DibMakeLogPalette@@YAPEAXPEAEGPEAPEAUtagLOGPALETTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115792,"/size":35,"@id":"?DiscardHPRES@CMfObject@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463520,"/size":98,"@id":"?DoOle20UnAdviseAll@CDefClient@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562720,"/size":109,"@id":"?DragOver@CDragOperation@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367312,"/size":1039,"@id":"?Free@DISPATCH_CLIENT_FRAME@@UEAAJPEAUICallFrame@@PEAUICallFrameWalker@@1K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716948,"/size":804,"@id":"?ReadFromStream@CProperty@@QEAAHPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207920,"/size":16,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UIDragDropBroker@@U?$InterfaceList@VFtmBase@WRL@Microsoft@@VNil@Details@23@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60224,"/size":491,"@id":"?RevokeObjectParam@CBindCtx@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742580,"/size":256,"@id":"?RtlpSmartLBlobWritingContextResizePolicy@@YAJ_K00PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454592,"/size":121,"@id":"?ScanItemOptions@@YAJPEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78556,"/size":111,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429268,"/size":83,"@id":"?wTerminateIsComing@@YAHPEAVDDE_CHANNEL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324704,"/size":448,"@id":"HMETAFILE_UserUnmarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480608,"/size":20,"@id":"OleNoteObjectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743472,"/size":240,"@id":"RtlInitializeSmartLBlobWritingContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205200,"/size":4,"@id":"_guard_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210464,"/size":12,"@id":"`dynamic atexit destructor for 'g_RotSem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10656,"/size":16,"@id":"StgCreateDocfile#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":8,"@id":"_guard_dispatch_icall_nop"}
