@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ole32.dll by Windissect. 37 member(s).
+// Reconstructed from ole32.dll by Windissect. 38 member(s).
 class CClipDataObject {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -102,4 +102,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?OleIsClipboardFormatAvailable@CClipDataObject@@AEAAHI@Z
     int OleIsClipboardFormatAvailable(unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OnPastingData@CClipDataObject@@AEAAXPEAUtagSTGMEDIUM@@PEAUtagFORMATETC@@@Z
+    void OnPastingData(tagSTGMEDIUM *, tagFORMATETC *);
 };

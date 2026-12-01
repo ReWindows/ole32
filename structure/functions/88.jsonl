@@ -5,6 +5,7 @@
 {"@id":"?CopyStringLower@@YAPEAGPEBG@Z","symbol_ids":["?CopyStringLower@@YAPEAGPEBG@Z","CopyStringLower"]}
 {"@id":"?CreateInstance@ComPsClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@ComPsClassFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","ComPsClassFactory::CreateInstance"]}
 {"@id":"?EnableTracking@CFileMoniker@@UEAAJPEAUIMoniker@@K@Z","symbol_ids":["?EnableTracking@CFileMoniker@@UEAAJPEAUIMoniker@@K@Z","CFileMoniker::EnableTracking"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ClipboardCredentialMonitor@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","wil::details::FeatureImpl<__WilFeatureTraits_Feature_ClipboardCredentialMonitor>::GetCachedFeatureEnabledState"]}
 {"@id":"?InitScrollInt@CDragOperation@@AEAAXXZ","symbol_ids":["?InitScrollInt@CDragOperation@@AEAAXXZ","CDragOperation::InitScrollInt"]}
 {"@id":"?IsEqual@CPointerMoniker@@UEAAJPEAUIMoniker@@@Z","symbol_ids":["?IsEqual@CPointerMoniker@@UEAAJPEAUIMoniker@@@Z","CPointerMoniker::IsEqual"]}
 {"@id":"?IsInScm@CRunningObjectTable@@QEAAHPEAU_MnkEqBuf@@@Z","symbol_ids":["?IsInScm@CRunningObjectTable@@QEAAHPEAU_MnkEqBuf@@@Z","CRunningObjectTable::IsInScm"]}
