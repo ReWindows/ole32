@@ -8248,14 +8248,6 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IImpersonateClipboardOwner_vslot_3_InvokeAsClipboard(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
-}
-
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::uint32_t CWrapperBase_struct_IEnumFORMATETC_vslot_1_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
@@ -8277,6 +8269,14 @@ inline void CDefClient__CAdviseSinkImpl_vslot_7_OnClose(void* self) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IImpersonateClipboardOwner_vslot_3_InvokeAsClipboard(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0);
 }
 

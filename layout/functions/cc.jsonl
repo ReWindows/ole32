@@ -1,21 +1,21 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":678848,"/size":52,"@id":"??_E?$RuntimeClass@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247680,"/size":141,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27608,"/size":119,"@id":"?InternalDllGetClassObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691200,"/size":599,"@id":"?Next@CEnumClassesOfCategories@@UEAAJKPEAU_GUID@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192176,"/size":16,"@id":"?QueryInterface@CLUAMoniker@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194192,"/size":16,"@id":"?Release@CDefLink@@WCA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260820,"/size":432,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724268,"/size":212,"@id":"?SavePicture@CPicture@@QEAAJPEAUIStream@@HHPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544288,"/size":83,"@id":"?Skip@CEnumFormatEtcDataArray@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528832,"/size":33,"@id":"?UnregisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296520,"/size":97,"@id":"?UpdateClsid@@YAXPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678576,"/size":52,"@id":"??_E?$RuntimeClass@U?$IIterator@PEAU?$IKeyValuePair@PEAUHSTRING__@@PEAUIInspectable@@@Collections@Foundation@Windows@@@Collections@Foundation@Windows@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247600,"/size":141,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27880,"/size":119,"@id":"?InternalDllGetClassObject@@YAJAEBU_GUID@@0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690960,"/size":599,"@id":"?Next@CEnumClassesOfCategories@@UEAAJKPEAU_GUID@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192448,"/size":16,"@id":"?QueryInterface@CLUAMoniker@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194448,"/size":16,"@id":"?Release@CDefLink@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260612,"/size":432,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724220,"/size":212,"@id":"?SavePicture@CPicture@@QEAAJPEAUIStream@@HHPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544016,"/size":83,"@id":"?Skip@CEnumFormatEtcDataArray@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528640,"/size":33,"@id":"?UnregisterDropTarget@CDragDropBroker@@UEAAJPEAUHWND__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296296,"/size":97,"@id":"?UpdateClsid@@YAXPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6696,"/size":93,"@id":"?UtReleaseStatData@@YAXPEAUtagSTATDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479704,"/size":199,"@id":"?wSaveObjectWithoutCommit@@YAJPEAUIUnknown@@PEAUIStorage@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152048,"/size":16,"@id":"CStdStubBuffer_Connect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546828,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_9d90f571bb068586cb712394869a611f> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640396,"/size":320,"@id":"GetGenericPresentation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88400,"/size":708,"@id":"OleCreateStaticFromData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162944,"/size":32,"@id":"__Interceptor_meth138"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186176,"/size":32,"@id":"__Interceptor_meth864"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188992,"/size":32,"@id":"__Interceptor_meth952"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479528,"/size":199,"@id":"?wSaveObjectWithoutCommit@@YAJPEAUIUnknown@@PEAUIStorage@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152320,"/size":16,"@id":"CStdStubBuffer_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546660,"/size":101,"@id":"ClipboardDataObjectTask::InvokeIfActive<<lambda_9d90f571bb068586cb712394869a611f> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640236,"/size":320,"@id":"GetGenericPresentation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88672,"/size":708,"@id":"OleCreateStaticFromData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163216,"/size":32,"@id":"__Interceptor_meth138"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186448,"/size":32,"@id":"__Interceptor_meth864"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189264,"/size":32,"@id":"__Interceptor_meth952"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6064,"/size":12,"@id":"`dynamic initializer for 'g_oaUtil''"}
