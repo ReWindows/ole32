@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":414428,"/size":382,"@id":"?Create@CPackagerMoniker@@SAJPEAGPEAUIMoniker@@HPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275824,"/size":45,"@id":"?FInit@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298464,"/size":29,"@id":"?GetPriority@DefaultIBindStatusCallback@@UEAAJPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549088,"/size":305,"@id":"?OpenStream@CLimitedWritableStorage@@UEAAJPEBGPEAXKKPEAPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68560,"/size":132,"@id":"?ParseDisplayName@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725152,"/size":74,"@id":"?Release@CPictioFileStream@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396800,"/size":73,"@id":"?SafeArraySize@OLEAUTOMATION_FUNCTIONS@@CAKPEAKKPEAPEAUtagSAFEARRAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707040,"/size":54,"@id":"?Save@CPicture@@UEAAJPEAUIStream@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216032,"/size":16,"@id":"?SendReceive@CDdeServerCallMgr@@W7EAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714728,"/size":194,"@id":"?_UtDupPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156960,"/size":96,"@id":"PrivRevokeBindStatusCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192896,"/size":32,"@id":"__Interceptor_meth372"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196800,"/size":32,"@id":"__Interceptor_meth494"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198400,"/size":32,"@id":"__Interceptor_meth544"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171550,"/size":12,"@id":"__imp_load_SysFreeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168864,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281920,"/size":137,"@id":"memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13760,"/size":29,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417180,"/size":382,"@id":"?Create@CPackagerMoniker@@SAJPEAGPEAUIMoniker@@HPEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276736,"/size":45,"@id":"?FInit@?$MAP@VXSLOCK@@VMAP_KEY_GUID@@PEAUINTERFACE_HELPER_CLSID@@@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299104,"/size":29,"@id":"?GetPriority@DefaultIBindStatusCallback@@UEAAJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552080,"/size":305,"@id":"?OpenStream@CLimitedWritableStorage@@UEAAJPEBGPEAXKKPEAPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68752,"/size":132,"@id":"?ParseDisplayName@CSessionMoniker@@UEAAJPEAUIBindCtx@@PEAUIMoniker@@PEAGPEAKPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728224,"/size":74,"@id":"?Release@CPictioFileStream@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399552,"/size":73,"@id":"?SafeArraySize@OLEAUTOMATION_FUNCTIONS@@CAKPEAKKPEAPEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710112,"/size":54,"@id":"?Save@CPicture@@UEAAJPEAUIStream@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216960,"/size":16,"@id":"?SendReceive@CDdeServerCallMgr@@W7EAAJPEAUtagRPCOLEMESSAGE@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717800,"/size":194,"@id":"?_UtDupPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157152,"/size":96,"@id":"PrivRevokeBindStatusCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193824,"/size":32,"@id":"__Interceptor_meth372"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197728,"/size":32,"@id":"__Interceptor_meth494"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199328,"/size":32,"@id":"__Interceptor_meth544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171742,"/size":12,"@id":"__imp_load_SysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169056,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515332,"/size":137,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13952,"/size":29,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

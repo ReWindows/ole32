@@ -4593,6 +4593,22 @@ inline void ICallFrame_vslot_8_SetReturnValue(void* self, std::int32_t p0) {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CClipboardBroker__CClipboardBrokerMTAHelper_vslot_3_ValidateAndAcquireACImpersonationSourceInternal(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* CClipboardBroker__CClipboardBrokerMTAHelper_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t CClipboardBroker_vslot_3_SetClipboard(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -4645,22 +4661,6 @@ inline void ICallFrame_vslot_8_SetReturnValue(void* self, std::int32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CClipboardBroker__CClipboardBrokerMTAHelper_vslot_3_ValidateAndAcquireACImpersonationSourceInternal(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* CClipboardBroker__CClipboardBrokerMTAHelper_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
 }
 
@@ -9496,6 +9496,14 @@ inline void CRefExportCount_vslot_1_CleanupFn_4(void* self) {
     return function_ptr(self, p0);
 }
 
+// Slot 10; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IMapView__8b9b552875322430_vslot_10_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
+    return function_ptr(self, p0);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_I_9423c05ae9fe49e6_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -9578,14 +9586,6 @@ inline void CRefExportCount_vslot_1_CleanupFn_4(void* self) {
 
 // Slot 10; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* Windows__Foundation__Collections__Internal__HashMap_struct_HSTRING_____struct_I_9423c05ae9fe49e6_vslot_10_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
-    return function_ptr(self, p0);
-}
-
-// Slot 10; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IMapView__8b9b552875322430_vslot_10_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[10]));
@@ -10008,19 +10008,19 @@ inline void Windows__Foundation__Collections__Internal__NaiveSplitView_struct_HS
     return function_ptr(self, p0);
 }
 
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_26a5cb3de7ab957d_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
 // Slot 13; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IMap_stru_897fe4358e3db689_vslot_13_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
+    return function_ptr(self, p0);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_26a5cb3de7ab957d_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
 }
 
@@ -10976,14 +10976,6 @@ inline void Windows__Foundation__Collections__Internal__NaiveSplitView_struct_HS
     return function_ptr(self, p0);
 }
 
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* ITypeLibRegistrationReader_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t OleClassInfoVerbIterator_vslot_3_Next(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
@@ -11005,6 +10997,14 @@ inline void Windows__Foundation__Collections__Internal__NaiveSplitView_struct_HS
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* ITypeLibRegistrationReader_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
 }
 
