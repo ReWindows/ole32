@@ -1,16 +1,1 @@
-{"@id":"??$ActivateInstance@V?$ComPtr@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z","symbol_ids":["??$ActivateInstance@V?$ComPtr@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIClipboardBrokerProvider@DataTransfer@Internal@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z","Windows::Foundation::ActivateInstance<Microsoft::WRL::ComPtr<Windows::ApplicationModel::Internal::DataTransfer::IClipboardBrokerProvider> >"]}
-{"@id":"??0ComLock@XWinRT@@QEAA@_N@Z","symbol_ids":["??0ComLock@XWinRT@@QEAA@_N@Z","XWinRT::ComLock::ComLock"]}
-{"@id":"?ComposeWith@CCompositeMoniker@@EEAAJPEAUIMoniker@@HPEAPEAU2@@Z","symbol_ids":["?ComposeWith@CCompositeMoniker@@EEAAJPEAUIMoniker@@HPEAPEAU2@@Z","CCompositeMoniker::ComposeWith"]}
-{"@id":"?ComposeWithEnum@@YAJPEAUIMoniker@@PEAUIEnumMoniker@@PEAPEAU1@@Z","symbol_ids":["?ComposeWithEnum@@YAJPEAUIMoniker@@PEAUIEnumMoniker@@PEAPEAU1@@Z","ComposeWithEnum"]}
-{"@id":"?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z","symbol_ids":["?ForTypeInfo@Interceptor@@SAJAEBU_GUID@@PEAUIUnknown@@PEAUITypeInfo@@0PEAPEAX@Z","Interceptor::ForTypeInfo"]}
-{"@id":"?GetClipboard@CClipboardBroker@@UEAAJPEAPEAUIDataObject@@PEAK@Z","symbol_ids":["?GetClipboard@CClipboardBroker@@UEAAJPEAPEAUIDataObject@@PEAK@Z","CClipboardBroker::GetClipboard"]}
-{"@id":"?QueryInterface@CObjrefMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CObjrefMoniker@@UEAAJAEBU_GUID@@PEAPEAX@Z","CObjrefMoniker::QueryInterface"]}
-{"@id":"?ScanArg@@YAPEADPEAD@Z","symbol_ids":["?ScanArg@@YAPEADPEAD@Z","ScanArg"]}
-{"@id":"?wClassesMatchW@@YAJAEBU_GUID@@PEAG@Z","symbol_ids":["?wClassesMatchW@@YAJAEBU_GUID@@PEAG@Z","wClassesMatchW"]}
-{"@id":"?wDoLockUnlock@@YAXPEAUIUnknown@@@Z","symbol_ids":["?wDoLockUnlock@@YAXPEAUIUnknown@@@Z","wDoLockUnlock"]}
-{"@id":"CoAicGetTokenForCOM","symbol_ids":["CoAicGetTokenForCOM"]}
-{"@id":"CoOpenClassKey","symbol_ids":["CoOpenClassKey"]}
-{"@id":"InternalGetLongPathNameW","symbol_ids":["InternalGetLongPathNameW"]}
-{"@id":"__Interceptor_meth40","symbol_ids":["__Interceptor_meth40"]}
-{"@id":"__Interceptor_meth603","symbol_ids":["__Interceptor_meth603"]}
-{"@id":"`SysInfo::SysCreateStream'::`1'::dtor$1","symbol_ids":["`SysInfo::SysCreateStream'::`1'::dtor$1"]}
+{"@id":"CoAicGetTokenForCOM","symbol_ids":["CoAicGetTokenForCOM","CoAicGetTokenForCOM_Forwarder"]}

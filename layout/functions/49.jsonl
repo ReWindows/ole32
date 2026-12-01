@@ -1,19 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":493776,"/size":45,"@id":"?AddRef@CEnumFormatEtc@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500816,"/size":358,"@id":"?CClipClientDataWrapper_GetData@OleClipboardTracing@@SAXJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@V?$ComPtr@UIDataObject@@@WRL@Microsoft@@V?$ComPtr@UIClipboardTaskCompletion@@@56@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771628,"/size":140,"@id":"?CreateClassObj@@YAJP6AJPEAPEAUIUnknown@@@ZAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620032,"/size":469,"@id":"?GetDataHere@CEMfObject@@UEAAJPEAUtagFORMATETC@@PEAUtagSTGMEDIUM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494556,"/size":148,"@id":"?GetNext@?$CArray@VCStatData@@@@QEAAPEAVCStatData@@AEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681508,"/size":265,"@id":"?RecursiveRegDeleteKey@@YAJPEAUHKEY__@@PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704752,"/size":35,"@id":"?Release@CEnumCategoriesOfClass@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735232,"/size":441,"@id":"?Render@CPicture@@UEAAJPEAUHDC__@@JJJJJJJJPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425296,"/size":182,"@id":"?RequestData@CDdeObject@@AEAAJG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552448,"/size":37,"@id":"?Revert@CLimitedWritableStream@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166688,"/size":16,"@id":"HMETAFILEPICT_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136032,"/size":144,"@id":"OleSetContainedObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278736,"/size":32,"@id":"PropStgNameToFmtId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311824,"/size":116,"@id":"StringCopyWorkerW#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394512,"/size":322,"@id":"UnRegisterTypeLib"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193216,"/size":32,"@id":"__Interceptor_meth224"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207232,"/size":32,"@id":"__Interceptor_meth662"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162460,"/size":18,"@id":"__imp_load_CoReleaseMarshalData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224000,"/size":19,"@id":"`dynamic atexit destructor for 'ClipboardBrokerFactory::s_initCS''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17952,"/size":256,"@id":"OleSetContainedObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8480,"/size":304,"@id":"PropStgNameToFmtId"}
