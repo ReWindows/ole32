@@ -1,0 +1,2 @@
+{"@id":"_MEMORY_EXHAUSTION_TYPE","bases":[],"enum_values":[{"name":"MemoryExhaustionTypeFailFastOnCommitFailure","value":0},{"name":"MemoryExhaustionTypeMax","value":1}],"fields":[],"index":28370,"kind":"enum","methods":[],"name":"_MEMORY_EXHAUSTION_TYPE","packed":false,"size":0,"underlying_type":116}
+{"@id":"tagENUMVIEWPROPFLAG","bases":[],"enum_values":[{"name":"EVPF_NO_UNMATCH_ASPECRATIO","value":1},{"name":"EVPF_DISTINCT_RESOLUTION","value":2}],"fields":[],"index":58588,"kind":"enum","methods":[],"name":"tagENUMVIEWPROPFLAG","packed":false,"size":0,"underlying_type":116}
