@@ -3,7 +3,7 @@
 What `ole32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-173 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+174 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -216,3 +216,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `3130869562-87D1C8297DB1FA7D2C08C6A281F8E1F4-1` | Windows 10.0.26100.3323 | 3 |
 | `899919840-BB42F2836F83F4D350DA8D31CE72C05F-1` | Windows 10.0.26100.3624 | 3 |
 | `1902866225-DBFB327106DF4C0A735BD56623599263-1` | Windows 10.0.26100.3775 | 3 |
+| `1927194818-3B4F66E8B003211772B7295A85E6BCC2-1` | Windows 10.0.26100.3915 | 3 |
